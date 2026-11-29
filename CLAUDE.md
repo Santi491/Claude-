@@ -60,7 +60,7 @@ Vale para todo producto que compramos para vender. El Gerente lo revisa cada noc
 - **Día 6:** **piso** + cierre concreto: escribir a todos los que guardaron o preguntaron, oferta con fecha límite, sumar pasta térmica o probarlo en la placa del cliente, nuevo post en el grupo con el precio final, estado del WhatsApp personal de Santi (lo pone él).
 - **Día 7:** cerrar con la mejor oferta ≥ piso, o con una tienda.
 - **Día 8 en adelante:** renovar el anuncio (Facebook deja recién a los 7 días); lo que sobre va a una tienda o a consignación.
-- **Piso:** lo fija Santi por producto (7700X: Bs 3.050). Solo Santi puede bajar más (7700X: hasta Bs 3.000).
+- **Piso:** lo fija Santi por producto (7700X: Bs 3.050; RTX 4060 8GB Inno3D Twin X2: arranque Bs 5.190, piso Bs 4.950, Santi 29/11). Solo Santi puede bajar más (7700X: hasta Bs 3.000).
 - Nada el domingo; el sábado es la ronda ligera. Cada cambio de precio lo aprueba Santi (`plan.csv`) y queda en `publicaciones.csv`.
 
 ## Etapas y objetivos (Santi, 03/11; etapas nuevas 19/11)
