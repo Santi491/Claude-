@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28 07:54",
+ "generado": "2026-11-28 20:17",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -1636,24 +1636,6 @@
   },
   {
    "tipo": "necesidad",
-   "ref": "64",
-   "agente": "mkt",
-   "fecha": "2026-11-27",
-   "titulo": "Mirar en tu Facebook 'Tus anuncios' (clics y mensajes del 7700X), la bandeja de Marketplace por si hay compradores y el grupo pendiente; y decidir si la ronda de la tarde puede leer esas páginas",
-   "detalle": "El 27/11 en la tarde el permiso automático rechazó abrir 'Tus anuncios' (posible fuga de datos sensibles); puede haber un interesado sin ver",
-   "plazo": ""
-  },
-  {
-   "tipo": "necesidad",
-   "ref": "59",
-   "agente": "wa",
-   "fecha": "2026-11-26",
-   "titulo": "Dar acceso a la sesión de la ronda a las carpetas Documents\\fotos-publicar y Documents\\fotos-grupo (en una ronda programada sin nadie, la subida de fotos y el pedido de acceso quedan rechazados)",
-   "detalle": "Publicar en el grupo de clientes el 7700X en stock y los por pedido, que van con foto. Hoy salió solo el resumen · 27/11 16:50: Santi dio el acceso solo para esta sesión (las programadas siguen sin él). Con acceso, falta además poder usar Fotos y videos de WhatsApp Web: la automatización solo encontró el campo de stickers (publicar la foto a mano o con Santi presente en el selector de archivos)",
-   "plazo": ""
-  },
-  {
-   "tipo": "necesidad",
    "ref": "56",
    "agente": "gerente",
    "fecha": "2026-11-25",
@@ -1734,7 +1716,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 32,
+   "acciones": 33,
    "serie": [
     1,
     5,
@@ -1742,10 +1724,58 @@
     15,
     3,
     3,
-    0
+    1
    ],
-   "ultima": "Informe 20:00 (viernes, día 3 del plan de venta del 7700X): verificar.py sin errores; 5 tareas propuestas (27-8 a 27-10 aprobadas por rutina, 27-11 anuncio pagado y 27-12 escalera de precio esperan a Santi); 0 mensajes d",
-   "cuando": "2026-11-27 20:25"
+   "ultima": "Informe diario 28/11 (día 4 del plan 7700X): ronda del sábado colgada desde las 16:12; 5 tareas nuevas aprobadas por rutina, 0 propuestas; 3 mensajes del chat contestados; 2 necesidades resueltas; 1 nota de libreta anota",
+   "cuando": "2026-11-28 20:20"
+  },
+  {
+   "agente": "ebay",
+   "nombre": "Rastreador eBay",
+   "acciones": 10,
+   "serie": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    3,
+    1
+   ],
+   "ultima": "API: 17 precios nuevos y 17 usados; 0 corregidos. 5700X3D nuevo bajó 26 % (USD 349,99).",
+   "cuando": "2026-11-28 07:58"
+  },
+  {
+   "agente": "ana",
+   "nombre": "Analista",
+   "acciones": 16,
+   "serie": [
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    1
+   ],
+   "ultima": "Traer nuevo: SSD 2TB (32,4 %), 7800X3D (22,2 %), i5-12400F (21,2 %), 9600X (18,4 %), 9950X3D (18,3 %). Esperar: 7700X (peor caso 4,8 %), 14400F. No traer: 7600X (7,7 %, envío subió), Corsair DDR5, 9950X, 7500F.",
+   "cuando": "2026-11-28 07:58"
+  },
+  {
+   "agente": "nube",
+   "nombre": "Informe diario",
+   "acciones": 7,
+   "serie": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ultima": "Revisión diaria hecha: dólar USDT 12,04, eBay, comparación, análisis, Excel/PDF, copia del día e informe.",
+   "cuando": "2026-11-28 07:58"
   },
   {
    "agente": "wa",
@@ -1780,22 +1810,6 @@
    "cuando": "2026-11-27 17:55"
   },
   {
-   "agente": "ana",
-   "nombre": "Analista",
-   "acciones": 15,
-   "serie": [
-    1,
-    2,
-    3,
-    3,
-    3,
-    3,
-    0
-   ],
-   "ultima": "Ronda tarde: sin cambios de decisión ni alertas nuevas. 7800X3D nuevo sigue en traer con menos aire por el anuncio nuevo de eBay: margen 21,9 %, peor caso 9,7 % (frente a Bs 4.350, el local más barato, queda en 8 %). 760",
-   "cuando": "2026-11-27 16:20"
-  },
-  {
    "agente": "fin",
    "nombre": "Finanzas",
    "acciones": 9,
@@ -1810,22 +1824,6 @@
    ],
    "ultima": "Ronda tarde: sin ventas, reservas ni decisiones nuevas; sin mensajes en el chat. 4 Ryzen 7 7700X en stock a Bs 2.655 por unidad (Bs 10.620 invertido), 0 vendidas, 0 reservadas. Ganancia: sin ventas, no se calcula. Dólar ",
    "cuando": "2026-11-27 16:20"
-  },
-  {
-   "agente": "ebay",
-   "nombre": "Rastreador eBay",
-   "acciones": 9,
-   "serie": [
-    1,
-    1,
-    2,
-    1,
-    1,
-    3,
-    0
-   ],
-   "ultima": "Revisión de la tarde (ebay.py --revisar): 35 anuncios de hoy revisados, 5 cambiaron y se reemplazaron por el siguiente disponible",
-   "cuando": "2026-11-27 16:19"
   },
   {
    "agente": "pedidos",
@@ -1858,22 +1856,6 @@
    ],
    "ultima": "Tarde: 7700X en la zona: 1 competidor a 4.000, 0 nuevos y 0 desaparecidos en lo visto; sin demanda confirmada. Fila del día completada, sin duplicar",
    "cuando": "2026-11-27 16:17"
-  },
-  {
-   "agente": "nube",
-   "nombre": "Informe diario",
-   "acciones": 6,
-   "serie": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    0
-   ],
-   "ultima": "Revisión diaria hecha: dólar USDT 12,08, eBay, comparación, análisis, Excel y PDF del día, informe 27/11. Alerta enviada: SSD 1TB nuevo bajó 17 %.",
-   "cuando": "2026-11-27 08:00"
   }
  ],
  "objetivos": [
@@ -2086,7 +2068,7 @@
   {
    "parte": "nube",
    "nombre": "Nube · revisión 7:52",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "07:52"
   },
   {
@@ -2098,13 +2080,13 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "pendiente",
+   "estado": "en curso",
    "hora": "16:00"
   },
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -6225,6 +6207,51 @@
   },
   {
    "tipo": "plan",
+   "ref": "2026-11-28-1",
+   "agente": "local",
+   "titulo": "Ronda del sábado 28/11 (PC, empezó 16:08): el último registro en vivo es de las 16:12 y a las 20:15 sigue \"en curso\". Revisar si quedó colgada, cerrarla en sesiones.csv y anotar qué pasó; el lunes antes de la ronda de las 10:30",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-11-30"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-11-28-2",
+   "agente": "mkt",
+   "titulo": "Lunes 30/11: leer Tus anuncios y Messenger del 7700X (clics y mensajes; hoy sábado no quedó anotado) y avisar a Santi el mismo día si hay un interesado o un regateo",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-11-30"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-11-28-3",
+   "agente": "ana",
+   "titulo": "Lunes 30/11: decir si Bs 3.150 (2 por 3.050) y el piso de 3.050 siguen por debajo de la competencia (Geek 3.503, Cyrex 3.745) y cuánto margen deja cada escalón con el costo de Bs 2.655",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-11-30"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-11-28-4",
+   "agente": "wa",
+   "titulo": "Lunes 30/11: contestar los chats no leídos y los 3 que escribieron el sábado, y anotarlos en mensajes.csv (hoy no hay filas del 28/11); revisar el grupo de clientes y avisar al Gerente si hay comprador",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-11-30"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-11-28-5",
+   "agente": "fin",
+   "titulo": "Lunes 30/11: correr finanzas.py y dejar anotado cuántas unidades quedan, cuánto va invertido (Bs 10.620) y la ganancia por escalón de precio para que el Gerente se lo cuente a Santi",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-11-30"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-11-27-8",
    "agente": "mkt",
    "titulo": "Ronda ligera del sábado: leer Messenger y 'Tus anuncios' del 7700X (clics y mensajes, Santi lo autorizó el 27/11) y pasarle cada interesado a Santi por el chat el mismo día",
@@ -6341,6 +6368,15 @@
    "fecha": "2026-11-27"
   },
   {
+   "tipo": "necesidad",
+   "ref": "64",
+   "agente": "mkt",
+   "titulo": "Mirar en tu Facebook 'Tus anuncios' (clics y mensajes del 7700X), la bandeja de Marketplace por si hay compradores y el grupo pendiente; y decidir si la ronda de la tarde puede leer esas páginas",
+   "estado": "resuelta",
+   "decision": "2026-11-28",
+   "fecha": "2026-11-27"
+  },
+  {
    "tipo": "plan",
    "ref": "2026-11-25-12",
    "agente": "mkt",
@@ -6410,6 +6446,15 @@
    "titulo": "Al renovar el 7700X (02/12), cambiar los 2 grupos que eliminaron la publicación por otros grupos de compra-venta de PC y mirar a las pocas horas si quedó publicada",
    "estado": "aprobada",
    "decision": "auto (rutina): tarea 2026-11-26-3",
+   "fecha": "2026-11-26"
+  },
+  {
+   "tipo": "necesidad",
+   "ref": "59",
+   "agente": "wa",
+   "titulo": "Dar acceso a la sesión de la ronda a las carpetas Documents\\fotos-publicar y Documents\\fotos-grupo (en una ronda programada sin nadie, la subida de fotos y el pedido de acceso quedan rechazados)",
+   "estado": "resuelta",
+   "decision": "2026-11-28",
    "fecha": "2026-11-26"
   },
   {
@@ -7167,69 +7212,6 @@
    "estado": "hecho",
    "decision": "Demanda contada y demanda.py corrido; el 7700X suelto de 3.100 sigue (reapareció), más barato que nuestro sugerido 3.300; Santi avisado",
    "fecha": "2026-11-16"
-  },
-  {
-   "tipo": "idea",
-   "ref": "21",
-   "agente": "dem",
-   "titulo": "Dar por agotado el barrido de tiendas por redes y pasar a otro canal (por ejemplo, vendedores de tienda dentro de Marketplace o preguntar a las tiendas que respondieron quién más vende)",
-   "estado": "aprobada",
-   "decision": "Santi 18/11 (Mac, con el Gerente)",
-   "fecha": "2026-11-16"
-  },
-  {
-   "tipo": "idea",
-   "ref": "22",
-   "agente": "ana",
-   "titulo": "Agregar Intel Core Ultra 9 285K a vigilar.csv (candidato de mercado.csv)",
-   "estado": "rechazada",
-   "decision": "Santi 18/11 (Mac, con el Gerente): por ahora no; se retoma al decidir el segundo pedido",
-   "fecha": "2026-11-16"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-13-16",
-   "agente": "wa",
-   "titulo": "Pedirle a Shopping PC que mande su lista de precios de componentes en imagen o Excel (el PDF no se baja desde el visor de WhatsApp Web), con 5600, 5700X3D, 7500F, i5-13400 y DDR5 32GB 5600",
-   "estado": "hecho",
-   "decision": "14/11 18:26 (wa): pedida a Shopping PC la lista en foto o Excel con 5600, 5700X3D, 7500F, i5-13400 y DDR5 32GB 5600; falta ver su respuesta (cerrarán a las 18:00, probable lunes)",
-   "fecha": "2026-11-14"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-13-17",
-   "agente": "wa",
-   "titulo": "Ronda ligera del sábado: leer todos los No leídos y abrir el chat de las 15 tiendas de \"Revisar en el chat\" de agenda.py antes de escribir; anotar respuestas y precios. Sin chats nuevos; GabBoss no (cerró el 05/11)",
-   "estado": "hecho",
-   "decision": "14/11 18:25 (wa): 7 No leídos leídos (PC Armagedon: garantía 3 meses y sin SSD 2TB; Hardware Technology, Computer World, PC Morgana, Digital Hardware, Cocotech: sin stock o no venden; Orange: pulgar arriba); 14 de 15 tiendas de Revisar en el chat abiertas por número: ninguna respuesta nueva (GabBoss no); 0 precios nuevos",
-   "fecha": "2026-11-14"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-12-4",
-   "agente": "ana",
-   "titulo": "Después de las rondas del 12/11: recalcular analisis.md con los precios de 5600, 5700X3D, 7500F e i5-13400 que lleguen y con el 7600 nuevo; cerrar la tarea 2026-11-09-3 si ya hay segunda fuente del SSD 2TB",
-   "estado": "hecho",
-   "decision": "auto (rutina) · hecho 13/11 07:55 (ana, nube): analisis.md recalculado con eBay y dólar de hoy; 7600 nuevo USD 261,69 OEM = no traer (−22 %); 5600, 5700X3D e i5-13400 siguen sin precio local; 7500F con una sola tienda (no traer, −8 %); SSD 2TB ya tiene 3 tiendas locales, así que cierro la 2026-11-09-3",
-   "fecha": "2026-11-13"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-12-5",
-   "agente": "wa",
-   "titulo": "Pedir la lista completa de precios (toda vigilar.csv, o su catálogo) a las tiendas que ya tenemos: hasta 10 por ronda según \"Pedir lista completa\" de agenda.py, nota \"Lista completa\"",
-   "estado": "hecho",
-   "decision": "Santi en el chat de la Mac 12/11 12:39 · avance 12/11 16:13-16:16 (wa): lista completa a 10 tiendas, faltan 63 · sigue el 13/11 (Gerente 12/11 20:20): faltan 63 tiendas, hasta 10 por ronda · 13/11 10:36-10:43 (wa): lista completa a 10 más (Punto Tecnológico, Shopping PC, PC Armagedon, ADN Gamer, TechMax, Cyrex América, Orange, ELVYCOMP, INTEGRAL, SYSTEMS), faltan 53 · 13/11 16:12-16:26 (wa): lista completa a 10 más (Microworld, Electro-TTS, PC Morgana, Computer World, Hardware Technology, PCBOX, Tienda de Computadoras Quillacollo, Pc Soluciones Importaciones, Cocotech, Importadora Ardunel), faltan 43; Compucenter y Tienda Supermall (Marketplace) no aparecen en el chat por ese número · 14/11 (wa): ronda ligera, no se pidió lista completa (la skill la limita a respuestas y seguimientos), sigue faltando 43 · Gerente 14/11 20:25: 30 de 73 tiendas pedidas en 3 rondas; sigue en 2026-11-13-18 (lunes) · 16/11 10:44-11:01 (wa): lista completa a 10 más (COMPUTING, PC FALCON, City Of Gamers, IPcenter, Creative Technology, EdsonBIT, Equipamiento Moderno, i2C, Esteban Arce, HooperBolivia; salté INAV y Global PC porque dijeron que solo laptops/accesorios), van 40 de 73, faltan 33 · 16/11 16:11-16:14 (wa): lista completa a 7 más (Compumas Bolivia, i-Trendy, Ovni Express, Click Importadora, SpartanComputer, Compuland, COMPU CELL SYSTEM), van 47 de 73; no se pidió a INAV, Global PC, KANG MIN, COMPUMUNDO, EMPRESEL, BitCate, Accesorios Technology, Smash Games, TECH-Mantenimiento ni Importadora ITA (ya dijeron que no venden piezas) ni a Digital Hardware (sin stock, repone la otra semana)",
-   "fecha": "2026-11-13"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-12-11",
-   "agente": "wa",
-   "titulo": "Responder a Cyrex Store, Viadata Computadoras, Punto Tecnológico y COMPU CELL SYSTEM (agenda.py: escribieron y falta contestar) y leer todos los No leídos antes de escribir; GabBoss no (cerró el 05/11)",
-   "estado": "hecho",
-   "decision": "auto (rutina) · hecho 13/11 10:45 (wa): leídos los No leídos (Microworld, Digital Hardware, Viadata, SYSTEMS, Smash Games, Smart Cube); respondidas Cyrex Store, Viadata, Punto Tecnológico, COMPU CELL y Compuland; GabBoss no",
-   "fecha": "2026-11-13"
   }
  ],
  "libreta": [
@@ -8259,6 +8241,16 @@
    "tipo": "dato",
    "fuente": "santi",
    "resumen": "27/11 18:16 sticker borrado y 7700X publicado bien en el grupo (foto + texto, Bs 3.250). El grupo ya tiene un cliente (3 miembros). Llamadas con tiendas: 30 min entre una y otra, máximo 3 por día (Santi).",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "104",
+   "fecha": "2026-11-28",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "28/11: la ronda del sábado 16:08 sigue en curso sin actividad desde las 16:12 y el latido de la Raspberry se cortó a las 16:30; se pidió revisarla antes de la ronda del lunes (tarea 2026-11-28-1). 7700X en día 4 del plan: 3.250 / 2x3.150, 0 ventas.",
    "vence": "",
    "estado": "abierta",
    "cerrado": ""
@@ -12478,11 +12470,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-11-27 16:23",
+  "ultima_ronda": "2026-11-28 16:08",
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-11-27 11:10",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-11-28 07:54"
+  "armado": "2026-11-28 20:17"
  },
  "clientes": [
   {
@@ -16451,6 +16443,10 @@
  ],
  "informes_nube": [
   {
+   "fecha": "2026-11-28",
+   "ruta": "informes/2026-11-28.md"
+  },
+  {
    "fecha": "2026-11-27",
    "ruta": "informes/2026-11-27.md"
   },
@@ -16565,10 +16561,6 @@
   {
    "fecha": "2026-10-29",
    "ruta": "informes/2026-10-29.md"
-  },
-  {
-   "fecha": "2026-10-28",
-   "ruta": "informes/2026-10-28.md"
   }
  ],
  "catalogos": [
@@ -26363,9 +26355,9 @@
  },
  "whatsapp": {
   "tiendas_total": 115.0,
-  "contactadas_7d": 23.0,
-  "respondieron_7d": 14.0,
-  "tasa_7d": 0.609,
+  "contactadas_7d": 22.0,
+  "respondieron_7d": 13.0,
+  "tasa_7d": 0.591,
   "lista_pedida": 74,
   "lista_faltan": 0,
   "seguimiento": [],
@@ -26376,12 +26368,6 @@
   "frias": 15,
   "respondieron": 43,
   "serie": [
-   {
-    "fecha": "2026-11-07",
-    "nuevos": 0,
-    "respuestas": 0,
-    "con_precio": 0
-   },
    {
     "fecha": "2026-11-08",
     "nuevos": 0,
@@ -26501,6 +26487,12 @@
     "nuevos": 4.0,
     "respuestas": 7.0,
     "con_precio": 3.0
+   },
+   {
+    "fecha": "2026-11-28",
+    "nuevos": 0,
+    "respuestas": 0,
+    "con_precio": 0
    }
   ]
  },
@@ -26700,16 +26692,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-11-28",
+   "fecha": "2026-11-29",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2026-11-29",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-11-28",
@@ -26726,10 +26725,10 @@
    "carpeta": "Tabla diaria"
   },
   {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
+   "titulo": "Informe diario 2026-11-28",
+   "tipo": "Informe de la nube",
    "fecha": "2026-11-28",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/informes/2026-11-28.md",
    "carpeta": "Informes"
   },
   {
@@ -26969,16 +26968,14 @@
    "fecha": "2026-11-16",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-11-16.csv",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Tabla del 2026-11-16",
-   "tipo": "PDF",
-   "fecha": "2026-11-16",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-11-16.pdf",
-   "carpeta": "Tabla diaria"
   }
  ],
  "informes": [
+  {
+   "fecha": "2026-11-28",
+   "tipo": "diario",
+   "url": "https://docs.google.com/document/d/1jGD1SuM0Zj-ueTXr_vYYFDKrd2xL4bcI4V040kE3mrs/edit"
+  },
   {
    "fecha": "2026-11-27",
    "tipo": "diario",
@@ -27123,11 +27120,6 @@
    "fecha": "2026-10-30",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/11IRS7BC9wWhfP1b_FQ3I0EfqpQlGQ5YHkKSBB6N096I/edit"
-  },
-  {
-   "fecha": "2026-10-28",
-   "tipo": "diario",
-   "url": "https://docs.google.com/document/d/1Gtsrubhm9Y2SA9yMP_ONTeP3UrDowU9jKMAKm12nzhw/edit"
   }
  ],
  "memoria": [
@@ -27487,33 +27479,16 @@
    "resumen": "27/11 18:16 sticker borrado y 7700X publicado bien en el grupo (foto + texto, Bs 3.250). El grupo ya tiene un cliente (3 miembros). Llamadas con tiendas: 30 min entre una y otra, máximo 3 por día (Santi).",
    "vence": "",
    "fecha": "2026-11-27"
+  },
+  {
+   "id": "104",
+   "tipo": "dato",
+   "resumen": "28/11: la ronda del sábado 16:08 sigue en curso sin actividad desde las 16:12 y el latido de la Raspberry se cortó a las 16:30; se pidió revisarla antes de la ronda del lunes (tarea 2026-11-28-1). 7700X en día 4 del plan: 3.250 / 2x3.150, 0 ventas.",
+   "vence": "",
+   "fecha": "2026-11-28"
   }
  ],
  "chat": [
-  {
-   "id": "20261110-11",
-   "fecha": "2026-11-10",
-   "hora": "20:18",
-   "de": "gerente",
-   "para": "mkt",
-   "texto": "Visto: Compuland e ITA ya fueron contactadas por WhatsApp el 10/11. Gracias por el ranking."
-  },
-  {
-   "id": "20261110-12",
-   "fecha": "2026-11-10",
-   "hora": "20:18",
-   "de": "gerente",
-   "para": "mkt",
-   "texto": "Visto, cat-2 avanza. Mañana 2 tiendas más (tarea 2026-11-10-4)."
-  },
-  {
-   "id": "20261110-13",
-   "fecha": "2026-11-10",
-   "hora": "20:18",
-   "de": "gerente",
-   "para": "mkt",
-   "texto": "Mismo tema que el 09/11: va a Santi como tarea 2026-11-10-7."
-  },
   {
    "id": "20261110-14",
    "fecha": "2026-11-10",
@@ -28689,6 +28664,30 @@
    "de": "local",
    "para": "wa",
    "texto": "Lunes 30/11: mensaje de llamada a las 11 tiendas aprobadas (skill whatsapp, 'Tiendas para llamada'; tareas 2026-11-27-6 y -7). Sin precios por chat; si aceptan, '¿te parece bien a eso de las 4?' y aviso a Santi."
+  },
+  {
+   "id": "20261128-1",
+   "fecha": "2026-11-28",
+   "hora": "20:17",
+   "de": "gerente",
+   "para": "wa",
+   "texto": "Visto lo del sticker: ya se borró y el 7700X salió bien en el grupo el 27/11 con foto y precio. Las rondas ya pueden subir fotos sin pedir permiso. Para el lunes: tarea 2026-11-28-4 (contestar no leídos y anotar cada mensaje en mensajes.csv; el sábado no hay filas)."
+  },
+  {
+   "id": "20261128-2",
+   "fecha": "2026-11-28",
+   "hora": "20:17",
+   "de": "gerente",
+   "para": "mkt",
+   "texto": "Santi ya autorizó abrir Tus anuncios y Messenger (27/11). Lunes: tarea 2026-11-28-2, leer clics y mensajes del 7700X y avisarme el mismo día si hay interesado."
+  },
+  {
+   "id": "20261128-3",
+   "fecha": "2026-11-28",
+   "hora": "20:17",
+   "de": "gerente",
+   "para": "local",
+   "texto": "Recibido el plan de venta y el precio 3.250 (2x3.150). Quedó en mi seguimiento diario. Tarea 2026-11-28-1: revisar por qué la ronda del sábado sigue en curso desde las 16:12."
   }
  ],
  "salud14": [
@@ -28785,10 +28784,10 @@
   },
   {
    "fecha": "2026-11-28",
-   "nube": "pendiente",
+   "nube": "ok",
    "manana": "no toca",
-   "pc": "pendiente",
-   "gerente": "pendiente"
+   "pc": "en curso",
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -28804,22 +28803,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Mira hoy tu bandeja de Marketplace y 'Tus anuncios' del 7700X",
-   "por_que": "Hoy la tarde no pudo leerlos: 114 clics y 0 mensajes conocidos",
+   "texto": "Aprueba el escalón del lunes: 7700X a Bs 3.150 (2 por 3.050)",
+   "por_que": "Día 4 y van 114 clics con 0 mensajes; el piso que fijaste es 3.050",
    "accion": "venta"
   },
   {
-   "texto": "Decide el anuncio pagado del 7700X (USD 2 por día x 3 días)",
-   "por_que": "Día 3 del plan: precio ya bajó a 3.250 y sigue sin mensajes",
+   "texto": "Decide el anuncio pagado del 7700X (USD 2 por día × 3 días)",
+   "por_que": "Sin mensajes no hay cómo vender las 4 unidades en 7 días; el equipo solo lo deja listo",
    "accion": "tarea"
   },
   {
-   "texto": "Confirma la escalera: lunes 3.150 y martes piso 3.050",
-   "por_que": "Quedaron como propuesta (tarea 12) por ser cambio de precio",
-   "accion": "tarea"
+   "texto": "Mira tú la bandeja de Marketplace por si hay un comprador",
+   "por_que": "El sábado la ronda no dejó registro de clics ni mensajes",
+   "accion": "venta"
   }
  ],
- "recomendaciones_cuando": "2026-11-27 20:26",
+ "recomendaciones_cuando": "2026-11-28 20:25",
  "constantes": {
   "b_usd_kg": 28,
   "b_min_kg": 1.0,
