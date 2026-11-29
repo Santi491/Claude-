@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29 01:48",
+ "generado": "2026-11-29 01:50",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -445,15 +445,15 @@
     "en Cochabamba",
     "entregado"
    ],
-   "fecha_compra": "2026-11-28",
+   "fecha_compra": "2026-11-29",
    "actualizado": "2026-11-29 01:45",
    "tienda": "Compra local en Cochabamba (particular)",
    "courier": "",
    "costo_unit_bs": 4550.0,
    "eventos": [
     {
-     "fecha": "2026-11-28",
-     "hora": "20:00",
+     "fecha": "2026-11-29",
+     "hora": "01:30",
      "lugar": "Cochabamba",
      "evento": "Compra local: Santi ya la tiene (entregado)",
      "lat": -17.39,
@@ -12554,7 +12554,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-11-27 11:10",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-11-29 01:48"
+  "armado": "2026-11-29 01:50"
  },
  "clientes": [
   {
