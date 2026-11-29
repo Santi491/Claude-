@@ -123,7 +123,10 @@
   "baja|SSD NVMe 2TB|usado|2026-11-24": "2026-11-24 07:54",
   "baja|RAM DDR4 16GB (2x8) 3200|usado|2026-11-25": "2026-11-25 07:54",
   "baja|SSD NVMe 1TB|nuevo|2026-11-27": "2026-11-27 07:54",
-  "baja|Ryzen 7 5700X3D|nuevo|2026-11-28": "2026-11-28 07:54"
+  "baja|Ryzen 7 5700X3D|nuevo|2026-11-28": "2026-11-28 07:54",
+  "conviene|Intel Core Ultra 7 265K|nuevo|2026-11-29": "2026-11-29 07:54",
+  "conviene|Intel Core Ultra 7 265K|usado|2026-11-29": "2026-11-29 07:54",
+  "baja|SSD NVMe 1TB|nuevo|2026-11-29": "2026-11-29 07:54"
  },
  "conviene": {
   "Ryzen 5 7600|nuevo": false,
@@ -137,7 +140,8 @@
   "Intel Core i5-13400|usado": true,
   "Intel Core i5-14400F|nuevo": false,
   "Intel Core i5-14400F|usado": true,
-  "Intel Core Ultra 7 265K|nuevo": false,
+  "Intel Core Ultra 7 265K|nuevo": true,
+  "Intel Core Ultra 7 265K|usado": true,
   "Corsair Vengeance RGB DDR5 32GB (2x16) 5600|usado": false,
   "Corsair Vengeance RGB DDR5 32GB (2x16) 6000|nuevo": false,
   "Corsair Vengeance RGB DDR5 32GB (2x16) 6000|usado": false,
@@ -159,7 +163,9 @@
   "Ryzen 9 9950X3D|usado": true
  },
  "ultimas": [
-  "⬇ Ryzen 7 5700X3D (nuevo) bajó 26% en eBay: USD 469.99 → 349.99"
+  "✅ Ahora conviene Intel Core Ultra 7 265K (nuevo): +19% · costo puesto Bs 3.207 vs Bs 3.950 en Cochabamba",
+  "✅ Ahora conviene Intel Core Ultra 7 265K (usado): +18% · costo puesto Bs 3.251 vs Bs 3.950 en Cochabamba",
+  "⬇ SSD NVMe 1TB (nuevo) bajó 12% en eBay: USD 115.45 → 102.00"
  ],
- "revisado": "2026-11-28 07:54"
+ "revisado": "2026-11-29 07:54"
 }
