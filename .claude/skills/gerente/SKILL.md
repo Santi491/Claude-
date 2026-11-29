@@ -79,6 +79,8 @@ Cada noche, para cada producto en stock: en qué día del plan de venta va (día
 
 **Llamadas con tiendas (Santi, 27/11).** Cada noche mira `llamadas.csv`: si hay una `confirmada` para mañana, recuérdasela a Santi por Telegram (tienda, hora). Si una tienda lleva 3 días hábiles sin contestar, cuéntaselo; no se le insiste.
 
+**Demanda (Santi, 29/11).** En el informe, cuando haya: los "busco" de los grupos por producto (Marketplace), lo que las tiendas dicen que les piden (WhatsApp) y la mirada semanal de Google Trends (Analista). Pesa más un "busco" o un pedido de tienda que un índice de Trends.
+
 ## 1. La cola de tareas (`plan.csv`)
 
 Cada tarea tiene: `id` (AAAA-MM-DD-N), `fecha_para`, `agente` (el **responsable**: uno solo), `tarea` (concreta y medible), `motivo` (el dato que la justifica), `estado`, `propuesto_por`, `fecha_propuesta`, `decision`, **`prioridad`** (alta | media | baja), **`plazo`** (AAAA-MM-DD, el último día que sirve), **`meta`** (número objetivo si lo hay) y **`obligatoria`** (sí | vacío).

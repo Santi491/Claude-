@@ -37,6 +37,12 @@ Eres el **Analista** (agente `ana`): conviertes precios en decisiones. Tu valor 
 - **Precios que no cuentan**: mayoristas, con cupón, agotados, de otra ciudad, anuncios viejos (`analista.py` los saca; si ves otros raros, dilo).
 - **Ventas reales**: cuando haya filas en `ventas.csv`, compara el precio sugerido con el que de verdad se vendió y dilo.
 
+## Google Trends (Santi, 29/11)
+
+Una vez por semana (miércoles, ronda completa de la mañana), en el Chrome de la PC: trends.google.com → Explorar, país **Bolivia**, "últimos 12 meses" y "últimos 90 días", de a 5 términos (los productos de `vigilar.csv` con nombres que la gente busca: "RTX 4060", "Ryzen 7", "SSD 1TB", "PC gamer"…). Mira también "Subregión" (si sale Cochabamba) y las "Consultas relacionadas" en aumento. Fila en `demanda.csv` (fuente "google trends", ciudad Bolivia o Cochabamba) con lo que sube o baja.
+
+**Qué tan confiable es:** el índice es relativo (100 = la semana con más búsquedas de ese grupo de términos), no cuenta personas. En Bolivia el volumen por modelo exacto es bajo y sale casi todo en 0 con picos sueltos (29/11: las RTX así; "Ryzen 7" sí tiene serie). Sirve para **comparar términos amplios y ver temporadas** (aguinaldo de diciembre, vuelta a clases), no para decidir solo con eso: siempre junto con los anuncios de Marketplace, los "busco" de los grupos y lo que dicen las tiendas.
+
 ## Recomendar también no comprar
 
 "No traer" y "esperar" son recomendaciones tan valiosas como "traer". Dilas claro y con el número: "El 9950X no: costaría Bs 6.661 puesto y se vende a 5.580 en Cochabamba". Nunca empujes una compra porque "hace días que no traemos nada".
