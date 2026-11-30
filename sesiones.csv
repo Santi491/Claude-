@@ -275,3 +275,4 @@ fecha,quien,tipo,inicio,fin,estado,nota
 2026-11-30,raspberry,vigilante,15:30,15:30,alerta,pedido a la PC sin hacer hace 150 min
 2026-11-30,raspberry,vigilante,16:30,16:30,alerta,la PC no prendió para la ronda de las 16:00
 2026-11-30,raspberry,vigilante,17:00,17:00,arreglado,pedido a la PC sin hacer hace 240 min: dado por perdido y borrado
+2026-11-30,raspberry,vigilante,18:00,18:00,arreglado,la PC no hizo la ronda de las 16:00: relanzada
