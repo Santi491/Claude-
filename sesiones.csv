@@ -274,3 +274,4 @@ fecha,quien,tipo,inicio,fin,estado,nota
 2026-11-30,gerente,informe,14:23,14:23,ok,"Informe diario 30/11: 7700X vendidos, RTX 4060 día 2, 7 tareas nuevas"
 2026-11-30,raspberry,vigilante,15:30,15:30,alerta,pedido a la PC sin hacer hace 150 min
 2026-11-30,raspberry,vigilante,16:30,16:30,alerta,la PC no prendió para la ronda de las 16:00
+2026-11-30,raspberry,vigilante,17:00,17:00,arreglado,pedido a la PC sin hacer hace 240 min: dado por perdido y borrado
