@@ -5,7 +5,7 @@
   "desde": "18:02",
   "fecha": "2026-11-30"
  },
- "actualizado": "2026-11-30 18:12",
+ "actualizado": "2026-11-30 18:13",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -16,6 +16,11 @@
    "estado": "terminó",
    "texto": "Canal al día: 3 seguimientos, 3 precios nuevos",
    "hora": "18:12"
+  },
+  "mkt": {
+   "estado": "trabajando",
+   "texto": "Anuncios, Marketplace y demanda",
+   "hora": "18:13"
   }
  }
 }
