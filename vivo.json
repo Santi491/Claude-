@@ -1,57 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "10:35",
-  "fecha": "2026-12-01",
-  "hasta": "11:21"
+  "desde": "16:08",
+  "fecha": "2026-12-01"
  },
- "actualizado": "2026-12-01 11:21",
- "agentes": {
-  "wa": {
-   "estado": "terminó",
-   "texto": "4 seguimientos y resumen en el grupo; la foto de la RTX no subió",
-   "hora": "10:47"
-  },
-  "ebay": {
-   "estado": "terminó",
-   "texto": "5 medianas de ventas completadas anotadas",
-   "hora": "10:38"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX 4060: 175 clics, sin chats por contestar",
-   "hora": "11:01"
-  },
-  "cat": {
-   "estado": "terminó",
-   "texto": "3 webs leídas y precios nuevos anotados",
-   "hora": "11:08"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "Sin pedidos activos; 7700X: 35 días",
-   "hora": "11:10"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "Márgenes al día; RAM corregida: esperar",
-   "hora": "11:14"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "7700X: ganancia real Bs 1.380",
-   "hora": "11:14"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "Oficina publicada",
-   "hora": "11:18"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "Mensaje de fin de ronda enviado",
-   "hora": "11:21"
-  }
- }
+ "actualizado": "2026-12-01 16:08",
+ "agentes": {}
 }
