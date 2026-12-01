@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-01"
  },
- "actualizado": "2026-12-01 11:18",
+ "actualizado": "2026-12-01 11:21",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -48,9 +48,9 @@
    "hora": "11:18"
   },
   "gerente": {
-   "estado": "trabajando",
-   "texto": "Controla al equipo y escribe a Santi",
-   "hora": "11:18"
+   "estado": "terminó",
+   "texto": "Mensaje de fin de ronda enviado",
+   "hora": "11:21"
   }
  }
 }
