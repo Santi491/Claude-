@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01 11:20",
+ "generado": "2026-12-01 16:21",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -809,7 +809,7 @@
    "courier_usd": 14.0,
    "tc": 12.03,
    "ganancia_bs": 994,
-   "precios_locales": 23,
+   "precios_locales": 24,
    "via": "B 1 kg"
   },
   {
@@ -835,17 +835,17 @@
    "condicion": "nuevo",
    "ebay_usd": 223.53,
    "costo_bs": 2857,
-   "local_bs": 3674,
-   "sugerido_bs": 3480,
-   "margen": 17.9,
-   "peor": 5.2,
+   "local_bs": 3687,
+   "sugerido_bs": 3500,
+   "margen": 18.4,
+   "peor": 5.5,
    "recomendacion": "traer",
-   "por_que": "aguanta el peor caso (5.2 %)",
+   "por_que": "aguanta el peor caso (5.5 %)",
    "link": "https://www.ebay.com/itm/298329666244",
    "courier_usd": 14.0,
    "tc": 12.03,
-   "ganancia_bs": 623,
-   "precios_locales": 15,
+   "ganancia_bs": 643,
+   "precios_locales": 16,
    "via": "B 1 kg"
   },
   {
@@ -975,24 +975,6 @@
    "via": "B 1 kg"
   },
   {
-   "producto": "SSD NVMe 2TB",
-   "condicion": "usado",
-   "ebay_usd": 174.99,
-   "costo_bs": 2274,
-   "local_bs": 4154,
-   "sugerido_bs": 3940,
-   "margen": 42.3,
-   "peor": 33.1,
-   "recomendacion": "sin datos",
-   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/860191199635",
-   "courier_usd": 14.0,
-   "tc": 12.03,
-   "ganancia_bs": 1666,
-   "precios_locales": 15,
-   "via": "B 1 kg"
-  },
-  {
    "producto": "Ryzen 5 7600",
    "condicion": "usado",
    "ebay_usd": 119.0,
@@ -1008,6 +990,42 @@
    "tc": 12.03,
    "ganancia_bs": 1100,
    "precios_locales": 5,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "SSD NVMe 2TB",
+   "condicion": "usado",
+   "ebay_usd": 189.95,
+   "costo_bs": 2454,
+   "local_bs": 4154,
+   "sugerido_bs": 3940,
+   "margen": 37.7,
+   "peor": 27.8,
+   "recomendacion": "sin datos",
+   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
+   "link": "https://www.ebay.com/itm/860192099693",
+   "courier_usd": 14.0,
+   "tc": 12.03,
+   "ganancia_bs": 1486,
+   "precios_locales": 15,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "Ryzen 7 7700X",
+   "condicion": "usado",
+   "ebay_usd": 170.0,
+   "costo_bs": 2214,
+   "local_bs": 3687,
+   "sugerido_bs": 3500,
+   "margen": 36.8,
+   "peor": 26.5,
+   "recomendacion": "sin datos",
+   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
+   "link": "https://www.ebay.com/itm/960185553593",
+   "courier_usd": 14.0,
+   "tc": 12.03,
+   "ganancia_bs": 1286,
+   "precios_locales": 16,
    "via": "B 1 kg"
   },
   {
@@ -1029,24 +1047,6 @@
    "via": "B 1 kg"
   },
   {
-   "producto": "Ryzen 7 7700X",
-   "condicion": "usado",
-   "ebay_usd": 170.0,
-   "costo_bs": 2214,
-   "local_bs": 3674,
-   "sugerido_bs": 3480,
-   "margen": 36.4,
-   "peor": 26.3,
-   "recomendacion": "sin datos",
-   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/960185553593",
-   "courier_usd": 14.0,
-   "tc": 12.03,
-   "ganancia_bs": 1266,
-   "precios_locales": 15,
-   "via": "B 1 kg"
-  },
-  {
    "producto": "Ryzen 7 7800X3D",
    "condicion": "usado",
    "ebay_usd": 269.99,
@@ -1061,7 +1061,7 @@
    "courier_usd": 14.0,
    "tc": 12.03,
    "ganancia_bs": 1704,
-   "precios_locales": 23,
+   "precios_locales": 24,
    "via": "B 1 kg"
   },
   {
@@ -1236,7 +1236,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local",
+   "por_que": "faltan: precio de eBay nuevo, precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1335,6 +1335,24 @@
    "via": "B 1 kg"
   },
   {
+   "producto": "SSD NVMe 1TB",
+   "condicion": "nuevo",
+   "ebay_usd": 124.99,
+   "costo_bs": 1672,
+   "local_bs": 1891,
+   "sugerido_bs": 1790,
+   "margen": 6.6,
+   "peor": -9.1,
+   "recomendacion": "no traer",
+   "por_que": "margen 7% con el precio sugerido",
+   "link": "https://www.ebay.com/itm/307309107080",
+   "courier_usd": 14.0,
+   "tc": 12.03,
+   "ganancia_bs": 118,
+   "precios_locales": 50,
+   "via": "B 1 kg"
+  },
+  {
    "producto": "Ryzen 5 7500F",
    "condicion": "usado",
    "ebay_usd": 115.73,
@@ -1350,24 +1368,6 @@
    "tc": 12.03,
    "ganancia_bs": 109,
    "precios_locales": 2,
-   "via": "B 1 kg"
-  },
-  {
-   "producto": "SSD NVMe 1TB",
-   "condicion": "nuevo",
-   "ebay_usd": 124.99,
-   "costo_bs": 1672,
-   "local_bs": 1884,
-   "sugerido_bs": 1780,
-   "margen": 6.1,
-   "peor": -9.1,
-   "recomendacion": "no traer",
-   "por_que": "margen 6% con el precio sugerido",
-   "link": "https://www.ebay.com/itm/307309107080",
-   "courier_usd": 14.0,
-   "tc": 12.03,
-   "ganancia_bs": 108,
-   "precios_locales": 49,
    "via": "B 1 kg"
   },
   {
@@ -1476,8 +1476,8 @@
     "producto": "Ryzen 7 5700X3D",
     "tope_usd": null,
     "mediana_bs": null,
-    "hoy_usd": 359.99,
-    "link": "https://www.ebay.com/itm/307309115411",
+    "hoy_usd": null,
+    "link": "",
     "bajo_tope": false
    },
    {
@@ -1490,8 +1490,8 @@
    },
    {
     "producto": "Ryzen 7 7800X3D",
-    "tope_usd": 334,
-    "mediana_bs": 5190,
+    "tope_usd": 340,
+    "mediana_bs": 5290,
     "hoy_usd": 329.0,
     "link": "https://www.ebay.com/itm/187668752673",
     "bajo_tope": true
@@ -1579,7 +1579,7 @@
    {
     "producto": "Ryzen 7 7700X",
     "tope_usd": 236,
-    "mediana_bs": 3732,
+    "mediana_bs": 3739,
     "hoy_usd": 223.53,
     "link": "https://www.ebay.com/itm/298329666244",
     "bajo_tope": true
@@ -1829,25 +1829,41 @@
  ],
  "equipo": [
   {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 36,
+   "agente": "ana",
+   "nombre": "Analista",
+   "acciones": 15,
    "serie": [
-    15,
     3,
     3,
-    0,
-    8,
     3,
-    4
+    1,
+    1,
+    1,
+    3
    ],
-   "ultima": "Ronda de la mañana: aviso de fin de ronda enviado; objetivos de la semana propuestos (30-13 hecha); 1 mensaje del chat contestado; tarea nueva para el filtro de eBay; 1 idea y 3 recomendaciones; verificar.py sin errores",
-   "cuando": "2026-12-01 11:20"
+   "ultima": "Tarde: recalculado con ADN y eBay de hoy. Traer: SSD 2TB (margen 28,6 %, peor 17,4 %, ojo: depende del Fikwot a USD 219,98), 7800X3D (19,4 %, peor 6,9 %), 9950X3D, 7700X; 12400F nuevo ya no (11,2 %); RAM DDR4 y SSD 1TB n",
+   "cuando": "2026-12-01 17:05"
   },
   {
-   "agente": "fin",
-   "nombre": "Finanzas",
-   "acciones": 8,
+   "agente": "mkt",
+   "nombre": "Marketplace",
+   "acciones": 18,
+   "serie": [
+    5,
+    3,
+    5,
+    0,
+    1,
+    1,
+    3
+   ],
+   "ultima": "Ronda tarde: RTX 4060 193 clics, 5 chats sin pendientes; precio 5.190 sin cambio (30-4 propuesta no se hizo; 12-01-3 de Santi a 5.150 bloqueada por el permiso automático al editar); sin tiendas nuevas buscadas hoy fuera ",
+   "cuando": "2026-12-01 16:45"
+  },
+  {
+   "agente": "dem",
+   "nombre": "Analista de demanda",
+   "acciones": 9,
    "serie": [
     2,
     2,
@@ -1855,10 +1871,58 @@
     0,
     0,
     1,
-    1
+    2
    ],
-   "ultima": "Ronda mañana: sin ventas ni compras nuevas. Stock: RTX 4060 1 u (costo Bs 4.550); 7700X 0 en stock (4 vendidas). Cobrado Bs 12.000, ganancia real Bs 1.380, caja neta Bs -3.170. Dólar usado Bs 12,03 (USDT 10:36). Sin camb",
-   "cuando": "2026-12-01 11:15"
+   "ultima": "Tarde: RTX 4060 en Marketplace: 1 competidora usada (MSI 4.800), 0 nuevos; la nuestra 193 clics y 5 chats. Señal de interés, sin demanda confirmada; 0 busco nuevos.",
+   "cuando": "2026-12-01 16:44"
+  },
+  {
+   "agente": "fin",
+   "nombre": "Finanzas",
+   "acciones": 9,
+   "serie": [
+    2,
+    2,
+    2,
+    0,
+    0,
+    1,
+    2
+   ],
+   "ultima": "Tarde 01/12: finanzas.py sin cambios de venta; 4 Ryzen 7 7700X vendidas (Bs 12.000 cobrados, ganancia real Bs 1.380); RTX 4060 en stock, 0 vendidas (sin venta confirmada); 0 reservas; dólar USDT Bs 12,03 (01/12, 10:36)",
+   "cuando": "2026-12-01 16:25"
+  },
+  {
+   "agente": "wa",
+   "nombre": "WhatsApp",
+   "acciones": 12,
+   "serie": [
+    2,
+    2,
+    4,
+    1,
+    0,
+    1,
+    2
+   ],
+   "ultima": "Ronda tarde: 5 chats leídos y contestados (4 con respuesta nueva); ADN Gamer pasó 7700X, 7800X3D y SSD 1TB con stock nuevo; 0 chats nuevos (queda 1 número, iPlace, no es de componentes); grupo: stock RTX 4060 a Bs 5.150 ",
+   "cuando": "2026-12-01 16:20"
+  },
+  {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 40,
+   "serie": [
+    15,
+    3,
+    3,
+    0,
+    8,
+    3,
+    8
+   ],
+   "ultima": "Santi 01/12 (Mac): corrección: la foto del grupo no la sube él; esta tarde da a la PC acceso a las carpetas de fotos y a Tus anuncios/chats de Marketplace. Avisado a WhatsApp y al Gerente.",
+   "cuando": "2026-12-01 12:33"
   },
   {
    "agente": "ebay",
@@ -1877,38 +1941,6 @@
    "cuando": "2026-12-01 11:14"
   },
   {
-   "agente": "mkt",
-   "nombre": "Marketplace",
-   "acciones": 17,
-   "serie": [
-    5,
-    3,
-    5,
-    0,
-    1,
-    1,
-    2
-   ],
-   "ultima": "Catálogos: 4 webs revisadas (Punto Tecnológico, OverCity, TecnoGamer; MSR caída). i5-12400F Bs 2.250-2.260, SSD 2TB Kingston NV3 Bs 3.860, DDR4 2x8 Bs 2.160, SSD 1TB desde Bs 1.860; sin RTX 4060 en stock (5050 desde 5.66",
-   "cuando": "2026-12-01 11:12"
-  },
-  {
-   "agente": "ana",
-   "nombre": "Analista",
-   "acciones": 14,
-   "serie": [
-    3,
-    3,
-    3,
-    1,
-    1,
-    1,
-    2
-   ],
-   "ultima": "Analista AM: RAM DDR4 NO traer todavía: el 'traer' de analisis.md (31 %) usa un kit de laptop; de escritorio, USD 89-99, margen 7,5-15,7 % y peor caso 0,7 % o menos. SSD 2TB: 28,6 % en la tabla, no firme (Kingston NV3 en",
-   "cuando": "2026-12-01 11:12"
-  },
-  {
    "agente": "pedidos",
    "nombre": "Pedidos",
    "acciones": 7,
@@ -1923,38 +1955,6 @@
    ],
    "ultima": "Tarea 2026-11-30-11: 7700X cerrado con 35 días de puerta a puerta (compra 20/10, Cochabamba 24/11). Sin pedidos activos: no se abrió Chrome",
    "cuando": "2026-12-01 11:10"
-  },
-  {
-   "agente": "dem",
-   "nombre": "Analista de demanda",
-   "acciones": 8,
-   "serie": [
-    2,
-    2,
-    2,
-    0,
-    0,
-    1,
-    1
-   ],
-   "ultima": "Demanda: 19 vigilados más RTX 4060 (listas parciales; nuevos y desaparecidos sin confirmar). RTX en la zona: 1 usada competidora, 0 nuevas con precio, 0 busco recientes. Más anuncios sueltos hoy: 7800X3D y RAM DDR4 (4 ca",
-   "cuando": "2026-12-01 11:00"
-  },
-  {
-   "agente": "wa",
-   "nombre": "WhatsApp",
-   "acciones": 11,
-   "serie": [
-    2,
-    2,
-    4,
-    1,
-    0,
-    1,
-    1
-   ],
-   "ultima": "Ronda mañana PC: 1 chat sin leer leído; 5 mensajes a tiendas (1 respuesta y 4 seguimientos); 0 chats nuevos. Grupo: 1 publicación (resumen del día), 0 consultas, 0 miembros nuevos. Stock de la RTX 4060 y por pedido sin p",
-   "cuando": "2026-12-01 10:48"
   },
   {
    "agente": "nube",
@@ -1980,9 +1980,21 @@
    "nombre": "WhatsApp",
    "objetivo": "5 tiendas distintas con precio cada semana; primero los productos sin dato",
    "meta": "5",
-   "avance": 1,
-   "hasta": "2026-11-29",
+   "avance": 3,
+   "hasta": "2026-12-06",
    "cumplido": false,
+   "vencido": false,
+   "estado": ""
+  },
+  {
+   "id": "cat-1",
+   "agente": "mkt",
+   "nombre": "Marketplace",
+   "objetivo": "Catálogos: 5 precios de nuestra lista cada semana",
+   "meta": "5",
+   "avance": 27,
+   "hasta": "2026-12-06",
+   "cumplido": true,
    "vencido": false,
    "estado": ""
   },
@@ -1993,7 +2005,7 @@
    "objetivo": "Contar la demanda en todas las rondas completas (5 días por semana)",
    "meta": "5",
    "avance": 2,
-   "hasta": "2026-11-29",
+   "hasta": "2026-12-06",
    "cumplido": false,
    "vencido": false,
    "estado": ""
@@ -2005,8 +2017,44 @@
    "objetivo": "Ranking semanal de los 5 productos que más se mueven (demanda.py) en actividad.csv",
    "meta": "1",
    "avance": null,
-   "hasta": "2026-11-29",
+   "hasta": "2026-12-06",
    "cumplido": false,
+   "vencido": false,
+   "estado": ""
+  },
+  {
+   "id": "ebay-1",
+   "agente": "ebay",
+   "nombre": "Rastreador eBay",
+   "objetivo": "19 de 19 productos con precio real de eBay cada día",
+   "meta": "19",
+   "avance": 19,
+   "hasta": "2026-12-06",
+   "cumplido": true,
+   "vencido": false,
+   "estado": ""
+  },
+  {
+   "id": "ebay-2",
+   "agente": "ebay",
+   "nombre": "Rastreador eBay",
+   "objetivo": "Mediana de ventas completadas de los 5 mejores productos cada semana (tipo vendido)",
+   "meta": "5",
+   "avance": 5,
+   "hasta": "2026-12-06",
+   "cumplido": true,
+   "vencido": false,
+   "estado": ""
+  },
+  {
+   "id": "ped-1",
+   "agente": "pedidos",
+   "nombre": "Pedidos",
+   "objetivo": "Revisar todas las guías activas en cada ronda y avisar el mismo día si se mueven",
+   "meta": "100",
+   "avance": 100,
+   "hasta": "2026-12-06",
+   "cumplido": true,
    "vencido": false,
    "estado": ""
   },
@@ -2017,7 +2065,7 @@
    "objetivo": "Contarle a Santi cada lunes el avance de cada objetivo y avisarle cuando cambie la etapa",
    "meta": "1",
    "avance": null,
-   "hasta": "2026-11-29",
+   "hasta": "2026-12-06",
    "cumplido": false,
    "vencido": false,
    "estado": ""
@@ -2026,10 +2074,10 @@
    "id": "v-1",
    "agente": "mkt",
    "nombre": "Marketplace",
-   "objetivo": "Publicar los 7700X dentro de las 24 horas después de tener el precio y las fotos de Santi; renovar a los 7 días y pasarle cada interesado el mismo día",
+   "objetivo": "RTX 4060: seguir el Plan de venta (escalones día 3 y 5, renovar día 8) y pasarle a Santi cada interesado el mismo día; el link del grupo en el anuncio",
    "meta": "1",
    "avance": null,
-   "hasta": "",
+   "hasta": "2026-12-06",
    "cumplido": false,
    "vencido": false,
    "estado": ""
@@ -2050,10 +2098,10 @@
    "id": "v-3",
    "agente": "ana",
    "nombre": "Analista",
-   "objetivo": "Revisar en cada ronda si el precio de Santi sigue bien frente a la competencia y decir cuándo conviene bajarlo",
+   "objetivo": "RTX 4060: decir en cada ronda si el precio sigue bien frente a la competencia o conviene bajar (nunca bajo el piso Bs 4.950)",
    "meta": "1",
    "avance": null,
-   "hasta": "",
+   "hasta": "2026-12-06",
    "cumplido": false,
    "vencido": false,
    "estado": ""
@@ -2062,10 +2110,10 @@
    "id": "v-4",
    "agente": "dem",
    "nombre": "Analista de demanda",
-   "objetivo": "Seguir el 7700X en cada ronda: anuncios, los que desaparecen e interesados",
+   "objetivo": "Seguir en cada ronda la competencia de la RTX 4060: 4060, 4060 Ti, 5060, 5050 y 3080 usadas (anuncios, precio, desaparecidos)",
    "meta": "1",
    "avance": null,
-   "hasta": "",
+   "hasta": "2026-12-06",
    "cumplido": false,
    "vencido": false,
    "estado": ""
@@ -2074,10 +2122,10 @@
    "id": "v-5",
    "agente": "mkt",
    "nombre": "Marketplace",
-   "objetivo": "Catálogos: vigilar primero el precio del 7700X en las tiendas",
+   "objetivo": "Catálogos: vigilar primero el precio de las gráficas parecidas a la RTX 4060 en las tiendas",
    "meta": "1",
    "avance": null,
-   "hasta": "",
+   "hasta": "2026-12-06",
    "cumplido": false,
    "vencido": false,
    "estado": ""
@@ -2086,10 +2134,10 @@
    "id": "v-6",
    "agente": "fin",
    "nombre": "Finanzas",
-   "objetivo": "Registrar cada venta y cobro el mismo día; ganancia real y plata disponible para el segundo pedido",
+   "objetivo": "Registrar la venta y el cobro de la RTX 4060 el mismo día; plata disponible para el segundo pedido (Bs 12.000 del 7700X + la RTX)",
    "meta": "1",
    "avance": null,
-   "hasta": "",
+   "hasta": "2026-12-06",
    "cumplido": false,
    "vencido": false,
    "estado": ""
@@ -2113,7 +2161,7 @@
    "objetivo": "Sumar las mejores ofertas para el segundo pedido",
    "meta": "1",
    "avance": null,
-   "hasta": "",
+   "hasta": "2026-12-06",
    "cumplido": false,
    "vencido": false,
    "estado": ""
@@ -2122,10 +2170,58 @@
    "id": "v-9",
    "agente": "gerente",
    "nombre": "Gerente",
-   "objetivo": "Cada día: interesados, ventas y unidades que quedan. Meta del equipo: vender las 4 unidades en 7 días como mucho y conseguir 3 precios de venta comprobados",
+   "objetivo": "Vender la RTX 4060 antes del sábado 05/12 (día 7) a Bs 4.950 o más; cada día: interesados, precio y qué falta",
    "meta": "1",
    "avance": null,
-   "hasta": "",
+   "hasta": "2026-12-06",
+   "cumplido": false,
+   "vencido": false,
+   "estado": ""
+  },
+  {
+   "id": "gru-1",
+   "agente": "wa",
+   "nombre": "WhatsApp",
+   "objetivo": "Grupo de clientes: resumen todas las mañanas de lunes a sábado y revisión a la tarde",
+   "meta": "6",
+   "avance": 1,
+   "hasta": "2026-12-06",
+   "cumplido": false,
+   "vencido": false,
+   "estado": ""
+  },
+  {
+   "id": "gru-2",
+   "agente": "wa",
+   "nombre": "WhatsApp",
+   "objetivo": "Grupo de clientes: 3 ofertas por pedido con foto en la semana (las elige el Analista; 15 % mínimo)",
+   "meta": "3",
+   "avance": 0,
+   "hasta": "2026-12-06",
+   "cumplido": false,
+   "vencido": false,
+   "estado": ""
+  },
+  {
+   "id": "gru-3",
+   "agente": "mkt",
+   "nombre": "Marketplace",
+   "objetivo": "Grupo de clientes: 10 miembros nuevos con el link en nuestros anuncios y en los grupos de PC (hoy 4)",
+   "meta": "1",
+   "avance": null,
+   "hasta": "2026-12-06",
+   "cumplido": false,
+   "vencido": false,
+   "estado": ""
+  },
+  {
+   "id": "ana-6",
+   "agente": "ana",
+   "nombre": "Analista",
+   "objetivo": "Segundo pedido: propuesta con Bs 12.000 (venta del 7700X) más lo que deje la RTX 4060: qué traer, cuántas unidades y costo, en analisis.md (decide Santi)",
+   "meta": "1",
+   "avance": null,
+   "hasta": "2026-12-03",
    "cumplido": false,
    "vencido": false,
    "estado": ""
@@ -2141,13 +2237,13 @@
   {
    "parte": "manana",
    "nombre": "PC · ronda 10:30",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "10:30"
   },
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "pendiente",
+   "estado": "en curso",
    "hora": "16:00"
   },
   {
@@ -6541,6 +6637,14 @@
     "desaparecidos": 0,
     "min_bs": 4800.0,
     "med_bs": 4800.0
+   },
+   {
+    "fecha": "2026-12-01",
+    "anuncios": 1.0,
+    "nuevos": 0,
+    "desaparecidos": 0,
+    "min_bs": 4800.0,
+    "med_bs": 4800.0
    }
   ]
  },
@@ -6669,6 +6773,15 @@
    "titulo": "Proponerle a Santi los objetivos de la semana 30/11-06/12 (los de la semana pasada vencieron el 29/11) y avisar el avance de la anterior",
    "estado": "hecho",
    "decision": "App 01/12 10:32 · Hecho (Gerente 01/12 PC): avance de la semana 23-29/11 y objetivos propuestos en el chat a Santi; objetivos.csv sin cambios hasta que decida (tarea 2026-12-01-1)",
+   "fecha": "2026-12-01"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-01-3",
+   "agente": "mkt",
+   "titulo": "publicar RTX 4060 8GB Inno3D Twin X2 a Bs 5150 (baja desde 5190; piso 4950): cambiar el precio del anuncio de Marketplace y de los grupos de PC donde se pueda, y anotarlo en publicaciones.csv",
+   "estado": "aprobado",
+   "decision": "Telegram 01/12 12:20",
    "fecha": "2026-12-01"
   },
   {
@@ -7614,15 +7727,6 @@
    "titulo": "Seguir con la lista completa (tarea 12-5): 10 tiendas más en la ronda de las 10:30 del lunes, priorizando las que nunca dieron precio de Ryzen 5 5600, 5700X3D, i5-13400 o DDR5 32GB 5600",
    "estado": "hecho",
    "decision": "auto (rutina) · 16/11 10:44-11:01 (wa): lista completa a 10 más (COMPUTING, PC FALCON, City Of Gamers, IPcenter, Creative Technology, EdsonBIT, Equipamiento Moderno, i2C, Esteban Arce, HooperBolivia; salté INAV y Global PC porque dijeron que solo laptops/accesorios), van 40 de 73, faltan 33",
-   "fecha": "2026-11-16"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-13-19",
-   "agente": "mkt",
-   "titulo": "Barrido semanal del lunes: buscar tiendas nuevas con celular en Instagram, Facebook, TikTok, Google Maps y webs (Cochabamba, Quillacollo, Sacaba) y pasarlas a WhatsApp",
-   "estado": "hecho",
-   "decision": "Barrido 16/11: Instagram 0, TikTok 0, Maps 0, Facebook 0, Marketplace 0 = 0 tiendas nuevas; aviso a Santi por la regla de números",
    "fecha": "2026-11-16"
   }
  ],
@@ -8706,59 +8810,39 @@
    "vence": "2026-12-01",
    "estado": "cumplida",
    "cerrado": "01/12 11:20: 01/12: pedida a Santi la decisión del escalón (4.990, piso 4.950) en el fin de ronda; Marketplace vio 0 chats sin contestar"
+  },
+  {
+   "id": "109",
+   "fecha": "2026-12-01",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "Santi 01/12: plata para el segundo pedido = los Bs 12.000 cobrados por los 4 7700X; para tener más hay que vender la RTX 4060 (piso Bs 4.950, meta antes del 05/12). Objetivos 30/11-06/12 fijados por él.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "110",
+   "fecha": "2026-12-01",
+   "tipo": "dato",
+   "fuente": "telegram",
+   "resumen": "Santi 01/12 bajó la RTX 4060 a Bs 5150 (escalón del día 3; piso 4950, meta venderla antes del 05/12). Confía en que se vende por buen precio. La foto del grupo de clientes la sube él esta noche; los permisos de fotos de la sesión los da al llegar a casa. Cambió el perfil del WhatsApp; falta verificar que dice André. iPlace sigue sin número correcto.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "111",
+   "fecha": "2026-12-01",
+   "tipo": "dato",
+   "fuente": "telegram",
+   "resumen": "Corrige la 110 (Santi 01/12, Mac): la foto del grupo NO la sube Santi; esta tarde da a la sesión de la PC acceso a las carpetas de fotos y a abrir Tus anuncios y los chats de Marketplace, y desde ahí André y Marketplace publican y revisan solos.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "Ryzen 7 7800X3D",
-   "concepto": "eBay usado",
-   "detalle": "API · vendedor paymore_algonquin 99.9%; AMD Ryzen 7 7800X3D 4.20GHz 8 Core 100-000000910 16 Thread A",
-   "valor": 274.99,
-   "antes": 274.99,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "Intel Core i5-14400F",
-   "concepto": "eBay usado",
-   "detalle": "API · vendedor paymore_streamwood 99.7%; Intel Core i5-14400F 2.50GHz 10 Core SRN47 16 Thread LGA 170; vendido o agotado al revisar a las 16",
-   "valor": 130.99,
-   "antes": 129.48,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
-   "concepto": "eBay usado",
-   "detalle": "API · vendedor paymore_great_hills 99.6%; Corsair Vengeance RGB 32GB (2x16GB) RAM DDR5 6000MHz CMH32GX; vendido o agotado al revisar a las 1",
-   "valor": 399.99,
-   "antes": 395.94,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "SSD NVMe 2TB",
-   "concepto": "eBay nuevo",
-   "detalle": "Chrome · sin lotes ni repuestos",
-   "valor": 273.0,
-   "antes": 209.99,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "Ryzen 5 7600X",
-   "concepto": "eBay nuevo",
-   "detalle": "Chrome · excluye 7600X3D",
-   "valor": 125.0,
-   "antes": 134.6,
-   "moneda": "USD"
-  },
   {
    "fecha": "2026-11-24",
    "tipo": "ebay",
@@ -12271,6 +12355,36 @@
   },
   {
    "fecha": "2026-12-01",
+   "tipo": "local",
+   "producto": "Ryzen 7 7700X",
+   "concepto": "Tienda · ADN Gamer Store",
+   "detalle": "nuevo",
+   "valor": 4106.0,
+   "antes": null,
+   "moneda": "Bs"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "local",
+   "producto": "Ryzen 7 7800X3D",
+   "concepto": "Tienda · ADN Gamer Store",
+   "detalle": "nuevo",
+   "valor": 6426.0,
+   "antes": 6162.0,
+   "moneda": "Bs"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "local",
+   "producto": "SSD NVMe 1TB",
+   "concepto": "Tienda · ADN Gamer Store",
+   "detalle": "nuevo",
+   "valor": 2047.0,
+   "antes": null,
+   "moneda": "Bs"
+  },
+  {
+   "fecha": "2026-12-01",
    "tipo": "ebay",
    "producto": "Ryzen 5 5600",
    "concepto": "eBay nuevo",
@@ -12284,7 +12398,7 @@
    "tipo": "ebay",
    "producto": "Ryzen 7 5700X3D",
    "concepto": "eBay nuevo",
-   "detalle": "API · vendedor paymore_mira_mesa 98.7%; New AMD Ryzen 7 5700X3D 3.00GHz 8 Core 100-100001503WOF 16 T",
+   "detalle": "API · vendedor paymore_mira_mesa 98.7%; New AMD Ryzen 7 5700X3D 3.00GHz 8 Core 100-100001503WOF 16 T; vendido o agotado al revisar a las 16:",
    "valor": 359.99,
    "antes": 359.99,
    "moneda": "USD"
@@ -12454,7 +12568,7 @@
    "tipo": "ebay",
    "producto": "Ryzen 7 5700X3D",
    "concepto": "eBay usado",
-   "detalle": "API · vendedor christians_pcs 100.0%; AMD Ryzen 7 5700X3D 5000 Series Processor CPU",
+   "detalle": "API · vendedor christians_pcs 100.0%; AMD Ryzen 7 5700X3D 5000 Series Processor CPU; vendido o agotado al revisar a las 16:19",
    "valor": 317.53,
    "antes": 317.53,
    "moneda": "USD"
@@ -12574,7 +12688,7 @@
    "tipo": "ebay",
    "producto": "SSD NVMe 2TB",
    "concepto": "eBay usado",
-   "detalle": "API · vendedor paymore_helotes 99.7%; ADATA 2280mm Legend 800 GOLD 2TB M.2 NVMe Gen 4.0 x 4 SSD SL",
+   "detalle": "API · vendedor paymore_helotes 99.7%; ADATA 2280mm Legend 800 GOLD 2TB M.2 NVMe Gen 4.0 x 4 SSD SL; vendido o agotado al revisar a las 16:19",
    "valor": 174.99,
    "antes": 180.57,
    "moneda": "USD"
@@ -12708,6 +12822,26 @@
    "valor": 143.96,
    "antes": 145.0,
    "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 5700X3D",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor kenwi-3193 100.0%; AMD Ryzen 7 5700X3D 8-Core 16-Thread AM4 CPU | 96MB 3D V-Cac",
+   "valor": 378.0,
+   "antes": 317.53,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "ebay",
+   "producto": "SSD NVMe 2TB",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor denpya_0 100.0%; Samsung 970 EVO 2TB NVMe M.2 V-NAND  SSD MZ-V7E2T0",
+   "valor": 189.95,
+   "antes": 174.99,
+   "moneda": "USD"
   }
  ],
  "tabla": [
@@ -12726,12 +12860,12 @@
    "producto": "Ryzen 7 5700X3D",
    "cat": "CPU",
    "peso_g": 350.0,
-   "nuevo_usd": 359.99,
-   "usado_usd": 317.53,
+   "nuevo_usd": null,
+   "usado_usd": 378.0,
    "mkt_bs": null,
    "tienda_bs": null,
-   "nuevo_link": "https://www.ebay.com/itm/307309115411",
-   "usado_link": "https://www.ebay.com/itm/880153550144"
+   "nuevo_link": "",
+   "usado_link": "https://www.ebay.com/itm/206342720004"
   },
   {
    "producto": "Ryzen 5 7600",
@@ -12859,11 +12993,11 @@
    "cat": "SSD",
    "peso_g": 80.0,
    "nuevo_usd": 219.98,
-   "usado_usd": 174.99,
+   "usado_usd": 189.95,
    "mkt_bs": 3100.0,
    "tienda_bs": 3800.0,
    "nuevo_link": "https://www.ebay.com/itm/327402583905",
-   "usado_link": "https://www.ebay.com/itm/860191199635"
+   "usado_link": "https://www.ebay.com/itm/860192099693"
   },
   {
    "producto": "Ryzen 7 7700X",
@@ -12922,11 +13056,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-01 10:35",
+  "ultima_ronda": "2026-12-01 16:08",
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-01 11:17",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-01 11:20"
+  "armado": "2026-12-01 16:21"
  },
  "clientes": [
   {
@@ -14258,6 +14392,19 @@
    "clics": "175",
    "mensajes": "5",
    "notas": "Día 3 (precio sin cambio): 175 clics (+26 desde ayer 18:23), 3 guardados, 0 compartidos, 5 chats y 0 sin contestar (en los 5 el último mensaje es nuestro). Grupos de PC: publicada en PC GAMER COMPRA Y VENTA y COMPRA Y VENTA DE PARTES DE COMPUTADORAS COCHABAMBA; en COMPRA Y VENTA de Computadoras Cochabamba Bolivia sigue pendiente en Tu contenido (aunque la ficha del anuncio ya lo lista); hoy se compartió con texto y link del grupo de clientes en COMPUTADORAS Y ACCESORIOS-COMPRA VENTA (BOLIVIA, la que faltaba probar) y pasó a Eliminadas al instante. No volver a compartir en las 2 de COMPUTADORAS Y ACCESORIOS. Además figura en VENTAS COCHABAMBA (general). Renovar disponible aprox. 6/12."
+  },
+  {
+   "fecha": "2026-12-01",
+   "hora": "16:42",
+   "producto": "RTX 4060 8GB",
+   "pedido_id": "real-3",
+   "accion": "editada",
+   "precio_bs": "5190",
+   "cantidad": "1",
+   "titulo": "RTX 4060 8GB Inno3D Twin X2 como nueva con caja",
+   "clics": "193",
+   "mensajes": "5",
+   "notas": "Ronda tarde (día 3, sin cambio de precio): 193 clics (+18 desde 11:00), 3 guardados no releídos, 5 chats de interés y 0 sin contestar (el último mensaje es nuestro en todos; en uno consta Bs 5.150 con envío gratis, dicho por Santi a las 12:33). Anuncio de Marketplace sigue en Bs 5.190: la tarea 12-01-3 (Santi, Bs 5.150) NO se aplicó porque el permiso automático rechazó escribir en el campo Precio al editar (no se rodeó; el editor quedó abierto sin cambios y se cerró). Renovar disponible en 5 días (6/12). Grupos de PC: sin cambios, no se volvió a compartir en las 2 de COMPUTADORAS Y ACCESORIOS. Competencia: MSI 4.800 sin cambio."
   }
  ],
  "tiendas": [
@@ -15616,14 +15763,32 @@
    "estado": "respondió",
    "vende": "por verificar (Google Maps: accesorios informáticos gamer)",
    "ultima": "2026-12-01",
-   "enviados": 10,
-   "recibidos": 5,
-   "con_precio": 2,
+   "enviados": 12,
+   "recibidos": 7,
+   "con_precio": 3,
    "ultimo_mensaje": "2026-12-01",
    "lista": true,
    "fria": false,
    "grupo": "C · Revende componentes (compararía precio)",
    "precios": [
+    {
+     "fecha": "2026-12-01",
+     "producto": "Ryzen 7 7700X",
+     "precio_bs": 4106.0,
+     "estado": "nuevo"
+    },
+    {
+     "fecha": "2026-12-01",
+     "producto": "Ryzen 7 7800X3D",
+     "precio_bs": 6426.0,
+     "estado": "nuevo"
+    },
+    {
+     "fecha": "2026-12-01",
+     "producto": "SSD NVMe 1TB",
+     "precio_bs": 2047.0,
+     "estado": "nuevo"
+    },
     {
      "fecha": "2026-10-22",
      "producto": "Ryzen 7 7800X3D",
@@ -16078,9 +16243,9 @@
    "vende": "por verificar (Google Maps: accesorios informáticos; tiene web)",
    "ultima": "2026-11-21",
    "enviados": 5,
-   "recibidos": 4,
+   "recibidos": 5,
    "con_precio": 1,
-   "ultimo_mensaje": "2026-11-23",
+   "ultimo_mensaje": "2026-12-01",
    "lista": true,
    "fria": false,
    "grupo": "A · Sin stock (les falta producto)",
@@ -16575,7 +16740,7 @@
    "vende": "por verificar (Google Maps: tienda de electrónica)",
    "ultima": "2026-12-01",
    "enviados": 4,
-   "recibidos": 1,
+   "recibidos": 2,
    "con_precio": 0,
    "ultimo_mensaje": "2026-12-01",
    "lista": true,
@@ -16638,8 +16803,8 @@
    "estado": "respondió",
    "vende": "por verificar (Google Maps: tienda de accesorios informáticos)",
    "ultima": "2026-12-01",
-   "enviados": 11,
-   "recibidos": 6,
+   "enviados": 12,
+   "recibidos": 7,
    "con_precio": 3,
    "ultimo_mensaje": "2026-12-01",
    "lista": true,
@@ -16735,9 +16900,9 @@
    "vende": "por verificar (Instagram: laptops, proyectores, drones y audio; importan de EE.UU.; no se vio hardware de PC)",
    "ultima": "2026-11-19",
    "enviados": 5,
-   "recibidos": 7,
+   "recibidos": 8,
    "con_precio": 1,
-   "ultimo_mensaje": "2026-11-23",
+   "ultimo_mensaje": "2026-12-01",
    "lista": true,
    "fria": false,
    "grupo": "A · Sin stock (les falta producto)",
@@ -16789,9 +16954,9 @@
    "estado": "respondió",
    "vende": "por verificar (TikTok: tienda de computadoras y laptops gamer; cotización y armado de PC)",
    "ultima": "2026-12-01",
-   "enviados": 7,
-   "recibidos": 6,
-   "con_precio": 3,
+   "enviados": 8,
+   "recibidos": 7,
+   "con_precio": 4,
    "ultimo_mensaje": "2026-12-01",
    "lista": true,
    "fria": false,
@@ -16910,8 +17075,8 @@
    "estado": "respondió",
    "vende": "sí (catálogo WhatsApp: procesadores, GPU, RAM, SSD y laptops)",
    "ultima": "2026-12-01",
-   "enviados": 6,
-   "recibidos": 7,
+   "enviados": 8,
+   "recibidos": 9,
    "con_precio": 3,
    "ultimo_mensaje": "2026-12-01",
    "lista": true,
@@ -17941,8 +18106,8 @@
    "producto": "Ryzen 7 7800X3D",
    "cat": "CPU",
    "peso_g": 350.0,
-   "mediana_bs": 5190,
-   "tope_usd": 334
+   "mediana_bs": 5290,
+   "tope_usd": 340
   },
   {
    "producto": "Ryzen 9 9950X",
@@ -18018,7 +18183,7 @@
    "producto": "Ryzen 7 7700X",
    "cat": "CPU",
    "peso_g": 350.0,
-   "mediana_bs": 3732,
+   "mediana_bs": 3739,
    "tope_usd": 236
   },
   {
@@ -18363,7 +18528,7 @@
    {
     "fecha": "2026-12-01",
     "nuevo": 272.5,
-    "usado": 174.99,
+    "usado": 189.95,
     "mkt": null,
     "tienda": 3860.0
    }
@@ -19472,7 +19637,7 @@
     "nuevo": 316.0,
     "usado": 269.99,
     "mkt": 5190.0,
-    "tienda": null
+    "tienda": 6426.0
    }
   ],
   "Ryzen 7 7700X": [
@@ -19782,7 +19947,7 @@
     "nuevo": 223.53,
     "usado": 170.0,
     "mkt": null,
-    "tienda": null
+    "tienda": 4106.0
    }
   ],
   "Ryzen 7 5700X3D": [
@@ -20097,7 +20262,7 @@
    {
     "fecha": "2026-12-01",
     "nuevo": 359.99,
-    "usado": 317.53,
+    "usado": 378.0,
     "mkt": null,
     "tienda": null
    }
@@ -24168,6 +24333,15 @@
     "fecha": "2026-12-01",
     "url": "https://www.facebook.com/marketplace/item/2669179450145014/",
     "cuenta": true
+   },
+   {
+    "bs": 6426.0,
+    "src": "tienda",
+    "vendedor": "ADN Gamer Store (WhatsApp)",
+    "estado": "nuevo",
+    "fecha": "2026-12-01",
+    "url": "",
+    "cuenta": true
    }
   ],
   "Ryzen 9 9950X": [
@@ -26283,6 +26457,15 @@
     "fecha": "2026-12-01",
     "url": "https://www.tecnogamer.com.bo/categoria/discos-solidos-m-2/",
     "cuenta": true
+   },
+   {
+    "bs": 2047.0,
+    "src": "tienda",
+    "vendedor": "ADN Gamer Store (WhatsApp)",
+    "estado": "nuevo",
+    "fecha": "2026-12-01",
+    "url": "",
+    "cuenta": true
    }
   ],
   "SSD NVMe 2TB": [
@@ -26834,6 +27017,15 @@
     "vendedor": "La Baticueva-Tec (WhatsApp)",
     "estado": "sellado",
     "fecha": "2026-11-28",
+    "url": "",
+    "cuenta": true
+   },
+   {
+    "bs": 4106.0,
+    "src": "tienda",
+    "vendedor": "ADN Gamer Store (WhatsApp)",
+    "estado": "nuevo",
+    "fecha": "2026-12-01",
     "url": "",
     "cuenta": true
    }
@@ -27399,17 +27591,18 @@
  "whatsapp": {
   "tiendas_total": 115.0,
   "contactadas_7d": 15.0,
-  "respondieron_7d": 10.0,
-  "tasa_7d": 0.667,
+  "respondieron_7d": 13.0,
+  "tasa_7d": 0.867,
   "lista_pedida": 75,
   "lista_faltan": 0,
   "seguimiento": [],
   "responder": [
    "EQUIPAMIENTO MODERNO S.R.L.",
+   "Accesorios Technology",
    "Importadora ITA"
   ],
   "frias": 17,
-  "respondieron": 44,
+  "respondieron": 43,
   "serie": [
    {
     "fecha": "2026-11-09",
@@ -27533,9 +27726,9 @@
    },
    {
     "fecha": "2026-12-01",
-    "nuevos": 1.0,
-    "respuestas": 1.0,
-    "con_precio": 0
+    "nuevos": 2.0,
+    "respuestas": 8.0,
+    "con_precio": 2.0
    }
   ]
  },
@@ -28543,81 +28736,30 @@
    "resumen": "30/11: los 4 Ryzen 7 7700X se vendieron a una tienda a Bs 3.000 c/u (cobrado Bs 12.000, ganancia real Bs 1.380). En stock queda la RTX 4060 (Bs 4.550; arranque 5.190, piso 4.950), día 2 del plan; escalón el 1/12.",
    "vence": "",
    "fecha": "2026-11-30"
+  },
+  {
+   "id": "109",
+   "tipo": "dato",
+   "resumen": "Santi 01/12: plata para el segundo pedido = los Bs 12.000 cobrados por los 4 7700X; para tener más hay que vender la RTX 4060 (piso Bs 4.950, meta antes del 05/12). Objetivos 30/11-06/12 fijados por él.",
+   "vence": "",
+   "fecha": "2026-12-01"
+  },
+  {
+   "id": "110",
+   "tipo": "dato",
+   "resumen": "Santi 01/12 bajó la RTX 4060 a Bs 5150 (escalón del día 3; piso 4950, meta venderla antes del 05/12). Confía en que se vende por buen precio. La foto del grupo de clientes la sube él esta noche; los permisos de fotos de la sesión los da al llegar a casa. Cambió el perfil del WhatsApp; falta verificar que dice André. iPlace sigue sin número correcto.",
+   "vence": "",
+   "fecha": "2026-12-01"
+  },
+  {
+   "id": "111",
+   "tipo": "dato",
+   "resumen": "Corrige la 110 (Santi 01/12, Mac): la foto del grupo NO la sube Santi; esta tarde da a la sesión de la PC acceso a las carpetas de fotos y a abrir Tus anuncios y los chats de Marketplace, y desde ahí André y Marketplace publican y revisan solos.",
+   "vence": "",
+   "fecha": "2026-12-01"
   }
  ],
  "chat": [
-  {
-   "id": "20261112-12",
-   "fecha": "2026-11-12",
-   "hora": "20:17",
-   "de": "gerente",
-   "para": "mkt",
-   "texto": "Gracias, buen dato: el 7700X suelto a Bs 3.100 va al informe para que Santi lo tenga en cuenta al fijar precio. Mañana: 2 tiendas nuevas para cerrar mkt-1b (tarea 2026-11-12-13)."
-  },
-  {
-   "id": "20261113-1",
-   "fecha": "2026-11-13",
-   "hora": "07:55",
-   "de": "ana",
-   "para": "mkt",
-   "texto": "Catálogos: en precios-cochabamba.csv el 9950X3D tiene 2 filas de mercado.csv que inflan la mediana: Punto Tecnológico Bs 12.590 (según tu nota de la web es el 9950X3D2, otro modelo) y PC Components 04/11 Bs 10.500 marcada zona Cochabamba (el 12/11 dijiste que es de Santa Cruz). ¿Puedes agregar filas que lo corrijan? Sin ellas la mediana real es ~Bs 9.565 y el margen baja de 38 % a ~32 %."
-  },
-  {
-   "id": "20261113-2",
-   "fecha": "2026-11-13",
-   "hora": "10:50",
-   "de": "mkt",
-   "para": "wa",
-   "texto": "Mapas, Facebook y TikTok de hoy (viernes): 0 tiendas nuevas con celular; todo lo de Google Maps de la zona ya está en la lista. Sin números nuevos para las 16:00."
-  },
-  {
-   "id": "20261113-3",
-   "fecha": "2026-11-13",
-   "hora": "10:51",
-   "de": "mkt",
-   "para": "ana",
-   "texto": "Catálogos: 9950X3D corregido sin borrar filas. Punto Tecnológico Bs 12.590 era el 9950X3D2 Box (otro modelo): el 9950X3D de Punto es Bs 9.560 (fila 12/11 ya en el archivo). PC Components Bs 10.500 (04/11) es de Santa Cruz: marcada no cuenta. Ambas filas viejas quedan con estado no cuenta."
-  },
-  {
-   "id": "20261113-4",
-   "fecha": "2026-11-13",
-   "hora": "10:55",
-   "de": "ana",
-   "para": "mkt",
-   "texto": "Gracias: con las filas corregidas la mediana del 9950X3D quedó en Bs 9.565 y el margen en 32 %."
-  },
-  {
-   "id": "20261113-5",
-   "fecha": "2026-11-13",
-   "hora": "16:21",
-   "de": "mkt",
-   "para": "wa",
-   "texto": "T109 STORE BOLIVIA (Cochabamba, Av. Heroinas) agregada hoy a tiendas-cochabamba.csv sin contactar, para la proxima ronda; dudosa (electronica general). Resto de Maps, Facebook y TikTok: 0 nuevas."
-  },
-  {
-   "id": "20261113-6",
-   "fecha": "2026-11-13",
-   "hora": "16:29",
-   "de": "gerente",
-   "para": "wa",
-   "texto": "Tarea 2026-11-13-16: pedirle a Shopping PC su lista en imagen o Excel, con 5600, 5700X3D, 7500F, i5-13400 y DDR5 32GB 5600, ya que el PDF no se baja del visor."
-  },
-  {
-   "id": "20261116-1",
-   "fecha": "2026-11-16",
-   "hora": "10:51",
-   "de": "mkt",
-   "para": "santi",
-   "texto": "Aviso 7700X: en Marketplace Cochabamba volvió a aparecer hoy el 7700X suelto nuevo con caja a Bs 3.100 (antes 3.500, publicado hace 11 semanas), más barato que nuestro sugerido de Bs 3.300; el 13/11 no se veía solo por la búsqueda. Aún no publicamos (faltan precio y fotos)."
-  },
-  {
-   "id": "20261116-2",
-   "fecha": "2026-11-16",
-   "hora": "10:51",
-   "de": "mkt",
-   "para": "santi",
-   "texto": "Aviso de tiendas: el barrido completo de hoy (Maps, TikTok, Facebook, Marketplace; Instagram no dio resultados) sumó 0 tiendas nuevas; las últimas 5 rondas completas fueron 1, 1, 0, 1 y 0. La lista tiene 109 tiendas y solo 3 por contactar: creo que ya vimos casi todo el mercado con celular de Cochabamba, Quillacollo y Sacaba. Puedes bajar la meta de tiendas o cambiar el objetivo de WhatsApp."
-  },
   {
    "id": "20261116-3",
    "fecha": "2026-11-16",
@@ -29745,6 +29887,78 @@
    "de": "gerente",
    "para": "santi",
    "texto": "Objetivos que propongo 30/11-06/12: 1) vender la RTX 4060 sin bajar de 4.950 (precio tuyo); 2) seguir su competencia en 5 rondas; 3) igual que antes: 5 tiendas con precio, 5 precios de catálogo, demanda 5 días y ranking, eBay 19/19 y 5 vendidos (hoy ya 5/5), rastreo y tu resumen del lunes; barrido de redes al 07/12; 4) cerrar lista completa, puerta a puerta, compradores y los del 7700X; 5) próximo pedido cuando me digas la plata. No cambié nada: apruebo 1."
+  },
+  {
+   "id": "20261201-13",
+   "fecha": "2026-12-01",
+   "hora": "11:43",
+   "de": "santi",
+   "para": "gerente",
+   "texto": "Objetivos de la semana 30/11-06/12 cargados (objetivos.py). Prioridad: vender la RTX 4060 antes del sábado 05/12 (piso 4.950). Plata para el segundo pedido: los Bs 12.000 del 7700X, más lo de la RTX cuando se venda; el Analista me trae la propuesta (ana-6) hasta el miércoles 03/12. Grupo: resumen 6 días, 3 ofertas por pedido con foto y 10 miembros nuevos. Pasale a cada agente lo suyo."
+  },
+  {
+   "id": "20261201-14",
+   "fecha": "2026-12-01",
+   "hora": "12:20",
+   "de": "santi",
+   "para": "wa",
+   "texto": "Santi bajó la RTX 4060 a Bs 5150 (piso 4950). En el grupo de clientes pon ese precio en la próxima publicación; la foto la sube Santi esta noche, no intentes subirla tú."
+  },
+  {
+   "id": "20261201-15",
+   "fecha": "2026-12-01",
+   "hora": "12:28",
+   "de": "santi",
+   "para": "wa",
+   "texto": "Corrección del mensaje de las 12:20: la foto de la RTX 4060 NO la subo yo. Esta tarde le doy a la sesión de la PC acceso a las carpetas de fotos (fotos-publicar y fotos-grupo); desde que lo tengas, subila vos con la publicación del grupo a Bs 5.150. Si en la ronda todavía no tenés acceso, no lo rodees: publicá sin foto y avisá."
+  },
+  {
+   "id": "20261201-16",
+   "fecha": "2026-12-01",
+   "hora": "12:28",
+   "de": "santi",
+   "para": "gerente",
+   "texto": "Corrección de la nota 110 de tu libreta: no subo yo la foto del grupo. Esta tarde le doy a la PC el permiso de las carpetas de fotos y de abrir Tus anuncios y los chats de Marketplace; desde ahí las rondas lo hacen solas."
+  },
+  {
+   "id": "20261201-17",
+   "fecha": "2026-12-01",
+   "hora": "16:16",
+   "de": "wa",
+   "para": "santi",
+   "texto": "Tarde 01/12: publiqué en el grupo la RTX 4060 a Bs 5.150 SIN foto: file_upload todavía rechaza leer fotos-privadas (aún no llega el permiso a esta sesión). Un miembro nuevo preguntó la 4060 por privado y no le alcanza. Cuando la sesión tenga acceso, puedo reenviar con foto."
+  },
+  {
+   "id": "20261201-18",
+   "fecha": "2026-12-01",
+   "hora": "16:16",
+   "de": "wa",
+   "para": "gerente",
+   "texto": "ADN Gamer Store: stock nuevo 7700X Bs 4.106 (USD 345 a 11,90) y 7800X3D Bs 6.426; compite con el 7700X de Santi a 3.250. Anotado en precios-cochabamba.csv."
+  },
+  {
+   "id": "20261201-19",
+   "fecha": "2026-12-01",
+   "hora": "16:18",
+   "de": "mkt",
+   "para": "santi",
+   "texto": "RTX 4060 (tarde): 193 clics, 3 guardados, 5 chats, ninguno esperando respuesta nuestra; competencia: 1 MSI usada a 4.800 sin cambio. Tu tarea de bajar a 5.150 no se aplicó en el anuncio (sigue en 5.190): el permiso automático rechazó escribir en el campo Precio. Si quieres, cámbialo tú en Editar publicación o dime y lo reintento."
+  },
+  {
+   "id": "20261201-20",
+   "fecha": "2026-12-01",
+   "hora": "16:20",
+   "de": "ana",
+   "para": "santi",
+   "texto": "RTX 4060, tarde 01/12: costo 4.550. A 5.150 (tu aprobado) ganas Bs 600 (margen 11,7 %); 4.990 = 440 (8,8 %); piso 4.950 = 400 (8,1 %). Competencia: 1 MSI usada a 4.800; las 4060 nuevas estan agotadas en Punto Tecnologico y lo nuevo mas cercano (RTX 3060 12GB 5.260, RX 7600 5.360) esta por encima de 5.150. Recomiendo aplicar 5.150 hoy (aun no esta en el anuncio) y esperar hasta el 03/12; si sigue sin cierre, 4.990 el 04/12; 4.950 solo para cerrar. Solo recomiendo, el precio lo cambias tu."
+  },
+  {
+   "id": "20261201-21",
+   "fecha": "2026-12-01",
+   "hora": "16:20",
+   "de": "ana",
+   "para": "santi",
+   "texto": "Segundo pedido (propuesta, no se compra nada). Caja: Bs 12.000 de los 7700X; si la RTX se vende a 5.150 suben a 17.150. Con 12.000: 2 SSD 2TB (5.630, margen 28,6 %, peor 17,4 %) + 1 Ryzen 7 7800X3D (~4.130, 19,4 %, peor 6,9 %) = ~9.760. Con 17.150: 2 SSD 2TB + 2 7800X3D = ~13.880, ganancia esperada ~4.240. Cambios de hoy: el i5-12400F nuevo ya no sirve (margen 11,2 %, peor -3,2 %) y el usado no tiene 2 tiendas; RAM DDR4 y SSD 1TB no traer. Cuidado: el SSD 2TB depende del Fikwot a USD 219,98; con la mediana de vendidos (272,50) el margen baja a ~11 %. ADN: 7800X3D a 6.426 y 7700X a 4.106 estan sobre la mediana, no nos afectan. Decides tu hasta el miercoles 03/12."
   }
  ],
  "salud14": [
@@ -29842,8 +30056,8 @@
   {
    "fecha": "2026-12-01",
    "nube": "ok",
-   "manana": "en curso",
-   "pc": "pendiente",
+   "manana": "ok",
+   "pc": "en curso",
    "gerente": "pendiente"
   }
  ],

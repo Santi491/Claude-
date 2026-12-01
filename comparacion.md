@@ -29,12 +29,12 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 |---|---|---|---|---|---|---|---|
 | Ryzen 5 7600 | [119.00](https://www.ebay.com/itm/257857896293) | 1.600 (B 1 kg) | 1.600 (B 2 kg) | 2.800 | 1.200 (43%) | 1.200 (43%) | conviene |
 | Ryzen 5 7600X | [119.99](https://www.ebay.com/itm/168896344062) | 1.612 (B 1 kg) | 1.612 (B 2 kg) | 2.550 | 938 (37%) | 938 (37%) | conviene |
-| SSD NVMe 2TB | [174.99](https://www.ebay.com/itm/860191199635) | 2.274 (B 1 kg) | 2.189 (B 1 kg) | 3.100 | 826 (27%) | 911 (29%) | conviene |
 | Ryzen 7 7700X | [170.00](https://www.ebay.com/itm/960185553593) | 2.214 (B 1 kg) | 2.214 (B 2 kg) | 3.000 | 786 (26%) | 786 (26%) | conviene |
 | Ryzen 9 9950X3D | [529.00](https://www.ebay.com/itm/960108175269) | 6.532 (B 1 kg) | 6.532 (B 2 kg) | 8.700 | 2.168 (25%) | 2.168 (25%) | conviene |
 | Intel Core i5-12400F | [116.99](https://www.ebay.com/itm/820393560590) | 1.576 (B 1 kg) | 1.534 (B 1.5 kg) | 2.050 | 474 (23%) | 516 (25%) | conviene |
 | Intel Core i5-13400 | [133.59](https://www.ebay.com/itm/336878088706) | 1.776 (B 1 kg) | 1.733 (B 1.5 kg) | 2.300 | 524 (23%) | 567 (25%) | conviene |
 | Ryzen 7 7800X3D | [269.99](https://www.ebay.com/itm/800948107995) | 3.416 (B 1 kg) | 3.416 (B 2 kg) | 4.350 | 934 (21%) | 934 (21%) | conviene |
+| SSD NVMe 2TB | [189.95](https://www.ebay.com/itm/860192099693) | 2.454 (B 1 kg) | 2.369 (B 1 kg) | 3.100 | 646 (21%) | 731 (24%) | conviene |
 | Intel Core i5-14400F | [134.99](https://www.ebay.com/itm/820418835449) | 1.792 (B 1 kg) | 1.750 (B 1.5 kg) | 2.202 | 410 (19%) | 452 (21%) | conviene |
 | Intel Core Ultra 7 265K | [255.53](https://www.ebay.com/itm/940130502193) | 3.242 (B 1 kg) | 3.200 (B 1.5 kg) | 3.950 | 708 (18%) | 750 (19%) | conviene |
 | Ryzen 9 9950X | [391.81](https://www.ebay.com/itm/920204261556) | 4.882 (B 1 kg) | 4.882 (B 2 kg) | 5.580 | 698 (13%) | 698 (13%) | justo |
@@ -103,6 +103,7 @@ eBay nuevo: USD 329.00 con envío en EE.UU. (eBay API; vendedor aaawavecom 99.7%
 | SMART CUBE (WhatsApp) | nuevo sellado, facturado; llevando 2 rebajan Bs 50 c/u (Bs 5.840) | 5.890 | 1.764 (30%) | 2026-10-15 |
 | ADN Gamer Store (WhatsApp) | nuevo en caja (box); garantía sin dato (se preguntó) | 6.162 | 2.036 (33%) | 2026-10-22 |
 | ADN Gamer Store (WhatsApp) | nuevo (estado y garantía sin confirmar; se preguntó) | 6.193 | 2.067 (33%) | 2026-10-21 |
+| ADN Gamer Store (WhatsApp) | nuevo | 6.426 | 2.300 (36%) | 2026-12-01 |
 
 ### Ryzen 9 9950X
 eBay nuevo: USD 489.00 con envío en EE.UU. (eBay API; vendedor napapi_87 99.8%; AMD Ryzen 9 9950X (16-Core, 32-Thread, 4.3 GHz, 5.7 GHz Max), 2026-12-01). Costo puesto: **Bs 6.051**/u en pedido de 2, **Bs 6.051**/u en pedido de 4.
@@ -301,6 +302,7 @@ eBay nuevo: USD 124.99 con envío en EE.UU. (eBay API; vendedor paymore_mira_mes
 | Punto Tecnológico (WhatsApp) | nuevo, NVMe (modelo SN3000), garantía 6 meses (confirmado 28/10) | 2.000 | 328 (16%) | 2026-10-26 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 2.000 | 328 (16%) | 2026-11-11 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/29388075170824982/) | nuevo | 2.000 | 328 (16%) | 2026-11-25 |
+| ADN Gamer Store (WhatsApp) | nuevo | 2.047 | 375 (18%) | 2026-12-01 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/3707244856102112/) | WD Green SN3000 1TB (estado sin dato) | 2.050 | 378 (18%) | 2026-10-19 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/3707244856102112/) | estado sin dato (WD Green SN3000 1TB) | 2.050 | 378 (18%) | 2026-10-22 |
 | Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | disponible (web; WD SN3000 M.2 1TB) | 2.060 | 388 (19%) | 2026-10-12 |
@@ -372,6 +374,7 @@ eBay nuevo: USD 223.53 con envío en EE.UU. (eBay API; vendedor kerriskloset 99.
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/887277370696710/) | sellado | 4.000 | 1.143 (29%) | 2026-11-17 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/887277370696710/) | sellado | 4.000 | 1.143 (29%) | 2026-11-24 |
 | Marketplace Cochabamba (tienda) · [ver](https://www.facebook.com/marketplace/item/887277370696710/) | sellado | 4.000 | 1.143 (29%) | 2026-11-26 |
+| ADN Gamer Store (WhatsApp) | nuevo | 4.106 | 1.249 (30%) | 2026-12-01 |
 
 ### Ryzen 5 7500F
 eBay nuevo: USD 131.98 con envío en EE.UU. (eBay API; vendedor desolate_puppy 99.9%; (New) AMD Ryzen 5 7500F 6-Core 12-Thread Socket AM5 CPU Proc, 2026-12-01). Costo puesto: **Bs 1.756**/u en pedido de 2, **Bs 1.756**/u en pedido de 4.
@@ -447,7 +450,7 @@ eBay nuevo: USD 575.00 con envío en EE.UU. (eBay API; vendedor wojiapanpan_4 10
 ## Sin comparación todavía (eBay nuevo)
 
 - **Ryzen 5 5600**: falta precio de Cochabamba
-- **Ryzen 7 5700X3D**: falta precio de Cochabamba
+- **Ryzen 7 5700X3D**: falta precio de eBay nuevo y Cochabamba
 - **Intel Core i5-13400**: falta precio de eBay nuevo
 - **Corsair Vengeance RGB DDR5 32GB (2x16) 5600**: falta precio de eBay nuevo
 

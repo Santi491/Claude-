@@ -8,7 +8,7 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | SSD NVMe 2TB | nuevo | 2.815 | 3.940 | 28.6 % | 40.0 % | 26.4 % | 27.7 % | 20.7 % | 17.4 % | **traer** (aguanta el peor caso (17.4 %)) | 1 anuncio(s) de particular sin marca o configuración descartado(s) |
 | Ryzen 7 7800X3D | nuevo | 4.126 | 5.120 | 19.4 % | 24.1 % | 17.0 % | 18.8 % | 10.3 % | 6.9 % | **traer** (aguanta el peor caso (6.9 %)) | — |
 | Ryzen 9 9950X3D | nuevo | 7.086 | 8.740 | 18.9 % | 23.3 % | 16.5 % | 18.5 % | 9.9 % | 6.7 % | **traer** (aguanta el peor caso (6.7 %)) | — |
-| Ryzen 7 7700X | nuevo | 2.857 | 3.480 | 17.9 % | 21.8 % | 15.4 % | 16.9 % | 9.0 % | 5.2 % | **traer** (aguanta el peor caso (5.2 %)) | — |
+| Ryzen 7 7700X | nuevo | 2.857 | 3.500 | 18.4 % | 22.5 % | 15.9 % | 17.4 % | 9.3 % | 5.5 % | **traer** (aguanta el peor caso (5.5 %)) | — |
 | Intel Core i5-12400F | usado | 1.576 | 2.230 | 29.3 % | 41.5 % | 27.2 % | 27.8 % | 21.2 % | 17.1 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 9600X | nuevo | 2.165 | 2.640 | 18.0 % | 22.0 % | 15.5 % | 16.7 % | 9.0 % | 4.9 % | **esperar** (el peor caso lo deja en 4.9 %) | — |
 | Intel Core Ultra 7 265K | nuevo | 3.356 | 4.000 | 16.1 % | 19.2 % | 13.6 % | 15.2 % | 6.8 % | 3.0 % | **esperar** (el peor caso lo deja en 3.0 %) | — |
@@ -17,17 +17,17 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | SSD NVMe 1TB | usado | 1.311 | 1.510 | 13.2 % | 15.2 % | 10.6 % | 11.0 % | 2.9 % | -2.6 % | **esperar** (el peor caso lo deja en -2.6 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core i5-12400F | nuevo | 1.900 | 2.140 | 11.2 % | 12.6 % | 8.5 % | 9.6 % | 1.5 % | -3.2 % | **esperar** (el peor caso lo deja en -3.2 %) | — |
 | Ryzen 5 7600X | nuevo | 2.351 | 2.550 | 7.8 % | 8.5 % | 5.1 % | 6.5 % | -2.6 % | -7.2 % | **no traer** (margen 8% con el precio sugerido) | — |
+| SSD NVMe 1TB | nuevo | 1.672 | 1.790 | 6.6 % | 7.1 % | 3.8 % | 4.7 % | -3.9 % | -9.1 % | **no traer** (margen 7% con el precio sugerido) | 3 anuncio(s) de particular sin marca o configuración descartado(s), 3 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | Ryzen 5 7500F | usado | 1.561 | 1.670 | 6.5 % | 7.0 % | 3.7 % | 4.5 % | -4.0 % | -9.5 % | **no traer** (margen 7% con el precio sugerido) | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
-| SSD NVMe 1TB | nuevo | 1.672 | 1.780 | 6.1 % | 6.5 % | 3.2 % | 4.2 % | -3.9 % | -9.1 % | **no traer** (margen 6% con el precio sugerido) | 3 anuncio(s) de particular sin marca o configuración descartado(s), 3 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | nuevo | 5.655 | 5.890 | 4.0 % | 4.2 % | 1.1 % | 3.4 % | -6.7 % | -10.5 % | **no traer** (margen 4% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 9 9950X | nuevo | 6.051 | 5.830 | -3.8 % | -3.7 % | -6.9 % | -4.4 % | -15.3 % | -19.4 % | **no traer** (margen -4% con el precio sugerido) | — |
 | Ryzen 5 7500F | nuevo | 1.756 | 1.670 | -5.2 % | -4.9 % | -8.3 % | -7.2 % | -17.1 % | -22.9 % | **no traer** (margen -5% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | usado | 4.980 | 4.270 | -16.6 % | -14.3 % | -20.1 % | -17.4 % | -29.7 % | -34.5 % | **no traer** (margen -17% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 7600 | nuevo | 3.317 | 2.700 | -22.8 % | -18.6 % | -26.5 % | -24.1 % | -36.5 % | -42.0 % | **no traer** (margen -23% con el precio sugerido) | — |
-| SSD NVMe 2TB | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), 1 anuncio(s) de particular sin marca o configuración descartado(s) |
 | Ryzen 5 7600 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
-| Ryzen 5 7600X | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
+| SSD NVMe 2TB | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), 1 anuncio(s) de particular sin marca o configuración descartado(s) |
 | Ryzen 7 7700X | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
+| Ryzen 5 7600X | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 7 7800X3D | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 9 9950X3D | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Intel Core i5-14400F | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
@@ -38,7 +38,7 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 5600 | nuevo | — | — | — | — | — | — | — | — | sin datos | precio local |
 | Ryzen 5 5600 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), precio local |
-| Ryzen 7 5700X3D | nuevo | — | — | — | — | — | — | — | — | sin datos | precio local |
+| Ryzen 7 5700X3D | nuevo | — | — | — | — | — | — | — | — | sin datos | precio de eBay nuevo, precio local |
 | Ryzen 7 5700X3D | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), precio local |
 | Intel Core i5-13400 | nuevo | — | — | — | — | — | — | — | — | sin datos | precio de eBay nuevo |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | nuevo | — | — | — | — | — | — | — | — | sin datos | precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas |
@@ -48,19 +48,19 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 
 Costo = lo pagado por unidad con todo incluido (precio + envío × dólar de la compra). Rápido = 10 % de recargo sobre el costo; sugerido = 5 % bajo la mediana local; de tienda = la mediana local. Nada se ofrece a nadie sin que Santi lo diga.
 
-**Ryzen 7 7700X: 4 u, costo Bs 2.655 c/u** (real-1, real-2) · mediana local Bs 3.674 (15 precios, dólar 12.03)
+**Ryzen 7 7700X: 4 u, costo Bs 2.655 c/u** (real-1, real-2) · mediana local Bs 3.687 (16 precios, dólar 12.03)
 
 | Precio | Bs/u | Margen | Ganancia por lote |
 |---|---|---|---|
 | Rápido (mínimo del cálculo: 10 % de recargo) | 2.921 | 9.1 % | Bs 1.064 |
-| Sugerido (5 % bajo la mediana) | 3.480 | 23.7 % | Bs 3.300 |
-| Tope (de tienda: la mediana) | 3.674 | 27.7 % | Bs 4.076 |
+| Sugerido (5 % bajo la mediana) | 3.500 | 24.1 % | Bs 3.380 |
+| Tope (de tienda: la mediana) | 3.687 | 28.0 % | Bs 4.128 |
 
 **RTX 4060 8GB: 1 u, costo Bs 4.550 c/u** (real-3) · sin precio local válido: no se calcula precio de venta
 
 ## Precio final de venta del Ryzen 7 7700X (ana-3)
 
-4 u, costo Bs 2.655 c/u (pedidos.csv, todo incluido). Mediana local Bs 3.674 (15 precios distintos, un anuncio cuenta una vez). El script sugiere Bs 3.480 (5 % bajo la mediana); el precio publicado es Bs 3.250. **Piso de Santi: Bs 3.000** (margen 11.5 %): por debajo no se vende. El mínimo del cálculo (10 % de recargo) sería Bs 2.930: no es el piso. La escalera es una sugerencia; la decisión del precio es de Santi.
+4 u, costo Bs 2.655 c/u (pedidos.csv, todo incluido). Mediana local Bs 3.687 (16 precios distintos, un anuncio cuenta una vez). El script sugiere Bs 3.500 (5 % bajo la mediana); el precio publicado es Bs 3.250. **Piso de Santi: Bs 3.000** (margen 11.5 %): por debajo no se vende. El mínimo del cálculo (10 % de recargo) sería Bs 2.930: no es el piso. La escalera es una sugerencia; la decisión del precio es de Santi.
 
 | Cuándo | Precio Bs/u | Margen | Ganancia por lote |
 |---|---|---|---|
