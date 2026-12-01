@@ -316,6 +316,7 @@ enum Tema {
         switch UserDefaults.standard.string(forKey: "tema_modo") ?? "sistema" { case "claro": return .light; case "oscuro": return .dark; default: return nil }
     }
 
+
     static func color(recomendacion r: String) -> Color {
         switch r { case "traer": return verde; case "esperar": return ambar; case "no traer": return rojo; default: return gris }
     }

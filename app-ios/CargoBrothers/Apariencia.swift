@@ -1,6 +1,18 @@
 import SwiftUI
 import WidgetKit
 
+extension Tema {
+    /// Santi 01/12: «Como el iPhone» no seguía al iPhone. SwiftUI no deshace un .preferredColorScheme anterior (ni el
+    /// oscuro de la oficina 3D) al pasar a nil, así que el modo se fija directo en las ventanas: .unspecified = el del iPhone.
+    static func aplicarModo() {
+        let estilo: UIUserInterfaceStyle
+        switch UserDefaults.standard.string(forKey: "tema_modo") ?? "sistema" { case "claro": estilo = .light; case "oscuro": estilo = .dark; default: estilo = .unspecified }
+        for case let escena as UIWindowScene in UIApplication.shared.connectedScenes {
+            for w in escena.windows where w.overrideUserInterfaceStyle != estilo { w.overrideUserInterfaceStyle = estilo }
+        }
+    }
+}
+
 // ---------- Ajustes → Apariencia: modo (sistema, día, noche), color de acento y fondo ----------
 struct AparienciaView: View {
     @AppStorage("tema_modo") private var modoG = "sistema"

@@ -162,7 +162,7 @@ struct AgenteView: View {
         }
         .background(Tema.fondo).navigationBarTitleDisplayMode(.inline)
         .sheet(isPresented: $tarea) {
-            NavigationStack { TareaForm(agenteInicial: agente) }.environmentObject(store).preferredColorScheme(Tema.esquema).tint(Tema.bronce)
+            NavigationStack { TareaForm(agenteInicial: agente) }.environmentObject(store).tint(Tema.bronce)
         }
     }
 

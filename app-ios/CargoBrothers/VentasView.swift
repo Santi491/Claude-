@@ -84,7 +84,7 @@ struct AnunciosView: View {
             }
             competencia
         }
-        .sheet(isPresented: $venta) { NavigationStack { PrepararVentaView() }.environmentObject(store).preferredColorScheme(Tema.esquema).tint(Tema.bronce) }
+        .sheet(isPresented: $venta) { NavigationStack { PrepararVentaView() }.environmentObject(store).tint(Tema.bronce) }
     }
 
     @ViewBuilder var competencia: some View {
@@ -210,7 +210,7 @@ struct TiendaDetalle: View {
             }.padding(16)
         }
         .background(Tema.fondo).navigationBarTitleDisplayMode(.inline)
-        .sheet(isPresented: $tarea) { NavigationStack { TareaForm(agenteInicial: "wa", tareaInicial: "\(nombre): ") }.environmentObject(store).preferredColorScheme(Tema.esquema).tint(Tema.bronce) }
+        .sheet(isPresented: $tarea) { NavigationStack { TareaForm(agenteInicial: "wa", tareaInicial: "\(nombre): ") }.environmentObject(store).tint(Tema.bronce) }
     }
     func dato(_ v: String, _ t: String) -> some View {
         VStack(alignment: .leading, spacing: 1) { Text(v).font(.headline.monospacedDigit()); Text(t).font(.caption2).foregroundStyle(Tema.gris) }.frame(maxWidth: .infinity, alignment: .leading)

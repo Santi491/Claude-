@@ -47,6 +47,7 @@ struct OficinaView: View {
             if let santi { ControlesSanti(manejo: santi) }
         }
         .preferredColorScheme(.dark)
+        .onDisappear { DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { Tema.aplicarModo() } }
         .onAppear { Orientacion.permitir(.allButUpsideDown) }
         .onDisappear { vida?.parar(); Vivo3D.vida = nil; santi?.manejar(false); Orientacion.permitir(.portrait) }
         .onChange(of: store.vivo?.actualizado) { _, _ in if let escena { Vivo3D.aplicar(escena, store) } }

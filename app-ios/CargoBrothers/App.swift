@@ -40,13 +40,14 @@ struct CargoBrothersApp: App {
         WindowGroup {
             RaizView()
                 .environmentObject(store)
-                .preferredColorScheme(Tema.esquema)
                 .tint(Tema.bronce)
-                .id("\(modo)-\(acento)-\(fondo)-\(hexA)-\(hexF)")   // al cambiar la apariencia, la app se vuelve a dibujar con los colores nuevos
+                .id("\(modo)-\(acento)-\(fondo)-\(hexA)-\(hexF)")
+                .onAppear { Tema.aplicarModo() }
+                .onChange(of: modo) { _, _ in Tema.aplicarModo() }   // al cambiar la apariencia, la app se vuelve a dibujar con los colores nuevos
         }
         .onChange(of: fase) { _, f in
             if f == .background { Novedades.programar(); store.bloquearSiCorresponde(); store.pararReloj() }
-            if f == .active { Task { await store.refrescar() }; store.empezarReloj() }
+            if f == .active { Tema.aplicarModo(); Task { await store.refrescar() }; store.empezarReloj() }
         }
     }
 }

@@ -53,7 +53,6 @@ struct MapaRuta: View {
                     .padding(12).background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 14))
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading).padding(16).padding(.bottom, 10)
                 }
-                .preferredColorScheme(Tema.esquema)
             }
     }
 
@@ -227,7 +226,7 @@ struct PedidoDetalle: View {
             NavigationStack {
                 if h == .etapa { EtapaForm(pedidoInicial: pedido) } else { PrepararVentaView() }
             }
-            .environmentObject(store).preferredColorScheme(Tema.esquema).tint(Tema.bronce)
+            .environmentObject(store).tint(Tema.bronce)
         }
     }
 }

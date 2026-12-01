@@ -83,7 +83,6 @@ struct HoyView: View {
                 }
             }
             .environmentObject(store)
-            .preferredColorScheme(Tema.esquema)
             .tint(Tema.bronce)
         }
     }

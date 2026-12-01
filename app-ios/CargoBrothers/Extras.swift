@@ -106,7 +106,7 @@ struct LibretaView: View {
             }
             if notas.isEmpty { Text(verCerradas ? "Nada cerrado todavía." : "Nada abierto.").font(.footnote).foregroundStyle(Tema.gris) }
         }
-        .sheet(isPresented: $anotar) { NavigationStack { AnotarForm() }.environmentObject(store).preferredColorScheme(Tema.esquema).tint(Tema.bronce) }
+        .sheet(isPresented: $anotar) { NavigationStack { AnotarForm() }.environmentObject(store).tint(Tema.bronce) }
     }
 }
 

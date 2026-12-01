@@ -36,14 +36,14 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.cargobrothers.oficina
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         TARGETED_DEVICE_FAMILY: "1"
-        INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+        INFOPLIST_KEY_UIUserInterfaceStyle: Automatic
     info:
       path: CargoBrothers/Info.plist
       properties:
         CFBundleDisplayName: Cargo Brothers
         UILaunchScreen: {UIColorName: ""}
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
-        UIUserInterfaceStyle: Dark
+        UIUserInterfaceStyle: Automatic
         CADisableMinimumFrameDurationOnPhone: true
         NSSupportsLiveActivities: true
         NSFaceIDUsageDescription: Para confirmar que eres tú antes de aprobar o rechazar.

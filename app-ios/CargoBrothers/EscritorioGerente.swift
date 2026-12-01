@@ -51,6 +51,7 @@ struct EscritorioGerente: View {
             if ProcessInfo.processInfo.arguments.contains("-demo-graficos") { DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) { abrir("graficos") } } }
         }
         .preferredColorScheme(.dark)
+        .onDisappear { DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { Tema.aplicarModo() } }
         .statusBarHidden()
     }
 
