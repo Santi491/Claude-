@@ -5,12 +5,17 @@
   "desde": "10:35",
   "fecha": "2026-12-01"
  },
- "actualizado": "2026-12-01 10:36",
+ "actualizado": "2026-12-01 10:39",
  "agentes": {
   "wa": {
    "estado": "trabajando",
-   "texto": "Chats sin leer, 2 respuestas y seguimientos a tiendas",
-   "hora": "10:36"
+   "texto": "Chats sin leer, grupo de clientes y tiendas",
+   "hora": "10:39"
+  },
+  "ebay": {
+   "estado": "terminó",
+   "texto": "5 medianas de ventas completadas anotadas",
+   "hora": "10:38"
   }
  }
 }
