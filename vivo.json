@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-01"
  },
- "actualizado": "2026-12-01 11:08",
+ "actualizado": "2026-12-01 11:10",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -28,9 +28,9 @@
    "hora": "11:08"
   },
   "pedidos": {
-   "estado": "trabajando",
-   "texto": "Pedidos y cierre del 7700X",
-   "hora": "11:08"
+   "estado": "terminó",
+   "texto": "Sin pedidos activos; 7700X: 35 días",
+   "hora": "11:10"
   }
  }
 }
