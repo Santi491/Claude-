@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-01"
  },
- "actualizado": "2026-12-01 16:19",
+ "actualizado": "2026-12-01 16:24",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -16,6 +16,11 @@
    "estado": "terminó",
    "texto": "RTX 193 clics, 5 chats, sin cambios",
    "hora": "16:19"
+  },
+  "gerente": {
+   "estado": "terminó",
+   "texto": "Aviso de fin de ronda enviado",
+   "hora": "16:24"
   }
  }
 }
