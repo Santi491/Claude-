@@ -187,5 +187,5 @@ Muchas tiendas contestan con un link (su web, el catálogo de WhatsApp Business,
 - **Nunca escribes primero** por privado a un miembro.
 - Si el grupo pide algo raro (alguien vende lo suyo, spam, discusión): un aviso amable; si sigue, avisas a Santi.
 
-**Registro:** cada publicación y cada consulta van a `mensajes.csv` con `canal` = grupo, `tienda` = "Grupo Cargo Brothers" y en `nota` lo que fue (resumen, stock, pedido, no disponible, consulta, venta), **sin nombres ni números de clientes**. En tu fila de `actividad.csv`: cuántas publicaciones, cuántas consultas y cuántos miembros nuevos.
+**Registro:** cada publicación y cada consulta van a `mensajes.csv` con `canal` = grupo, `tienda` = "Grupo Cargo Brothers" y en `nota` lo que fue, **empezando con esa palabra** ("resumen…", "stock…", "por pedido…", "no disponible…", "consulta…", "venta…"; `objetivos.py` cuenta gru-1 y gru-2 por cómo empieza la nota), **sin nombres ni números de clientes**. En tu fila de `actividad.csv`: cuántas publicaciones, cuántas consultas y cuántos miembros nuevos.
 

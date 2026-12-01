@@ -41,7 +41,9 @@ def es_si(v):
 def medidas(hoy):
     lunes = (datetime.fromisoformat(hoy) - timedelta(days=datetime.fromisoformat(hoy).weekday())).date().isoformat()
     h14 = (datetime.fromisoformat(hoy) - timedelta(days=14)).date().isoformat()
-    msj = [m for m in leer("mensajes.csv") if m["canal"] == "whatsapp"]
+    todos = leer("mensajes.csv")
+    msj = [m for m in todos if m["canal"] == "whatsapp"]
+    grupo = [m for m in todos if m["canal"] == "grupo"]
     tiendas, loc, ee = leer("tiendas-cochabamba.csv"), leer("precios-cochabamba.csv"), leer("precios-eeuu.csv")
     vig = [v["producto"] for v in leer("vigilar.csv")]
 
@@ -61,6 +63,9 @@ def medidas(hoy):
         "ebay_vendidos_semana": len({x["producto"] for x in ee if x["fecha"] >= lunes and x.get("tipo") == "vendido"}),
         "ana_firmes": sum(1 for p in vig if len(fuentes(p)) >= 2),
         "wa_lista_pedida": _lista_pedida(),
+        # grupo de clientes (Santi, 01/12): mañanas con resumen y ofertas por pedido publicadas en la semana
+        "grupo_resumen_semana": len({m["fecha"] for m in grupo if m["fecha"] >= lunes and m["direccion"] == "enviado" and (m.get("nota") or "").lower().startswith("resumen")}),
+        "grupo_pedido_semana": sum(1 for m in grupo if m["fecha"] >= lunes and m["direccion"] == "enviado" and (m.get("nota") or "").lower().startswith(("por pedido", "pedido"))),
         "ped_al_dia_pct": round(100 * sum(1 for p in act if (p.get("actualizado") or "")[:10] >= dia) / len(act)) if act else 100,
     }
 
