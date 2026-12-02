@@ -68,9 +68,9 @@ fecha,hora,orden,texto,por_que,accion
 2026-11-30,18:32,1,"Contesta los chats pendientes de la RTX 4060, empezando por el de las 14:03","149 clics, 3 guardados y 5 chats; hay 1 sin contestar y una propuesta de cambio",venta
 2026-11-30,18:32,2,Decide bajar mañana la RTX 4060 a Bs 4.990,"Lo sugiere el Analista (margen 8,8 %); hay una MSI usada a Bs 4.800 y el piso sigue en 4.950",tarea
 2026-11-30,18:32,3,Publiquemos contigo la RTX 4060 en el grupo Cargo Brothers,No salió: la sesión no tiene permiso para subir la foto,
-2026-11-30,20:30,1,"Decide mañana el escalón de la RTX 4060: yo bajaría a Bs 4.990","El Analista calcula margen 8,8 % y el piso 4.950 queda para el cierre; hay una MSI usada a 4.800",tarea
+2026-11-30,20:30,1,Decide mañana el escalón de la RTX 4060: yo bajaría a Bs 4.990,"El Analista calcula margen 8,8 % y el piso 4.950 queda para el cierre; hay una MSI usada a 4.800",tarea
 2026-11-30,20:30,2,"Contesta los chats de la RTX 4060, el primero el de las 14:03","149 clics, 3 guardados y 5 chats; 1 sin contestar",venta
-2026-11-30,20:30,3,"Dime con cuánta plata contamos para el segundo pedido","Los archivos solo muestran Bs 1.380 de ganancia; el Analista propone 2 i5-12400F (margen 21 %)",compra
+2026-11-30,20:30,3,Dime con cuánta plata contamos para el segundo pedido,Los archivos solo muestran Bs 1.380 de ganancia; el Analista propone 2 i5-12400F (margen 21 %),compra
 2026-12-01,11:20,1,Decide hoy el precio de la RTX 4060: yo bajaría a Bs 4.990,"Día 3 del plan: margen 8,8 % y el piso 4.950 queda para el cierre; 175 clics y 3 guardados a 5.190",tarea
 2026-12-01,11:20,2,Publiquemos juntos la RTX 4060 en el grupo Cargo Brothers (o dale a la ronda acceso a las fotos),La tarea vence hoy: la ronda no tiene permiso para subir la foto,
 2026-12-01,11:20,3,Aprueba los objetivos de esta semana y dime con cuánta plata contamos para el segundo pedido,Los archivos solo muestran Bs 1.380 de ganancia y caja neta Bs -3.170 con la RTX sin vender,tarea
@@ -81,5 +81,8 @@ fecha,hora,orden,texto,por_que,accion
 2026-12-01,20:20,2,Aprueba el anuncio pagado de la RTX (USD 2 por día x 3 días),Día 4 del plan: el anuncio solo no cierra,tarea
 2026-12-01,20:20,3,Decide el segundo pedido antes del 03/12,"Bs 12.000 en caja: 2 SSD 2TB + 1 7800X3D, ~9.760",compra
 2026-12-02,11:58,1,Decide el segundo pedido hasta mañana,"Analista: 2 SSD 2TB + 2 Ultra 7 265K = Bs 11.644, ganancia ~4.236",compra
-2026-12-02,11:58,2,Da a la sesión de la PC el permiso de fotos-privadas,"El grupo sale sin foto y las 3 ofertas por pedido no se publican",tarea
-2026-12-02,11:58,3,Decide si buscamos una gráfica de hasta Bs 4.000 para un miembro del grupo,"Hay un comprador con presupuesto; la 4060 a 5.150 no le alcanza",venta
+2026-12-02,11:58,2,Da a la sesión de la PC el permiso de fotos-privadas,El grupo sale sin foto y las 3 ofertas por pedido no se publican,tarea
+2026-12-02,11:58,3,Decide si buscamos una gráfica de hasta Bs 4.000 para un miembro del grupo,Hay un comprador con presupuesto; la 4060 a 5.150 no le alcanza,venta
+2026-12-02,16:43,1,Decide el segundo pedido mañana 03/12: yo iría con 2 SSD 2TB + 2 Ultra 7 265K,"Bs 11.644, ganancia estimada 4.236; el SSD depende de una marca poco conocida",compra
+2026-12-02,16:43,2,Escríbeles a los 5 chats de la RTX antes del 04/12,232 clics y 5 chats sin cierre; el 04/12 toca decidir si baja a 4.990 y no se baja sin tu OK,venta
+2026-12-02,16:43,3,Dale a la sesión de la PC el permiso de fotos-privadas,El grupo sigue sin la foto de la RTX y sin ofertas por pedido,tarea
