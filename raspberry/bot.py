@@ -8,6 +8,7 @@ Responde al momento a Santi. Lo simple lo resuelve solo, sin IA y sin gastar el 
     modelo haiku | sonnet | opus                       -> cambia el modelo de las preguntas
     uso                                                -> cuántas preguntas a Claude van hoy
     estado pc · prender pc · apagar pc                 -> ve si la PC está prendida / la prende / la apaga
+    anydesk                                            -> prende la PC (si hace falta) para entrar desde la Mac con AnyDesk
     ronda ahora  ·  pc: <encargo>                      -> la PC hace una ronda completa o solo ese encargo ya
     salud                                              -> cómo está el equipo hoy (nube, rondas 10:30 y 16:00 de la PC, Gerente, Raspberry)
     meta wa: 10 tiendas nuevas hoy                     -> tarea OBLIGATORIA de hoy para ese agente (no termina sin cumplirla)
@@ -46,7 +47,7 @@ DIAS = ("lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "doming
 AYUDA = ("Háblame como a tu gerente: \"hola, ¿cómo vamos?\", \"¿qué conviene traer?\", \"dile a WhatsApp que...\". "
          "Recuerdo la charla del día.\nAtajos al instante y sin gastar el plan: apruebo 1 3 · rechazo 2 · sí a todo · plan · "
          "necesidades · resuelta 2 · tarea: <texto> · venta: 2 Ryzen 5 7600 a 2800 · modelo haiku|sonnet|opus · uso · nueva charla.\n"
-         "La PC: estado pc · prender pc · apagar pc · ronda ahora · pc: <encargo puntual, por ejemplo pc: pregúntale a Shopping PC por la 5600> · salud.\n"
+         "La PC: estado pc · prender pc · apagar pc · anydesk (para entrar desde la Mac) · ronda ahora · pc: <encargo puntual, por ejemplo pc: pregúntale a Shopping PC por la 5600> · salud.\n"
          "El equipo: meta wa: 10 tiendas nuevas hoy (obligatoria) · chat (lo que te preguntan los agentes) · chat pedidos: <respuesta>.\n"
          "Mi libreta: memoria (lo que tengo anotado) · anota: <algo para acordarme> · cumplida 3 · borra 3.\n"
          "Puedo cambiar los datos (productos, plan, tiendas, pedidos...): pídemelo charlando. deshacer vuelve atrás mi último cambio.")
@@ -527,6 +528,7 @@ ACCION: meta <agente>: <meta de hoy>   (obligatoria: "hoy WhatsApp 10 tiendas s�
 ACCION: chat <agente>: <texto>         (le pasas a un agente la respuesta o la instrucción de Santi por el chat interno)
 ACCION: pc prender            (solo prende la PC de la casa)
 ACCION: pc apagar             (apaga la PC en unos minutos, con 2 minutos de aviso en pantalla)
+ACCION: pc anydesk            (prende la PC si hace falta y deja AnyDesk listo para que Santi entre desde la Mac)
 ACCION: pc ronda              (prende la PC y hace una ronda completa ya)
 ACCION: pc encargo: <qué hacer>  (prende la PC y hace solo ese encargo puntual con Chrome: preguntar a una tienda, revisar
                               el correo del agente, mirar un anuncio, rastrear un paquete...; nunca comprar, pagar ni ofertar)
@@ -621,7 +623,7 @@ def ejecutar_acciones(salida):
         t = re.match(r"tarea\s+(\w+)\s*:\s*(.+)", orden, re.I)
         a = re.match(r"(aprobar|rechazar)\s+([\d ,y]+)", simple(orden))
         res = re.match(r"resuelta\s+([\d ,y]+)", simple(orden))
-        pc = re.match(r"pc\s+(ronda|prender|apagar|encargo)\s*:?\s*(.*)", orden, re.I | re.S)
+        pc = re.match(r"pc\s+(ronda|prender|apagar|anydesk|encargo)\s*:?\s*(.*)", orden, re.I | re.S)
         me = re.match(r"meta\s+(\w+)\s*:\s*(.+)", orden, re.I)
         ch = re.match(r"chat\s+(\w+)\s*:\s*(.+)", orden, re.I)
         mem = re.match(r"memoria\s+(compromiso|pedido|preferencia|dato)\s*(?:vence\s+(\d{4}-\d{2}-\d{2}))?\s*:\s*(.+)", orden, re.I)
@@ -638,7 +640,7 @@ def ejecutar_acciones(salida):
             hechos.append(cmd_chat(ch.group(1).lower(), ch.group(2)))
         elif pc:
             k = pc.group(1).lower()
-            hechos.append(cmd_prender_pc() if k == "prender" else cmd_apagar_pc() if k == "apagar" else cmd_pedido_pc(k, pc.group(2)))
+            hechos.append(cmd_prender_pc() if k == "prender" else cmd_apagar_pc() if k == "apagar" else cmd_anydesk() if k == "anydesk" else cmd_pedido_pc(k, pc.group(2)))
         elif res:
             hechos.append(cmd_resuelta(set(re.findall(r"\d+", res.group(1)))))
         elif t and t.group(1).lower() in AGENTES:
@@ -775,6 +777,28 @@ def cmd_apagar_pc():
             "(si alguien la está usando, lo cancela con shutdown /a)." + aviso)
 
 
+def cmd_anydesk():
+    """Santi, 02/12: entrar a la PC desde la Mac con AnyDesk (instalado como servicio: arranca solo con Windows, como
+    administrador). Prende la PC si está apagada y deja la orden "anydesk" en orden-pc.json: CargoOrdenes (orden_pc.ps1)
+    arranca el servicio de AnyDesk si estaba parado. Nunca lo reinicia: cortaría la conexión de Santi."""
+    actualizar_repo()
+    t = ahora()
+    json.dump({"id": t.strftime("%Y-%m-%d-%H%M%S"), "orden": "anydesk", "pedido": t.strftime("%Y-%m-%d %H:%M"), "por": "santi"},
+              open(os.path.join(REPO, "orden-pc.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    anotar_actividad("Telegram (Raspberry): Santi pidió AnyDesk para entrar a la PC desde la Mac")
+    subir("Orden a la PC por Telegram: anydesk", ("orden-pc.json",))
+    m = t.hour * 60 + t.minute
+    ronda = t.weekday() < 6 and ((t.weekday() < 5 and 630 <= m <= 705) or 960 <= m <= 1020)
+    aviso = (" Ojo: es hora de ronda; si la PC está trabajando, mirá sin mover el mouse ni el teclado hasta que termine."
+             if ronda or os.path.exists(PEDIDO) else "")
+    if pc_prendida():
+        return ("La PC está prendida: conectate desde la Mac con AnyDesk (si la pantalla está bloqueada, ponés el PIN). "
+                "Si no responde, en 5 minutos como mucho la PC vuelve a arrancar AnyDesk; probá de nuevo." + aviso)
+    prender_pc()
+    return ("Listo, estoy prendiendo la PC. En 2 o 3 minutos conectate desde la Mac con AnyDesk: arranca solo con Windows "
+            "y la pantalla va a estar bloqueada (ponés el PIN). Si no prende, te aviso." + aviso)
+
+
 def cmd_salud():
     actualizar_repo()
     sys.path.insert(0, REPO)
@@ -846,6 +870,8 @@ def atender(texto, estado):
         return cmd_prender_pc()
     if t in ("apagar pc", "apaga la pc", "apagar la pc", "/apagar"):
         return cmd_apagar_pc()
+    if t in ("anydesk", "abre anydesk", "abrir anydesk", "abri anydesk", "/anydesk"):
+        return cmd_anydesk()
     if t in ("ronda ahora", "ronda ya", "haz una ronda", "/ronda"):
         return cmd_pedido_pc("ronda")
     if t in ("salud", "/salud", "como esta el equipo"):
