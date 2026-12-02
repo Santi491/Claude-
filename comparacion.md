@@ -37,9 +37,9 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 7 7800X3D | [260.99](https://www.ebay.com/itm/128228429088) | 3.308 (B 1 kg) | 3.308 (B 2 kg) | 4.350 | 1.042 (24%) | 1.042 (24%) | conviene |
 | Intel Core i5-14400F | [130.63](https://www.ebay.com/itm/137980588669) | 1.740 (B 1 kg) | 1.698 (B 1.5 kg) | 2.202 | 462 (21%) | 504 (23%) | conviene |
 | Intel Core Ultra 7 265K | [255.53](https://www.ebay.com/itm/940130502193) | 3.242 (B 1 kg) | 3.200 (B 1.5 kg) | 3.950 | 708 (18%) | 750 (19%) | conviene |
-| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [398.99](https://www.ebay.com/itm/227642388032) | 4.968 (B 1 kg) | 4.884 (B 1 kg) | 5.800 | 832 (14%) | 916 (16%) | justo |
 | Ryzen 5 7500F | [115.73](https://www.ebay.com/itm/960251164091) | 1.561 (B 1 kg) | 1.561 (B 2 kg) | 1.755 | 195 (11%) | 195 (11%) | justo |
 | Ryzen 5 9600X | [169.98](https://www.ebay.com/itm/127803717729) | 2.213 (B 1 kg) | 2.213 (B 2 kg) | 2.450 | 237 (10%) | 237 (10%) | justo |
+| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [429.99](https://www.ebay.com/itm/960258091466) | 5.341 (B 1 kg) | 5.257 (B 1 kg) | 5.800 | 459 (8%) | 543 (9%) | justo |
 | Ryzen 9 9950X | [420.93](https://www.ebay.com/itm/227624371214) | 5.232 (B 1 kg) | 5.232 (B 2 kg) | 5.580 | 348 (6%) | 348 (6%) | justo |
 | SSD NVMe 1TB | [84.99](https://www.ebay.com/itm/237221255398) | 1.191 (B 1 kg) | 1.107 (B 1 kg) | 1.100 | -91 (-8%) | -7 (-1%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [399.99](https://www.ebay.com/itm/366850418362) | 4.980 (B 1 kg) | 4.896 (B 1 kg) | 4.500 | -480 (-11%) | -396 (-9%) | no conviene |
@@ -412,6 +412,7 @@ eBay nuevo: USD 165.95 con envío en EE.UU. (eBay API; vendedor conanfan19 100.0
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 2.878 | 713 (25%) | 2026-11-25 |
 | Marketplace Quillacollo (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%205%209600x) | sellado | 2.900 | 735 (25%) | 2026-11-17 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1727830561850919/) | nuevo/sin dato | 2.900 | 735 (25%) | 2026-11-30 |
+| ADN Gamer Store (WhatsApp) | nuevo | 3.035 | 870 (29%) | 2026-12-01 |
 | NPC Technology (WhatsApp) | no indica | 3.200 | 1.035 (32%) | 2026-11-18 |
 | ELVYCOMP (WhatsApp) | nuevo | 3.430 | 1.265 (37%) | 2026-11-09 |
 
@@ -429,6 +430,7 @@ eBay nuevo: USD 155.00 con envío en EE.UU. (eBay API; vendedor patbr-3756 100.0
 | Cyrex Store América (WhatsApp) | nuevo | 2.678 | 644 (24%) | 2026-11-04 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.686 | 653 (24%) | 2026-11-12 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.709 | 676 (25%) | 2026-11-25 |
+| ADN Gamer Store (WhatsApp) | nuevo | 2.916 | 883 (30%) | 2026-12-01 |
 | NPC Technology (WhatsApp) | no indica | 3.000 | 967 (32%) | 2026-11-18 |
 | Viadata Computadoras (WhatsApp) | nuevo | 3.300 | 1.267 (38%) | 2026-10-20 |
 
