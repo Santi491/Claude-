@@ -138,7 +138,11 @@
   "baja|RAM DDR4 16GB (2x8) 3200|nuevo|2026-12-02": "2026-12-02 07:54",
   "baja|SSD NVMe 1TB|usado|2026-12-02": "2026-12-02 07:54",
   "baja|Ryzen 5 7600X|nuevo|2026-12-02": "2026-12-02 07:54",
-  "conviene|Ryzen 5 7600X|nuevo|2026-12-02": "2026-12-02 07:54"
+  "conviene|Ryzen 5 7600X|nuevo|2026-12-02": "2026-12-02 07:54",
+  "conviene|Intel Core i5-14400F|nuevo|2026-12-02": "2026-12-02 16:39",
+  "conviene|Ryzen 7 5800X3D|nuevo|2026-12-02": "2026-12-02 16:39",
+  "conviene|Ryzen 7 5800XT|nuevo|2026-12-02": "2026-12-02 16:39",
+  "conviene|RAM DDR4 32GB (2x16) 3200|nuevo|2026-12-02": "2026-12-02 16:39"
  },
  "conviene": {
   "Ryzen 5 7600|nuevo": false,
@@ -150,7 +154,7 @@
   "Intel Core i5-12400F|nuevo": true,
   "Intel Core i5-12400F|usado": true,
   "Intel Core i5-13400|usado": true,
-  "Intel Core i5-14400F|nuevo": false,
+  "Intel Core i5-14400F|nuevo": true,
   "Intel Core i5-14400F|usado": true,
   "Intel Core Ultra 7 265K|nuevo": true,
   "Intel Core Ultra 7 265K|usado": true,
@@ -172,17 +176,20 @@
   "Ryzen 5 7600X|nuevo": true,
   "Ryzen 5 7600X|usado": true,
   "Ryzen 9 9950X3D|nuevo": true,
-  "Ryzen 9 9950X3D|usado": true
+  "Ryzen 9 9950X3D|usado": true,
+  "Ryzen 7 5800X3D|nuevo": true,
+  "Ryzen 7 5800XT|nuevo": true,
+  "Ryzen 7 5700X|nuevo": false,
+  "Ryzen 5 5600X|nuevo": false,
+  "Ryzen 5 5600G|nuevo": false,
+  "Ryzen 7 5700G|nuevo": false,
+  "RAM DDR4 32GB (2x16) 3200|nuevo": true
  },
  "ultimas": [
-  "⬇ Ryzen 7 5700X3D (usado) bajó 13% en eBay: USD 378.00 → 330.17",
-  "⬇ Intel Core i5-12400F (nuevo) bajó 12% en eBay: USD 143.96 → 127.39",
-  "✅ Ahora conviene Intel Core i5-12400F (nuevo): +17% · costo puesto Bs 1.701 vs Bs 2.050 en Cochabamba",
-  "⬇ Intel Core Ultra 7 265K (nuevo) bajó 11% en eBay: USD 265.00 → 235.94",
-  "⬇ RAM DDR4 16GB (2x8) 3200 (nuevo) bajó 21% en eBay: USD 89.00 → 70.04",
-  "⬇ SSD NVMe 1TB (usado) bajó 10% en eBay: USD 94.95 → 84.99",
-  "⬇ Ryzen 5 7600X (nuevo) bajó 15% en eBay: USD 181.39 → 155.00",
-  "✅ Ahora conviene Ryzen 5 7600X (nuevo): +20% · costo puesto Bs 2.033 vs Bs 2.550 en Cochabamba"
+  "✅ Ahora conviene Intel Core i5-14400F (nuevo): +16% · costo puesto Bs 1.973 vs Bs 2.350 en Cochabamba",
+  "✅ Ahora conviene Ryzen 7 5800X3D (nuevo): +18% · costo puesto Bs 4.006 vs Bs 4.900 en Cochabamba",
+  "✅ Ahora conviene Ryzen 7 5800XT (nuevo): +29% · costo puesto Bs 2.407 vs Bs 3.403 en Cochabamba",
+  "✅ Ahora conviene RAM DDR4 32GB (2x16) 3200 (nuevo): +23% · costo puesto Bs 2.213 vs Bs 2.866 en Cochabamba"
  ],
- "revisado": "2026-12-02 07:54"
+ "revisado": "2026-12-02 16:39"
 }
