@@ -375,7 +375,7 @@ footer{color:var(--muted);font-size:13px;display:grid;gap:4px;max-width:90ch}
         <th class="grp" data-k="new" id="thNew">eBay nuevo</th><th data-k="used" id="thUsed">eBay usado</th>
         <th class="grp" data-k="mkt" title="Mercado informal: lo más barato en Marketplace de Cochabamba">Marketplace Bs</th><th data-k="shop" title="Precio estándar: lo más barato en tiendas de Cochabamba">Tiendas Bs</th><th data-k="gap" title="Cuánto más cobra la tienda que Marketplace">Tienda vs Mkt</th>
         <th class="grp" data-k="ship">Courier /u</th><th data-k="cost">Costo puesto Bs</th>
-        <th data-k="local">Mejor local Bs</th><th data-k="gain">Ganancia /u</th><th data-k="margin">Margen</th><th class="l" data-k="rank">Estado</th>
+        <th data-k="local">Venta ref. Bs</th><th data-k="gain">Ganancia /u</th><th data-k="margin">Margen</th><th class="l" data-k="rank">Estado</th>
       </tr></thead>
       <tbody id="tb"></tbody>
       <tfoot id="tf"></tfoot>
@@ -390,7 +390,7 @@ footer{color:var(--muted);font-size:13px;display:grid;gap:4px;max-width:90ch}
   <p class="note">Un usado llega sin garantía de fábrica y en Cochabamba normalmente se vende más barato que uno nuevo sellado. El margen de abajo compara contra el precio local de nuevos, así que es el mejor caso.</p>
   <div class="tablebox">
     <table id="usedT">
-      <thead><tr><th class="l">Producto</th><th>Usado USD</th><th>Nuevo USD</th><th>Ahorro</th><th>Costo puesto Bs</th><th>Mejor local Bs</th><th>Ganancia /u</th><th>Margen</th><th class="l">Anuncio</th></tr></thead>
+      <thead><tr><th class="l">Producto</th><th>Usado USD</th><th>Nuevo USD</th><th>Ahorro</th><th>Costo puesto Bs</th><th>Venta ref. Bs</th><th>Ganancia /u</th><th>Margen</th><th class="l">Anuncio</th></tr></thead>
       <tbody id="tbUsed"></tbody>
     </table>
   </div>
@@ -438,7 +438,7 @@ footer{color:var(--muted);font-size:13px;display:grid;gap:4px;max-width:90ch}
 
   <footer>
     <div><b>Courier B:</b> USD 28/kg, mínimo 1 kg, sube de 0,5 en 0,5 kg; peso = peso con caja × unidades + 300 g de caja exterior. <b>Courier A:</b> USD 10 por producto + sales tax. Se usa el más barato.</div>
-    <div><b>Estado:</b> conviene ≥ 15 % de margen · justo 5–15 % · no conviene &lt; 5 %, contra el mejor precio local (Marketplace o tienda). Los precios de Marketplace son lo que piden los vendedores. La aduana ya está incluida en los dos couriers; “Aduana %” es solo para probar un cobro aparte.</div>
+    <div><b>Estado:</b> conviene ≥ 15 % de margen · justo 5–15 % · no conviene &lt; 5 %, contra la venta de referencia: 5 % debajo de la mediana de los precios locales válidos (la misma que usan el Analista y la app; sin ella, el más barato). Las columnas Marketplace y Tienda muestran el más barato de cada lado. La aduana ya está incluida en los dos couriers; “Aduana %” es solo para probar un cobro aparte.</div>
     <div id="srcNote"></div>
   </footer>
 </div>
@@ -499,9 +499,12 @@ function pickOffer(p,mode){
 }
 function calc(p,mode=S.mode){
   const tc=+$("tc").value||0,tax=(+$("tax").value||0)/100,adu=(+$("adu").value||0)/100,n=S.qty;
-  const mk=minOf(refs(p,"mkt")),sh=minOf(refs(p,"tienda")),best=minOf(refs(p)),local=best?best.bs:null;
+  const mk=minOf(refs(p,"mkt")),sh=minOf(refs(p,"tienda")),best=minOf(refs(p));let local=best?best.bs:null;
   const pk=pickOffer(p,mode);
   if(!pk)return {mk,sh,local,status:local==null?"none":"noUS"};
+  // Santi 02/12: misma referencia que la app y el Analista (5 % bajo la mediana local válida); sin ella, el más barato
+  const ar=p.ana&&p.ana[pk.kind==="usado"?"usado":"nuevo"];
+  if(ar&&ar.venta)local=ar.venta;
   const o=pk.o,base=tot(o),b=courierB(p.g,n),a=10+o.usd*tax,useA=a<b.per,ship=useA?a:b.per,aduUsd=base*adu;
   const costUsd=base+ship+aduUsd,cost=costUsd*tc,gain=local==null?null:local-cost,margin=local==null?null:gain/local;
   let status="noLocal";if(margin!=null)status=margin>=.15?"good":margin>=.05?"warn":"bad";

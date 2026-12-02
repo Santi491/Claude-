@@ -43,7 +43,8 @@ def via(fuente):
 
 def es_referencia(f):
     """Precio local que cuenta para el cálculo (Cochabamba y mismo modelo)."""
-    return "no cuenta" not in f["estado"] and not any(c in f["fuente"] for c in ("La Paz", "Santa Cruz"))
+    return ("no cuenta" not in f["estado"] and not any(c in f["fuente"] for c in ("La Paz", "Santa Cruz"))
+            and not C.vencida(f))   # 02/12: las ofertas vencidas tampoco cuentan (igual que comparar y el Analista)
 
 
 def main():
@@ -58,6 +59,15 @@ def main():
         return ""
 
     # ---------- Productos: la última oferta de eBay por condición y todos los precios locales ----------
+    # 02/12 (Santi: "la oficina y la app deberían ser lo mismo"): el precio de venta de referencia es el del Analista
+    # (5 % debajo de la mediana de los precios locales válidos), el mismo que muestra la app; antes era el más barato.
+    import analista as A
+    ana = {}
+    for f in A.analizar()["productos"]:
+        if f.get("precio_sugerido_bs"):
+            ana.setdefault(f["producto"], {})[f["condicion"]] = {
+                "venta": f["precio_sugerido_bs"], "mediana": f["mejor_local_bs"], "n": f["precios_locales"],
+                "rec": f["recomendacion"], "margen": f["margen_pct"]}
     productos = []
     for v in vigilar:
         nombre = v["producto"]
@@ -82,7 +92,7 @@ def main():
                           "vendedor": f["fuente"], "estado": f["estado"], "contacto": est,
                           "url": f["link"], "fecha": f["fecha"]})
         productos.append({"name": nombre, "cat": categoria(nombre), "g": float(v["peso_g_con_caja"]),
-                          "nw": oferta("nuevo"), "us": oferta("usado"), "local": local,
+                          "nw": oferta("nuevo"), "us": oferta("usado"), "local": local, "ana": ana.get(nombre, {}),
                           # sin oferta hoy: último día en que se vio un anuncio (la oficina dice "sin oferta hoy · visto …")
                           "nwv": C.ultimo_visto(eeuu, nombre, "nuevo"), "usv": C.ultimo_visto(eeuu, nombre, "usado"),
                           "nwl": C.ultimo_link(eeuu, nombre, "nuevo"), "usl": C.ultimo_link(eeuu, nombre, "usado")})
