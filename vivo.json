@@ -21,6 +21,11 @@
    "estado": "terminó",
    "texto": "PC Components RAM y SSD leídos",
    "hora": "10:45"
+  },
+  "pedidos": {
+   "estado": "trabajando",
+   "texto": "rastreo de pedidos",
+   "hora": "10:45"
   }
  }
 }
