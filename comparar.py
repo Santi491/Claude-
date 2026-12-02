@@ -11,7 +11,8 @@ import argparse
 import csv
 import math
 import os
-from datetime import datetime
+import re
+from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
 DIR = os.path.dirname(os.path.abspath(__file__))
@@ -78,10 +79,34 @@ def ultimo_link(filas, producto, condicion):
     return max(fs, key=lambda f: (f["fecha"], f.get("tipo") == "agotado"), default={}).get("link", "")
 
 
+_HASTA = re.compile(r"(?:hasta|vence|v[aá]lid[oa] hasta)\s+(?:el\s+)?(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?|hasta\s+(?:el\s+)?(\d{4})-(\d{2})-(\d{2})", re.I)
+
+
+def vencida(f, hoy=None):
+    """True si la oferta dice hasta cuándo vale y ese día ya pasó (en `vigencia` o `condiciones`; 02/12: las ofertas
+    Black Friday de Cyrex "hasta el 29/11" seguían bajando la mediana)."""
+    hoy = hoy or datetime.now(ZoneInfo("America/La_Paz")).date()
+    m = _HASTA.search(" ".join((f.get("vigencia") or "", f.get("condiciones") or "")))
+    if not m:
+        return False
+    try:
+        if m.group(4):
+            fin = date(int(m.group(4)), int(m.group(5)), int(m.group(6)))
+        else:
+            anio = int(m.group(3)) if m.group(3) else int((f.get("fecha") or str(hoy))[:4])
+            anio += 2000 if anio < 100 else 0
+            fin = date(anio, int(m.group(2)), int(m.group(1)))
+            if f.get("fecha") and fin.isoformat() < f["fecha"][:10]:   # "hasta el 05/01" visto en diciembre
+                fin = date(anio + 1, fin.month, fin.day)
+    except ValueError:
+        return False
+    return fin < hoy
+
+
 def locales(filas, producto):
-    """Precios de Cochabamba que cuentan (sin otras ciudades ni anuncios de otro modelo)."""
+    """Precios de Cochabamba que cuentan (sin otras ciudades, anuncios de otro modelo ni ofertas vencidas)."""
     return [f for f in filas if f["producto"] == producto and "no cuenta" not in f["estado"]
-            and not any(c in f["fuente"] for c in ("La Paz", "Santa Cruz"))]
+            and not any(c in f["fuente"] for c in ("La Paz", "Santa Cruz")) and not vencida(f)]
 
 
 def veredicto(m):

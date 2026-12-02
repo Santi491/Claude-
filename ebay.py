@@ -127,7 +127,10 @@ def buscar(tok, consulta, condicion="nuevo", limite=50):
     q = urllib.parse.urlencode({
         "q": consulta, "category_ids": categoria(consulta),
         "filter": ",".join(filtros), "limit": limite,
-    })
+    } | ({"aspect_filter": f"categoryId:{CATEGORIAS['ram']},Form Factor:{{DIMM|UDIMM}}"}
+         if categoria(consulta) == CATEGORIAS["ram"] and "desktop" in consulta.lower() else {}))
+    # 02/12: en RAM genérica ("... desktop") solo módulos de escritorio según la ficha del anuncio: muchos SO-DIMM de laptop
+    # no lo dicen en el título (un DDR4 16GB de USD 64 de laptop dio un "traer" falso). La Corsair RGB no lo necesita.
     req = urllib.request.Request(f"{SEARCH_URL}?{q}", headers={
         "Authorization": f"Bearer {tok}",
         "X-EBAY-C-MARKETPLACE-ID": "EBAY_US",

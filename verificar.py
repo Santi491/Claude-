@@ -309,7 +309,7 @@ def wa(R, ronda=False):
     try:
         import memoria_wa
         cats = memoria_wa.leer("catalogos.csv")
-        pend = [m for m in msgs if m.get("direccion") == "recibido" and memoria_wa.PENDIENTE.search(m.get("nota") or "")
+        pend = [m for m in msgs if memoria_wa.es_pendiente(m)
                 and not memoria_wa.revisado(m, cats) and fecha(m.get("fecha")) and fecha(m["fecha"]) < HOY
                 and (HOY - fecha(m["fecha"])).days <= 21]
         (R.aviso if pend else R.ok)("links, fotos o catálogos sin revisar de días anteriores: "

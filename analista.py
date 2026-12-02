@@ -198,13 +198,27 @@ def md(a):
     return "\n".join(L) + "\n"
 
 
+def vendidas_por_pedido():
+    """Unidades vendidas de cada pedido según ventas.csv (02/12: los 7700X vendidos seguían en 'Stock real' porque el pedido
+    queda 'entregado'; lo vendido se resta acá, sin tocar pedidos.csv)."""
+    v = {}
+    for r in C.leer("ventas.csv"):
+        if (r.get("estado") or "").lower() == "vendida" and r.get("pedido_id"):
+            v[r["pedido_id"]] = v.get(r["pedido_id"], 0) + (num(r.get("cantidad")) or 0)
+    return v
+
+
 def stock_real(a):
     """Sección de stock real: lo comprado en pedidos.csv (costo por unidad todo incluido) contra el precio local de hoy."""
     EXCL = ("vendido", "cancelad", "devuelto", "perdido")
+    vendidas = vendidas_por_pedido()
     grupos = {}
     for r in C.leer("pedidos.csv"):
         cant, usd, tcp = num(r.get("cantidad")), num(r.get("precio_usd")), num(r.get("tc")) or a["tc"]
         if not cant or usd is None or not tcp or any(x in (r.get("estado") or "").lower() for x in EXCL):
+            continue
+        cant -= vendidas.get(r.get("id"), 0)
+        if cant <= 0:
             continue
         g = grupos.setdefault(r["producto"], {"u": 0, "bs": 0.0, "ids": []})
         g["u"] += cant
@@ -221,6 +235,13 @@ def stock_real(a):
         L.append(f"**{prod}: {g['u']:g} u, costo Bs {C.bs(round(costo))} c/u** ({', '.join(g['ids'])}) · "
                  + (f"mediana local Bs {C.bs(ref['mejor_local_bs'])} ({ref['precios_locales']} precios, dólar {a['tc']})" if ref
                     else "sin precio local válido: no se calcula precio de venta"))
+        if not ref:   # 02/12: sin precio local (la RTX 4060 usada) se muestra al menos el precio publicado por Santi
+            pubs = [num(r.get("precio_bs")) for r in C.leer("publicaciones.csv")
+                    if r.get("producto") == prod and r.get("accion") not in ("borrador", "vendida", "eliminada") and num(r.get("precio_bs"))]
+            if pubs:
+                pv = pubs[-1]
+                L.append(f"Precio publicado (publicaciones.csv): Bs {C.bs(pv)} · margen {(pv - costo) / pv * 100:.1f} % · "
+                         f"ganancia Bs {C.bs(round((pv - costo) * g['u']))}")
         if ref:
             L += ["", "| Precio | Bs/u | Margen | Ganancia por lote |", "|---|---|---|---|"]
             for nom, pv in (("Rápido (mínimo del cálculo: 10 % de recargo)", math.ceil(costo * 1.10)),
@@ -255,10 +276,14 @@ PISO_SANTI_7700X = 3000   # piso que fijó Santi el 25/11
 def precio_final_7700x(a):
     """ana-3: precio final de venta del 7700X (stock real): piso, sugerido y escalera de bajadas por días."""
     EXCL = ("vendido", "cancelad", "devuelto", "perdido")
+    vendidas = vendidas_por_pedido()
     u = bs = 0.0
     for r in C.leer("pedidos.csv"):
         cant, usd, tcp = num(r.get("cantidad")), num(r.get("precio_usd")), num(r.get("tc")) or a["tc"]
         if r.get("producto") != "Ryzen 7 7700X" or not cant or usd is None or not tcp or any(x in (r.get("estado") or "").lower() for x in EXCL):
+            continue
+        cant -= vendidas.get(r.get("id"), 0)
+        if cant <= 0:
             continue
         u += cant
         bs += cant * (usd + (num(r.get("envio_usd")) or 0)) * tcp

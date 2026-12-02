@@ -24,7 +24,16 @@ RUTA = os.path.join(DIR, "memoria-wa.csv")
 CAMPOS = ["id", "tienda", "actualizado", "tono", "sabe", "proxima"]
 HOY = datetime.now(ZoneInfo("America/La_Paz")).date()
 PRIVADO = re.compile(r"\b\d{8}\b|\+591|carnet|\bnit\b", re.I)
-PENDIENTE = re.compile(r"por revisar|no se abri|sin leer(?! revisad)|pendiente que cat|sin abrir|link sin", re.I)
+PENDIENTE = re.compile(r"por revisar|no se abri|sin leer(?! revisad| de )|pendiente que cat|sin abrir(?! chats)|link sin", re.I)
+# 02/12: frases de revisión que no son algo pendiente ("Bandeja revisada sin abrir chats", "ni privados sin leer",
+# "Sin leer de 10:46": ya se leyó). Y solo cuentan los chats de WhatsApp con tiendas: no Messenger ni el grupo de clientes.
+NO_PENDIENTE = re.compile(r"ni privados sin leer|bandeja revisada", re.I)
+
+
+def es_pendiente(m):
+    nota = m.get("nota") or ""
+    return (m.get("direccion") == "recibido" and m.get("canal", "whatsapp") == "whatsapp"
+            and bool(PENDIENTE.search(nota)) and not NO_PENDIENTE.search(nota))
 
 
 def revisado(m, cats):
@@ -128,7 +137,7 @@ def ficha(nombre):
         lineas.append(f"   la lista completa: ya se le pidió el {lc[-1]['fecha'][8:10]}/{lc[-1]['fecha'][5:7]}")
     print("\n".join(lineas) if lineas else "   nada reciente: se le puede preguntar.")
     cats = leer("catalogos.csv")
-    pend = [m for m in msgs if m["direccion"] == "recibido" and PENDIENTE.search(m.get("nota") or "") and not revisado(m, cats)]
+    pend = [m for m in msgs if es_pendiente(m) and not revisado(m, cats)]
     if pend:
         print("\n-- OJO: mandó algo que quedó sin revisar")
         for m in pend[-3:]:
@@ -160,7 +169,7 @@ def pendientes():
     cats = leer("catalogos.csv")
     hubo = False
     for m in leer("mensajes.csv"):
-        if m.get("direccion") != "recibido" or not PENDIENTE.search(m.get("nota") or ""):
+        if not es_pendiente(m):
             continue
         d = fecha(m["fecha"])
         if d and not revisado(m, cats) and (HOY - d).days <= 21:

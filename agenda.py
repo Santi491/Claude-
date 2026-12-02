@@ -28,7 +28,8 @@ from zoneinfo import ZoneInfo
 DIR = os.path.dirname(os.path.abspath(__file__))
 CERRADAS = re.compile(r"no vende|sin stock|no contactar|sin whatsapp|no sueltos|cerrad|n[uú]mero equivocado", re.I)
 # cierres sin precio (la tienda dijo que no tiene o cerró la charla): no hay nada que responder (idea 10, 29/10)
-CIERRES = re.compile(r"no tengo|agotad|sin stock|no hay|nom[aá]s|no se contesta|sin el producto|no vende", re.I)
+# 02/12: también las notas de cierre que escriben los agentes ("cierre", "no se insiste", "queda fría", "le avisamos")
+CIERRES = re.compile(r"no tengo|agotad|sin stock|no hay|nom[aá]s|no se contesta|sin el producto|no vende|cierre|no se insiste|queda fr[ií]a|le avisamos", re.I)
 # la tienda ya confirmó lo que le preguntamos, con o sin precio: tampoco hay nada que responder (tarea 2026-10-30-1)
 RESUELTAS = re.compile(r"confirma", re.I)
 DIAS_SEGUIMIENTO, MAX_SEGUIMIENTOS = 2, 2
@@ -66,9 +67,11 @@ def calcular(hoy=None):
                          or (m.get("nota") or "").lower().startswith("revisado el chat")))]
         env = [fecha(m["fecha"]) for m in mios if m["direccion"] == "enviado"]
         rec = [fecha(m["fecha"]) for m in mios if m["direccion"] == "recibido"]
-        if re.search(r"esperando|consultad", estado, re.I) and fecha(t.get("ultima_consulta")):
+        # ultima_consulta solo cubre las tiendas sin filas en mensajes.csv (contactos de antes del 13/10): es la fecha de
+        # NUESTRA consulta, no de su respuesta. Si hay mensajes, mandan ellos (02/12: con estado "respondió" tapaba seguimientos)
+        if not mios and re.search(r"esperando|consultad", estado, re.I) and fecha(t.get("ultima_consulta")):
             env.append(fecha(t["ultima_consulta"]))
-        if re.search(r"respondi", estado, re.I) and fecha(t.get("ultima_consulta")):
+        if not mios and re.search(r"respondi", estado, re.I) and fecha(t.get("ultima_consulta")):
             rec.append(fecha(t["ultima_consulta"]))
         env, rec = [d for d in env if d], [d for d in rec if d]
         if not env and not rec:
