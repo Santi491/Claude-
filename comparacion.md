@@ -434,6 +434,7 @@ eBay nuevo: USD 155.00 con envío en EE.UU. (eBay API; vendedor patbr-3756 100.0
 | Cyrex Store América (WhatsApp) | nuevo | 2.678 | 644 (24%) | 2026-11-04 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.686 | 653 (24%) | 2026-11-12 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.709 | 676 (25%) | 2026-11-25 |
+| Viadata Computadoras (WhatsApp) | nuevo | 2.830 | 797 (28%) | 2026-12-02 |
 | ADN Gamer Store (WhatsApp) | nuevo | 2.916 | 883 (30%) | 2026-12-01 |
 | NPC Technology (WhatsApp) | no indica | 3.000 | 967 (32%) | 2026-11-18 |
 | Viadata Computadoras (WhatsApp) | nuevo | 3.300 | 1.267 (38%) | 2026-10-20 |
@@ -486,6 +487,7 @@ eBay nuevo: USD 179.26 con envío en EE.UU. (eBay API; vendedor memoryc_deals 99
 | Geek Store Bolivia | no indica | 2.388 | 63 (3%) | 2026-11-12 |
 | Marketplace Cochabamba (particular) | nuevo/sin dato (oferta) | 2.400 | 75 (3%) | 2026-11-27 |
 | particular | nuevo | 2.500 | 175 (7%) | 2026-11-12 |
+| PC Armagedon (WhatsApp) | nuevo | 2.500 | 175 (7%) | 2026-12-02 |
 | Marketplace Cochabamba (particular) | nuevo (oferta) | 2.540 | 215 (8%) | 2026-11-16 |
 | Marketplace Cochabamba (particular) | no indica | 2.550 | 225 (9%) | 2026-11-17 |
 | Marketplace Cochabamba (particular) | nuevo/sin dato | 2.550 | 225 (9%) | 2026-11-20 |
@@ -493,6 +495,7 @@ eBay nuevo: USD 179.26 con envío en EE.UU. (eBay API; vendedor memoryc_deals 99
 | particulares (2 anuncios) | nuevo | 2.555 | 230 (9%) | 2026-11-23 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1817241512661173/) | nuevo/sin dato | 2.560 | 235 (9%) | 2026-12-02 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2080387325959536/) | nuevo/sin dato (oferta) | 2.650 | 325 (12%) | 2026-12-02 |
+| Viadata Computadoras (WhatsApp) | nuevo | 2.800 | 475 (17%) | 2026-12-02 |
 
 ### Ryzen 5 5600X
 eBay nuevo: USD 152.98 con envío en EE.UU. (eBay API; vendedor asusparts2022 99.9%; AMD Ryzen 5 5600X (Zen 3)  6-Core 3.7GHz AM4 Desktop Process, 2026-12-02). Costo puesto: **Bs 2.009**/u en pedido de 2, **Bs 2.009**/u en pedido de 4.
@@ -523,6 +526,7 @@ eBay nuevo: USD 207.99 con envío en EE.UU. (eBay API; vendedor asusparts2022 99
 | Punto Tecnológico / Supermall | nuevo | 2.760 | 89 (3%) | 2026-12-01 |
 | Marketplace Cochabamba (particular) | nuevo/sin dato | 2.780 | 109 (4%) | 2026-11-20 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/4063544397273313/) | nuevo/sin dato | 2.780 | 109 (4%) | 2026-12-02 |
+| SMART CUBE (WhatsApp) | nuevo | 2.950 | 279 (9%) | 2026-12-02 |
 
 ### RAM DDR4 32GB (2x16) 3200
 eBay nuevo: USD 169.95 con envío en EE.UU. (eBay API; vendedor dutchessgoods 99.8%; 32GB KingBank KJXS (2x16GB) DDR4 3200MHz Desktop RAM Memory, 2026-12-02). Costo puesto: **Bs 2.213**/u en pedido de 2, **Bs 2.129**/u en pedido de 4.
