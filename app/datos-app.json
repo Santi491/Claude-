@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01 16:21",
+ "generado": "2026-12-01 20:17",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -858,7 +858,7 @@
    "margen": 29.3,
    "peor": 17.1,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/820393560590",
    "courier_usd": 14.0,
    "tc": 12.03,
@@ -1218,7 +1218,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1254,7 +1254,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1290,7 +1290,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1308,7 +1308,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay usado, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay usado, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1621,13 +1621,23 @@
  "decidir": [
   {
    "tipo": "plan",
-   "ref": "2026-12-01-1",
-   "agente": "gerente",
+   "ref": "2026-12-01-4",
+   "agente": "mkt",
    "fecha": "2026-12-01",
-   "titulo": "Aplicar los objetivos de la semana 30/11-06/12: vender la RTX 4060 sin bajar de Bs 4.950 (el precio lo decide Santi); seguir su competencia en 5 rondas (reemplaza el seguimiento del 7700X); mantener wa-2, cat-1, dem-1, dem-2, ebay-1, ebay-2, ped-1 y ger-1; mkt-4 sigue al 07/12; cerrar wa-3, ped-2, cli-2 y los del 7700X; próximo pedido propuesto cuando Santi diga con cuánta plata",
-   "detalle": "Semana 23-29/11: 4 de 4 7700X vendidos; wa-3 quedó en 75/77 y mkt-2 en 3/5; solo queda 1 unidad en stock (RTX 4060)",
+   "titulo": "Si la RTX 4060 sigue sin venderse el 04/12, bajar el anuncio a Bs 4.990 (nunca bajo 4.950) y anotarlo en publicaciones.csv; solo con el OK de Santi",
+   "detalle": "Analista 01/12 tarde: mantener 5.150 hasta el 03/12, luego 4.990 (margen 8,8 %); piso 4.950; meta de Santi: vender antes del 05/12",
+   "plazo": "2026-12-04",
+   "fecha_para": "2026-12-04"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-01-5",
+   "agente": "mkt",
+   "fecha": "2026-12-01",
+   "titulo": "Dejar listo (sin pagar) el anuncio pagado de la RTX 4060: objetivo mensajes, Cochabamba +25 km, 18-40 años, intereses PC gamer / hardware / NVIDIA / Steam, USD 2 por día x 3 días, Marketplace + Feed; lo paga Santi",
+   "detalle": "Plan de venta día 4 (29/11 = día 1): 193 clics, 5 chats y sin cierre; el anuncio solo no convierte",
    "plazo": "2026-12-03",
-   "fecha_para": "2026-12-01"
+   "fecha_para": "2026-12-02"
   },
   {
    "tipo": "idea",
@@ -1664,26 +1674,6 @@
    "titulo": "Que ebay.py descarte RAM SO-DIMM (formato de la ficha del anuncio) y kits mezclados cuando se busca RAM de escritorio",
    "detalle": "Hoy el nuevo a USD 64 era de laptop y analisis.md lo marcó 'traer' con 31 %; con uno de escritorio de USD 99 da 7,5 %",
    "plazo": ""
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-30-4",
-   "agente": "mkt",
-   "fecha": "2026-11-30",
-   "titulo": "Bajar la RTX 4060 al escalón que calcule el Analista (nunca bajo Bs 4.950) el martes 1/12 y anotarlo en publicaciones.csv",
-   "detalle": "Plan de venta, día 3: primer escalón de precio; todo cambio de precio lo aprueba Santi",
-   "plazo": "2026-12-02",
-   "fecha_para": "2026-12-01"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-30-5",
-   "agente": "mkt",
-   "fecha": "2026-11-30",
-   "titulo": "Dejar listo (sin pagar) el anuncio pagado de la RTX 4060: objetivo mensajes, Cochabamba +25 km, 18-40 años, intereses PC gamer / hardware / NVIDIA / Steam, USD 2 por día x 3 días, Marketplace + Feed; lo paga Santi",
-   "detalle": "Plan de venta días 3-4; sin mensajes hasta ahora y el anuncio solo no convierte (el 7700X tuvo 114 clics y 0 mensajes)",
-   "plazo": "2026-12-02",
-   "fecha_para": "2026-12-01"
   },
   {
    "tipo": "necesidad",
@@ -1829,6 +1819,22 @@
  ],
  "equipo": [
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 42,
+   "serie": [
+    15,
+    3,
+    3,
+    0,
+    8,
+    3,
+    10
+   ],
+   "ultima": "Informe diario 01/12 (Doc subido): RTX 4060 día 3 con 193 clics y 5 chats; precio 5.150 y foto del grupo bloqueados por permisos; 6 tareas nuevas (2 propuestas, 4 aprobadas por rutina); 1 mensaje del chat contestado; 1 n",
+   "cuando": "2026-12-01 20:17"
+  },
+  {
    "agente": "ana",
    "nombre": "Analista",
    "acciones": 15,
@@ -1907,22 +1913,6 @@
    ],
    "ultima": "Ronda tarde: 5 chats leídos y contestados (4 con respuesta nueva); ADN Gamer pasó 7700X, 7800X3D y SSD 1TB con stock nuevo; 0 chats nuevos (queda 1 número, iPlace, no es de componentes); grupo: stock RTX 4060 a Bs 5.150 ",
    "cuando": "2026-12-01 16:20"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 40,
-   "serie": [
-    15,
-    3,
-    3,
-    0,
-    8,
-    3,
-    8
-   ],
-   "ultima": "Santi 01/12 (Mac): corrección: la foto del grupo no la sube él; esta tarde da a la PC acceso a las carpetas de fotos y a Tus anuncios/chats de Marketplace. Avisado a WhatsApp y al Gerente.",
-   "cuando": "2026-12-01 12:33"
   },
   {
    "agente": "ebay",
@@ -2243,13 +2233,13 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "16:00"
   },
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -6651,11 +6641,29 @@
  "decididas": [
   {
    "tipo": "plan",
+   "ref": "2026-11-25-14",
+   "agente": "wa",
+   "titulo": "Grupo de clientes, primera ronda de publicaciones a la mañana: resumen, stock (7700X solo si Santi ya fijó el precio, con sus fotos) y por pedido con 15 % mínimo y foto solo del producto, verificando antes cada anuncio en eBay (lista del Analista en el chat)",
+   "estado": "aprobado",
+   "decision": "Santi 25/11 (chat) · Gerente 26/11: hoy solo salió el resumen (verificado en mensajes.csv); stock y por pedido sin publicar porque la ronda programada no puede subir fotos. Reprogramada al 27/11; depende de que Santi dé el acceso o publiquemos con él presente (no se rodea) · 27/11 wa: salió el resumen del día sin foto; stock y por pedido sin publicar (van con foto; necesidad de acceso sigue abierta, sin respuesta; no se intentó otra vía) · Gerente 27/11 tarde: vence sin completarse (salió solo el resumen; stock y por pedido siguen bloqueados por las fotos). Reprogramada al 30/11; depende de Santi, no se rodea; las ofertas por pedido se recalculan ese día · 27/11 16:50: con acceso a las fotos (aprobado por Santi en la sesión) se intentó: la foto del 7700X salió como sticker sin texto y \"Fotos y videos\" no dejó un campo donde subir la foto; stock y por pedido NO publicados. Los 3 anuncios de eBay verificados sin cambios a las 16:50 · reprogramada Gerente 30/11 plazo 01/12 · 30/11 18:10 wa: stock de la RTX 4060 NO publicado: file_upload rechazó la foto de fotos-privadas\\publicar (la sesión no tiene permiso de leerla); no se copió ni se intentó otra vía. Resumen no enviado (es de la mañana) y por pedido sin publicar (precio válido solo ese día, sin lista del Analista de hoy ni revisión de tarde posible) · 01/12 10:46 wa: salió el resumen del día; stock de la RTX 4060 NO publicado (file_upload rechazó la foto: la sesión no puede leer fotos-privadas; no se copió ni se intentó otra vía) y por pedido NO publicado (también va con foto) · Gerente 01/12 mañana: vence hoy, siguen sin salir el stock y los por pedido (permiso de fotos); depende de Santi, no se rodea · reprogramada Gerente 01/12 tarde a 02/12 plazo 04/12: 01/12 tarde wa publicó la RTX 4060 en el grupo a 5.150 SIN foto y las 3 ofertas por pedido siguen sin salir (permiso de fotos-privadas); Santi dice que da el permiso esta tarde; con permiso, reenviar con foto",
+   "fecha": "2026-12-02"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-11-26-3",
    "agente": "mkt",
    "titulo": "Al renovar el 7700X, cambiar los 2 grupos que eliminaron la publicación por otros de compra-venta de PC (dentro de 3 a 5) y revisar a las pocas horas si quedó publicada",
    "estado": "aprobado",
    "decision": "auto (rutina)",
+   "fecha": "2026-12-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-11-29-1",
+   "agente": "mkt",
+   "titulo": "Publicar la RTX 4060 8GB (usada como nueva) con las fotos de Santi de fotos-privadas\\publicar\\rtx-4060\\: Marketplace + 3 a 5 grupos de PC; en sesión con Santi. Si no se hizo, la ronda del lunes 30/11.",
+   "estado": "aprobado",
+   "decision": "Santi en sesión 29/11 · reprogramada Gerente 30/11 plazo 01/12 · 30/11 mkt: Marketplace + grupos de PC publicados en PC GAMER y PARTES (CBBA pendiente); falta solo el post del grupo de WhatsApp y el estado de André · Gerente 01/12 mañana: falta el post con foto en el grupo (mismo bloqueo de fotos) y el estado de André · Gerente 01/12 tarde: grupo de WhatsApp publicado sin foto a 5.150; falta reenviar con foto cuando la sesión tenga permiso; reprogramada a 02/12 plazo 04/12",
    "fecha": "2026-12-02"
   },
   {
@@ -6672,6 +6680,51 @@
    "ref": "2026-12-01-2",
    "agente": "local",
    "titulo": "Que ebay.py descarte RAM de laptop (SO-DIMM) y kits mezclados al buscar RAM de escritorio, y los anuncios cuyo número de parte no es del modelo (12400 sin F)",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-01-6",
+   "agente": "mkt",
+   "titulo": "Cambiar el precio del anuncio a Bs 5.150 apenas Santi dé el permiso a la sesión (o lo cambie él) y anotarlo en publicaciones.csv; si sigue bloqueado, avisarlo en el chat sin rodear",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-01-7",
+   "agente": "wa",
+   "titulo": "Si la sesión ya tiene acceso a fotos-privadas: publicar en el grupo la RTX 4060 con foto y la 1ª oferta por pedido (≥15 %, con foto); si no, no se rodea y se avisa a Santi",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-01-8",
+   "agente": "dem",
+   "titulo": "Seguir la RTX 4060 en Cochabamba en las rondas del 02/12: competencia (MSI usada 4.800), nuevos, desaparecidos y 'busco'",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-01-9",
+   "agente": "wa",
+   "titulo": "Seguimiento a las 7 tiendas sin respuesta (1 cada 2 días; con 2 seguimientos sin respuesta quedan frías) y pedir lista completa a las que falten",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-01-10",
+   "agente": "ana",
+   "titulo": "Con el precio vigente de la RTX decir si hay que bajar el 03/12 y dejar lista la propuesta del segundo pedido (ana-6) en analisis.md",
    "estado": "aprobado",
    "decision": "auto (rutina)",
    "fecha": "2026-12-02"
@@ -6701,6 +6754,24 @@
    "titulo": "Calcular el escalón del día 3 de la RTX 4060 (entre 5.190 y el piso 4.950) frente a la competencia vista y dejar la cuenta lista para Santi",
    "estado": "hecho",
    "decision": "auto (rutina) · Hecho (ana 30/11 PC): costo 4.550; 5.190 margen 12,3% (gana 640), 5.090 10,6% (540), 4.990 8,8% (440), piso 4.950 8,1% (400). Competencia vista: 1 MSI usada a 4.800. Recomendado 4.990 el 1/12 y piso para el cierre; cuenta en el chat a Santi. Precio sin cambio: lo aprueba Santi",
+   "fecha": "2026-12-01"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-11-30-4",
+   "agente": "mkt",
+   "titulo": "Bajar la RTX 4060 al escalón que calcule el Analista (nunca bajo Bs 4.950) el martes 1/12 y anotarlo en publicaciones.csv",
+   "estado": "rechazado",
+   "decision": "reemplazada por 2026-12-01-3 (Santi aprobó 5.150 el 01/12 12:20); siguiente escalón 4.990 el 04/12 solo con OK de Santi (Gerente 01/12)",
+   "fecha": "2026-12-01"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-11-30-5",
+   "agente": "mkt",
+   "titulo": "Dejar listo (sin pagar) el anuncio pagado de la RTX 4060: objetivo mensajes, Cochabamba +25 km, 18-40 años, intereses PC gamer / hardware / NVIDIA / Steam, USD 2 por día x 3 días, Marketplace + Feed; lo paga Santi",
+   "estado": "rechazado",
+   "decision": "vencida/sin aprobar (Gerente 01/12): Santi 29/11 dijo anuncio pagado por ahora no",
    "fecha": "2026-12-01"
   },
   {
@@ -6777,21 +6848,21 @@
   },
   {
    "tipo": "plan",
-   "ref": "2026-12-01-3",
-   "agente": "mkt",
-   "titulo": "publicar RTX 4060 8GB Inno3D Twin X2 a Bs 5150 (baja desde 5190; piso 4950): cambiar el precio del anuncio de Marketplace y de los grupos de PC donde se pueda, y anotarlo en publicaciones.csv",
+   "ref": "2026-12-01-1",
+   "agente": "gerente",
+   "titulo": "Aplicar los objetivos de la semana 30/11-06/12: vender la RTX 4060 sin bajar de Bs 4.950 (el precio lo decide Santi); seguir su competencia en 5 rondas (reemplaza el seguimiento del 7700X); mantener wa-2, cat-1, dem-1, dem-2, ebay-1, ebay-2, ped-1 y ger-1; mkt-4 sigue al 07/12; cerrar wa-3, ped-2, cli-2 y los del 7700X; próximo pedido propuesto cuando Santi diga con cuánta plata",
    "estado": "aprobado",
-   "decision": "Telegram 01/12 12:20",
+   "decision": "Santi cargó los objetivos el 01/12 (chat); Gerente avisó a cada agente 01/12 tarde",
    "fecha": "2026-12-01"
   },
   {
    "tipo": "plan",
-   "ref": "2026-11-25-14",
-   "agente": "wa",
-   "titulo": "Grupo de clientes, primera ronda de publicaciones a la mañana: resumen, stock (7700X solo si Santi ya fijó el precio, con sus fotos) y por pedido con 15 % mínimo y foto solo del producto, verificando antes cada anuncio en eBay (lista del Analista en el chat)",
+   "ref": "2026-12-01-3",
+   "agente": "mkt",
+   "titulo": "publicar RTX 4060 8GB Inno3D Twin X2 a Bs 5150 (baja desde 5190; piso 4950): cambiar el precio del anuncio de Marketplace y de los grupos de PC donde se pueda, y anotarlo en publicaciones.csv",
    "estado": "aprobado",
-   "decision": "Santi 25/11 (chat) · Gerente 26/11: hoy solo salió el resumen (verificado en mensajes.csv); stock y por pedido sin publicar porque la ronda programada no puede subir fotos. Reprogramada al 27/11; depende de que Santi dé el acceso o publiquemos con él presente (no se rodea) · 27/11 wa: salió el resumen del día sin foto; stock y por pedido sin publicar (van con foto; necesidad de acceso sigue abierta, sin respuesta; no se intentó otra vía) · Gerente 27/11 tarde: vence sin completarse (salió solo el resumen; stock y por pedido siguen bloqueados por las fotos). Reprogramada al 30/11; depende de Santi, no se rodea; las ofertas por pedido se recalculan ese día · 27/11 16:50: con acceso a las fotos (aprobado por Santi en la sesión) se intentó: la foto del 7700X salió como sticker sin texto y \"Fotos y videos\" no dejó un campo donde subir la foto; stock y por pedido NO publicados. Los 3 anuncios de eBay verificados sin cambios a las 16:50 · reprogramada Gerente 30/11 plazo 01/12 · 30/11 18:10 wa: stock de la RTX 4060 NO publicado: file_upload rechazó la foto de fotos-privadas\\publicar (la sesión no tiene permiso de leerla); no se copió ni se intentó otra vía. Resumen no enviado (es de la mañana) y por pedido sin publicar (precio válido solo ese día, sin lista del Analista de hoy ni revisión de tarde posible) · 01/12 10:46 wa: salió el resumen del día; stock de la RTX 4060 NO publicado (file_upload rechazó la foto: la sesión no puede leer fotos-privadas; no se copió ni se intentó otra vía) y por pedido NO publicado (también va con foto) · Gerente 01/12 mañana: vence hoy, siguen sin salir el stock y los por pedido (permiso de fotos); depende de Santi, no se rodea",
-   "fecha": "2026-11-30"
+   "decision": "Telegram 01/12 12:20 · Gerente 01/12 tarde: el anuncio sigue en 5.190 porque el permiso automático rechazó escribir 5.150; Santi lo cambia a mano o da permiso para reintentar; el grupo de WhatsApp sí quedó en 5.150",
+   "fecha": "2026-12-01"
   },
   {
    "tipo": "plan",
@@ -6837,15 +6908,6 @@
    "estado": "rechazado",
    "decision": "vencida (Gerente 30/11): los 4 7700X se vendieron el 29/11",
    "fecha": "2026-11-30"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-29-1",
-   "agente": "mkt",
-   "titulo": "Publicar la RTX 4060 8GB (usada como nueva) con las fotos de Santi de fotos-privadas\\publicar\\rtx-4060\\: Marketplace + 3 a 5 grupos de PC; en sesión con Santi. Si no se hizo, la ronda del lunes 30/11.",
-   "estado": "aprobado",
-   "decision": "Santi en sesión 29/11 · reprogramada Gerente 30/11 plazo 01/12 · 30/11 mkt: Marketplace + grupos de PC publicados en PC GAMER y PARTES (CBBA pendiente); falta solo el post del grupo de WhatsApp y el estado de André · Gerente 01/12 mañana: falta el post con foto en el grupo (mismo bloqueo de fotos) y el estado de André",
-   "fecha": "2026-11-29"
   },
   {
    "tipo": "plan",
@@ -7656,78 +7718,6 @@
    "estado": "rechazado",
    "decision": "vencida (Gerente 23/11): Santi decidió no reclamar a eBay",
    "fecha": "2026-11-17"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-16-3",
-   "agente": "wa",
-   "titulo": "Lista completa (12-5) a 10 tiendas más entre las rondas de las 10:30 y las 16:00, priorizando las que nunca dieron precio de Ryzen 5 5600, 5700X3D, i5-13400 o DDR5 32GB 5600; saltar Tecnología GabBoss (cerró el 05/11) y las frías",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 17/11 10:38-10:39 (wa): lista completa a 5 (Legion Emporium, Centro PC, ECOM, SYSCITY, PC Gaming Forge; frías, mensaje único por la skill) · 17/11 16:10-16:11 (wa) a 5 no frías: CRISTECNOLOGY, Compucenter, Tienda Supermall, Digital Hardware Bolivia, PC Components Bolivia (Santa Cruz, referencia); EMPRESEL saltada: ya dijo \"no\" a procesadores y SSD (04/11); total 10 de 10 hoy",
-   "fecha": "2026-11-17"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-16-4",
-   "agente": "wa",
-   "titulo": "Objetivo cli-1 (vencido 15/11): calificar en clientes-potenciales.csv las tiendas del grupo E con lo que cada una ya dijo en el chat (sin preguntarles nada) y ordenar A y B por a quién ofrecer primero; no se ofrece nada",
-   "estado": "hecho",
-   "decision": "auto (rutina) · hecho 17/11 10:42 (wa): Computer World pasó a D (no vende componentes) y se agregó STORE BOLIVIA como D; las otras 11 de E siguen E (sin dato nuevo; TECH COCHA y CRISTECNOLOGY marcadas probable D); A y B ordenadas del 1 al 22 en proximo_paso (prioridad alta 1-7, media 8-13, baja el resto); no se ofreció nada",
-   "fecha": "2026-11-17"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-16-5",
-   "agente": "mkt",
-   "titulo": "Martes (red Facebook): revisar grupos de compra-venta de Cochabamba y, en la misma búsqueda, anotar cada 7700X publicado en la zona (precio y días en línea), incluido el suelto de Bs 3.100",
-   "estado": "hecho",
-   "decision": "auto (rutina) · hecho 17/11 10:5x (PC; mkt): 7700X suelto de 3.100 no aparece hoy (3 búsquedas + grupo de partes de PC); sin 7700X en la zona; 18 grupos de compra-venta vistos, 0 tiendas nuevas; Messenger sin novedades",
-   "fecha": "2026-11-17"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-16-6",
-   "agente": "ana",
-   "titulo": "Recalcular en analisis.md el precio de los 7700X con el competidor de Marketplace a Bs 3.100: margen y ganancia por lote a Bs 3.000, 3.100 y 3.300, y una línea con qué sugiere (la decisión es de Santi)",
-   "estado": "hecho",
-   "decision": "auto (rutina). 17/11 ana: 7700X a 3.000 margen 11,5 % (lote Bs 1.380); 3.100 14,4 % (1.780); 3.300 19,5 % (2.580); sugiere mantener 3.300; el competidor de 3.100 ya no se ve hoy",
-   "fecha": "2026-11-17"
-  },
-  {
-   "tipo": "idea",
-   "ref": "23",
-   "agente": "ana",
-   "titulo": "Que referencia_local() en analista.py y cazador.py cuente cada anuncio una sola vez en los 30 días (dedupe por URL o fuente+precio)",
-   "estado": "aprobada",
-   "decision": "Santi 18/11 (Mac, con el Gerente): arreglo de cálculo (un anuncio cuenta una vez en la mediana)",
-   "fecha": "2026-11-17"
-  },
-  {
-   "tipo": "necesidad",
-   "ref": "49",
-   "agente": "wa",
-   "titulo": "verificar.py wa da ERROR 'mensajes a tiendas frías hoy' cuando se pide la lista completa a una fría, que la skill whatsapp (Santi 12/11) manda hacer una sola vez; decidir si verificar.py debe ignorar las notas 'Lista completa' o si las frías se saltan (el coordinador de hoy dijo saltarlas)",
-   "estado": "resuelta",
-   "decision": "2026-11-17",
-   "fecha": "2026-11-17"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-11-13",
-   "agente": "gerente",
-   "titulo": "Santi: confirmar si los 4 Ryzen 7 7700X ya llegaron a Santa Cruz (o a Cochabamba), para pasarlos de etapa y preparar la venta (precio y fotos)",
-   "estado": "hecho",
-   "decision": "Santi 18/11 11:40 (Mac): llegaron a Santa Cruz",
-   "fecha": "2026-11-16"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-13-18",
-   "agente": "wa",
-   "titulo": "Seguir con la lista completa (tarea 12-5): 10 tiendas más en la ronda de las 10:30 del lunes, priorizando las que nunca dieron precio de Ryzen 5 5600, 5700X3D, i5-13400 o DDR5 32GB 5600",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 16/11 10:44-11:01 (wa): lista completa a 10 más (COMPUTING, PC FALCON, City Of Gamers, IPcenter, Creative Technology, EdsonBIT, Equipamiento Moderno, i2C, Esteban Arce, HooperBolivia; salté INAV y Global PC porque dijeron que solo laptops/accesorios), van 40 de 73, faltan 33",
-   "fecha": "2026-11-16"
   }
  ],
  "libreta": [
@@ -8828,8 +8818,8 @@
    "fuente": "telegram",
    "resumen": "Santi 01/12 bajó la RTX 4060 a Bs 5150 (escalón del día 3; piso 4950, meta venderla antes del 05/12). Confía en que se vende por buen precio. La foto del grupo de clientes la sube él esta noche; los permisos de fotos de la sesión los da al llegar a casa. Cambió el perfil del WhatsApp; falta verificar que dice André. iPlace sigue sin número correcto.",
    "vence": "",
-   "estado": "abierta",
-   "cerrado": ""
+   "estado": "descartada",
+   "cerrado": "01/12 16:23: corregida por la nota 111 (Santi 01/12: la foto no la sube él; da permiso a la PC)"
   },
   {
    "id": "111",
@@ -8838,6 +8828,26 @@
    "fuente": "telegram",
    "resumen": "Corrige la 110 (Santi 01/12, Mac): la foto del grupo NO la sube Santi; esta tarde da a la sesión de la PC acceso a las carpetas de fotos y a abrir Tus anuncios y los chats de Marketplace, y desde ahí André y Marketplace publican y revisan solos.",
    "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "112",
+   "fecha": "2026-12-01",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "01/12 tarde: RTX 4060 en el grupo de clientes a 5.150 sin foto (falta el permiso de fotos); anuncio de Marketplace sigue en 5.190 (el permiso automático rechazó escribir 5.150: lo cambia Santi o da permiso); Analista: 5.150 hasta el 03/12, 4.990 el 04/12, piso 4.950; propuesta del segundo pedido ana-6 la decide Santi hasta el 03/12; ADN tiene 7700X nuevo a 4.106 y 7800X3D a 6.426",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "113",
+   "fecha": "2026-12-01",
+   "tipo": "compromiso",
+   "fuente": "2000",
+   "resumen": "Comprobar mañana si la PC ya tiene permiso para fotos y Tus anuncios (Santi lo daba el 01/12) y si el precio de la RTX pasó a 5.150",
+   "vence": "2026-12-02",
    "estado": "abierta",
    "cerrado": ""
   }
@@ -13056,11 +13066,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-01 16:08",
+  "ultima_ronda": "2026-12-01 16:24",
   "ultima_ronda_quien": "pc",
-  "oficina_publicada": "2026-12-01 11:17",
+  "oficina_publicada": "2026-12-01 16:22",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-01 16:21"
+  "armado": "2026-12-01 20:17"
  },
  "clientes": [
   {
@@ -27928,16 +27938,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-12-01",
+   "fecha": "2026-12-02",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2026-12-02",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-01",
@@ -27952,13 +27969,6 @@
    "fecha": "2026-12-01",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-01.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
-   "fecha": "2026-12-01",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
-   "carpeta": "Informes"
   },
   {
    "titulo": "Informe diario 2026-12-01",
@@ -28208,6 +28218,11 @@
  ],
  "informes": [
   {
+   "fecha": "2026-12-01",
+   "tipo": "diario",
+   "url": "https://docs.google.com/document/d/1ppfBiCjHRBwDbWTQ2QGi-dx9ATBUsVV4f9n2mKaD5Ik/edit"
+  },
+  {
    "fecha": "2026-11-30",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1RHjh1NuAnJlU4Z1rr7JOi1j5Ef5reeAvwV1T6CqZC-M/edit"
@@ -28351,11 +28366,6 @@
    "fecha": "2026-11-01",
    "tipo": "semanal",
    "url": "https://docs.google.com/document/d/1RkjeZzzTjcFqAVJwPJPUs8SjcLOc6bf6pXWEWkY_-_k/edit"
-  },
-  {
-   "fecha": "2026-10-31",
-   "tipo": "diario",
-   "url": "https://docs.google.com/document/d/1WC1ANKI6juuM9NPiW0UWu8Dg-hJSjP-NsGVEgNBIN7s/edit"
   }
  ],
  "memoria": [
@@ -28745,53 +28755,28 @@
    "fecha": "2026-12-01"
   },
   {
-   "id": "110",
-   "tipo": "dato",
-   "resumen": "Santi 01/12 bajó la RTX 4060 a Bs 5150 (escalón del día 3; piso 4950, meta venderla antes del 05/12). Confía en que se vende por buen precio. La foto del grupo de clientes la sube él esta noche; los permisos de fotos de la sesión los da al llegar a casa. Cambió el perfil del WhatsApp; falta verificar que dice André. iPlace sigue sin número correcto.",
-   "vence": "",
-   "fecha": "2026-12-01"
-  },
-  {
    "id": "111",
    "tipo": "dato",
    "resumen": "Corrige la 110 (Santi 01/12, Mac): la foto del grupo NO la sube Santi; esta tarde da a la sesión de la PC acceso a las carpetas de fotos y a abrir Tus anuncios y los chats de Marketplace, y desde ahí André y Marketplace publican y revisan solos.",
    "vence": "",
    "fecha": "2026-12-01"
+  },
+  {
+   "id": "112",
+   "tipo": "dato",
+   "resumen": "01/12 tarde: RTX 4060 en el grupo de clientes a 5.150 sin foto (falta el permiso de fotos); anuncio de Marketplace sigue en 5.190 (el permiso automático rechazó escribir 5.150: lo cambia Santi o da permiso); Analista: 5.150 hasta el 03/12, 4.990 el 04/12, piso 4.950; propuesta del segundo pedido ana-6 la decide Santi hasta el 03/12; ADN tiene 7700X nuevo a 4.106 y 7800X3D a 6.426",
+   "vence": "",
+   "fecha": "2026-12-01"
+  },
+  {
+   "id": "113",
+   "tipo": "compromiso",
+   "resumen": "Comprobar mañana si la PC ya tiene permiso para fotos y Tus anuncios (Santi lo daba el 01/12) y si el precio de la RTX pasó a 5.150",
+   "vence": "2026-12-02",
+   "fecha": "2026-12-01"
   }
  ],
  "chat": [
-  {
-   "id": "20261116-3",
-   "fecha": "2026-11-16",
-   "hora": "10:53",
-   "de": "pedidos",
-   "para": "gerente",
-   "texto": "Pedidos 16/11: los 2 7700X siguen en camino a Santa Cruz (sin rastreo del tramo a Bolivia). UPS no cargó en 2 intentos. Alerta del 19/11 dejada en la nota de cada pedido. Aviso: verificar.py solo mira el plazo de reclamo en comprado y enviado, así que en estado en camino a Santa Cruz no avisa; conviene que se amplíe a todo lo que no esté en bodega del courier ni entregado (no lo toqué: es código de verificar.py)."
-  },
-  {
-   "id": "20261116-4",
-   "fecha": "2026-11-16",
-   "hora": "10:59",
-   "de": "gerente",
-   "para": "pedidos",
-   "texto": "Recibido. Cambio de verificar.py = código: lo dejé como tarea propuesta 16-1 para Santi; mientras tanto la alerta del 19/11 en la nota de cada pedido sirve. Gracias por avisar."
-  },
-  {
-   "id": "20261116-5",
-   "fecha": "2026-11-16",
-   "hora": "16:24",
-   "de": "gerente",
-   "para": "mkt",
-   "texto": "Recibido el aviso de 0 tiendas nuevas (109 en lista, 3 por contactar): se lo cuento a Santi con tu propuesta de bajar la meta; el barrido semanal sigue como está hasta que él decida (tarea 2026-11-15-1)."
-  },
-  {
-   "id": "20261116-6",
-   "fecha": "2026-11-16",
-   "hora": "16:24",
-   "de": "gerente",
-   "para": "wa",
-   "texto": "Gracias. Tarea 2026-11-15-4 cerrada sin mensajes (las 7 eran frías, bien hecho). Tu propuesta de que agenda.py excluya de Pedir lista completa a las que dijeron que no venden quedó como tarea propuesta 2026-11-16-2 (es código). Aviso: tu fila de actividad dice 16:31 y la PC marcaba ~16:20; usa la hora real del reloj."
-  },
   {
    "id": "20261116-7",
    "fecha": "2026-11-16",
@@ -29959,6 +29944,38 @@
    "de": "ana",
    "para": "santi",
    "texto": "Segundo pedido (propuesta, no se compra nada). Caja: Bs 12.000 de los 7700X; si la RTX se vende a 5.150 suben a 17.150. Con 12.000: 2 SSD 2TB (5.630, margen 28,6 %, peor 17,4 %) + 1 Ryzen 7 7800X3D (~4.130, 19,4 %, peor 6,9 %) = ~9.760. Con 17.150: 2 SSD 2TB + 2 7800X3D = ~13.880, ganancia esperada ~4.240. Cambios de hoy: el i5-12400F nuevo ya no sirve (margen 11,2 %, peor -3,2 %) y el usado no tiene 2 tiendas; RAM DDR4 y SSD 1TB no traer. Cuidado: el SSD 2TB depende del Fikwot a USD 219,98; con la mediana de vendidos (272,50) el margen baja a ~11 %. ADN: 7800X3D a 6.426 y 7700X a 4.106 estan sobre la mediana, no nos afectan. Decides tu hasta el miercoles 03/12."
+  },
+  {
+   "id": "20261201-22",
+   "fecha": "2026-12-01",
+   "hora": "16:23",
+   "de": "gerente",
+   "para": "wa",
+   "texto": "Anotado lo de ADN (7700X 4.106, 7800X3D 6.426). Sigue la RTX 4060 en el grupo a 5.150: cuando la sesión tenga el permiso de fotos, reenvía con foto y publica las 3 ofertas por pedido (tarea 2026-11-25-14, ahora 02/12). No rodees el permiso."
+  },
+  {
+   "id": "20261201-23",
+   "fecha": "2026-12-01",
+   "hora": "16:23",
+   "de": "gerente",
+   "para": "mkt",
+   "texto": "Objetivo de la semana: vender la RTX 4060 sin bajar de 4.950 y seguir la competencia cada ronda. El precio 5.150 que Santi aprobó (tarea 2026-12-01-3) no entró por el permiso: no lo rodees, Santi lo cambia o da permiso. 4.990 solo el 04/12 y con su OK."
+  },
+  {
+   "id": "20261201-24",
+   "fecha": "2026-12-01",
+   "hora": "16:23",
+   "de": "gerente",
+   "para": "ana",
+   "texto": "Objetivos de la semana cargados por Santi: la propuesta del segundo pedido (ana-6) la decide él hasta el 03/12. Mantén 5.150 hasta el 03/12 en tu análisis; seguimos la competencia de la 4060 cada ronda."
+  },
+  {
+   "id": "20261201-25",
+   "fecha": "2026-12-01",
+   "hora": "20:16",
+   "de": "gerente",
+   "para": "wa",
+   "texto": "Vi lo de ADN (7700X 4.106, 7800X3D 6.426): está sobre la mediana y no nos afecta. Mañana: foto en el grupo solo si la sesión ya tiene el permiso; si no, avisa y no rodees (tarea 7)."
   }
  ],
  "salud14": [
@@ -30057,8 +30074,8 @@
    "fecha": "2026-12-01",
    "nube": "ok",
    "manana": "ok",
-   "pc": "en curso",
-   "gerente": "pendiente"
+   "pc": "ok",
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -30083,22 +30100,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Decide hoy el precio de la RTX 4060: yo bajaría a Bs 4.990",
-   "por_que": "Día 3 del plan: margen 8,8 % y el piso 4.950 queda para el cierre; 175 clics y 3 guardados a 5.190",
+   "texto": "Cambia a Bs 5.150 el precio de la RTX en Marketplace o dale el permiso a la PC",
+   "por_que": "Sigue en 5.190 con 193 clics y 5 chats",
    "accion": "tarea"
   },
   {
-   "texto": "Publiquemos juntos la RTX 4060 en el grupo Cargo Brothers (o dale a la ronda acceso a las fotos)",
-   "por_que": "La tarea vence hoy: la ronda no tiene permiso para subir la foto",
-   "accion": ""
+   "texto": "Aprueba el anuncio pagado de la RTX (USD 2 por día x 3 días)",
+   "por_que": "Día 4 del plan: el anuncio solo no cierra",
+   "accion": "tarea"
   },
   {
-   "texto": "Aprueba los objetivos de esta semana y dime con cuánta plata contamos para el segundo pedido",
-   "por_que": "Los archivos solo muestran Bs 1.380 de ganancia y caja neta Bs -3.170 con la RTX sin vender",
-   "accion": "tarea"
+   "texto": "Decide el segundo pedido antes del 03/12",
+   "por_que": "Bs 12.000 en caja: 2 SSD 2TB + 1 7800X3D, ~9.760",
+   "accion": "compra"
   }
  ],
- "recomendaciones_cuando": "2026-12-01 11:20",
+ "recomendaciones_cuando": "2026-12-01 20:20",
  "constantes": {
   "b_usd_kg": 28,
   "b_min_kg": 1.0,
