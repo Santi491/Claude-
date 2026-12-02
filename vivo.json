@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-02"
  },
- "actualizado": "2026-12-02 16:37",
+ "actualizado": "2026-12-02 16:40",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -33,14 +33,14 @@
    "hora": "16:37"
   },
   "ana": {
-   "estado": "trabajando",
-   "texto": "márgenes y segundo pedido con AM4",
-   "hora": "16:37"
+   "estado": "terminó",
+   "texto": "pedido 2: SSD 2TB + 265K; AM4 en esperar",
+   "hora": "16:40"
   },
   "fin": {
-   "estado": "trabajando",
-   "texto": "caja e inventario",
-   "hora": "16:37"
+   "estado": "terminó",
+   "texto": "RTX en stock; sin ventas nuevas",
+   "hora": "16:40"
   }
  }
 }
