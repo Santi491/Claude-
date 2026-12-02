@@ -11,8 +11,8 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 5 7600X | [155.00](https://www.ebay.com/itm/336882078477) | 2.033 (B 1 kg) | 2.033 (B 2 kg) | 2.550 | 517 (20%) | 517 (20%) | conviene |
 | Ryzen 9 9950X3D | [575.00](https://www.ebay.com/itm/960034562262) | 7.086 (B 1 kg) | 7.086 (B 2 kg) | 8.700 | 1.614 (19%) | 1.614 (19%) | conviene |
 | Intel Core i5-12400F | [127.39](https://www.ebay.com/itm/920150064587) | 1.701 (B 1 kg) | 1.659 (B 1.5 kg) | 2.050 | 349 (17%) | 391 (19%) | conviene |
+| Intel Core i5-14400F | [149.99](https://www.ebay.com/itm/126275456933) | 1.973 (B 1 kg) | 1.931 (B 1.5 kg) | 2.350 | 377 (16%) | 419 (18%) | conviene |
 | Ryzen 5 9600X | [165.95](https://www.ebay.com/itm/940007130464) | 2.165 (B 1 kg) | 2.165 (B 2 kg) | 2.450 | 285 (12%) | 285 (12%) | justo |
-| Intel Core i5-14400F | [149.99](https://www.ebay.com/itm/126275456933) | 1.973 (B 1 kg) | 1.931 (B 1.5 kg) | 2.202 | 229 (10%) | 271 (12%) | justo |
 | SSD NVMe 2TB | [219.98](https://www.ebay.com/itm/327402583905) | 2.815 (B 1 kg) | 2.731 (B 1 kg) | 3.100 | 285 (9%) | 369 (12%) | justo |
 | Ryzen 7 7800X3D | [329.00](https://www.ebay.com/itm/187668752673) | 4.126 (B 1 kg) | 4.126 (B 2 kg) | 4.350 | 224 (5%) | 224 (5%) | justo |
 | Ryzen 7 7700X | [223.53](https://www.ebay.com/itm/298329666244) | 2.857 (B 1 kg) | 2.857 (B 2 kg) | 3.000 | 143 (5%) | 143 (5%) | no conviene |
@@ -32,10 +32,10 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Intel Core i5-12400F | [105.99](https://www.ebay.com/itm/820393560590) | 1.443 (B 1 kg) | 1.401 (B 1.5 kg) | 2.050 | 607 (30%) | 649 (32%) | conviene |
 | Ryzen 7 7700X | [168.00](https://www.ebay.com/itm/137971819727) | 2.189 (B 1 kg) | 2.189 (B 2 kg) | 3.000 | 811 (27%) | 811 (27%) | conviene |
 | SSD NVMe 2TB | [174.99](https://www.ebay.com/itm/920207377659) | 2.274 (B 1 kg) | 2.189 (B 1 kg) | 3.100 | 826 (27%) | 911 (29%) | conviene |
+| Intel Core i5-14400F | [130.63](https://www.ebay.com/itm/137980588669) | 1.740 (B 1 kg) | 1.698 (B 1.5 kg) | 2.350 | 610 (26%) | 652 (28%) | conviene |
 | Ryzen 9 9950X3D | [529.00](https://www.ebay.com/itm/960108175269) | 6.532 (B 1 kg) | 6.532 (B 2 kg) | 8.700 | 2.168 (25%) | 2.168 (25%) | conviene |
 | Intel Core i5-13400 | [129.99](https://www.ebay.com/itm/147707860582) | 1.732 (B 1 kg) | 1.690 (B 1.5 kg) | 2.300 | 568 (25%) | 610 (27%) | conviene |
 | Ryzen 7 7800X3D | [260.99](https://www.ebay.com/itm/128228429088) | 3.308 (B 1 kg) | 3.308 (B 2 kg) | 4.350 | 1.042 (24%) | 1.042 (24%) | conviene |
-| Intel Core i5-14400F | [130.63](https://www.ebay.com/itm/137980588669) | 1.740 (B 1 kg) | 1.698 (B 1.5 kg) | 2.202 | 462 (21%) | 504 (23%) | conviene |
 | Intel Core Ultra 7 265K | [255.53](https://www.ebay.com/itm/940130502193) | 3.242 (B 1 kg) | 3.200 (B 1.5 kg) | 3.950 | 708 (18%) | 750 (19%) | conviene |
 | Ryzen 5 7500F | [115.73](https://www.ebay.com/itm/960251164091) | 1.561 (B 1 kg) | 1.561 (B 2 kg) | 1.755 | 195 (11%) | 195 (11%) | justo |
 | Ryzen 5 9600X | [169.98](https://www.ebay.com/itm/127803717729) | 2.213 (B 1 kg) | 2.213 (B 2 kg) | 2.450 | 237 (10%) | 237 (10%) | justo |
@@ -149,7 +149,6 @@ eBay nuevo: USD 149.99 con envío en EE.UU. (eBay API; vendedor antonline 99.4%;
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | oem | 2.202 | 229 (10%) | 2026-11-27 |
 | OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo | 2.350 | 377 (16%) | 2026-12-01 |
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 2.360 | 387 (16%) | 2026-11-18 |
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 2.360 | 387 (16%) | 2026-11-24 |
@@ -255,7 +254,6 @@ eBay nuevo: USD 129.00 con envío en EE.UU. (eBay API; vendedor soshified87 100.
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | WD 1TB (estado sin dato); Cochabamba | 1.500 | -220 (-15%) | 2026-11-10 |
 | Orange Computer (WhatsApp) | sellado | 1.550 | -170 (-11%) | 2026-11-04 |
 | Orange Computer (WhatsApp) | sellado | 1.550 | -170 (-11%) | 2026-11-04 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.583 | -137 (-9%) | 2026-11-27 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston NV3 1TB (estado sin dato; rebajado de 1.759); Cochabamba | 1.610 | -110 (-7%) | 2026-11-05 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 1.610 | -110 (-7%) | 2026-11-20 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1774228600228604/) | nuevo/sin dato | 1.610 | -110 (-7%) | 2026-11-27 |
@@ -273,7 +271,6 @@ eBay nuevo: USD 129.00 con envío en EE.UU. (eBay API; vendedor soshified87 100.
 | Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2078197563584097/) | no indicado (M.2 1TB; marca no indicada) | 1.800 | 80 (4%) | 2026-10-11 |
 | PC Armagedon (WhatsApp) | nuevo | 1.800 | 80 (4%) | 2026-11-13 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1045273818438184/) | nuevo/sin dato | 1.800 | 80 (4%) | 2026-11-25 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.809 | 89 (5%) | 2026-11-27 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston NV3 1TB (estado sin dato); Cochabamba | 1.810 | 90 (5%) | 2026-11-05 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.810 | 90 (5%) | 2026-11-12 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 1.810 | 90 (5%) | 2026-11-26 |
@@ -456,5 +453,12 @@ eBay nuevo: USD 575.00 con envío en EE.UU. (eBay API; vendedor wojiapanpan_4 10
 - **Ryzen 7 5700X3D**: falta precio de eBay nuevo y Cochabamba
 - **Intel Core i5-13400**: falta precio de eBay nuevo
 - **Corsair Vengeance RGB DDR5 32GB (2x16) 5600**: falta precio de eBay nuevo
+- **Ryzen 7 5800X3D**: falta precio de eBay nuevo
+- **Ryzen 7 5800XT**: falta precio de eBay nuevo
+- **Ryzen 7 5700X**: falta precio de eBay nuevo
+- **Ryzen 5 5600X**: falta precio de eBay nuevo
+- **Ryzen 5 5600G**: falta precio de eBay nuevo
+- **Ryzen 7 5700G**: falta precio de eBay nuevo
+- **RAM DDR4 32GB (2x16) 3200**: falta precio de eBay nuevo
 
 _Generado con `python3 comparar.py`._
