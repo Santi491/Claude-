@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01 20:17",
+ "generado": "2026-12-02 07:55",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -10,14 +10,8 @@
   "usado": 12.03,
   "oficial": 11.86,
   "paralelo": 12.06,
-  "fecha": "2026-12-01",
+  "fecha": "2026-12-02",
   "serie": [
-   {
-    "fecha": "2026-10-18",
-    "valor": 11.83,
-    "oficial": 11.69,
-    "paralelo": 11.81
-   },
    {
     "fecha": "2026-10-19",
     "valor": 11.82,
@@ -278,6 +272,12 @@
    },
    {
     "fecha": "2026-12-01",
+    "valor": 12.03,
+    "oficial": 11.86,
+    "paralelo": 12.06
+   },
+   {
+    "fecha": "2026-12-02",
     "valor": 12.03,
     "oficial": 11.86,
     "paralelo": 12.06
@@ -795,6 +795,60 @@
    "via": "B 1 kg"
   },
   {
+   "producto": "Intel Core Ultra 7 265K",
+   "condicion": "nuevo",
+   "ebay_usd": 235.94,
+   "costo_bs": 3007,
+   "local_bs": 4215,
+   "sugerido_bs": 4000,
+   "margen": 24.8,
+   "peor": 13.0,
+   "recomendacion": "traer",
+   "por_que": "aguanta el peor caso (13.0 %)",
+   "link": "https://www.ebay.com/itm/820423423080",
+   "courier_usd": 14.0,
+   "tc": 12.03,
+   "ganancia_bs": 993,
+   "precios_locales": 10,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "Intel Core i5-12400F",
+   "condicion": "nuevo",
+   "ebay_usd": 127.39,
+   "costo_bs": 1701,
+   "local_bs": 2260,
+   "sugerido_bs": 2140,
+   "margen": 20.5,
+   "peor": 7.4,
+   "recomendacion": "traer",
+   "por_que": "aguanta el peor caso (7.4 %)",
+   "link": "https://www.ebay.com/itm/920150064587",
+   "courier_usd": 14.0,
+   "tc": 12.03,
+   "ganancia_bs": 439,
+   "precios_locales": 11,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "Ryzen 5 7600X",
+   "condicion": "nuevo",
+   "ebay_usd": 155.0,
+   "costo_bs": 2033,
+   "local_bs": 2686,
+   "sugerido_bs": 2550,
+   "margen": 20.3,
+   "peor": 7.0,
+   "recomendacion": "traer",
+   "por_que": "aguanta el peor caso (7.0 %)",
+   "link": "https://www.ebay.com/itm/336882078477",
+   "courier_usd": 14.0,
+   "tc": 12.03,
+   "ganancia_bs": 517,
+   "precios_locales": 7,
+   "via": "B 1 kg"
+  },
+  {
    "producto": "Ryzen 7 7800X3D",
    "condicion": "nuevo",
    "ebay_usd": 329.0,
@@ -851,19 +905,55 @@
   {
    "producto": "Intel Core i5-12400F",
    "condicion": "usado",
-   "ebay_usd": 116.99,
-   "costo_bs": 1576,
+   "ebay_usd": 105.99,
+   "costo_bs": 1443,
    "local_bs": 2350,
    "sugerido_bs": 2230,
-   "margen": 29.3,
-   "peor": 17.1,
+   "margen": 35.3,
+   "peor": 23.9,
    "recomendacion": "esperar",
    "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/820393560590",
    "courier_usd": 14.0,
    "tc": 12.03,
-   "ganancia_bs": 654,
+   "ganancia_bs": 787,
    "precios_locales": 1,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "RAM DDR4 16GB (2x8) 3200",
+   "condicion": "usado",
+   "ebay_usd": 75.57,
+   "costo_bs": 1078,
+   "local_bs": 1590,
+   "sugerido_bs": 1510,
+   "margen": 28.6,
+   "peor": 15.2,
+   "recomendacion": "esperar",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
+   "link": "https://www.ebay.com/itm/168863800993",
+   "courier_usd": 14.0,
+   "tc": 12.03,
+   "ganancia_bs": 432,
+   "precios_locales": 2,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "SSD NVMe 1TB",
+   "condicion": "usado",
+   "ebay_usd": 84.99,
+   "costo_bs": 1191,
+   "local_bs": 1590,
+   "sugerido_bs": 1510,
+   "margen": 21.1,
+   "peor": 6.6,
+   "recomendacion": "esperar",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
+   "link": "https://www.ebay.com/itm/237221255398",
+   "courier_usd": 14.0,
+   "tc": 12.03,
+   "ganancia_bs": 319,
+   "precios_locales": 2,
    "via": "B 1 kg"
   },
   {
@@ -882,24 +972,6 @@
    "tc": 12.03,
    "ganancia_bs": 475,
    "precios_locales": 19,
-   "via": "B 1 kg"
-  },
-  {
-   "producto": "Intel Core Ultra 7 265K",
-   "condicion": "nuevo",
-   "ebay_usd": 265.0,
-   "costo_bs": 3356,
-   "local_bs": 4215,
-   "sugerido_bs": 4000,
-   "margen": 16.1,
-   "peor": 3.0,
-   "recomendacion": "esperar",
-   "por_que": "el peor caso lo deja en 3.0 %",
-   "link": "https://www.ebay.com/itm/366768298066",
-   "courier_usd": 14.0,
-   "tc": 12.03,
-   "ganancia_bs": 644,
-   "precios_locales": 10,
    "via": "B 1 kg"
   },
   {
@@ -939,39 +1011,21 @@
    "via": "B 1 kg"
   },
   {
-   "producto": "SSD NVMe 1TB",
+   "producto": "SSD NVMe 2TB",
    "condicion": "usado",
-   "ebay_usd": 94.95,
-   "costo_bs": 1311,
-   "local_bs": 1590,
-   "sugerido_bs": 1510,
-   "margen": 13.2,
-   "peor": -2.6,
-   "recomendacion": "esperar",
-   "por_que": "el peor caso lo deja en -2.6 %",
-   "link": "https://www.ebay.com/itm/137977743226",
+   "ebay_usd": 174.99,
+   "costo_bs": 2274,
+   "local_bs": 4154,
+   "sugerido_bs": 3940,
+   "margen": 42.3,
+   "peor": 33.1,
+   "recomendacion": "sin datos",
+   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
+   "link": "https://www.ebay.com/itm/920207377659",
    "courier_usd": 14.0,
    "tc": 12.03,
-   "ganancia_bs": 199,
-   "precios_locales": 2,
-   "via": "B 1 kg"
-  },
-  {
-   "producto": "Intel Core i5-12400F",
-   "condicion": "nuevo",
-   "ebay_usd": 143.96,
-   "costo_bs": 1900,
-   "local_bs": 2260,
-   "sugerido_bs": 2140,
-   "margen": 11.2,
-   "peor": -3.2,
-   "recomendacion": "esperar",
-   "por_que": "el peor caso lo deja en -3.2 %",
-   "link": "https://www.ebay.com/itm/227555308176",
-   "courier_usd": 14.0,
-   "tc": 12.03,
-   "ganancia_bs": 240,
-   "precios_locales": 11,
+   "ganancia_bs": 1666,
+   "precios_locales": 15,
    "via": "B 1 kg"
   },
   {
@@ -993,38 +1047,20 @@
    "via": "B 1 kg"
   },
   {
-   "producto": "SSD NVMe 2TB",
-   "condicion": "usado",
-   "ebay_usd": 189.95,
-   "costo_bs": 2454,
-   "local_bs": 4154,
-   "sugerido_bs": 3940,
-   "margen": 37.7,
-   "peor": 27.8,
-   "recomendacion": "sin datos",
-   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/860192099693",
-   "courier_usd": 14.0,
-   "tc": 12.03,
-   "ganancia_bs": 1486,
-   "precios_locales": 15,
-   "via": "B 1 kg"
-  },
-  {
    "producto": "Ryzen 7 7700X",
    "condicion": "usado",
-   "ebay_usd": 170.0,
-   "costo_bs": 2214,
+   "ebay_usd": 168.0,
+   "costo_bs": 2189,
    "local_bs": 3687,
    "sugerido_bs": 3500,
-   "margen": 36.8,
-   "peor": 26.5,
+   "margen": 37.4,
+   "peor": 27.3,
    "recomendacion": "sin datos",
    "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/960185553593",
+   "link": "https://www.ebay.com/itm/137971819727",
    "courier_usd": 14.0,
    "tc": 12.03,
-   "ganancia_bs": 1286,
+   "ganancia_bs": 1311,
    "precios_locales": 16,
    "via": "B 1 kg"
   },
@@ -1049,18 +1085,18 @@
   {
    "producto": "Ryzen 7 7800X3D",
    "condicion": "usado",
-   "ebay_usd": 269.99,
-   "costo_bs": 3416,
+   "ebay_usd": 260.99,
+   "costo_bs": 3308,
    "local_bs": 5390,
    "sugerido_bs": 5120,
-   "margen": 33.3,
-   "peor": 22.7,
+   "margen": 35.4,
+   "peor": 25.2,
    "recomendacion": "sin datos",
    "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/800948107995",
+   "link": "https://www.ebay.com/itm/128228429088",
    "courier_usd": 14.0,
    "tc": 12.03,
-   "ganancia_bs": 1704,
+   "ganancia_bs": 1812,
    "precios_locales": 24,
    "via": "B 1 kg"
   },
@@ -1085,36 +1121,36 @@
   {
    "producto": "Intel Core i5-14400F",
    "condicion": "usado",
-   "ebay_usd": 134.99,
-   "costo_bs": 1792,
+   "ebay_usd": 130.63,
+   "costo_bs": 1740,
    "local_bs": 2432,
    "sugerido_bs": 2310,
-   "margen": 22.4,
-   "peor": 9.1,
+   "margen": 24.7,
+   "peor": 11.7,
    "recomendacion": "sin datos",
    "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/820418835449",
+   "link": "https://www.ebay.com/itm/137980588669",
    "courier_usd": 14.0,
    "tc": 12.03,
-   "ganancia_bs": 518,
+   "ganancia_bs": 570,
    "precios_locales": 15,
    "via": "B 1 kg"
   },
   {
    "producto": "Intel Core i5-13400",
    "condicion": "usado",
-   "ebay_usd": 133.59,
-   "costo_bs": 1776,
+   "ebay_usd": 129.99,
+   "costo_bs": 1732,
    "local_bs": 2400,
    "sugerido_bs": 2280,
-   "margen": 22.1,
-   "peor": 9.1,
+   "margen": 24.0,
+   "peor": 11.3,
    "recomendacion": "sin datos",
    "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/336878088706",
+   "link": "https://www.ebay.com/itm/147707860582",
    "courier_usd": 14.0,
    "tc": 12.03,
-   "ganancia_bs": 504,
+   "ganancia_bs": 548,
    "precios_locales": 4,
    "via": "B 1 kg"
   },
@@ -1134,24 +1170,6 @@
    "tc": 12.03,
    "ganancia_bs": 758,
    "precios_locales": 10,
-   "via": "B 1 kg"
-  },
-  {
-   "producto": "Ryzen 9 9950X",
-   "condicion": "usado",
-   "ebay_usd": 391.81,
-   "costo_bs": 4882,
-   "local_bs": 6145,
-   "sugerido_bs": 5830,
-   "margen": 16.3,
-   "peor": 3.6,
-   "recomendacion": "sin datos",
-   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/920204261556",
-   "courier_usd": 14.0,
-   "tc": 12.03,
-   "ganancia_bs": 948,
-   "precios_locales": 6,
    "via": "B 1 kg"
   },
   {
@@ -1175,19 +1193,37 @@
   {
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "condicion": "usado",
-   "ebay_usd": 426.99,
-   "costo_bs": 5305,
+   "ebay_usd": 398.99,
+   "costo_bs": 4968,
    "local_bs": 6200,
    "sugerido_bs": 5890,
-   "margen": 9.9,
-   "peor": -3.8,
+   "margen": 15.6,
+   "peor": 2.8,
    "recomendacion": "sin datos",
    "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/880153286751",
+   "link": "https://www.ebay.com/itm/227642388032",
    "courier_usd": 14.0,
    "tc": 12.03,
-   "ganancia_bs": 585,
+   "ganancia_bs": 922,
    "precios_locales": 4,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "Ryzen 9 9950X",
+   "condicion": "usado",
+   "ebay_usd": 420.93,
+   "costo_bs": 5232,
+   "local_bs": 6145,
+   "sugerido_bs": 5830,
+   "margen": 10.3,
+   "peor": -3.3,
+   "recomendacion": "sin datos",
+   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
+   "link": "https://www.ebay.com/itm/227624371214",
+   "courier_usd": 14.0,
+   "tc": 12.03,
+   "ganancia_bs": 598,
+   "precios_locales": 6,
    "via": "B 1 kg"
   },
   {
@@ -1299,60 +1335,6 @@
    "via": ""
   },
   {
-   "producto": "RAM DDR4 16GB (2x8) 3200",
-   "condicion": "usado",
-   "ebay_usd": null,
-   "costo_bs": null,
-   "local_bs": null,
-   "sugerido_bs": null,
-   "margen": null,
-   "peor": null,
-   "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay usado, precios recientes (14 días) de al menos 2 tiendas distintas",
-   "link": "",
-   "courier_usd": null,
-   "tc": null,
-   "ganancia_bs": null,
-   "precios_locales": null,
-   "via": ""
-  },
-  {
-   "producto": "Ryzen 5 7600X",
-   "condicion": "nuevo",
-   "ebay_usd": 181.39,
-   "costo_bs": 2351,
-   "local_bs": 2686,
-   "sugerido_bs": 2550,
-   "margen": 7.8,
-   "peor": -7.2,
-   "recomendacion": "no traer",
-   "por_que": "margen 8% con el precio sugerido",
-   "link": "https://www.ebay.com/itm/287124046285",
-   "courier_usd": 14.0,
-   "tc": 12.03,
-   "ganancia_bs": 199,
-   "precios_locales": 7,
-   "via": "B 1 kg"
-  },
-  {
-   "producto": "SSD NVMe 1TB",
-   "condicion": "nuevo",
-   "ebay_usd": 124.99,
-   "costo_bs": 1672,
-   "local_bs": 1891,
-   "sugerido_bs": 1790,
-   "margen": 6.6,
-   "peor": -9.1,
-   "recomendacion": "no traer",
-   "por_que": "margen 7% con el precio sugerido",
-   "link": "https://www.ebay.com/itm/307309107080",
-   "courier_usd": 14.0,
-   "tc": 12.03,
-   "ganancia_bs": 118,
-   "precios_locales": 50,
-   "via": "B 1 kg"
-  },
-  {
    "producto": "Ryzen 5 7500F",
    "condicion": "usado",
    "ebay_usd": 115.73,
@@ -1373,19 +1355,37 @@
   {
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "condicion": "nuevo",
-   "ebay_usd": 456.04,
-   "costo_bs": 5655,
+   "ebay_usd": 455.95,
+   "costo_bs": 5653,
    "local_bs": 6200,
    "sugerido_bs": 5890,
    "margen": 4.0,
    "peor": -10.5,
    "recomendacion": "no traer",
    "por_que": "margen 4% con el precio sugerido",
-   "link": "https://www.ebay.com/itm/117549420038",
+   "link": "https://www.ebay.com/itm/287772417563",
    "courier_usd": 14.0,
    "tc": 12.03,
-   "ganancia_bs": 235,
+   "ganancia_bs": 237,
    "precios_locales": 4,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "SSD NVMe 1TB",
+   "condicion": "nuevo",
+   "ebay_usd": 129.0,
+   "costo_bs": 1720,
+   "local_bs": 1891,
+   "sugerido_bs": 1790,
+   "margen": 3.9,
+   "peor": -12.2,
+   "recomendacion": "no traer",
+   "por_que": "margen 4% con el precio sugerido",
+   "link": "https://www.ebay.com/itm/287730756654",
+   "courier_usd": 14.0,
+   "tc": 12.03,
+   "ganancia_bs": 70,
+   "precios_locales": 50,
    "via": "B 1 kg"
   },
   {
@@ -1445,18 +1445,18 @@
   {
    "producto": "Ryzen 5 7600",
    "condicion": "nuevo",
-   "ebay_usd": 261.69,
-   "costo_bs": 3317,
+   "ebay_usd": 304.95,
+   "costo_bs": 3837,
    "local_bs": 2850,
    "sugerido_bs": 2700,
-   "margen": -22.8,
-   "peor": -42.0,
+   "margen": -42.1,
+   "peor": -64.1,
    "recomendacion": "no traer",
-   "por_que": "margen -23% con el precio sugerido",
-   "link": "https://www.ebay.com/itm/206712855371",
+   "por_que": "margen -42% con el precio sugerido",
+   "link": "https://www.ebay.com/itm/407363901214",
    "courier_usd": 14.0,
    "tc": 12.03,
-   "ganancia_bs": -617,
+   "ganancia_bs": -1137,
    "precios_locales": 5,
    "via": "B 1 kg"
   }
@@ -1468,8 +1468,8 @@
     "producto": "Ryzen 5 5600",
     "tope_usd": null,
     "mediana_bs": null,
-    "hoy_usd": 139.8,
-    "link": "https://www.ebay.com/itm/178171159145",
+    "hoy_usd": 132.98,
+    "link": "https://www.ebay.com/itm/267860600564",
     "bajo_tope": false
    },
    {
@@ -1484,8 +1484,8 @@
     "producto": "Ryzen 5 7600",
     "tope_usd": 176,
     "mediana_bs": 2850,
-    "hoy_usd": 261.69,
-    "link": "https://www.ebay.com/itm/206712855371",
+    "hoy_usd": 304.95,
+    "link": "https://www.ebay.com/itm/407363901214",
     "bajo_tope": false
    },
    {
@@ -1508,9 +1508,9 @@
     "producto": "Intel Core i5-12400F",
     "tope_usd": 137,
     "mediana_bs": 2260,
-    "hoy_usd": 143.96,
-    "link": "https://www.ebay.com/itm/227555308176",
-    "bajo_tope": false
+    "hoy_usd": 127.39,
+    "link": "https://www.ebay.com/itm/920150064587",
+    "bajo_tope": true
    },
    {
     "producto": "Intel Core i5-13400",
@@ -1532,8 +1532,8 @@
     "producto": "Intel Core Ultra 7 265K",
     "tope_usd": 268,
     "mediana_bs": 4220,
-    "hoy_usd": 265.0,
-    "link": "https://www.ebay.com/itm/366768298066",
+    "hoy_usd": 235.94,
+    "link": "https://www.ebay.com/itm/820423423080",
     "bajo_tope": true
    },
    {
@@ -1548,8 +1548,8 @@
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
     "tope_usd": 430,
     "mediana_bs": 6630,
-    "hoy_usd": 456.04,
-    "link": "https://www.ebay.com/itm/117549420038",
+    "hoy_usd": 455.95,
+    "link": "https://www.ebay.com/itm/287772417563",
     "bajo_tope": false
    },
    {
@@ -1564,8 +1564,8 @@
     "producto": "SSD NVMe 1TB",
     "tope_usd": 111,
     "mediana_bs": 1880,
-    "hoy_usd": 124.99,
-    "link": "https://www.ebay.com/itm/307309107080",
+    "hoy_usd": 129.0,
+    "link": "https://www.ebay.com/itm/287730756654",
     "bajo_tope": false
    },
    {
@@ -1604,9 +1604,9 @@
     "producto": "Ryzen 5 7600X",
     "tope_usd": 165,
     "mediana_bs": 2682,
-    "hoy_usd": 181.39,
-    "link": "https://www.ebay.com/itm/287124046285",
-    "bajo_tope": false
+    "hoy_usd": 155.0,
+    "link": "https://www.ebay.com/itm/336882078477",
+    "bajo_tope": true
    },
    {
     "producto": "Ryzen 9 9950X3D",
@@ -1821,15 +1821,15 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 42,
+   "acciones": 27,
    "serie": [
-    15,
     3,
     3,
     0,
     8,
     3,
-    10
+    10,
+    0
    ],
    "ultima": "Informe diario 01/12 (Doc subido): RTX 4060 día 3 con 193 clics y 5 chats; precio 5.150 y foto del grupo bloqueados por permisos; 6 tareas nuevas (2 propuestas, 4 aprobadas por rutina); 1 mensaje del chat contestado; 1 n",
    "cuando": "2026-12-01 20:17"
@@ -1837,15 +1837,15 @@
   {
    "agente": "ana",
    "nombre": "Analista",
-   "acciones": 15,
+   "acciones": 12,
    "serie": [
     3,
     3,
+    1,
+    1,
+    1,
     3,
-    1,
-    1,
-    1,
-    3
+    0
    ],
    "ultima": "Tarde: recalculado con ADN y eBay de hoy. Traer: SSD 2TB (margen 28,6 %, peor 17,4 %, ojo: depende del Fikwot a USD 219,98), 7800X3D (19,4 %, peor 6,9 %), 9950X3D, 7700X; 12400F nuevo ya no (11,2 %); RAM DDR4 y SSD 1TB n",
    "cuando": "2026-12-01 17:05"
@@ -1853,15 +1853,15 @@
   {
    "agente": "mkt",
    "nombre": "Marketplace",
-   "acciones": 18,
+   "acciones": 13,
    "serie": [
-    5,
     3,
     5,
     0,
     1,
     1,
-    3
+    3,
+    0
    ],
    "ultima": "Ronda tarde: RTX 4060 193 clics, 5 chats sin pendientes; precio 5.190 sin cambio (30-4 propuesta no se hizo; 12-01-3 de Santi a 5.150 bloqueada por el permiso automático al editar); sin tiendas nuevas buscadas hoy fuera ",
    "cuando": "2026-12-01 16:45"
@@ -1869,15 +1869,15 @@
   {
    "agente": "dem",
    "nombre": "Analista de demanda",
-   "acciones": 9,
+   "acciones": 7,
    "serie": [
-    2,
     2,
     2,
     0,
     0,
     1,
-    2
+    2,
+    0
    ],
    "ultima": "Tarde: RTX 4060 en Marketplace: 1 competidora usada (MSI 4.800), 0 nuevos; la nuestra 193 clics y 5 chats. Señal de interés, sin demanda confirmada; 0 busco nuevos.",
    "cuando": "2026-12-01 16:44"
@@ -1885,15 +1885,15 @@
   {
    "agente": "fin",
    "nombre": "Finanzas",
-   "acciones": 9,
+   "acciones": 7,
    "serie": [
-    2,
     2,
     2,
     0,
     0,
     1,
-    2
+    2,
+    0
    ],
    "ultima": "Tarde 01/12: finanzas.py sin cambios de venta; 4 Ryzen 7 7700X vendidas (Bs 12.000 cobrados, ganancia real Bs 1.380); RTX 4060 en stock, 0 vendidas (sin venta confirmada); 0 reservas; dólar USDT Bs 12,03 (01/12, 10:36)",
    "cuando": "2026-12-01 16:25"
@@ -1901,15 +1901,15 @@
   {
    "agente": "wa",
    "nombre": "WhatsApp",
-   "acciones": 12,
+   "acciones": 10,
    "serie": [
-    2,
     2,
     4,
     1,
     0,
     1,
-    2
+    2,
+    0
    ],
    "ultima": "Ronda tarde: 5 chats leídos y contestados (4 con respuesta nueva); ADN Gamer pasó 7700X, 7800X3D y SSD 1TB con stock nuevo; 0 chats nuevos (queda 1 número, iPlace, no es de componentes); grupo: stock RTX 4060 a Bs 5.150 ",
    "cuando": "2026-12-01 16:20"
@@ -1917,15 +1917,15 @@
   {
    "agente": "ebay",
    "nombre": "Rastreador eBay",
-   "acciones": 11,
+   "acciones": 10,
    "serie": [
-    1,
     1,
     3,
     1,
     1,
     1,
-    3
+    3,
+    0
    ],
    "ultima": "Corrección Analista 20261201-7: RAM 2x8 nuevo Timetec (SO-DIMM) y usado mezclado fuera de oferta (agotado, fuente DESCARTADO); 12400F 920150064587 fuera (MPN sin F); nuevos reales: RAM OLOY UDIMM 2x8 USD 89 y i5-12400F B",
    "cuando": "2026-12-01 11:14"
@@ -1933,15 +1933,15 @@
   {
    "agente": "pedidos",
    "nombre": "Pedidos",
-   "acciones": 7,
+   "acciones": 5,
    "serie": [
     2,
     2,
-    2,
     0,
     0,
     0,
-    1
+    1,
+    0
    ],
    "ultima": "Tarea 2026-11-30-11: 7700X cerrado con 35 días de puerta a puerta (compra 20/10, Cochabamba 24/11). Sin pedidos activos: no se abrió Chrome",
    "cuando": "2026-12-01 11:10"
@@ -1949,15 +1949,15 @@
   {
    "agente": "nube",
    "nombre": "Informe diario",
-   "acciones": 6,
+   "acciones": 5,
    "serie": [
     1,
     1,
     1,
     1,
-    1,
     0,
-    1
+    1,
+    0
    ],
    "ultima": "Revisión diaria hecha: dólar USDT 12,04, Excel y PDF del día, informe 01/12, sin alertas nuevas",
    "cuando": "2026-12-01 08:00"
@@ -2221,25 +2221,25 @@
   {
    "parte": "nube",
    "nombre": "Nube · revisión 7:52",
-   "estado": "ok",
+   "estado": "pendiente",
    "hora": "07:52"
   },
   {
    "parte": "manana",
    "nombre": "PC · ronda 10:30",
-   "estado": "ok",
+   "estado": "pendiente",
    "hora": "10:30"
   },
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "ok",
+   "estado": "pendiente",
    "hora": "16:00"
   },
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "ok",
+   "estado": "pendiente",
    "hora": "20:00"
   },
   {
@@ -2250,7 +2250,14 @@
   }
  ],
  "alertas": [
-  "✅ Ahora conviene Intel Core Ultra 7 265K (nuevo): +15% · costo puesto Bs 3.356 vs Bs 3.950 en Cochabamba"
+  "⬇ Ryzen 7 5700X3D (usado) bajó 13% en eBay: USD 378.00 → 330.17",
+  "⬇ Intel Core i5-12400F (nuevo) bajó 12% en eBay: USD 143.96 → 127.39",
+  "✅ Ahora conviene Intel Core i5-12400F (nuevo): +17% · costo puesto Bs 1.701 vs Bs 2.050 en Cochabamba",
+  "⬇ Intel Core Ultra 7 265K (nuevo) bajó 11% en eBay: USD 265.00 → 235.94",
+  "⬇ RAM DDR4 16GB (2x8) 3200 (nuevo) bajó 21% en eBay: USD 89.00 → 70.04",
+  "⬇ SSD NVMe 1TB (usado) bajó 10% en eBay: USD 94.95 → 84.99",
+  "⬇ Ryzen 5 7600X (nuevo) bajó 15% en eBay: USD 181.39 → 155.00",
+  "✅ Ahora conviene Ryzen 5 7600X (nuevo): +20% · costo puesto Bs 2.033 vs Bs 2.550 en Cochabamba"
  ],
  "ventas": [
   {
@@ -8854,386 +8861,6 @@
  ],
  "movimientos": [
   {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "Ryzen 9 9950X3D",
-   "concepto": "eBay nuevo",
-   "detalle": "Chrome · excluye 9950X3D2",
-   "valor": 539.95,
-   "antes": 525.0,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "Ryzen 7 7800X3D",
-   "concepto": "eBay nuevo",
-   "detalle": "Chrome",
-   "valor": 300.0,
-   "antes": 310.0,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "Intel Core i5-12400F",
-   "concepto": "eBay nuevo",
-   "detalle": "Chrome · ninguna venta esta semana (la mas reciente 14/11); excluye i5-12400 sin F",
-   "valor": 140.0,
-   "antes": 127.42,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "Intel Core i5-12400F",
-   "concepto": "eBay usado",
-   "detalle": "API · vendedor paymore_santa_clarita 99.8%; Intel Core i5-12400F 2.50GHz 6 Core SRLW4 12 Thread LGA 1700",
-   "valor": 119.99,
-   "antes": 116.74,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "Intel Core i5-14400F",
-   "concepto": "eBay usado",
-   "detalle": "API · vendedor paymore_murray 99.8%; Intel Core i5-14400F 2.50GHz 10 Core SRN47 16 Thread LGA 170",
-   "valor": 133.99,
-   "antes": 130.99,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
-   "concepto": "eBay nuevo",
-   "detalle": "API · vendedor pcermedic 99.6%; Corsair Vengeance RGB 32GB (2x16GB) RAM DDR5 6000MHz",
-   "valor": 475.0,
-   "antes": 469.99,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
-   "concepto": "eBay usado",
-   "detalle": "API · vendedor memory-eagle 99.8%; Corsair Vengeance RGB 32GB (2x16GB) Gaming RAM DDR5 6000MHz ",
-   "valor": 399.99,
-   "antes": 399.99,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "SSD NVMe 1TB",
-   "concepto": "eBay usado",
-   "detalle": "API · vendedor bournejason10 100.0%; 1TB SK hynix  2280 NVMe M.2 SSD Solid State Drive SSS0L24818",
-   "valor": 99.0,
-   "antes": 95.99,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-24",
-   "tipo": "ebay",
-   "producto": "Ryzen 5 7600X",
-   "concepto": "eBay usado",
-   "detalle": "API · vendedor meric-3049 99.0%; AMD Ryzen 5 7600X Open Box",
-   "valor": 133.02,
-   "antes": 125.98,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "dolar",
-   "producto": "",
-   "concepto": "Dólar oficial BCB",
-   "detalle": "oficial y paralelo de 22/11 (último disponible, la búsqueda web no trae hoy); nube 25/11 07:55; USDT Binance P2P (mediana de 10 anuncios) 07",
-   "valor": 11.75,
-   "antes": 11.75,
-   "moneda": "Bs/USD"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "dolar",
-   "producto": "",
-   "concepto": "Dólar USDT (el de los cálculos)",
-   "detalle": "oficial y paralelo de 22/11 (último disponible, la búsqueda web no trae hoy); nube 25/11 07:55; USDT Binance P2P (mediana de 10 anuncios) 07",
-   "valor": 12.04,
-   "antes": 11.98,
-   "moneda": "Bs/USD"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "dolar",
-   "producto": "",
-   "concepto": "Dólar paralelo (promedio)",
-   "detalle": "compra 12 · venta 12.04",
-   "valor": 12.02,
-   "antes": 12.02,
-   "moneda": "Bs/USD"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "SSD NVMe 1TB",
-   "concepto": "Marketplace",
-   "detalle": "nuevo",
-   "valor": 2000.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "SSD NVMe 1TB",
-   "concepto": "Marketplace",
-   "detalle": "nuevo/sin dato",
-   "valor": 1800.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "RAM DDR4 16GB (2x8) 3200",
-   "concepto": "Marketplace",
-   "detalle": "nuevo/sin dato",
-   "valor": 1350.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "RAM DDR4 16GB (2x8) 3200",
-   "concepto": "Marketplace",
-   "detalle": "nuevo/sin dato",
-   "valor": 2190.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 7 7700X",
-   "concepto": "Marketplace",
-   "detalle": "no cuenta: otra ciudad (La Paz); OEM nuevo · no cuenta para el cálculo",
-   "valor": 2800.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 7 7700X",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "nuevo",
-   "valor": 3732.4,
-   "antes": 3701.4,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 5 7600X",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "nuevo",
-   "valor": 2709.0,
-   "antes": 2686.5,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 7 7800X3D",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "nuevo",
-   "valor": 5779.2,
-   "antes": 5731.2,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 5 9600X",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "nuevo",
-   "valor": 2829.4,
-   "antes": 2805.9,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Intel Core i5-12400F",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "nuevo",
-   "valor": 2311.7,
-   "antes": 2053.7,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Intel Core i5-12400F",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "oem",
-   "valor": 2070.9,
-   "antes": 2311.7,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Intel Core i5-14400F",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "oem",
-   "valor": 2432.1,
-   "antes": 2411.9,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "RAM DDR4 16GB (2x8) 3200",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "nuevo/no indica",
-   "valor": 1745.8,
-   "antes": 1970.1,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "SSD NVMe 1TB",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "nuevo/no indica",
-   "valor": 1914.4,
-   "antes": 1898.5,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "SSD NVMe 2TB",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "nuevo/no indica",
-   "valor": 4153.8,
-   "antes": 4119.3,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 7 7700X",
-   "concepto": "Tienda · Geek Store Bolivia",
-   "detalle": "nuevo/no indica",
-   "valor": 3491.6,
-   "antes": 3462.6,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 5 7500F",
-   "concepto": "Tienda · Geek Store Bolivia",
-   "detalle": "nuevo/no indica",
-   "valor": 1769.9,
-   "antes": 1755.2,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 5 9600X",
-   "concepto": "Tienda · Geek Store Bolivia",
-   "detalle": "nuevo/no indica",
-   "valor": 2877.6,
-   "antes": 2853.7,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "SSD NVMe 1TB",
-   "concepto": "Tienda · Geek Store Bolivia",
-   "detalle": "nuevo/no indica",
-   "valor": 1914.4,
-   "antes": 1898.5,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 7 7700X",
-   "concepto": "Tienda · PC Components Bolivia",
-   "detalle": "no cuenta: tienda de Santa Cruz (referencia); estado sin dato · no cuenta para el cálculo",
-   "valor": 3550.0,
-   "antes": 3550.0,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 5 7600X",
-   "concepto": "Tienda · PC Components Bolivia",
-   "detalle": "no cuenta: tienda de Santa Cruz (referencia); estado sin dato · no cuenta para el cálculo",
-   "valor": 2650.0,
-   "antes": 2650.0,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 7 7800X3D",
-   "concepto": "Tienda · PC Components Bolivia",
-   "detalle": "no cuenta: tienda de Santa Cruz (referencia); estado sin dato · no cuenta para el cálculo",
-   "valor": 5100.0,
-   "antes": 5100.0,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 5 9600X",
-   "concepto": "Tienda · PC Components Bolivia",
-   "detalle": "no cuenta: tienda de Santa Cruz (referencia); estado sin dato · no cuenta para el cálculo",
-   "valor": 2700.0,
-   "antes": 2700.0,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Intel Core i5-12400F",
-   "concepto": "Tienda · PC Components Bolivia",
-   "detalle": "no cuenta: tienda de Santa Cruz (referencia); estado sin dato · no cuenta para el cálculo",
-   "valor": 2350.0,
-   "antes": 2350.0,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Intel Core Ultra 7 265K",
-   "concepto": "Tienda · PC Components Bolivia",
-   "detalle": "no cuenta: tienda de Santa Cruz (referencia); estado sin dato · no cuenta para el cálculo",
-   "valor": 4550.0,
-   "antes": 4550.0,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "local",
-   "producto": "Ryzen 9 9950X",
-   "concepto": "Tienda · PC Components Bolivia",
-   "detalle": "no cuenta: tienda de Santa Cruz (referencia); OEM · no cuenta para el cálculo",
-   "valor": 7950.0,
-   "antes": 7950.0,
-   "moneda": "Bs"
-  },
-  {
    "fecha": "2026-11-25",
    "tipo": "local",
    "producto": "Ryzen 9 9950X3D",
@@ -12852,6 +12479,386 @@
    "valor": 189.95,
    "antes": 174.99,
    "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "dolar",
+   "producto": "",
+   "concepto": "Dólar oficial BCB",
+   "detalle": "BCB y paralelo de 28/11 (último disponible); nube 02/12 07:55; USDT Binance P2P (mediana de 10 anuncios) 07:53 BOT (comprar 12.03 / vender 1",
+   "valor": 11.86,
+   "antes": 11.86,
+   "moneda": "Bs/USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "dolar",
+   "producto": "",
+   "concepto": "Dólar USDT (el de los cálculos)",
+   "detalle": "BCB y paralelo de 28/11 (último disponible); nube 02/12 07:55; USDT Binance P2P (mediana de 10 anuncios) 07:53 BOT (comprar 12.03 / vender 1",
+   "valor": 12.03,
+   "antes": 12.03,
+   "moneda": "Bs/USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "dolar",
+   "producto": "",
+   "concepto": "Dólar paralelo (promedio)",
+   "detalle": "compra 12.04 · venta 12.06",
+   "valor": 12.05,
+   "antes": 12.05,
+   "moneda": "Bs/USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 5600",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor asusparts2022 99.9%; AMD Ryzen 5 5600 6-Core 3.5 GHz Socket AM4 65W CPU Desktop C",
+   "valor": 132.98,
+   "antes": 139.8,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 7600",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor chemidd-837 99.6%; AMD Ryzen 5 7600 3.8GHz (5.1GHz Turbo) 6C/12T AM5 32MB 100-1",
+   "valor": 304.95,
+   "antes": 261.69,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 7800X3D",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor aaawavecom 99.7%; AMD Ryzen 7 7800X3D Processor Zen 4 8-Core 4.2GHz AM5 CPU (N",
+   "valor": 329.0,
+   "antes": 316.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 9 9950X",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor napapi_87 99.8%; AMD Ryzen 9 9950X (16-Core, 32-Thread, 4.3 GHz, 5.7 GHz Max)",
+   "valor": 489.0,
+   "antes": 489.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Intel Core i5-12400F",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor atx_storellc 100.0%; Intel Core i5 12400F 2.5 GHz 6-core 12 Gen 18 MB cache",
+   "valor": 127.39,
+   "antes": 143.96,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Intel Core i5-14400F",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor antonline 99.4%; Intel Core i5-14400F Desktop Processor",
+   "valor": 149.99,
+   "antes": 149.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Intel Core Ultra 7 265K",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor temartazonbay 100.0%; Intel Core Ultra 7 265K 20-Core 5.5 GHz LGA1851 Unlocked Des",
+   "valor": 235.94,
+   "antes": 265.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor aeas2123 99.7%; New Corsair Vengeance RGB For AMD 32GB (2x16GB) RAM DDR5 600",
+   "valor": 455.95,
+   "antes": 456.04,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "RAM DDR4 16GB (2x8) 3200",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor ultramicrofiber 100.0%; OLOY 16GB (2x8GB) DDR4 3200 RGB Desktop (corregido: el Timetec NUS de USD 64 era SO-DIMM de laptop)",
+   "valor": 89.0,
+   "antes": 89.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "SSD NVMe 1TB",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor soshified87 100.0%; Silicon Power P34A60 1TB M.2 2280 NVMe PCIe Gen3x4 3D NAND S",
+   "valor": 129.0,
+   "antes": 124.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "SSD NVMe 2TB",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor minipcsnmore 99.4%; NEW Fikwot FX991 M.2 SSD 2TB NVMe SSD M2 2280 PCle Gen 4 x 4",
+   "valor": 219.98,
+   "antes": 272.5,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 7700X",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor kerriskloset 99.4%; AMD Ryzen 7 7700x Processor (5.4 GHz, 8 Cores, LGA 1718/Sock",
+   "valor": 223.53,
+   "antes": 223.53,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 7500F",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor desolate_puppy 99.9%; (New) AMD Ryzen 5 7500F 6-Core 12-Thread Socket AM5 CPU Proc",
+   "valor": 131.98,
+   "antes": 131.98,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 9600X",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor conanfan19 100.0%; AMD Ryzen 5 9600X Processor (Zen 5) 6-Core 3.9GHz AM5 65W De",
+   "valor": 165.95,
+   "antes": 165.95,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 7600X",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor patbr-3756 100.0%; AMD Ryzen 5 7600X AM5 Socket 105W Desktop CPU Processor",
+   "valor": 155.0,
+   "antes": 181.39,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 9 9950X3D",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor wojiapanpan_4 100.0%; AMD Ryzen 9 9950X3D 16-Core 32-Thread AM5 Desktop Processor ",
+   "valor": 575.0,
+   "antes": 557.5,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 5600",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor paymore_sand_lake 99.4%; AMD Ryzen 5 5600 3.50GHz 6 Core 100-000000927 12 Thread AM4",
+   "valor": 129.99,
+   "antes": 134.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 5700X3D",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor jiyuu_4 100.0%; AMD Ryzen 7 5700X3D Cpu",
+   "valor": 330.17,
+   "antes": 378.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 7600",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor piedmontreeltimemovies 99.7%; AMD Ryzen 5 7600 6-Core 3.8GHz Desktop CPU Processor Socket ",
+   "valor": 119.0,
+   "antes": 119.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 7800X3D",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor paymore_arcadia_arizona 99.2%; AMD Ryzen 7 7800X3D 4.20GHz 8 Core 100-000000910 16 Thread A",
+   "valor": 260.99,
+   "antes": 269.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 9 9950X",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor 1_paul_thats_all 100.0%; AMD Ryzen 9 9950X Processor CPU MPN 100-000001277 9ANR887V50",
+   "valor": 420.93,
+   "antes": 391.81,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Intel Core i5-12400F",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor paymore_metairie 99.6%; Intel Core i5-12400F 2.50GHz 6 Core 12 Thread LGA 1700",
+   "valor": 105.99,
+   "antes": 116.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Intel Core i5-13400",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor paymore_temecula 99.8%; Intel Core i5-13400 2.50GHz 10 Core SRMBP 16 Thread LGA 1700",
+   "valor": 129.99,
+   "antes": 133.59,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Intel Core i5-14400F",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor mitchelbreitman0 100.0%; Intel Core i5-14400F 10-Core 2.5GHz LGA1700 CPU Processor SR",
+   "valor": 130.63,
+   "antes": 134.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Intel Core Ultra 7 265K",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor jzn191320 100.0%; Intel Core Ultra 7 265K CPU 20-Core LGA1851 - Tested, Comple",
+   "valor": 255.53,
+   "antes": 255.53,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 5600",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor gadgetvalley 99.3%; Corsair Vengeance RGB 32GB 2x16GB DDR5 5600MHz CL36 CMH32GX5",
+   "valor": 399.99,
+   "antes": 399.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor gnarly_geek 99.7%; TeamGroup T-Force Delta RGB DDR5 32GB (2x16GB) 6000MHz CL38 ",
+   "valor": 398.99,
+   "antes": 426.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "RAM DDR4 16GB (2x8) 3200",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor brak_3895 100.0%; Neo Forza 16GB (2x8GB) RAM DDR4 3200MHz Desktop Memory CL22 ",
+   "valor": 75.57,
+   "antes": 55.72,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "SSD NVMe 1TB",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor cflpcparts 99.6%; MSI Spatium M390 1TB NVMe M.2 2280 PCIe Gen3 x4 Internal SSD",
+   "valor": 84.99,
+   "antes": 94.95,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "SSD NVMe 2TB",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor paymoremcallen 99.7%; Kioxia 2280mm KXG60PNV2T04 2TB M.2 NVMe Gen 3.0 x 4 SSD",
+   "valor": 174.99,
+   "antes": 189.95,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 7700X",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor kellic1216 100.0%; AMD Ryzen 7 7700x  Processor CPU - AMD Ryzen 7 Processor Mod",
+   "valor": 168.0,
+   "antes": 170.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 7500F",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor kellydk22 100.0%; AMD Ryzen 5 7500F 6-Core 3.7GHz Socket AM5 Desktop CPU 32MB ",
+   "valor": 115.73,
+   "antes": 115.73,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 9600X",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor diaz7788 100.0%; AMD Ryzen  5 9600X",
+   "valor": 169.98,
+   "antes": 169.98,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 7600X",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor mtkperformance 100.0%; CPU AMD Ryzen 5 7600x Processor 5.3 GHz 6 Cores LGA 1718/Soc",
+   "valor": 119.99,
+   "antes": 119.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 9 9950X3D",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor wojiapanpan_4 100.0%; AMD Ryzen 9 9950X3D 4.30GHz 16 Core 100-000000719 32 Thread ",
+   "valor": 529.0,
+   "antes": 529.0,
+   "moneda": "USD"
   }
  ],
  "tabla": [
@@ -12859,33 +12866,33 @@
    "producto": "Ryzen 5 5600",
    "cat": "CPU",
    "peso_g": 350.0,
-   "nuevo_usd": 139.8,
-   "usado_usd": 134.99,
+   "nuevo_usd": 132.98,
+   "usado_usd": 129.99,
    "mkt_bs": null,
    "tienda_bs": null,
-   "nuevo_link": "https://www.ebay.com/itm/178171159145",
-   "usado_link": "https://www.ebay.com/itm/960257312736"
+   "nuevo_link": "https://www.ebay.com/itm/267860600564",
+   "usado_link": "https://www.ebay.com/itm/137979337406"
   },
   {
    "producto": "Ryzen 7 5700X3D",
    "cat": "CPU",
    "peso_g": 350.0,
    "nuevo_usd": null,
-   "usado_usd": 378.0,
+   "usado_usd": 330.17,
    "mkt_bs": null,
    "tienda_bs": null,
    "nuevo_link": "",
-   "usado_link": "https://www.ebay.com/itm/206342720004"
+   "usado_link": "https://www.ebay.com/itm/168898964788"
   },
   {
    "producto": "Ryzen 5 7600",
    "cat": "CPU",
    "peso_g": 350.0,
-   "nuevo_usd": 261.69,
+   "nuevo_usd": 304.95,
    "usado_usd": 119.0,
    "mkt_bs": 2000.0,
    "tienda_bs": 2800.0,
-   "nuevo_link": "https://www.ebay.com/itm/206712855371",
+   "nuevo_link": "https://www.ebay.com/itm/407363901214",
    "usado_link": "https://www.ebay.com/itm/257857896293"
   },
   {
@@ -12893,32 +12900,32 @@
    "cat": "CPU",
    "peso_g": 350.0,
    "nuevo_usd": 329.0,
-   "usado_usd": 269.99,
+   "usado_usd": 260.99,
    "mkt_bs": 4350.0,
    "tienda_bs": 4760.0,
    "nuevo_link": "https://www.ebay.com/itm/187668752673",
-   "usado_link": "https://www.ebay.com/itm/800948107995"
+   "usado_link": "https://www.ebay.com/itm/128228429088"
   },
   {
    "producto": "Ryzen 9 9950X",
    "cat": "CPU",
    "peso_g": 350.0,
    "nuevo_usd": 489.0,
-   "usado_usd": 391.81,
+   "usado_usd": 420.93,
    "mkt_bs": 7500.0,
    "tienda_bs": 5580.0,
    "nuevo_link": "https://www.ebay.com/itm/920185472148",
-   "usado_link": "https://www.ebay.com/itm/920204261556"
+   "usado_link": "https://www.ebay.com/itm/227624371214"
   },
   {
    "producto": "Intel Core i5-12400F",
    "cat": "CPU",
    "peso_g": 250.0,
-   "nuevo_usd": 143.96,
-   "usado_usd": 116.99,
+   "nuevo_usd": 127.39,
+   "usado_usd": 105.99,
    "mkt_bs": 2350.0,
    "tienda_bs": 2050.0,
-   "nuevo_link": "https://www.ebay.com/itm/227555308176",
+   "nuevo_link": "https://www.ebay.com/itm/920150064587",
    "usado_link": "https://www.ebay.com/itm/820393560590"
   },
   {
@@ -12926,32 +12933,32 @@
    "cat": "CPU",
    "peso_g": 300.0,
    "nuevo_usd": null,
-   "usado_usd": 133.59,
+   "usado_usd": 129.99,
    "mkt_bs": null,
    "tienda_bs": 2300.0,
    "nuevo_link": "",
-   "usado_link": "https://www.ebay.com/itm/336878088706"
+   "usado_link": "https://www.ebay.com/itm/147707860582"
   },
   {
    "producto": "Intel Core i5-14400F",
    "cat": "CPU",
    "peso_g": 250.0,
    "nuevo_usd": 149.99,
-   "usado_usd": 134.99,
+   "usado_usd": 130.63,
    "mkt_bs": null,
    "tienda_bs": 2202.0,
    "nuevo_link": "https://www.ebay.com/itm/126275456933",
-   "usado_link": "https://www.ebay.com/itm/820418835449"
+   "usado_link": "https://www.ebay.com/itm/137980588669"
   },
   {
    "producto": "Intel Core Ultra 7 265K",
    "cat": "CPU",
    "peso_g": 300.0,
-   "nuevo_usd": 265.0,
+   "nuevo_usd": 235.94,
    "usado_usd": 255.53,
    "mkt_bs": 4250.0,
    "tienda_bs": 3950.0,
-   "nuevo_link": "https://www.ebay.com/itm/366768298066",
+   "nuevo_link": "https://www.ebay.com/itm/820423423080",
    "usado_link": "https://www.ebay.com/itm/940130502193"
   },
   {
@@ -12969,56 +12976,56 @@
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "cat": "RAM",
    "peso_g": 150.0,
-   "nuevo_usd": 456.04,
-   "usado_usd": 426.99,
+   "nuevo_usd": 455.95,
+   "usado_usd": 398.99,
    "mkt_bs": 5800.0,
    "tienda_bs": 6700.0,
-   "nuevo_link": "https://www.ebay.com/itm/117549420038",
-   "usado_link": "https://www.ebay.com/itm/880153286751"
+   "nuevo_link": "https://www.ebay.com/itm/287772417563",
+   "usado_link": "https://www.ebay.com/itm/227642388032"
   },
   {
    "producto": "RAM DDR4 16GB (2x8) 3200",
    "cat": "RAM",
    "peso_g": 120.0,
    "nuevo_usd": 89.0,
-   "usado_usd": null,
+   "usado_usd": 75.57,
    "mkt_bs": 540.0,
    "tienda_bs": 1420.0,
    "nuevo_link": "https://www.ebay.com/itm/147706252024",
-   "usado_link": ""
+   "usado_link": "https://www.ebay.com/itm/168863800993"
   },
   {
    "producto": "SSD NVMe 1TB",
    "cat": "SSD",
    "peso_g": 80.0,
-   "nuevo_usd": 124.99,
-   "usado_usd": 94.95,
+   "nuevo_usd": 129.0,
+   "usado_usd": 84.99,
    "mkt_bs": 1100.0,
    "tienda_bs": 1550.0,
-   "nuevo_link": "https://www.ebay.com/itm/307309107080",
-   "usado_link": "https://www.ebay.com/itm/137977743226"
+   "nuevo_link": "https://www.ebay.com/itm/287730756654",
+   "usado_link": "https://www.ebay.com/itm/237221255398"
   },
   {
    "producto": "SSD NVMe 2TB",
    "cat": "SSD",
    "peso_g": 80.0,
    "nuevo_usd": 219.98,
-   "usado_usd": 189.95,
+   "usado_usd": 174.99,
    "mkt_bs": 3100.0,
    "tienda_bs": 3800.0,
    "nuevo_link": "https://www.ebay.com/itm/327402583905",
-   "usado_link": "https://www.ebay.com/itm/860192099693"
+   "usado_link": "https://www.ebay.com/itm/920207377659"
   },
   {
    "producto": "Ryzen 7 7700X",
    "cat": "CPU",
    "peso_g": 350.0,
    "nuevo_usd": 223.53,
-   "usado_usd": 170.0,
+   "usado_usd": 168.0,
    "mkt_bs": 3000.0,
    "tienda_bs": 3462.6,
    "nuevo_link": "https://www.ebay.com/itm/298329666244",
-   "usado_link": "https://www.ebay.com/itm/960185553593"
+   "usado_link": "https://www.ebay.com/itm/137971819727"
   },
   {
    "producto": "Ryzen 5 7500F",
@@ -13046,11 +13053,11 @@
    "producto": "Ryzen 5 7600X",
    "cat": "CPU",
    "peso_g": 350.0,
-   "nuevo_usd": 181.39,
+   "nuevo_usd": 155.0,
    "usado_usd": 119.99,
    "mkt_bs": null,
    "tienda_bs": 2550.0,
-   "nuevo_link": "https://www.ebay.com/itm/287124046285",
+   "nuevo_link": "https://www.ebay.com/itm/336882078477",
    "usado_link": "https://www.ebay.com/itm/168896344062"
   },
   {
@@ -13070,7 +13077,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-01 16:22",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-01 20:17"
+  "armado": "2026-12-02 07:55"
  },
  "clientes": [
   {
@@ -18228,13 +18235,6 @@
  "historial": {
   "SSD NVMe 2TB": [
    {
-    "fecha": "2026-10-18",
-    "nuevo": 209.99,
-    "usado": 160.0,
-    "mkt": null,
-    "tienda": null
-   },
-   {
     "fecha": "2026-10-19",
     "nuevo": 209.99,
     "usado": 154.99,
@@ -18541,16 +18541,16 @@
     "usado": 189.95,
     "mkt": null,
     "tienda": 3860.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 219.98,
+    "usado": 174.99,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "SSD NVMe 1TB": [
-   {
-    "fecha": "2026-10-18",
-    "nuevo": 93.5,
-    "usado": 96.94,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-19",
     "nuevo": 117.94,
@@ -18858,6 +18858,13 @@
     "usado": 94.95,
     "mkt": 1400.0,
     "tienda": 1860.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 129.0,
+    "usado": 84.99,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Ryzen 9 9950X3D": [
@@ -19014,16 +19021,16 @@
     "usado": 529.0,
     "mkt": null,
     "tienda": 9560.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 575.0,
+    "usado": 529.0,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Ryzen 9 9950X": [
-   {
-    "fecha": "2026-10-18",
-    "nuevo": 549.99,
-    "usado": 454.99,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-19",
     "nuevo": 549.99,
@@ -19331,16 +19338,16 @@
     "usado": 391.81,
     "mkt": 7500.0,
     "tienda": 6140.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 489.0,
+    "usado": 420.93,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Ryzen 7 7800X3D": [
-   {
-    "fecha": "2026-10-18",
-    "nuevo": 324.99,
-    "usado": 289.99,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-19",
     "nuevo": 324.99,
@@ -19648,6 +19655,13 @@
     "usado": 269.99,
     "mkt": 5190.0,
     "tienda": 6426.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 329.0,
+    "usado": 260.99,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Ryzen 7 7700X": [
@@ -19958,16 +19972,16 @@
     "usado": 170.0,
     "mkt": null,
     "tienda": 4106.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 223.53,
+    "usado": 168.0,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Ryzen 7 5700X3D": [
-   {
-    "fecha": "2026-10-17",
-    "nuevo": null,
-    "usado": 315.0,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-18",
     "nuevo": null,
@@ -20275,6 +20289,13 @@
     "usado": 378.0,
     "mkt": null,
     "tienda": null
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": null,
+    "usado": 330.17,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Ryzen 5 9600X": [
@@ -20452,6 +20473,13 @@
     "usado": 169.98,
     "mkt": null,
     "tienda": 2750.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 165.95,
+    "usado": 169.98,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Ryzen 5 7600X": [
@@ -20608,16 +20636,16 @@
     "usado": 119.99,
     "mkt": null,
     "tienda": 2550.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 155.0,
+    "usado": 119.99,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Ryzen 5 7600": [
-   {
-    "fecha": "2026-10-18",
-    "nuevo": 213.95,
-    "usado": 120.0,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-19",
     "nuevo": 140.26,
@@ -20925,6 +20953,13 @@
     "usado": 119.0,
     "mkt": null,
     "tienda": 2850.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 304.95,
+    "usado": 119.0,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Ryzen 5 7500F": [
@@ -21221,16 +21256,16 @@
     "usado": 115.73,
     "mkt": null,
     "tienda": null
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 131.98,
+    "usado": 115.73,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Ryzen 5 5600": [
-   {
-    "fecha": "2026-10-18",
-    "nuevo": 138.9,
-    "usado": 129.99,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-19",
     "nuevo": 138.9,
@@ -21538,16 +21573,16 @@
     "usado": 134.99,
     "mkt": null,
     "tienda": null
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 132.98,
+    "usado": 129.99,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "RAM DDR4 16GB (2x8) 3200": [
-   {
-    "fecha": "2026-10-18",
-    "nuevo": 118.96,
-    "usado": 72.95,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-19",
     "nuevo": 118.96,
@@ -21855,16 +21890,16 @@
     "usado": 55.72,
     "mkt": 540.0,
     "tienda": 2160.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 89.0,
+    "usado": 75.57,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Intel Core i5-14400F": [
-   {
-    "fecha": "2026-10-18",
-    "nuevo": 164.49,
-    "usado": 139.99,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-19",
     "nuevo": 164.49,
@@ -22172,16 +22207,16 @@
     "usado": 134.99,
     "mkt": null,
     "tienda": 2350.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 149.99,
+    "usado": 130.63,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Intel Core i5-13400": [
-   {
-    "fecha": "2026-10-18",
-    "nuevo": null,
-    "usado": 125.0,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-19",
     "nuevo": null,
@@ -22489,16 +22524,16 @@
     "usado": 133.59,
     "mkt": null,
     "tienda": 2500.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": null,
+    "usado": 129.99,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Intel Core i5-12400F": [
-   {
-    "fecha": "2026-10-18",
-    "nuevo": 150.0,
-    "usado": 124.99,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-19",
     "nuevo": 150.0,
@@ -22806,16 +22841,16 @@
     "usado": 116.99,
     "mkt": null,
     "tienda": 2250.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 127.39,
+    "usado": 105.99,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Intel Core Ultra 7 265K": [
-   {
-    "fecha": "2026-10-18",
-    "nuevo": 235.27,
-    "usado": 209.68,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-19",
     "nuevo": 235.27,
@@ -23123,16 +23158,16 @@
     "usado": 255.53,
     "mkt": null,
     "tienda": 4380.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 235.94,
+    "usado": 255.53,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Corsair Vengeance RGB DDR5 32GB (2x16) 6000": [
-   {
-    "fecha": "2026-10-18",
-    "nuevo": 450.0,
-    "usado": 419.99,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-19",
     "nuevo": 450.0,
@@ -23440,16 +23475,16 @@
     "usado": 426.99,
     "mkt": null,
     "tienda": 7460.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevo": 455.95,
+    "usado": 398.99,
+    "mkt": null,
+    "tienda": null
    }
   ],
   "Corsair Vengeance RGB DDR5 32GB (2x16) 5600": [
-   {
-    "fecha": "2026-10-18",
-    "nuevo": 429.97,
-    "usado": 379.99,
-    "mkt": null,
-    "tienda": null
-   },
    {
     "fecha": "2026-10-19",
     "nuevo": 429.97,
@@ -23753,6 +23788,13 @@
    },
    {
     "fecha": "2026-12-01",
+    "nuevo": null,
+    "usado": 399.99,
+    "mkt": null,
+    "tienda": null
+   },
+   {
+    "fecha": "2026-12-02",
     "nuevo": null,
     "usado": 399.99,
     "mkt": null,
@@ -27950,6 +27992,20 @@
    "carpeta": "Tabla diaria"
   },
   {
+   "titulo": "Tabla del 2026-12-02",
+   "tipo": "CSV",
+   "fecha": "2026-12-02",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-02.csv",
+   "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Tabla del 2026-12-02",
+   "tipo": "PDF",
+   "fecha": "2026-12-02",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-02.pdf",
+   "carpeta": "Tabla diaria"
+  },
+  {
    "titulo": "Comparación EE.UU. → Cochabamba",
    "tipo": "Tabla de comparación",
    "fecha": "2026-12-02",
@@ -28200,20 +28256,6 @@
    "fecha": "2026-11-20",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/informes/2026-11-20.md",
    "carpeta": "Informes"
-  },
-  {
-   "titulo": "Tabla del 2026-11-19",
-   "tipo": "CSV",
-   "fecha": "2026-11-19",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-11-19.csv",
-   "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Tabla del 2026-11-19",
-   "tipo": "PDF",
-   "fecha": "2026-11-19",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-11-19.pdf",
-   "carpeta": "Tabla diaria"
   }
  ],
  "informes": [
@@ -29980,13 +30022,6 @@
  ],
  "salud14": [
   {
-   "fecha": "2026-11-18",
-   "nube": "ok",
-   "manana": "ok",
-   "pc": "ok",
-   "gerente": "ok"
-  },
-  {
    "fecha": "2026-11-19",
    "nube": "ok",
    "manana": "ok",
@@ -30076,6 +30111,13 @@
    "manana": "ok",
    "pc": "ok",
    "gerente": "ok"
+  },
+  {
+   "fecha": "2026-12-02",
+   "nube": "pendiente",
+   "manana": "pendiente",
+   "pc": "pendiente",
+   "gerente": "pendiente"
   }
  ],
  "finanzas_productos": [
