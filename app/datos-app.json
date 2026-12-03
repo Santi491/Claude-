@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02 18:13",
+ "generado": "2026-12-02 20:18",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -912,30 +912,12 @@
    "margen": 35.3,
    "peor": 23.9,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/820393560590",
    "courier_usd": 14.0,
    "tc": 12.03,
    "ganancia_bs": 787,
    "precios_locales": 1,
-   "via": "B 1 kg"
-  },
-  {
-   "producto": "Ryzen 7 5800XT",
-   "condicion": "nuevo",
-   "ebay_usd": 186.12,
-   "costo_bs": 2407,
-   "local_bs": 3807,
-   "sugerido_bs": 3610,
-   "margen": 33.3,
-   "peor": 22.6,
-   "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
-   "link": "https://www.ebay.com/itm/920090431643",
-   "courier_usd": 14.0,
-   "tc": 12.03,
-   "ganancia_bs": 1203,
-   "precios_locales": 2,
    "via": "B 1 kg"
   },
   {
@@ -948,7 +930,7 @@
    "margen": 28.6,
    "peor": 15.2,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/168863800993",
    "courier_usd": 14.0,
    "tc": 12.03,
@@ -957,17 +939,17 @@
    "via": "B 1 kg"
   },
   {
-   "producto": "RAM DDR4 32GB (2x16) 3200",
+   "producto": "Ryzen 7 5800XT",
    "condicion": "nuevo",
-   "ebay_usd": 169.95,
-   "costo_bs": 2213,
-   "local_bs": 3183,
-   "sugerido_bs": 3020,
-   "margen": 26.7,
-   "peor": 14.9,
+   "ebay_usd": 219.0,
+   "costo_bs": 2803,
+   "local_bs": 3807,
+   "sugerido_bs": 3610,
+   "margen": 22.4,
+   "peor": 10.1,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
-   "link": "https://www.ebay.com/itm/900134942016",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
+   "link": "https://www.ebay.com/itm/205115899627",
    "courier_usd": 14.0,
    "tc": 12.03,
    "ganancia_bs": 807,
@@ -1134,6 +1116,24 @@
    "tc": 12.03,
    "ganancia_bs": 958,
    "precios_locales": 9,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "Ryzen 7 5800XT",
+   "condicion": "usado",
+   "ebay_usd": 186.12,
+   "costo_bs": 2407,
+   "local_bs": 3807,
+   "sugerido_bs": 3610,
+   "margen": 33.3,
+   "peor": 22.6,
+   "recomendacion": "sin datos",
+   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
+   "link": "https://www.ebay.com/itm/920090431643",
+   "courier_usd": 14.0,
+   "tc": 12.03,
+   "ganancia_bs": 1203,
+   "precios_locales": 2,
    "via": "B 1 kg"
   },
   {
@@ -1308,7 +1308,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1344,7 +1344,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1380,7 +1380,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1398,25 +1398,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio de eBay usado",
-   "link": "",
-   "courier_usd": null,
-   "tc": null,
-   "ganancia_bs": null,
-   "precios_locales": null,
-   "via": ""
-  },
-  {
-   "producto": "Ryzen 7 5800XT",
-   "condicion": "usado",
-   "ebay_usd": null,
-   "costo_bs": null,
-   "local_bs": null,
-   "sugerido_bs": null,
-   "margen": null,
-   "peor": null,
-   "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio de eBay usado, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio de eBay usado",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1434,7 +1416,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio de eBay usado",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio de eBay usado",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1452,7 +1434,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio de eBay usado, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio de eBay usado, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1470,7 +1452,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio de eBay usado, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio de eBay usado, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1488,7 +1470,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio de eBay usado",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio de eBay usado",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1506,7 +1488,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay usado, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay usado, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1584,6 +1566,24 @@
    "tc": 12.03,
    "ganancia_bs": 45,
    "precios_locales": 13,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "RAM DDR4 32GB (2x16) 3200",
+   "condicion": "nuevo",
+   "ebay_usd": 237.97,
+   "costo_bs": 3031,
+   "local_bs": 3183,
+   "sugerido_bs": 3020,
+   "margen": -0.4,
+   "peor": -16.1,
+   "recomendacion": "no traer",
+   "por_que": "margen -0% con el precio sugerido",
+   "link": "",
+   "courier_usd": 14.0,
+   "tc": 12.03,
+   "ganancia_bs": -11,
+   "precios_locales": 2,
    "via": "B 1 kg"
   },
   {
@@ -1880,8 +1880,8 @@
     "producto": "Ryzen 7 5800XT",
     "tope_usd": 241,
     "mediana_bs": 3807,
-    "hoy_usd": 186.12,
-    "link": "https://www.ebay.com/itm/920090431643",
+    "hoy_usd": 219.0,
+    "link": "https://www.ebay.com/itm/205115899627",
     "bajo_tope": true
    },
    {
@@ -1920,13 +1920,23 @@
     "producto": "RAM DDR4 32GB (2x16) 3200",
     "tope_usd": 199,
     "mediana_bs": 3183,
-    "hoy_usd": 169.95,
-    "link": "https://www.ebay.com/itm/900134942016",
-    "bajo_tope": true
+    "hoy_usd": 237.97,
+    "link": "",
+    "bajo_tope": false
    }
   ]
  },
  "decidir": [
+  {
+   "tipo": "plan",
+   "ref": "2026-12-02-11",
+   "agente": "local",
+   "fecha": "2026-12-02",
+   "titulo": "Que alertas.py use el criterio del Analista en \"Ahora conviene\": que no avise si el producto está en esperar por peor caso o si el precio local usado tiene más de 14 días",
+   "detalle": "02/12: 5800XT y DDR4 32GB avisaron por Telegram con un precio de Cyrex del 12/11 y el 265K (01/12) salió \"conviene\" estando en esperar; Santi se puede confundir",
+   "plazo": "2026-12-07",
+   "fecha_para": "2026-12-03"
+  },
   {
    "tipo": "necesidad",
    "ref": "68",
@@ -1962,26 +1972,8 @@
    "fecha": "2026-12-01",
    "titulo": "Dejar listo (sin pagar) el anuncio pagado de la RTX 4060: objetivo mensajes, Cochabamba +25 km, 18-40 años, intereses PC gamer / hardware / NVIDIA / Steam, USD 2 por día x 3 días, Marketplace + Feed; lo paga Santi",
    "detalle": "Plan de venta día 4 (29/11 = día 1): 193 clics, 5 chats y sin cierre; el anuncio solo no convierte",
-   "plazo": "2026-12-03",
+   "plazo": "2026-12-04",
    "fecha_para": "2026-12-02"
-  },
-  {
-   "tipo": "idea",
-   "ref": "28",
-   "agente": "mkt",
-   "fecha": "2026-12-01",
-   "titulo": "Pedir unirse con la cuenta de Santi a 1 o 2 grupos de PC de Cochabamba (Zona Gamer Cochabamba; COMPRA Y VENTA DE TODO Y COMPUTADORAS LAPTOPS COCHABAMBA) en lugar de los 2 de COMPUTADORAS Y ACCESORIOS, que borran nuestros avisos; solo si no piden más que aceptar sus reglas",
-   "detalle": "01/12: de 4 grupos de PC probados con la RTX, 2 la publicaron, 1 sigue pendiente desde el 29/11 y 1 la borró ayer y otro hoy al instante; Zona Gamer 3,8 mil miembros (60+ publicaciones al día) y el otro 10 mil (90+)",
-   "plazo": ""
-  },
-  {
-   "tipo": "idea",
-   "ref": "29",
-   "agente": "gerente",
-   "fecha": "2026-12-01",
-   "titulo": "Que el aviso 'Ahora conviene' de alertas.py use el mismo criterio que el Analista (o no salga si el producto está en esperar)",
-   "detalle": "01/12: avisó por Telegram 265K +15 % y analisis.md lo tiene en esperar (peor caso 3 %): alertas.py compara con el local más barato y no mira escenarios",
-   "plazo": ""
   },
   {
    "tipo": "plan",
@@ -2073,6 +2065,22 @@
  ],
  "equipo": [
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 34,
+   "serie": [
+    3,
+    3,
+    0,
+    8,
+    3,
+    10,
+    7
+   ],
+   "ultima": "Informe diario 20:00 02/12: 4 tareas propuestas (3 aprobadas por rutina, 1 espera a Santi), 2 mensajes del chat contestados, 1 nota de libreta anotada, 2 ideas cerradas; verificar.py sin errores; RTX 4060 día 4 sin compr",
+   "cuando": "2026-12-02 20:35"
+  },
+  {
    "agente": "wa",
    "nombre": "WhatsApp",
    "acciones": 13,
@@ -2087,22 +2095,6 @@
    ],
    "ultima": "Sesión de lectura con Santi: 11 chats sin leer. Nuevos precios AM4: PC Armagedon 5700X Bs 2.500; Viadata 5700X Box 2.800 y 7600X Box 2.830 (oferta de hoy); Smart Cube 5700G 2.950. i-Trendy: la 32GB es 1x32 ADATA (no cuen",
    "cuando": "2026-12-02 18:13"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 32,
-   "serie": [
-    3,
-    3,
-    0,
-    8,
-    3,
-    10,
-    5
-   ],
-   "ultima": "Fin de ronda tarde: verificar.py sin errores; chat contestado; 1 tarea cerrada, 2 reprogramadas y 2 nuevas (02-6 y 02-7); 3 recomendaciones; aviso a Santi. WhatsApp informó una captura contra la regla: quedó en la carpet",
-   "cuando": "2026-12-02 16:43"
   },
   {
    "agente": "ana",
@@ -2493,7 +2485,7 @@
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -7223,6 +7215,51 @@
   },
   {
    "tipo": "plan",
+   "ref": "2026-12-02-s1",
+   "agente": "local",
+   "titulo": "Courier B: pasar la tarifa de USD 28 a USD 32 por kg en comparar.py (B_USD_KG) y en todo lo que lo use o lo nombre (CLAUDE.md, skills, analista); correr comparar.py y analista.py y avisar qué productos cambian de recomendación.",
+   "estado": "aprobado",
+   "decision": "Santi en sesión 02/12",
+   "fecha": "2026-12-03"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-02-s2",
+   "agente": "local",
+   "titulo": "vigilar.csv: corregir peso_g_con_caja de los Ryzen que traen cooler en la caja (5800XT con Wraith Prism, 5700G, 5600G, 5600X, 5600: unos 600-700 g en vez de 350); buscar el peso de envío real en la ficha del fabricante o de Best Buy.",
+   "estado": "aprobado",
+   "decision": "Santi en sesión 02/12",
+   "fecha": "2026-12-03"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-02-8",
+   "agente": "wa",
+   "titulo": "Responder hoy a las 10 tiendas que escribieron y esperan (SMART CUBE, Cyrex, Electro-TTS, T&T, Viadata, Soft Computers, PC Armagedon, i-Trendy, ELVYCOMP, Pixel & Core), mirando antes la ficha de cada una (memoria_wa.py); sin ofrecer ni dar precios nuestros",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-03"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-02-9",
+   "agente": "ana",
+   "titulo": "Elegir para el grupo de clientes 1 a 3 productos por pedido para publicar el 03/12 (costo de 1 unidad, courier más barato, ganancia ≥ 15 %, bajo la mediana local) con eBay vigente y dejar el precio y la captura/foto oficial anotados; solo recomendar, publica WhatsApp",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-03"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-02-10",
+   "agente": "ana",
+   "titulo": "Después de las tareas s1 y s2 de Santi (courier USD 32/kg y pesos con cooler): recalcular analisis.md sin perder las secciones escritas a mano y decir si el 5800XT a Bs 3.100 y la RAM DDR4 32GB a Bs 2.650 siguen dejando ≥ 13 % (Best Buy USD 219, sin tax de Florida)",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-03"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-11-26-3",
    "agente": "mkt",
    "titulo": "Al renovar el 7700X, cambiar los 2 grupos que eliminaron la publicación por otros de compra-venta de PC (dentro de 3 a 5) y revisar a las pocas horas si quedó publicada",
@@ -7408,6 +7445,24 @@
    "titulo": "publicar RTX 4060 8GB Inno3D Twin X2 a Bs 5150 (baja desde 5190; piso 4950): cambiar el precio del anuncio de Marketplace y de los grupos de PC donde se pueda, y anotarlo en publicaciones.csv",
    "estado": "hecho",
    "decision": "Telegram 01/12 12:20 · Gerente 01/12 tarde: el anuncio sigue en 5.190 porque el permiso automático rechazó escribir 5.150; Santi lo cambia a mano o da permiso para reintentar; el grupo de WhatsApp sí quedó en 5.150 · 02/12 11:35 mkt: reintento unico OK, precio del anuncio 5.150 (visible en Tus anuncios); en grupos ya salia el anuncio compartido",
+   "fecha": "2026-12-01"
+  },
+  {
+   "tipo": "idea",
+   "ref": "28",
+   "agente": "mkt",
+   "titulo": "Pedir unirse con la cuenta de Santi a 1 o 2 grupos de PC de Cochabamba (Zona Gamer Cochabamba; COMPRA Y VENTA DE TODO Y COMPUTADORAS LAPTOPS COCHABAMBA) en lugar de los 2 de COMPUTADORAS Y ACCESORIOS, que borran nuestros avisos; solo si no piden más que aceptar sus reglas",
+   "estado": "hecha",
+   "decision": "Gerente 02/12: ya aplicada por Marketplace (Zona Gamer y Compra y venta de todo entraron sin preguntas)",
+   "fecha": "2026-12-01"
+  },
+  {
+   "tipo": "idea",
+   "ref": "29",
+   "agente": "gerente",
+   "titulo": "Que el aviso 'Ahora conviene' de alertas.py use el mismo criterio que el Analista (o no salga si el producto está en esperar)",
+   "estado": "aprobada",
+   "decision": "Gerente 02/12: va a Santi como tarea 2026-12-02-11",
    "fecha": "2026-12-01"
   },
   {
@@ -8120,69 +8175,6 @@
    "estado": "hecho",
    "decision": "hecho 20/11 ana (PC mañana): analisis.md recalculado (dólar 11,95) con 9950X nuevo a USD 489,99 y Supermall/NPC; tabla del segundo pedido con plata para 2 u; 7800X3D sigue traer (peor caso 11,0 %); 9600X sigue traer pero justo (peor caso 5,2 %, antes 5,5 %); 9950X pasó de esperar a no traer",
    "fecha": "2026-11-20"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-19-6",
-   "agente": "pedidos",
-   "titulo": "Revisar real-1 y real-2 (en camino a Cochabamba): anotar cualquier aviso de Santi y dejar en la nota que el reclamo a eBay vence el 26/11",
-   "estado": "hecho",
-   "decision": "Pedidos 20/11 10:48: real-1 y real-2 en camino a Cochabamba desde 18/11, sin cambios; sin avisos nuevos de Santi; reclamo eBay vence 26/11 (ya en necesidades del 19/11)",
-   "fecha": "2026-11-20"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-19-7",
-   "agente": "local",
-   "titulo": "Revisar por qué la ronda de la tarde del 19/11 quedó 'en curso' desde las 16:08 sin una sola fila de actividad ni mensajes; cerrar esa sesión y decir si hay que repetir algo (mañana 10:30 las dos partes)",
-   "estado": "hecho",
-   "decision": "auto (rutina) · hecho 20/11: el vigilante relanzó la ronda a las 22:30 y la de hoy 10:30 cubrió las dos partes",
-   "fecha": "2026-11-20"
-  },
-  {
-   "tipo": "necesidad",
-   "ref": "51",
-   "agente": "gerente",
-   "titulo": "Actualizar el texto fijo de analista.py (línea ~247) sobre el SSD NVMe 2TB: dice que sale de un Leven Gen3 sin marca y ya no refleja los datos de hoy",
-   "estado": "resuelta",
-   "decision": "2026-11-23",
-   "fecha": "2026-11-20"
-  },
-  {
-   "tipo": "necesidad",
-   "ref": "52",
-   "agente": "pedidos",
-   "titulo": "Escribir la decisión sobre el reclamo a eBay de los 2 Ryzen 7 7700X (real-1 y real-2, plazo 26/11): reclamar o no",
-   "estado": "resuelta",
-   "decision": "2026-11-23 (Santi: no se reclama; el pedido ya está en Santa Cruz y viene a Cochabamba)",
-   "fecha": "2026-11-20"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-18-30",
-   "agente": "gerente",
-   "titulo": "Santi: decidir si se manda una sola vez la lista completa a las tiendas frías o se da por cumplida la 17-2 con lo enviado",
-   "estado": "hecho",
-   "decision": "19/11: revisadas las 15 frías: 12 ya recibieron la lista (16-18/11); sin enviar a HC store (solo respuesta automática de TV/lavadoras tras 4 mensajes), SS Electrónica (no vende, web 06/11) ni Display Importadora (número sin entrega); ninguna fría escribió",
-   "fecha": "2026-11-19"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-18-31",
-   "agente": "wa",
-   "titulo": "Ronda de las 10:30: abrir \"No leídos\" y contestar a las 4 tiendas que escribieron y siguen en Responder de agenda.py (Supermall, Global PC, Importadora ITA, Digital Hardware Bolivia); no escribir a las frías ni a las 6 de ficha \"no vende / no volver a escribir\"",
-   "estado": "hecho",
-   "decision": "19/11 10:37: contestadas las 4 (Supermall pregunta 9600X/NVMe, Global PC cierre, ITA: NVMe 1TB Crucial Bs 1.850, Digital Hardware aviso); 1 chat sin leer (NPC, notas de voz: se pidió texto); frías y no vende sin mensaje",
-   "fecha": "2026-11-19"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-18-32",
-   "agente": "gerente",
-   "titulo": "Recordar a Santi el reclamo a eBay de los 2 pedidos de 7700X (vence 26/11): revisar el pedido antes y avisarnos si llega algo mal",
-   "estado": "hecho",
-   "decision": "auto (rutina) · hecho 19/11: recordatorio del reclamo eBay (26/11) enviado a Santi en el aviso de fin de ronda",
-   "fecha": "2026-11-19"
   }
  ],
  "libreta": [
@@ -9355,89 +9347,49 @@
    "vence": "",
    "estado": "abierta",
    "cerrado": ""
+  },
+  {
+   "id": "118",
+   "fecha": "2026-12-02",
+   "tipo": "dato",
+   "fuente": "santi",
+   "resumen": "02/12 Santi: a la tienda amiga (compró los 7700X) se le ofrece por pedido Ryzen 7 5800XT nuevo sellado y RAM DDR4 32GB (2x16); el 5800X3D NO (cuesta ~Bs 4.000 y a 4.500 no deja margen). Margen de referencia: el de los 7700X, 13 % sobre costo (Bs 2.655 → 3.000). El 5800XT de USD 178 (jia2019) no es sellado: el sellado más barato confiable cuesta USD 220.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "119",
+   "fecha": "2026-12-02",
+   "tipo": "dato",
+   "fuente": "santi",
+   "resumen": "02/12 Santi: el courier B ahora cobra USD 32 por kg (antes 28). Hay dos tareas de Santi en plan.csv para mañana: cambiar la tarifa y corregir el peso de los Ryzen que traen cooler.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "120",
+   "fecha": "2026-12-02",
+   "tipo": "dato",
+   "fuente": "santi",
+   "resumen": "02/12 Santi ofreció a la tienda amiga: 5800XT sellado a Bs 3.100 c/u y DDR4 32GB a Bs 2.650. Esperando respuesta. Antes de comprar: Best Buy a USD 219, sin impuesto de Florida, peso real de las cajas con cooler.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "121",
+   "fecha": "2026-12-02",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "02/12 noche: Santi ofreció 5800XT y DDR4 32GB por pedido a la tienda amiga; el courier B sube a USD 32/kg (tareas s1/s2 de Santi); el permiso de fotos se probará en la ronda del 03/12; decisión del segundo pedido vence el 03/12",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
-  {
-   "fecha": "2026-11-26",
-   "tipo": "dolar",
-   "producto": "",
-   "concepto": "Dólar USDT (el de los cálculos)",
-   "detalle": "BCB Red Uno 26/11; paralelo dolarboliviahoy vía Red Uno 26/11; nube 26/11 07:55; USDT Binance P2P (mediana de 10 anuncios) 07:53 BOT (compra",
-   "valor": 12.05,
-   "antes": 12.04,
-   "moneda": "Bs/USD"
-  },
-  {
-   "fecha": "2026-11-26",
-   "tipo": "dolar",
-   "producto": "",
-   "concepto": "Dólar paralelo (promedio)",
-   "detalle": "compra 12.06 · venta 12.04",
-   "valor": 12.05,
-   "antes": 12.02,
-   "moneda": "Bs/USD"
-  },
-  {
-   "fecha": "2026-11-26",
-   "tipo": "local",
-   "producto": "Ryzen 9 9950X",
-   "concepto": "Tienda · ELVYCOMP",
-   "detalle": "nuevo sellado",
-   "valor": 10500.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-26",
-   "tipo": "local",
-   "producto": "Ryzen 9 9950X3D",
-   "concepto": "Tienda · ELVYCOMP",
-   "detalle": "nuevo sellado",
-   "valor": 11200.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-26",
-   "tipo": "local",
-   "producto": "SSD NVMe 1TB",
-   "concepto": "Tienda · Compubol",
-   "detalle": "nuevo/sin dato",
-   "valor": 1900.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-26",
-   "tipo": "local",
-   "producto": "Ryzen 7 7700X",
-   "concepto": "Marketplace",
-   "detalle": "sellado",
-   "valor": 4000.0,
-   "antes": 4000.0,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-26",
-   "tipo": "local",
-   "producto": "Ryzen 9 9950X3D",
-   "concepto": "Marketplace",
-   "detalle": "nuevo/sin dato",
-   "valor": 9000.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-11-26",
-   "tipo": "local",
-   "producto": "SSD NVMe 2TB",
-   "concepto": "Marketplace",
-   "detalle": "nuevo/sin dato",
-   "valor": 4260.0,
-   "antes": 5500.0,
-   "moneda": "Bs"
-  },
   {
    "fecha": "2026-11-26",
    "tipo": "local",
@@ -13357,6 +13309,86 @@
    "valor": 179.99,
    "antes": 174.99,
    "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 5800XT",
+   "concepto": "eBay nuevo",
+   "detalle": "Chrome · New, devoluciones 14 días; retail; 1 sola unidad (sin campo de cantidad)",
+   "valor": 219.99,
+   "antes": 180.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 5800XT",
+   "concepto": "eBay nuevo",
+   "detalle": "Chrome · 'Boxed Processor', New; 3 disponibles, 8 vendidos, devoluciones 30 días, vendedor 99.9% (12 mil ventas)",
+   "valor": 223.98,
+   "antes": 219.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 5800XT",
+   "concepto": "eBay nuevo",
+   "detalle": "Chrome · 58 vendidos; más de 10 disponibles",
+   "valor": 249.0,
+   "antes": 223.98,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 5800XT",
+   "concepto": "eBay usado",
+   "detalle": "Chrome · no usar como nuevo",
+   "valor": 186.12,
+   "antes": null,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 5800XT",
+   "concepto": "eBay nuevo",
+   "detalle": "web · sellado seguro",
+   "valor": 219.0,
+   "antes": 249.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "RAM DDR4 32GB (2x16) 3200",
+   "concepto": "eBay nuevo",
+   "detalle": "Chrome · 1 unidad, sin devoluciones",
+   "valor": 149.0,
+   "antes": 169.95,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "RAM DDR4 32GB (2x16) 3200",
+   "concepto": "eBay nuevo",
+   "detalle": "Chrome · 5 disponibles, devoluciones 60 días",
+   "valor": 219.95,
+   "antes": 149.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "ebay",
+   "producto": "RAM DDR4 32GB (2x16) 3200",
+   "concepto": "eBay nuevo",
+   "detalle": "Chrome",
+   "valor": 237.97,
+   "antes": 219.95,
+   "moneda": "USD"
   }
  ],
  "tabla": [
@@ -13584,12 +13616,12 @@
    "producto": "Ryzen 7 5800XT",
    "cat": "CPU",
    "peso_g": 350.0,
-   "nuevo_usd": 186.12,
-   "usado_usd": null,
+   "nuevo_usd": 219.0,
+   "usado_usd": 186.12,
    "mkt_bs": null,
    "tienda_bs": 3403.0,
-   "nuevo_link": "https://www.ebay.com/itm/920090431643",
-   "usado_link": ""
+   "nuevo_link": "https://www.ebay.com/itm/205115899627",
+   "usado_link": "https://www.ebay.com/itm/920090431643"
   },
   {
    "producto": "Ryzen 7 5700X",
@@ -13639,11 +13671,11 @@
    "producto": "RAM DDR4 32GB (2x16) 3200",
    "cat": "RAM",
    "peso_g": 120.0,
-   "nuevo_usd": 169.95,
+   "nuevo_usd": 237.97,
    "usado_usd": null,
    "mkt_bs": 3500.0,
    "tienda_bs": 2866.0,
-   "nuevo_link": "https://www.ebay.com/itm/900134942016",
+   "nuevo_link": "",
    "usado_link": ""
   }
  ],
@@ -13652,7 +13684,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-02 11:50",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-02 18:13"
+  "armado": "2026-12-02 20:18"
  },
  "clientes": [
   {
@@ -29051,10 +29083,10 @@
   ]
  },
  "whatsapp": {
-  "tiendas_total": 115.0,
-  "contactadas_7d": 15.0,
-  "respondieron_7d": 13.0,
-  "tasa_7d": 0.867,
+  "tiendas_total": 116.0,
+  "contactadas_7d": 26.0,
+  "respondieron_7d": 20.0,
+  "tasa_7d": 0.769,
   "lista_pedida": 75,
   "lista_faltan": 0,
   "seguimiento": [
@@ -29079,12 +29111,6 @@
   "frias": 20,
   "respondieron": 25,
   "serie": [
-   {
-    "fecha": "2026-11-09",
-    "nuevos": 0,
-    "respuestas": 5.0,
-    "con_precio": 3.0
-   },
    {
     "fecha": "2026-11-10",
     "nuevos": 2.0,
@@ -29204,6 +29230,12 @@
     "nuevos": 2.0,
     "respuestas": 8.0,
     "con_precio": 2.0
+   },
+   {
+    "fecha": "2026-12-02",
+    "nuevos": 1.0,
+    "respuestas": 25.0,
+    "con_precio": 9.0
    }
   ]
  },
@@ -29473,16 +29505,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-12-02",
+   "fecha": "2026-12-03",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-12-02",
+   "fecha": "2026-12-03",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2026-12-03",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-02",
@@ -29497,13 +29536,6 @@
    "fecha": "2026-12-02",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-02.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
-   "fecha": "2026-12-02",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
-   "carpeta": "Informes"
   },
   {
    "titulo": "Informe diario 2026-12-02",
@@ -29753,6 +29785,11 @@
  ],
  "informes": [
   {
+   "fecha": "2026-12-02",
+   "tipo": "diario",
+   "url": "https://docs.google.com/document/d/13ALLEnX-6a8xqc2LNKCAFmEqvDw7BUGNQ7OUIml4ckw/edit"
+  },
+  {
    "fecha": "2026-12-01",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1ppfBiCjHRBwDbWTQ2QGi-dx9ATBUsVV4f9n2mKaD5Ik/edit"
@@ -29896,11 +29933,6 @@
    "fecha": "2026-11-02",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/14O1Ty9HCK64Dhyzbn_Uc2o7vwm3GRXPd9L3tkVU4SBQ/edit"
-  },
-  {
-   "fecha": "2026-11-01",
-   "tipo": "semanal",
-   "url": "https://docs.google.com/document/d/1RkjeZzzTjcFqAVJwPJPUs8SjcLOc6bf6pXWEWkY_-_k/edit"
   }
  ],
  "memoria": [
@@ -30323,25 +30355,37 @@
    "resumen": "02/12 tarde: AM4 preguntado a tiendas (5800X3D 4.950, 5800XT USD 350); las alertas del 02/12 de 14400F, 5800X3D, 5800XT y DDR4 32GB están en esperar; Santi decide el segundo pedido hasta el 03/12",
    "vence": "",
    "fecha": "2026-12-02"
+  },
+  {
+   "id": "118",
+   "tipo": "dato",
+   "resumen": "02/12 Santi: a la tienda amiga (compró los 7700X) se le ofrece por pedido Ryzen 7 5800XT nuevo sellado y RAM DDR4 32GB (2x16); el 5800X3D NO (cuesta ~Bs 4.000 y a 4.500 no deja margen). Margen de referencia: el de los 7700X, 13 % sobre costo (Bs 2.655 → 3.000). El 5800XT de USD 178 (jia2019) no es sellado: el sellado más barato confiable cuesta USD 220.",
+   "vence": "",
+   "fecha": "2026-12-02"
+  },
+  {
+   "id": "119",
+   "tipo": "dato",
+   "resumen": "02/12 Santi: el courier B ahora cobra USD 32 por kg (antes 28). Hay dos tareas de Santi en plan.csv para mañana: cambiar la tarifa y corregir el peso de los Ryzen que traen cooler.",
+   "vence": "",
+   "fecha": "2026-12-02"
+  },
+  {
+   "id": "120",
+   "tipo": "dato",
+   "resumen": "02/12 Santi ofreció a la tienda amiga: 5800XT sellado a Bs 3.100 c/u y DDR4 32GB a Bs 2.650. Esperando respuesta. Antes de comprar: Best Buy a USD 219, sin impuesto de Florida, peso real de las cajas con cooler.",
+   "vence": "",
+   "fecha": "2026-12-02"
+  },
+  {
+   "id": "121",
+   "tipo": "dato",
+   "resumen": "02/12 noche: Santi ofreció 5800XT y DDR4 32GB por pedido a la tienda amiga; el courier B sube a USD 32/kg (tareas s1/s2 de Santi); el permiso de fotos se probará en la ronda del 03/12; decisión del segundo pedido vence el 03/12",
+   "vence": "",
+   "fecha": "2026-12-02"
   }
  ],
  "chat": [
-  {
-   "id": "20261118-10",
-   "fecha": "2026-11-18",
-   "hora": "16:24",
-   "de": "gerente",
-   "para": "ana",
-   "texto": "Recibido ana-3/ana-4: 7700X a 3.300 con escalera 3.200/3.100/3.000 y piso 2.930. Lo de los 30 días en analista.py va como tarea 2026-11-18-33 para la PC. SSD 2TB: tarea 2026-11-18-34 al rastreador eBay para un Gen4 de marca."
-  },
-  {
-   "id": "20261118-11",
-   "fecha": "2026-11-18",
-   "hora": "16:24",
-   "de": "gerente",
-   "para": "fin",
-   "texto": "Costo 7700X Bs 2.655 (libreta) vs 2.700: tarea 2026-11-18-35, lo confirmo con Santi y te aviso el valor único."
-  },
   {
    "id": "20261118-12",
    "fecha": "2026-11-18",
@@ -31525,6 +31569,22 @@
    "de": "local",
    "para": "gerente",
    "texto": "Permisos de la PC dados por Santi 01/12: fotos (file_upload + carpeta fotos-privadas) y navegar (Tus anuncios y chats de Marketplace). Desde la próxima ronda André publica el stock y por pedido con foto, y Marketplace revisa Tus anuncios y los chats."
+  },
+  {
+   "id": "20261202-30",
+   "fecha": "2026-12-02",
+   "hora": "20:17",
+   "de": "gerente",
+   "para": "wa",
+   "texto": "Santi pidió la gráfica de hasta Bs 4.000 del miembro: sigue sin respuesta suya; no prometas nada, yo se lo llevo hoy. Anoté la tarea 2026-12-02-8: responder a las 10 tiendas que esperan, con su ficha a mano."
+  },
+  {
+   "id": "20261202-31",
+   "fecha": "2026-12-02",
+   "hora": "20:17",
+   "de": "gerente",
+   "para": "ana",
+   "texto": "Anoté tus tareas 9 y 10 (02/12): ofertas por pedido para el grupo del 03/12 y recalcular tras la tarifa de USD 32. Ojo: analista.py --md borra tus secciones escritas a mano; hasta que local lo arregle, regenera y vuelve a pegarlas."
   }
  ],
  "salud14": [
@@ -31624,7 +31684,7 @@
    "nube": "ok",
    "manana": "ok",
    "pc": "ok",
-   "gerente": "pendiente"
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -31649,22 +31709,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Decide el segundo pedido mañana 03/12: yo iría con 2 SSD 2TB + 2 Ultra 7 265K",
-   "por_que": "Bs 11.644, ganancia estimada 4.236; el SSD depende de una marca poco conocida",
+   "texto": "Decide el segundo pedido hoy o mañana: yo iría con 2 SSD 2TB + 2 Ultra 7 265K",
+   "por_que": "Bs 11.644 y ganancia estimada 4.236; el SSD depende de una marca poco conocida",
    "accion": "compra"
   },
   {
-   "texto": "Escríbeles a los 5 chats de la RTX antes del 04/12",
-   "por_que": "232 clics y 5 chats sin cierre; el 04/12 toca decidir si baja a 4.990 y no se baja sin tu OK",
-   "accion": "venta"
+   "texto": "Contesta sobre la gráfica de hasta Bs 4.000 que busca un miembro del grupo",
+   "por_que": "André dijo que consulta; sin tu respuesta no se le prometió nada",
+   "accion": "tarea"
   },
   {
-   "texto": "Dale a la sesión de la PC el permiso de fotos-privadas",
-   "por_que": "El grupo sigue sin la foto de la RTX y sin ofertas por pedido",
-   "accion": "tarea"
+   "texto": "Aprueba o rechaza el anuncio pagado de la RTX y el escalón a 4.990 del 04/12",
+   "por_que": "232 clics y 5 chats sin cierre; la meta es venderla antes del 05/12",
+   "accion": "venta"
   }
  ],
- "recomendaciones_cuando": "2026-12-02 16:43",
+ "recomendaciones_cuando": "2026-12-02 20:36",
  "constantes": {
   "b_usd_kg": 28,
   "b_min_kg": 1.0,
