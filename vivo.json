@@ -1,57 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "16:08",
-  "fecha": "2026-12-02",
-  "hasta": "16:44"
+  "desde": "10:35",
+  "fecha": "2026-12-03"
  },
- "actualizado": "2026-12-02 16:44",
- "agentes": {
-  "ebay": {
-   "estado": "terminó",
-   "texto": "7 productos nuevos con precio de hoy",
-   "hora": "16:11"
-  },
-  "wa": {
-   "estado": "terminó",
-   "texto": "AM4: preguntadas 17 tiendas, 5800X3D a Bs 4.950",
-   "hora": "16:25"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX: 232 clics; primer conteo AM4",
-   "hora": "16:35"
-  },
-  "cat": {
-   "estado": "terminó",
-   "texto": "sin catálogos pendientes; webs tocan 04/12",
-   "hora": "16:36"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "sin pedidos activos",
-   "hora": "16:37"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "pedido 2: SSD 2TB + 265K; AM4 en esperar",
-   "hora": "16:40"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "RTX en stock; sin ventas nuevas",
-   "hora": "16:40"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "oficina publicada",
-   "hora": "16:42"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "control hecho y aviso enviado",
-   "hora": "16:44"
-  }
- }
+ "actualizado": "2026-12-03 10:35",
+ "agentes": {}
 }
