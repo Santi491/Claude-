@@ -258,7 +258,7 @@
     if (!lineas.length) return { usd: 0, kg: 0, g: 0 };
     const g = lineas.reduce((s, l) => s + l.g * l.qty, 0) + 300 * cajas;
     const kg = Math.max(1, Math.ceil(g / 500) / 2);
-    return { usd: kg * 28, kg, g };
+    return { usd: kg * 32, kg, g };
   }
   const costoA = (lineas, tax) => lineas.reduce((s, l) => s + l.qty * (10 + l.usd * tax), 0);
   function simular() {
@@ -288,7 +288,7 @@
     const libre = r.mejor.B.length ? Math.round(r.mejor.b.kg * 1000 - r.mejor.b.g) : null;
     const ganT = r.filas.every(f => f.gan != null) ? r.filas.reduce((s, f) => s + f.gan, 0) : null;
     el.querySelector(".eq-body").innerHTML = `<div class="sim">
-      <p class="eq-note">Elige los productos y cuántos. El precio de eBay viene del último dato real (con envío dentro de EE.UU.); puedes cambiarlo. Courier A: USD 10 por producto + ${fmt(r.tax * 100, 1)} % de tax de Florida. Courier B: USD 28 por kg de la caja completa (productos + ${300 * SIM.cajas} g de caja exterior), mínimo 1 kg y de 0,5 en 0,5 kg. Aduana incluida en los dos. Dólar ${fmt(r.tc, 2)} Bs.</p>
+      <p class="eq-note">Elige los productos y cuántos. El precio de eBay viene del último dato real (con envío dentro de EE.UU.); puedes cambiarlo. Courier A: USD 10 por producto + ${fmt(r.tax * 100, 1)} % de tax de Florida. Courier B: USD 32 por kg de la caja completa (productos + ${300 * SIM.cajas} g de caja exterior), mínimo 1 kg y de 0,5 en 0,5 kg. Aduana incluida en los dos. Dólar ${fmt(r.tc, 2)} Bs.</p>
       <div class="scroll"><table><thead><tr><th>Producto</th><th>Estado</th><th class="n">USD c/u</th><th class="n">Cant.</th><th class="n">Peso g c/u</th><th></th></tr></thead><tbody>
       ${SIM.lineas.map((l, i) => `<tr><td><select data-sim="prod" data-i="${i}" aria-label="Producto">${P.map(p => `<option ${p.name === l.prod ? "selected" : ""}>${esc(p.name)}</option>`).join("")}</select></td>
         <td><select data-sim="cond" data-i="${i}" aria-label="Estado"><option value="nuevo" ${l.cond === "nuevo" ? "selected" : ""}>nuevo</option><option value="usado" ${l.cond === "usado" ? "selected" : ""}>usado</option></select></td>

@@ -15,7 +15,7 @@ Componentes de PC: procesadores Ryzen e Intel, memorias RAM (ej. Corsair Vengean
 
 ## Couriers
 - **Courier A (la señora):** USD 10 por producto chico (procesador, RAM, SSD; confirmado por Santi el 28/10). Lo más grande o pesado lo cotiza aparte según el tamaño del paquete (la ropa salió USD 30 el kilo, que no aplica a componentes). La casilla está en Florida, condado de Miami-Dade (confirmado el 13/10): eBay cobra 7 % de sales tax (6 % estatal + 1 % del condado), el valor que usan los cálculos. La dirección exacta no va al repo (es público).
-- **Courier B:** USD 28 por kg, sin importar el tipo de producto. Su dirección está en un estado sin sales tax. Cobra el peso de la caja de envío completa (productos con su caja + caja exterior + relleno): conviene pedir varias unidades juntas en una sola caja. Mínimo 1 kg y después sube de 0,5 en 0,5 kg (2 procesadores = USD 28; 3 = USD 42). Un procesador en caja con su parte de la caja exterior pesa ~350 g.
+- **Courier B:** USD 32 por kg (desde el 02/12/2026; antes 28), sin importar el tipo de producto. Su dirección está en un estado sin sales tax. Cobra el peso de la caja de envío completa (productos con su caja + caja exterior + relleno): conviene pedir varias unidades juntas en una sola caja. Mínimo 1 kg y después sube de 0,5 en 0,5 kg (2 procesadores = USD 32; 3 = USD 48). Un procesador en caja con su parte de la caja exterior pesa ~350 g.
 - **Aduana:** incluida en los dos couriers (confirmado el 13/10). Los cálculos la dejan en 0 %; "Aduana %" de la oficina y `--aduana` de `comparar.py` quedan solo para probar un cobro aparte.
 
 ## Tipo de cambio

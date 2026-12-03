@@ -132,7 +132,7 @@ def escribir_pdf(ruta, filas, hoy, tc, bcb, par):
         if r["Estado"] in color:
             fondos[(i, len(cols) - 1)] = color[r["Estado"]]
     nota = (f"Dólar BCB {f2(bcb)} · paralelo {f2(par)} · cálculos con {f2(tc)} Bs/USD. Pedido de {UNIDADES} unidades, "
-            "courier más barato (B: USD 28/kg, mín. 1 kg, saltos de 0,5 kg + 300 g de caja; A: USD 10/u + 7 % tax). "
+            "courier más barato (B: USD 32/kg, mín. 1 kg, saltos de 0,5 kg + 300 g de caja; A: USD 10/u + 7 % tax). "
             "Aduana: incluida en los dos couriers (no se suma). Estado: conviene ≥ 15 %, justo 5–15 %, no conviene < 5 % sobre el mejor precio local.")
     tabla_pdf(ruta, f"Importación EE.UU. a Cochabamba · {hoy}", nota, cols, data,
               [52, 10] + [None] * 12 + [20], alinear="LL" + "R" * 12 + "L", fondos=fondos)

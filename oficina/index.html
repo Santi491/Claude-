@@ -437,7 +437,7 @@ footer{color:var(--muted);font-size:13px;display:grid;gap:4px;max-width:90ch}
   </section>
 
   <footer>
-    <div><b>Courier B:</b> USD 28/kg, mínimo 1 kg, sube de 0,5 en 0,5 kg; peso = peso con caja × unidades + 300 g de caja exterior. <b>Courier A:</b> USD 10 por producto + sales tax. Se usa el más barato.</div>
+    <div><b>Courier B:</b> USD 32/kg, mínimo 1 kg, sube de 0,5 en 0,5 kg; peso = peso con caja × unidades + 300 g de caja exterior. <b>Courier A:</b> USD 10 por producto + sales tax. Se usa el más barato.</div>
     <div><b>Estado:</b> conviene ≥ 15 % de margen · justo 5–15 % · no conviene &lt; 5 %, contra la venta de referencia: 5 % debajo de la mediana de los precios locales válidos (la misma que usan el Analista y la app; sin ella, el más barato). Las columnas Marketplace y Tienda muestran el más barato de cada lado. La aduana ya está incluida en los dos couriers; “Aduana %” es solo para probar un cobro aparte.</div>
     <div id="srcNote"></div>
   </footer>
@@ -490,7 +490,7 @@ const S={mode:"new",qty:2,cat:"",q:"",sort:{k:"rank",dir:1},open:new Set()};
 const tot=o=>o?o.usd+(o.ship||0):null;
 const refs=(p,src)=>p.local.filter(l=>l.ref&&(!src||l.src===src));
 const minOf=a=>a.length?a.reduce((m,l)=>l.bs<m.bs?l:m):null;
-function courierB(g,n){const kg=Math.max(1,Math.ceil((g*n+300)/500)/2);return {per:kg*28/n,kg}}
+function courierB(g,n){const kg=Math.max(1,Math.ceil((g*n+300)/500)/2);return {per:kg*32/n,kg}}
 function pickOffer(p,mode){
   if(mode==="new")return p.nw?{o:p.nw,kind:"nuevo"}:null;
   if(mode==="used")return p.us?{o:p.us,kind:"usado"}:null;

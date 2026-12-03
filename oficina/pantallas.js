@@ -261,14 +261,14 @@
       <div class="ps-scroll"><table class="ps-t"><thead><tr><th>Producto</th><th class="n">eBay</th><th class="n">Courier</th><th class="n">Aduana</th><th class="n">Costo puesto</th><th class="n">Local</th><th class="n">Ganancia/u</th></tr></thead><tbody>
       ${rows.map(({ p, c }) => `<tr><td>${esc(p.name)} <small style="color:var(--o-muted)">${c.useA ? "A" : `B ${fmt(c.b.kg, 1)} kg`}</small></td><td class="n">${bs(c.base * tc())}</td><td class="n">${bs(c.ship * tc())}</td><td class="n">${bs(c.aduUsd * tc())}</td><td class="n"><b>${bs(c.cost)}</b></td><td class="n">${bs(c.local)}</td><td class="n ${c.gain == null ? "" : c.gain >= 0 ? "ps-pos" : "ps-neg"}">${c.gain == null ? "—" : (c.gain >= 0 ? "+" : "−") + fmt(Math.abs(c.gain))}</td></tr>`).join("")}</tbody></table></div>`;
   }
-  // Courier B: USD 28/kg de la caja completa (productos + 300 g de caja exterior), mínimo 1 kg y de 0,5 en 0,5 kg
+  // Courier B: USD 32/kg de la caja completa (productos + 300 g de caja exterior), mínimo 1 kg y de 0,5 en 0,5 kg
   const kgB = g => Math.max(1, Math.ceil(g / 500 - 1e-9) / 2);
   function htmlCaja() {
     const p = P.find(x => x.name === cajaSel) || (ranking[0] && ranking[0].p) || P[0]; cajaSel = p.name;
     const g = cajaG || p.g || 350, tax = (+$("tax").value || 0) / 100, o = p.nw || p.us, precio = o ? o.usd : 0;
     const filas = [];
     for (let n = 1; n <= 8; n++) {
-      const peso = g * n + 300, kg = kgB(peso), env = kg * 28, per = env / n, libre = kg * 1000 - peso, a = 10 + precio * tax;
+      const peso = g * n + 300, kg = kgB(peso), env = kg * 32, per = env / n, libre = kg * 1000 - peso, a = 10 + precio * tax;
       filas.push({ n, peso, kg, env, per, libre, a, entra: Math.floor(libre / g) });
     }
     const mejor = filas.reduce((m, f) => f.per < m.per - 1e-9 ? f : m, filas[0]);
