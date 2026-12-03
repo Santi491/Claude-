@@ -1,52 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "10:35",
-  "fecha": "2026-12-03",
-  "hasta": "11:16"
+  "desde": "16:09",
+  "fecha": "2026-12-03"
  },
- "actualizado": "2026-12-03 11:16",
- "agentes": {
-  "wa": {
-   "estado": "terminó",
-   "texto": "11 tiendas contestadas y 2 publicaciones en el grupo",
-   "hora": "10:48"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX a 5.100 y 4 grupos nuevos",
-   "hora": "11:06"
-  },
-  "cat": {
-   "estado": "terminó",
-   "texto": "4 webs revisadas",
-   "hora": "11:10"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "Sin envíos activos",
-   "hora": "11:10"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "5800XT a 3.100 deja 4,5 %; segundo pedido rehecho",
-   "hora": "11:13"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "1 RTX en stock, ganancia real 1.380",
-   "hora": "11:13"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "Datos regenerados; no se pudo publicar la página",
-   "hora": "11:14"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "Aviso enviado a Santi",
-   "hora": "11:16"
-  }
- }
+ "actualizado": "2026-12-03 16:09",
+ "agentes": {}
 }
