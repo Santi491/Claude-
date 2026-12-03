@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-03"
  },
- "actualizado": "2026-12-03 11:06",
+ "actualizado": "2026-12-03 11:13",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -16,6 +16,26 @@
    "estado": "terminó",
    "texto": "RTX a 5.100 y 4 grupos nuevos",
    "hora": "11:06"
+  },
+  "cat": {
+   "estado": "terminó",
+   "texto": "4 webs revisadas",
+   "hora": "11:10"
+  },
+  "pedidos": {
+   "estado": "terminó",
+   "texto": "Sin envíos activos",
+   "hora": "11:10"
+  },
+  "ana": {
+   "estado": "terminó",
+   "texto": "5800XT a 3.100 deja 4,5 %; segundo pedido rehecho",
+   "hora": "11:13"
+  },
+  "fin": {
+   "estado": "terminó",
+   "texto": "1 RTX en stock, ganancia real 1.380",
+   "hora": "11:13"
   }
  }
 }
