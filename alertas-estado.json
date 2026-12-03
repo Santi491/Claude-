@@ -142,7 +142,17 @@
   "conviene|Intel Core i5-14400F|nuevo|2026-12-02": "2026-12-02 16:39",
   "conviene|Ryzen 7 5800X3D|nuevo|2026-12-02": "2026-12-02 16:39",
   "conviene|Ryzen 7 5800XT|nuevo|2026-12-02": "2026-12-02 16:39",
-  "conviene|RAM DDR4 32GB (2x16) 3200|nuevo|2026-12-02": "2026-12-02 16:39"
+  "conviene|RAM DDR4 32GB (2x16) 3200|nuevo|2026-12-02": "2026-12-02 16:39",
+  "baja|Ryzen 5 5600|usado|2026-12-03": "2026-12-03 07:56",
+  "baja|Ryzen 5 7600|nuevo|2026-12-03": "2026-12-03 07:56",
+  "baja|RAM DDR4 16GB (2x8) 3200|nuevo|2026-12-03": "2026-12-03 07:56",
+  "baja|Ryzen 5 9600X|usado|2026-12-03": "2026-12-03 07:56",
+  "conviene|Ryzen 5 9600X|usado|2026-12-03": "2026-12-03 07:56",
+  "conviene|Ryzen 7 5800X3D|usado|2026-12-03": "2026-12-03 07:56",
+  "conviene|Ryzen 7 5800XT|usado|2026-12-03": "2026-12-03 07:56",
+  "conviene|Ryzen 5 5600X|usado|2026-12-03": "2026-12-03 07:56",
+  "baja|RAM DDR4 32GB (2x16) 3200|nuevo|2026-12-03": "2026-12-03 07:56",
+  "conviene|RAM DDR4 32GB (2x16) 3200|usado|2026-12-03": "2026-12-03 07:56"
  },
  "conviene": {
   "Ryzen 5 7600|nuevo": false,
@@ -172,24 +182,37 @@
   "Ryzen 5 7500F|nuevo": false,
   "Ryzen 5 7500F|usado": false,
   "Ryzen 5 9600X|nuevo": false,
-  "Ryzen 5 9600X|usado": false,
+  "Ryzen 5 9600X|usado": true,
   "Ryzen 5 7600X|nuevo": true,
   "Ryzen 5 7600X|usado": true,
   "Ryzen 9 9950X3D|nuevo": true,
   "Ryzen 9 9950X3D|usado": true,
-  "Ryzen 7 5800X3D|nuevo": true,
+  "Ryzen 7 5800X3D|nuevo": false,
+  "Ryzen 7 5800X3D|usado": true,
   "Ryzen 7 5800XT|nuevo": true,
+  "Ryzen 7 5800XT|usado": true,
   "Ryzen 7 5700X|nuevo": false,
+  "Ryzen 7 5700X|usado": false,
   "Ryzen 5 5600X|nuevo": false,
+  "Ryzen 5 5600X|usado": true,
   "Ryzen 5 5600G|nuevo": false,
+  "Ryzen 5 5600G|usado": false,
   "Ryzen 7 5700G|nuevo": false,
-  "RAM DDR4 32GB (2x16) 3200|nuevo": true
+  "Ryzen 7 5700G|usado": false,
+  "RAM DDR4 32GB (2x16) 3200|nuevo": true,
+  "RAM DDR4 32GB (2x16) 3200|usado": true
  },
  "ultimas": [
-  "✅ Ahora conviene Intel Core i5-14400F (nuevo): +16% · costo puesto Bs 1.973 vs Bs 2.350 en Cochabamba",
-  "✅ Ahora conviene Ryzen 7 5800X3D (nuevo): +18% · costo puesto Bs 4.006 vs Bs 4.900 en Cochabamba",
-  "✅ Ahora conviene Ryzen 7 5800XT (nuevo): +29% · costo puesto Bs 2.407 vs Bs 3.403 en Cochabamba",
-  "✅ Ahora conviene RAM DDR4 32GB (2x16) 3200 (nuevo): +23% · costo puesto Bs 2.213 vs Bs 2.866 en Cochabamba"
+  "⬇ Ryzen 5 5600 (usado) bajó 17% en eBay: USD 129.99 → 107.99",
+  "⬇ Ryzen 5 7600 (nuevo) bajó 14% en eBay: USD 304.95 → 261.69",
+  "⬇ RAM DDR4 16GB (2x8) 3200 (nuevo) bajó 21% en eBay: USD 89.00 → 69.99",
+  "⬇ Ryzen 5 9600X (usado) bajó 17% en eBay: USD 169.98 → 141.04",
+  "✅ Ahora conviene Ryzen 5 9600X (usado): +23% · costo puesto Bs 1.878 vs Bs 2.450 en Cochabamba",
+  "✅ Ahora conviene Ryzen 7 5800X3D (usado): +21% · costo puesto Bs 3.875 vs Bs 4.900 en Cochabamba",
+  "✅ Ahora conviene Ryzen 7 5800XT (usado): +31% · costo puesto Bs 2.337 vs Bs 3.403 en Cochabamba",
+  "✅ Ahora conviene Ryzen 5 5600X (usado): +18% · costo puesto Bs 1.720 vs Bs 2.090 en Cochabamba",
+  "⬇ RAM DDR4 32GB (2x16) 3200 (nuevo) bajó 29% en eBay: USD 237.97 → 169.95",
+  "✅ Ahora conviene RAM DDR4 32GB (2x16) 3200 (usado): +31% · costo puesto Bs 1.989 vs Bs 2.866 en Cochabamba"
  ],
- "revisado": "2026-12-02 16:39"
+ "revisado": "2026-12-03 07:56"
 }
