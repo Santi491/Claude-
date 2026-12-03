@@ -41,6 +41,11 @@
    "estado": "terminó",
    "texto": "Sin ventas nuevas; 1 en stock",
    "hora": "16:32"
+  },
+  "oficina": {
+   "estado": "trabajando",
+   "texto": "Regenerando y publicando la oficina",
+   "hora": "16:32"
   }
  }
 }
