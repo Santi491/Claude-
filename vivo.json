@@ -5,7 +5,7 @@
   "desde": "16:09",
   "fecha": "2026-12-03"
  },
- "actualizado": "2026-12-03 16:11",
+ "actualizado": "2026-12-03 16:19",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -13,9 +13,14 @@
    "hora": "16:11"
   },
   "wa": {
+   "estado": "terminó",
+   "texto": "5 chats contestados, precios AM4 nuevos",
+   "hora": "16:19"
+  },
+  "mkt": {
    "estado": "trabajando",
-   "texto": "Respuestas de tiendas, seguimientos y grupo",
-   "hora": "16:11"
+   "texto": "Anuncio de la RTX, grupos y competencia",
+   "hora": "16:19"
   }
  }
 }
