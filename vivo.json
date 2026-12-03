@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-03"
  },
- "actualizado": "2026-12-03 11:06",
+ "actualizado": "2026-12-03 11:07",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -16,6 +16,11 @@
    "estado": "terminó",
    "texto": "RTX a 5.100 y 4 grupos nuevos",
    "hora": "11:06"
+  },
+  "cat": {
+   "estado": "trabajando",
+   "texto": "Revisando webs de tiendas",
+   "hora": "11:07"
   }
  }
 }
