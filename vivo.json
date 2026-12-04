@@ -1,57 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "16:09",
-  "fecha": "2026-12-03",
-  "hasta": "16:36"
+  "desde": "10:36",
+  "fecha": "2026-12-04"
  },
- "actualizado": "2026-12-03 16:36",
- "agentes": {
-  "ebay": {
-   "estado": "terminó",
-   "texto": "Anuncios del segundo pedido confirmados como nuevos",
-   "hora": "16:11"
-  },
-  "wa": {
-   "estado": "terminó",
-   "texto": "5 chats contestados, precios AM4 nuevos",
-   "hora": "16:19"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX con 259 clics; 2 consultas esperan respuesta",
-   "hora": "16:25"
-  },
-  "cat": {
-   "estado": "terminó",
-   "texto": "4 precios de HooperBolivia anotados",
-   "hora": "16:28"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "Sin pedidos activos",
-   "hora": "16:30"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "Segundo pedido ajustado y RTX revisada",
-   "hora": "16:32"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "Sin ventas nuevas; 1 en stock",
-   "hora": "16:32"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "Datos al día; la web no se pudo publicar",
-   "hora": "16:33"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "Mensaje de fin de ronda enviado",
-   "hora": "16:36"
-  }
- }
+ "actualizado": "2026-12-04 10:36",
+ "agentes": {}
 }
