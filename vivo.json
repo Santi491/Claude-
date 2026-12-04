@@ -6,5 +6,11 @@
   "fecha": "2026-12-04"
  },
  "actualizado": "2026-12-04 16:09",
- "agentes": {}
+ "agentes": {
+  "wa": {
+   "estado": "trabajando",
+   "texto": "Leyendo respuestas de tiendas y del grupo",
+   "hora": "16:09"
+  }
+ }
 }
