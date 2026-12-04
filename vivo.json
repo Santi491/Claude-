@@ -5,7 +5,7 @@
   "desde": "16:09",
   "fecha": "2026-12-04"
  },
- "actualizado": "2026-12-04 16:27",
+ "actualizado": "2026-12-04 16:28",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -26,6 +26,11 @@
    "estado": "terminó",
    "texto": "Sin ventas nuevas; 1 RTX en stock",
    "hora": "16:27"
+  },
+  "oficina": {
+   "estado": "trabajando",
+   "texto": "Regenerando la oficina",
+   "hora": "16:28"
   }
  }
 }
