@@ -7,13 +7,13 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 
 | Producto | eBay USD | Costo puesto 2 u (Bs/u) | Costo puesto 4 u (Bs/u) | Mejor local Bs | Ganancia 2 u | Ganancia 4 u | Estado |
 |---|---|---|---|---|---|---|---|
-| RAM DDR4 32GB (2x16) 3200 | [169.95](https://www.ebay.com/itm/900134942016) | 2.249 (B 1 kg) | 2.152 (B 1 kg) | 2.866 | 617 (22%) | 714 (25%) | conviene |
 | Ryzen 5 7600X | [155.00](https://www.ebay.com/itm/336882078477) | 2.068 (B 1 kg) | 2.068 (B 2 kg) | 2.550 | 482 (19%) | 482 (19%) | conviene |
 | Ryzen 9 9950X3D | [568.11](https://www.ebay.com/itm/940142679804) | 7.065 (B 1 kg) | 7.065 (B 2 kg) | 8.700 | 1.635 (19%) | 1.635 (19%) | conviene |
 | Intel Core Ultra 7 265K | [258.29](https://www.ebay.com/itm/257880879477) | 3.318 (B 1 kg) | 3.269 (B 1.5 kg) | 3.950 | 632 (16%) | 681 (17%) | conviene |
 | Intel Core i5-12400F | [127.39](https://www.ebay.com/itm/920150064587) | 1.734 (B 1 kg) | 1.686 (B 1.5 kg) | 2.050 | 316 (15%) | 364 (18%) | conviene |
 | Ryzen 7 5800X3D | [330.00](https://www.ebay.com/itm/128231221186) | 4.185 (B 1 kg) | 4.185 (B 2 kg) | 4.900 | 715 (15%) | 715 (15%) | justo |
 | Intel Core i5-14400F | [149.99](https://www.ebay.com/itm/126275456933) | 2.008 (B 1 kg) | 1.959 (B 1.5 kg) | 2.350 | 342 (15%) | 391 (17%) | justo |
+| RAM DDR4 32GB (2x16) 3200 | [169.95](https://www.ebay.com/itm/900134942016) | 2.249 (B 1 kg) | 2.152 (B 1 kg) | 2.600 | 351 (13%) | 448 (17%) | justo |
 | Ryzen 7 5800XT | [219.00](https://www.ebay.com/itm/205115899627) | 2.955 (A) | 2.955 (A) | 3.392 | 436 (13%) | 436 (13%) | justo |
 | Ryzen 7 7800X3D | [305.81](https://www.ebay.com/itm/880175612618) | 3.892 (B 1 kg) | 3.892 (B 2 kg) | 4.350 | 458 (11%) | 458 (11%) | justo |
 | Ryzen 5 9600X | [165.95](https://www.ebay.com/itm/940007130464) | 2.201 (B 1 kg) | 2.201 (B 2 kg) | 2.450 | 249 (10%) | 249 (10%) | justo |
@@ -24,10 +24,10 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [464.44](https://www.ebay.com/itm/880163378973) | 5.811 (B 1 kg) | 5.714 (B 1 kg) | 5.800 | -11 (-0%) | 86 (1%) | no conviene |
 | Ryzen 5 7500F | [131.98](https://www.ebay.com/itm/266430926789) | 1.790 (B 1 kg) | 1.790 (B 2 kg) | 1.755 | -35 (-2%) | -35 (-2%) | no conviene |
 | Ryzen 9 9950X | [489.00](https://www.ebay.com/itm/920185472148) | 6.108 (B 1 kg) | 6.108 (B 2 kg) | 5.580 | -528 (-9%) | -528 (-9%) | no conviene |
-| Ryzen 5 7600 | [261.69](https://www.ebay.com/itm/800993267611) | 3.359 (B 1 kg) | 3.359 (B 2 kg) | 2.800 | -559 (-20%) | -559 (-20%) | no conviene |
+| Ryzen 5 7600 | [261.69](https://www.ebay.com/itm/206746152241) | 3.359 (B 1 kg) | 3.359 (B 2 kg) | 2.800 | -559 (-20%) | -559 (-20%) | no conviene |
 | Ryzen 7 5700G | [259.99](https://www.ebay.com/itm/336927971779) | 3.435 (B 1.5 kg) | 3.386 (B 2.5 kg) | 2.440 | -995 (-41%) | -946 (-39%) | no conviene |
-| Ryzen 5 5600G | [195.00](https://www.ebay.com/itm/147671597349) | 2.645 (A) | 2.600 (B 2.5 kg) | 1.670 | -975 (-58%) | -930 (-56%) | no conviene |
 | SSD NVMe 1TB | [129.00](https://www.ebay.com/itm/287730756654) | 1.754 (B 1 kg) | 1.657 (B 1 kg) | 1.100 | -654 (-59%) | -557 (-51%) | no conviene |
+| Ryzen 5 5600G | [195.00](https://www.ebay.com/itm/147671597349) | 2.645 (A) | 2.600 (B 2.5 kg) | 1.600 | -1.045 (-65%) | -1.000 (-63%) | no conviene |
 | RAM DDR4 16GB (2x8) 3200 | [69.99](https://www.ebay.com/itm/336926131788) | 1.027 (A) | 943 (B 1 kg) | 540 | -487 (-90%) | -403 (-75%) | no conviene |
 
 ## eBay usado (mejor caso: se compara contra precios locales de nuevos)
@@ -47,16 +47,16 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 5 9600X | [141.04](https://www.ebay.com/itm/820345401429) | 1.899 (B 1 kg) | 1.899 (B 2 kg) | 2.450 | 551 (22%) | 551 (22%) | conviene |
 | Ryzen 7 5800X3D | [305.96](https://www.ebay.com/itm/227534478909) | 3.894 (B 1 kg) | 3.894 (B 2 kg) | 4.900 | 1.006 (21%) | 1.006 (21%) | conviene |
 | Intel Core Ultra 7 265K | [249.99](https://www.ebay.com/itm/920215276151) | 3.217 (B 1 kg) | 3.169 (B 1.5 kg) | 3.950 | 733 (19%) | 781 (20%) | conviene |
-| RAM DDR4 32GB (2x16) 3200 | [181.00](https://www.ebay.com/itm/147446645245) | 2.383 (B 1 kg) | 2.286 (B 1 kg) | 2.866 | 483 (17%) | 580 (20%) | conviene |
 | Ryzen 5 5600X | [124.99](https://www.ebay.com/itm/237176411382) | 1.739 (A) | 1.739 (A) | 2.090 | 351 (17%) | 351 (17%) | conviene |
 | Ryzen 7 5700G | [155.72](https://www.ebay.com/itm/198843300462) | 2.131 (A) | 2.125 (B 2.5 kg) | 2.440 | 309 (13%) | 315 (13%) | justo |
-| Ryzen 7 5700X | [160.00](https://www.ebay.com/itm/840185828799) | 2.129 (B 1 kg) | 2.129 (B 2 kg) | 2.350 | 221 (9%) | 221 (9%) | justo |
 | Ryzen 5 7500F | [115.73](https://www.ebay.com/itm/960251164091) | 1.593 (B 1 kg) | 1.593 (B 2 kg) | 1.755 | 162 (9%) | 162 (9%) | justo |
-| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [419.99](https://www.ebay.com/itm/116237423865) | 5.273 (B 1 kg) | 5.177 (B 1 kg) | 5.800 | 527 (9%) | 623 (11%) | justo |
+| RAM DDR4 32GB (2x16) 3200 | [181.00](https://www.ebay.com/itm/147446645245) | 2.383 (B 1 kg) | 2.286 (B 1 kg) | 2.600 | 217 (8%) | 314 (12%) | justo |
+| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [429.99](https://www.ebay.com/itm/128131780144) | 5.394 (B 1 kg) | 5.297 (B 1 kg) | 5.800 | 406 (7%) | 503 (9%) | justo |
 | Ryzen 9 9950X | [429.95](https://www.ebay.com/itm/128139308246) | 5.394 (B 1 kg) | 5.394 (B 2 kg) | 5.580 | 186 (3%) | 186 (3%) | no conviene |
+| Ryzen 7 5700X | [176.34](https://www.ebay.com/itm/820412636828) | 2.326 (B 1 kg) | 2.326 (B 2 kg) | 2.350 | 24 (1%) | 24 (1%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [394.90](https://www.ebay.com/itm/880127792085) | 4.970 (B 1 kg) | 4.873 (B 1 kg) | 4.500 | -470 (-10%) | -373 (-8%) | no conviene |
 | SSD NVMe 1TB | [95.62](https://www.ebay.com/itm/168903399767) | 1.350 (B 1 kg) | 1.253 (B 1 kg) | 1.100 | -250 (-23%) | -153 (-14%) | no conviene |
-| Ryzen 5 5600G | [159.99](https://www.ebay.com/itm/356201142398) | 2.191 (A) | 2.177 (B 2.5 kg) | 1.670 | -521 (-31%) | -507 (-30%) | no conviene |
+| Ryzen 5 5600G | [159.99](https://www.ebay.com/itm/356201142398) | 2.191 (A) | 2.177 (B 2.5 kg) | 1.600 | -591 (-37%) | -577 (-36%) | no conviene |
 | RAM DDR4 16GB (2x8) 3200 | [75.57](https://www.ebay.com/itm/168863800993) | 1.094 (A) | 1.011 (B 1 kg) | 540 | -554 (-103%) | -471 (-87%) | no conviene |
 
 ## Detalle por vendedor (eBay nuevo)
@@ -280,6 +280,7 @@ eBay nuevo: USD 129.00 con envío en EE.UU. (eBay API; vendedor soshified87 100.
 | Marketplace Cochabamba (particular) | Kingston NV2 NVMe 1TB (estado sin dato; recién publicado) | 1.700 | -54 (-3%) | 2026-10-21 |
 | Marketplace Cochabamba (particular) | Kingston NV2 NVMe PCIe 4.0 1TB (estado sin dato); Cochabamba | 1.700 | -54 (-3%) | 2026-10-28 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=SSD%20NVMe%201TB) | Kingston NV2 1TB; estado sin dato | 1.700 | -54 (-3%) | 2026-10-30 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1164634189878105/) | nuevo/sin dato | 1.700 | -54 (-3%) | 2026-12-04 |
 | Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/1412645017712543/) | nuevo (M.2 1TB, marca no indicada; publicado hace 2 días) | 1.730 | -24 (-1%) | 2026-10-16 |
 | Shopping PC (catálogo PDF) | nuevo (Kingston NV3 1TB; lista mayorista USD 148 del 12/10, sin factura; 146 en stock) | 1.754 | 0 (0%) | 2026-10-15 |
 | Shopping PC (WhatsApp) | nuevo | 1.772 | 18 (1%) | 2026-11-13 |
@@ -521,6 +522,7 @@ eBay nuevo: USD 195.00 con envío en EE.UU. (eBay API; vendedor sale2day 99.8%; 
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2674351369732730/) | nuevo/sin dato | 1.600 | -1.045 (-65%) | 2026-12-04 |
 | Marketplace Cochabamba (particular) | nuevo/sin dato | 1.670 | -975 (-58%) | 2026-11-30 |
 | Geek Store Bolivia | no indica | 2.209 | -436 (-20%) | 2026-11-12 |
 | Cyrex Store | oem | 2.257 | -388 (-17%) | 2026-11-12 |
@@ -547,6 +549,7 @@ eBay nuevo: USD 169.95 con envío en EE.UU. (eBay API; vendedor dutchessgoods 99
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1190132130366330/) | nuevo/sin dato | 2.600 | 351 (13%) | 2026-12-04 |
 | Cyrex Store | no indica | 2.866 | 617 (22%) | 2026-11-12 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2048803585989322/) | usado | 3.500 | 1.251 (36%) | 2026-12-02 |
 
