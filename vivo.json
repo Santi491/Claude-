@@ -5,7 +5,7 @@
   "desde": "10:36",
   "fecha": "2026-12-04"
  },
- "actualizado": "2026-12-04 11:01",
+ "actualizado": "2026-12-04 11:06",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -23,14 +23,24 @@
    "hora": "11:00"
   },
   "ana": {
-   "estado": "trabajando",
-   "texto": "Margenes del día y secciones de analisis.md",
-   "hora": "11:01"
+   "estado": "terminó",
+   "texto": "Análisis al día; segundo pedido: esperar anuncios",
+   "hora": "11:03"
   },
   "fin": {
-   "estado": "trabajando",
-   "texto": "Plata e inventario",
-   "hora": "11:01"
+   "estado": "terminó",
+   "texto": "Caja al día; RTX 4060 sigue en stock",
+   "hora": "11:02"
+  },
+  "oficina": {
+   "estado": "terminó",
+   "texto": "Regenerada; sin publicar (sin acceso a la carpeta)",
+   "hora": "11:04"
+  },
+  "gerente": {
+   "estado": "terminó",
+   "texto": "Aviso de fin de ronda enviado",
+   "hora": "11:06"
   }
  }
 }
