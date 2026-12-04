@@ -11,12 +11,12 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 9 9950X3D | [568.11](https://www.ebay.com/itm/940142679804) | 7.065 (B 1 kg) | 7.065 (B 2 kg) | 8.700 | 1.635 (19%) | 1.635 (19%) | conviene |
 | Intel Core Ultra 7 265K | [258.29](https://www.ebay.com/itm/257880879477) | 3.318 (B 1 kg) | 3.269 (B 1.5 kg) | 3.950 | 632 (16%) | 681 (17%) | conviene |
 | Intel Core i5-12400F | [127.39](https://www.ebay.com/itm/920150064587) | 1.734 (B 1 kg) | 1.686 (B 1.5 kg) | 2.050 | 316 (15%) | 364 (18%) | conviene |
-| Ryzen 7 5800X3D | [330.00](https://www.ebay.com/itm/128231221186) | 4.185 (B 1 kg) | 4.185 (B 2 kg) | 4.900 | 715 (15%) | 715 (15%) | justo |
 | Intel Core i5-14400F | [149.99](https://www.ebay.com/itm/126275456933) | 2.008 (B 1 kg) | 1.959 (B 1.5 kg) | 2.350 | 342 (15%) | 391 (17%) | justo |
 | RAM DDR4 32GB (2x16) 3200 | [169.95](https://www.ebay.com/itm/900134942016) | 2.249 (B 1 kg) | 2.152 (B 1 kg) | 2.600 | 351 (13%) | 448 (17%) | justo |
 | Ryzen 7 5800XT | [219.00](https://www.ebay.com/itm/205115899627) | 2.955 (A) | 2.955 (A) | 3.392 | 436 (13%) | 436 (13%) | justo |
 | Ryzen 7 7800X3D | [305.81](https://www.ebay.com/itm/880175612618) | 3.892 (B 1 kg) | 3.892 (B 2 kg) | 4.350 | 458 (11%) | 458 (11%) | justo |
 | Ryzen 5 9600X | [165.95](https://www.ebay.com/itm/940007130464) | 2.201 (B 1 kg) | 2.201 (B 2 kg) | 2.450 | 249 (10%) | 249 (10%) | justo |
+| Ryzen 7 5800X3D | [349.99](https://www.ebay.com/itm/206386603485) | 4.427 (B 1 kg) | 4.427 (B 2 kg) | 4.900 | 473 (10%) | 473 (10%) | justo |
 | SSD NVMe 2TB | [219.98](https://www.ebay.com/itm/327402583905) | 2.854 (B 1 kg) | 2.757 (B 1 kg) | 3.100 | 246 (8%) | 343 (11%) | justo |
 | Ryzen 7 7700X | [223.53](https://www.ebay.com/itm/298329666244) | 2.897 (B 1 kg) | 2.897 (B 2 kg) | 3.000 | 103 (3%) | 103 (3%) | no conviene |
 | Ryzen 7 5700X | [175.67](https://www.ebay.com/itm/336482000381) | 2.318 (B 1 kg) | 2.318 (B 2 kg) | 2.350 | 32 (1%) | 32 (1%) | no conviene |
@@ -28,7 +28,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 7 5700G | [259.99](https://www.ebay.com/itm/336927971779) | 3.435 (B 1.5 kg) | 3.386 (B 2.5 kg) | 2.440 | -995 (-41%) | -946 (-39%) | no conviene |
 | SSD NVMe 1TB | [129.00](https://www.ebay.com/itm/287730756654) | 1.754 (B 1 kg) | 1.657 (B 1 kg) | 1.100 | -654 (-59%) | -557 (-51%) | no conviene |
 | Ryzen 5 5600G | [195.00](https://www.ebay.com/itm/147671597349) | 2.645 (A) | 2.600 (B 2.5 kg) | 1.600 | -1.045 (-65%) | -1.000 (-63%) | no conviene |
-| RAM DDR4 16GB (2x8) 3200 | [69.99](https://www.ebay.com/itm/336926131788) | 1.027 (A) | 943 (B 1 kg) | 540 | -487 (-90%) | -403 (-75%) | no conviene |
+| RAM DDR4 16GB (2x8) 3200 | [109.99](https://www.ebay.com/itm/267846762716) | 1.524 (B 1 kg) | 1.427 (B 1 kg) | 540 | -984 (-182%) | -887 (-164%) | no conviene |
 
 ## eBay usado (mejor caso: se compara contra precios locales de nuevos)
 
@@ -40,22 +40,22 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Intel Core i5-13400 | [118.72](https://www.ebay.com/itm/147710238856) | 1.629 (B 1 kg) | 1.581 (B 1.5 kg) | 2.300 | 671 (29%) | 719 (31%) | conviene |
 | Ryzen 7 5800XT | [178.99](https://www.ebay.com/itm/237175294768) | 2.437 (A) | 2.437 (A) | 3.392 | 954 (28%) | 954 (28%) | conviene |
 | Ryzen 7 7700X | [168.00](https://www.ebay.com/itm/137971819727) | 2.225 (B 1 kg) | 2.225 (B 2 kg) | 3.000 | 775 (26%) | 775 (26%) | conviene |
+| Intel Core i5-12400F | [109.99](https://www.ebay.com/itm/800966352462) | 1.524 (B 1 kg) | 1.475 (B 1.5 kg) | 2.050 | 526 (26%) | 575 (28%) | conviene |
 | Intel Core i5-14400F | [130.47](https://www.ebay.com/itm/840188880677) | 1.772 (B 1 kg) | 1.723 (B 1.5 kg) | 2.350 | 578 (25%) | 627 (27%) | conviene |
 | Ryzen 7 7800X3D | [257.61](https://www.ebay.com/itm/257787993974) | 3.309 (B 1 kg) | 3.309 (B 2 kg) | 4.350 | 1.041 (24%) | 1.041 (24%) | conviene |
-| Intel Core i5-12400F | [113.99](https://www.ebay.com/itm/137919291512) | 1.572 (B 1 kg) | 1.524 (B 1.5 kg) | 2.050 | 478 (23%) | 526 (26%) | conviene |
 | Ryzen 9 9950X3D | [538.99](https://www.ebay.com/itm/820389771333) | 6.713 (B 1 kg) | 6.713 (B 2 kg) | 8.700 | 1.987 (23%) | 1.987 (23%) | conviene |
 | Ryzen 5 9600X | [141.04](https://www.ebay.com/itm/820345401429) | 1.899 (B 1 kg) | 1.899 (B 2 kg) | 2.450 | 551 (22%) | 551 (22%) | conviene |
 | Ryzen 7 5800X3D | [305.96](https://www.ebay.com/itm/227534478909) | 3.894 (B 1 kg) | 3.894 (B 2 kg) | 4.900 | 1.006 (21%) | 1.006 (21%) | conviene |
 | Intel Core Ultra 7 265K | [249.99](https://www.ebay.com/itm/920215276151) | 3.217 (B 1 kg) | 3.169 (B 1.5 kg) | 3.950 | 733 (19%) | 781 (20%) | conviene |
 | Ryzen 5 5600X | [124.99](https://www.ebay.com/itm/237176411382) | 1.739 (A) | 1.739 (A) | 2.090 | 351 (17%) | 351 (17%) | conviene |
-| Ryzen 7 5700G | [155.72](https://www.ebay.com/itm/198843300462) | 2.131 (A) | 2.125 (B 2.5 kg) | 2.440 | 309 (13%) | 315 (13%) | justo |
+| Ryzen 7 5700G | [159.99](https://www.ebay.com/itm/227643392257) | 2.191 (A) | 2.177 (B 2.5 kg) | 2.440 | 249 (10%) | 263 (11%) | justo |
 | Ryzen 5 7500F | [115.73](https://www.ebay.com/itm/960251164091) | 1.593 (B 1 kg) | 1.593 (B 2 kg) | 1.755 | 162 (9%) | 162 (9%) | justo |
 | RAM DDR4 32GB (2x16) 3200 | [181.00](https://www.ebay.com/itm/147446645245) | 2.383 (B 1 kg) | 2.286 (B 1 kg) | 2.600 | 217 (8%) | 314 (12%) | justo |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [429.99](https://www.ebay.com/itm/128131780144) | 5.394 (B 1 kg) | 5.297 (B 1 kg) | 5.800 | 406 (7%) | 503 (9%) | justo |
 | Ryzen 9 9950X | [429.95](https://www.ebay.com/itm/128139308246) | 5.394 (B 1 kg) | 5.394 (B 2 kg) | 5.580 | 186 (3%) | 186 (3%) | no conviene |
 | Ryzen 7 5700X | [176.34](https://www.ebay.com/itm/820412636828) | 2.326 (B 1 kg) | 2.326 (B 2 kg) | 2.350 | 24 (1%) | 24 (1%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [394.90](https://www.ebay.com/itm/880127792085) | 4.970 (B 1 kg) | 4.873 (B 1 kg) | 4.500 | -470 (-10%) | -373 (-8%) | no conviene |
-| SSD NVMe 1TB | [95.62](https://www.ebay.com/itm/168903399767) | 1.350 (B 1 kg) | 1.253 (B 1 kg) | 1.100 | -250 (-23%) | -153 (-14%) | no conviene |
+| SSD NVMe 1TB | [99.99](https://www.ebay.com/itm/840192183697) | 1.403 (B 1 kg) | 1.306 (B 1 kg) | 1.100 | -303 (-28%) | -206 (-19%) | no conviene |
 | Ryzen 5 5600G | [159.99](https://www.ebay.com/itm/356201142398) | 2.191 (A) | 2.177 (B 2.5 kg) | 1.600 | -591 (-37%) | -577 (-36%) | no conviene |
 | RAM DDR4 16GB (2x8) 3200 | [75.57](https://www.ebay.com/itm/168863800993) | 1.094 (A) | 1.011 (B 1 kg) | 540 | -554 (-103%) | -471 (-87%) | no conviene |
 
@@ -213,42 +213,42 @@ eBay nuevo: USD 464.44 con envío en EE.UU. (eBay API; vendedor vinyl.phil 100.0
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 7.460 | 1.649 (22%) | 2026-12-01 |
 
 ### RAM DDR4 16GB (2x8) 3200
-eBay nuevo: USD 69.99 con envío en EE.UU. (eBay API; vendedor bindeals_2020 99.8%; PNY DDR4 16GB (2x8GB) 3200MHz CL22 Performance Desktop Memor, 2026-12-04). Costo puesto: **Bs 1.027**/u en pedido de 2, **Bs 943**/u en pedido de 4.
+eBay nuevo: USD 109.99 con envío en EE.UU. (eBay API; vendedor antics89 100.0%; G.SKILL Ripjaws V 16GB (2x8GB) DDR4 3200MHz CL16 Desktop RAM, 2026-12-04). Costo puesto: **Bs 1.524**/u en pedido de 2, **Bs 1.427**/u en pedido de 4.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1643334157386642/) | estado sin dato (Kingston Fury Beast RGB 16GB 3200; no queda claro si es 2x8 o un módulo) | 540 | -487 (-90%) | 2026-10-22 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1074400342045144/) | nuevo/sin dato | 540 | -487 (-90%) | 2026-12-01 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1975520143403882/) | estado sin dato (2x8 16GB; recién publicado) | 600 | -427 (-71%) | 2026-10-22 |
-| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/959874386670350/) | no indicado (16GB 3200; configuración no indicada) | 900 | -127 (-14%) | 2026-10-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2364297060992282/) | nuevo/sin dato | 950 | -77 (-8%) | 2026-12-01 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1452236746515391/) | nuevo/sin dato | 1.000 | -27 (-3%) | 2026-12-01 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | nuevo/sin dato | 1.100 | 73 (7%) | 2026-11-30 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | nuevo/sin dato | 1.300 | 273 (21%) | 2026-11-30 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1671614161100944/) | nuevo/sin dato | 1.350 | 323 (24%) | 2026-11-25 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1550228100018219/) | nuevo/sin dato | 1.370 | 343 (25%) | 2026-12-03 |
-| Marketplace Cochabamba (particular) | 2x8 = 16GB (marca y frecuencia sin dato; antes Bs 1.600; vuelve a aparecer) | 1.400 | 373 (27%) | 2026-10-20 |
-| Soft Computers (WhatsApp) | nuevo/sin dato | 1.420 | 393 (28%) | 2026-11-25 |
-| Soft Computers (WhatsApp) | nuevo/sin dato | 1.440 | 413 (29%) | 2026-12-03 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | Corsair LPX 2x8 3200 (estado sin dato); Cochabamba | 1.450 | 423 (29%) | 2026-11-10 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | nuevo/sin dato | 1.499 | 472 (32%) | 2026-11-20 |
-| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2347323546077904/) | no indicado (2x8 3200; Sacaba) | 1.500 | 473 (32%) | 2026-10-11 |
-| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2345958202816013/) | no indicado (Corsair Vengeance 2x8; Sacaba; rebajado de 1600) | 1.500 | 473 (32%) | 2026-10-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | usado/no indica | 1.500 | 473 (32%) | 2026-11-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1726943245105041/) | sin dato de estado (Corsair Vengeance Pro 2x8GB 3200 MHz) | 1.600 | 573 (36%) | 2026-10-23 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=corsair%20vengeance%20ddr5%2032gb) | usado/no indica | 1.600 | 573 (36%) | 2026-11-12 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=corsair%20vengeance%20ddr5%2032gb) | nuevo/sin dato | 1.600 | 573 (36%) | 2026-11-23 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | usado/no indica | 1.680 | 653 (39%) | 2026-11-11 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=memoria-ram) | nuevo/no indica | 1.731 | 705 (41%) | 2026-11-12 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=memoria-ram) | nuevo/no indica | 1.746 | 719 (41%) | 2026-11-25 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=memoria-ram) | nuevo/no indica | 1.970 | 943 (48%) | 2026-11-12 |
-| Compucenter (WhatsApp) · [ver](https://compucenter.store/) | nuevo (Corsair Vengeance RGB DDR4 16GB 3600; no dice si es 2x8; Bs 2.560 con factura) | 2.150 | 1.123 (52%) | 2026-10-12 |
-| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/memoria-ram) | disponible (web; Corsair Vengeance RGB Pro TUF Gaming 2x8 3200) | 2.160 | 1.133 (52%) | 2026-10-12 |
-| Punto Tecnológico / Supermall (web) · [ver](https://www.puntotecnologic.com/categories/memoria-ram) | nuevo | 2.160 | 1.133 (52%) | 2026-11-12 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 2.160 | 1.133 (52%) | 2026-11-18 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 2.160 | 1.133 (52%) | 2026-11-24 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 2.160 | 1.133 (52%) | 2026-12-01 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1077680014841773/) | nuevo/sin dato | 2.190 | 1.163 (53%) | 2026-11-25 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1643334157386642/) | estado sin dato (Kingston Fury Beast RGB 16GB 3200; no queda claro si es 2x8 o un módulo) | 540 | -984 (-182%) | 2026-10-22 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1074400342045144/) | nuevo/sin dato | 540 | -984 (-182%) | 2026-12-01 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1975520143403882/) | estado sin dato (2x8 16GB; recién publicado) | 600 | -924 (-154%) | 2026-10-22 |
+| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/959874386670350/) | no indicado (16GB 3200; configuración no indicada) | 900 | -624 (-69%) | 2026-10-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2364297060992282/) | nuevo/sin dato | 950 | -574 (-60%) | 2026-12-01 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1452236746515391/) | nuevo/sin dato | 1.000 | -524 (-52%) | 2026-12-01 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | nuevo/sin dato | 1.100 | -424 (-39%) | 2026-11-30 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | nuevo/sin dato | 1.300 | -224 (-17%) | 2026-11-30 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1671614161100944/) | nuevo/sin dato | 1.350 | -174 (-13%) | 2026-11-25 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1550228100018219/) | nuevo/sin dato | 1.370 | -154 (-11%) | 2026-12-03 |
+| Marketplace Cochabamba (particular) | 2x8 = 16GB (marca y frecuencia sin dato; antes Bs 1.600; vuelve a aparecer) | 1.400 | -124 (-9%) | 2026-10-20 |
+| Soft Computers (WhatsApp) | nuevo/sin dato | 1.420 | -104 (-7%) | 2026-11-25 |
+| Soft Computers (WhatsApp) | nuevo/sin dato | 1.440 | -84 (-6%) | 2026-12-03 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | Corsair LPX 2x8 3200 (estado sin dato); Cochabamba | 1.450 | -74 (-5%) | 2026-11-10 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | nuevo/sin dato | 1.499 | -25 (-2%) | 2026-11-20 |
+| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2347323546077904/) | no indicado (2x8 3200; Sacaba) | 1.500 | -24 (-2%) | 2026-10-11 |
+| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2345958202816013/) | no indicado (Corsair Vengeance 2x8; Sacaba; rebajado de 1600) | 1.500 | -24 (-2%) | 2026-10-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | usado/no indica | 1.500 | -24 (-2%) | 2026-11-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1726943245105041/) | sin dato de estado (Corsair Vengeance Pro 2x8GB 3200 MHz) | 1.600 | 76 (5%) | 2026-10-23 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=corsair%20vengeance%20ddr5%2032gb) | usado/no indica | 1.600 | 76 (5%) | 2026-11-12 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=corsair%20vengeance%20ddr5%2032gb) | nuevo/sin dato | 1.600 | 76 (5%) | 2026-11-23 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | usado/no indica | 1.680 | 156 (9%) | 2026-11-11 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=memoria-ram) | nuevo/no indica | 1.731 | 207 (12%) | 2026-11-12 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=memoria-ram) | nuevo/no indica | 1.746 | 222 (13%) | 2026-11-25 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=memoria-ram) | nuevo/no indica | 1.970 | 446 (23%) | 2026-11-12 |
+| Compucenter (WhatsApp) · [ver](https://compucenter.store/) | nuevo (Corsair Vengeance RGB DDR4 16GB 3600; no dice si es 2x8; Bs 2.560 con factura) | 2.150 | 626 (29%) | 2026-10-12 |
+| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/memoria-ram) | disponible (web; Corsair Vengeance RGB Pro TUF Gaming 2x8 3200) | 2.160 | 636 (29%) | 2026-10-12 |
+| Punto Tecnológico / Supermall (web) · [ver](https://www.puntotecnologic.com/categories/memoria-ram) | nuevo | 2.160 | 636 (29%) | 2026-11-12 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 2.160 | 636 (29%) | 2026-11-18 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 2.160 | 636 (29%) | 2026-11-24 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 2.160 | 636 (29%) | 2026-12-01 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1077680014841773/) | nuevo/sin dato | 2.190 | 666 (30%) | 2026-11-25 |
 
 ### SSD NVMe 1TB
 eBay nuevo: USD 129.00 con envío en EE.UU. (eBay API; vendedor soshified87 100.0%; Silicon Power P34A60 1TB M.2 2280 NVMe PCIe Gen3x4 3D NAND S, 2026-12-04). Costo puesto: **Bs 1.754**/u en pedido de 2, **Bs 1.657**/u en pedido de 4.
@@ -469,17 +469,17 @@ eBay nuevo: USD 568.11 con envío en EE.UU. (eBay API; vendedor syarasystem 100.
 | ELVYCOMP (WhatsApp) | nuevo sellado | 11.200 | 4.135 (37%) | 2026-11-26 |
 
 ### Ryzen 7 5800X3D
-eBay nuevo: USD 330.00 con envío en EE.UU. (eBay API; vendedor ginormous228 100.0%; AMD - Ryzen 7 5800X3D 8-Core - 16-Thread 3.4 GHz (4.5 GHz Ma, 2026-12-04). Costo puesto: **Bs 4.185**/u en pedido de 2, **Bs 4.185**/u en pedido de 4.
+eBay nuevo: USD 349.99 con envío en EE.UU. (eBay API; vendedor best_buy 99.1%; AMD - Ryzen 7 5800X3D 8-Core - 16-Thread 3.4 GHz (4.5 GHz Ma, 2026-12-04). Costo puesto: **Bs 4.427**/u en pedido de 2, **Bs 4.427**/u en pedido de 4.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
-| Marketplace Cochabamba (particular) | nuevo (box) | 4.900 | 715 (15%) | 2026-11-16 |
-| Marketplace Cochabamba (particular) | no indica | 4.900 | 715 (15%) | 2026-11-17 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1482203107117783/) | nuevo | 4.900 | 715 (15%) | 2026-12-02 |
-| Punto Tecnológico (WhatsApp) | nuevo | 4.950 | 765 (15%) | 2026-12-02 |
-| Punto Tecnológico / Supermall | nuevo | 4.960 | 775 (16%) | 2026-11-03 |
-| Punto Tecnológico / Supermall | nuevo | 4.960 | 775 (16%) | 2026-11-12 |
-| OverCity | no indica | 4.970 | 785 (16%) | 2026-11-12 |
+| Marketplace Cochabamba (particular) | nuevo (box) | 4.900 | 473 (10%) | 2026-11-16 |
+| Marketplace Cochabamba (particular) | no indica | 4.900 | 473 (10%) | 2026-11-17 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1482203107117783/) | nuevo | 4.900 | 473 (10%) | 2026-12-02 |
+| Punto Tecnológico (WhatsApp) | nuevo | 4.950 | 523 (11%) | 2026-12-02 |
+| Punto Tecnológico / Supermall | nuevo | 4.960 | 533 (11%) | 2026-11-03 |
+| Punto Tecnológico / Supermall | nuevo | 4.960 | 533 (11%) | 2026-11-12 |
+| OverCity | no indica | 4.970 | 543 (11%) | 2026-11-12 |
 
 ### Ryzen 7 5800XT
 eBay nuevo: USD 219.00 con envío en EE.UU. (eBay API; vendedor best_buy 99.1%; AMD - Ryzen 7 5800XT 8-Core - 16-Thread 3.8 GHz (4.8 GHz Max, 2026-12-04). Costo puesto: **Bs 2.955**/u en pedido de 2, **Bs 2.955**/u en pedido de 4.
