@@ -1,42 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "16:09",
-  "fecha": "2026-12-04",
-  "hasta": "16:31"
+  "desde": "16:08",
+  "fecha": "2026-12-05"
  },
- "actualizado": "2026-12-04 16:31",
- "agentes": {
-  "wa": {
-   "estado": "terminó",
-   "texto": "Sin respuestas nuevas; 1 tienda nueva contactada",
-   "hora": "16:12"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX con 290 clics; 10 grupos de Facebook visibles",
-   "hora": "16:23"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "RAM 16GB pasa a no traer; segundo pedido: esperar",
-   "hora": "16:27"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "Sin ventas nuevas; 1 RTX en stock",
-   "hora": "16:27"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "Datos regenerados; sin publicar (falta acceso a la carpeta)",
-   "hora": "16:29"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "Aviso enviado a Santi",
-   "hora": "16:31"
-  }
- }
+ "actualizado": "2026-12-05 16:08",
+ "agentes": {}
 }
