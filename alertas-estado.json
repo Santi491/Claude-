@@ -153,7 +153,11 @@
   "conviene|Ryzen 5 5600X|usado|2026-12-03": "2026-12-03 07:56",
   "baja|RAM DDR4 32GB (2x16) 3200|nuevo|2026-12-03": "2026-12-03 07:56",
   "conviene|RAM DDR4 32GB (2x16) 3200|usado|2026-12-03": "2026-12-03 07:56",
-  "conviene|Ryzen 5 5600X|usado|2026-12-04": "2026-12-04 07:55"
+  "conviene|Ryzen 5 5600X|usado|2026-12-04": "2026-12-04 07:55",
+  "baja|Ryzen 7 7700X|usado|2026-12-05": "2026-12-05 07:54",
+  "baja|Ryzen 7 5700G|nuevo|2026-12-05": "2026-12-05 07:54",
+  "baja|RAM DDR4 32GB (2x16) 3200|usado|2026-12-05": "2026-12-05 07:54",
+  "conviene|RAM DDR4 32GB (2x16) 3200|usado|2026-12-05": "2026-12-05 07:54"
  },
  "conviene": {
   "Ryzen 5 7600|nuevo": false,
@@ -201,10 +205,13 @@
   "Ryzen 7 5700G|nuevo": false,
   "Ryzen 7 5700G|usado": false,
   "RAM DDR4 32GB (2x16) 3200|nuevo": false,
-  "RAM DDR4 32GB (2x16) 3200|usado": false
+  "RAM DDR4 32GB (2x16) 3200|usado": true
  },
  "ultimas": [
-  "✅ Ahora conviene Ryzen 5 5600X (usado): +17% · costo puesto Bs 1.739 vs Bs 2.090 en Cochabamba"
+  "⬇ Ryzen 7 7700X (usado) bajó 14% en eBay: USD 168.00 → 144.44",
+  "⬇ Ryzen 7 5700G (nuevo) bajó 18% en eBay: USD 259.99 → 213.98",
+  "⬇ RAM DDR4 32GB (2x16) 3200 (usado) bajó 18% en eBay: USD 181.00 → 149.00",
+  "✅ Ahora conviene RAM DDR4 32GB (2x16) 3200 (usado): +23% · costo puesto Bs 2.003 vs Bs 2.600 en Cochabamba"
  ],
- "revisado": "2026-12-04 16:27"
+ "revisado": "2026-12-05 07:54"
 }
