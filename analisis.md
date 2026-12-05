@@ -10,9 +10,9 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Ryzen 5 7600X | nuevo | 2.076 | 2.560 | 18.9 % | 23.3 % | 16.5 % | 17.4 % | 9.7 % | 5.3 % | **traer** (aguanta el peor caso (5.3 %)) | — |
 | Intel Core i5-12400F | nuevo | 1.741 | 2.140 | 18.7 % | 22.9 % | 16.2 % | 16.8 % | 9.8 % | 5.0 % | **traer** (aguanta el peor caso (5.0 %)) | — |
 | Ryzen 9 9950X3D | nuevo | 7.175 | 8.740 | 17.9 % | 21.8 % | 15.4 % | 17.5 % | 8.7 % | 5.5 % | **traer** (aguanta el peor caso (5.5 %)) | — |
-| RAM DDR4 32GB (2x16) 3200 | usado | 2.003 | 3.320 | 39.7 % | 65.7 % | 37.9 % | 38.5 % | 33.0 % | 29.7 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| RAM DDR4 16GB (2x8) 3200 | usado | 1.030 | 1.510 | 31.8 % | 46.6 % | 29.7 % | 29.4 % | 23.7 % | 18.7 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core i5-12400F | usado | 1.530 | 2.230 | 31.4 % | 45.8 % | 29.4 % | 29.7 % | 23.5 % | 19.2 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| RAM DDR4 16GB (2x8) 3200 | usado | 1.096 | 1.510 | 27.4 % | 37.8 % | 25.3 % | 25.0 % | 18.9 % | 13.6 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| RAM DDR4 32GB (2x16) 3200 | usado | 2.392 | 3.320 | 28.0 % | 38.8 % | 25.8 % | 26.8 % | 20.0 % | 16.3 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | RAM DDR4 32GB (2x16) 3200 | nuevo | 2.257 | 2.720 | 17.0 % | 20.5 % | 14.5 % | 15.6 % | 7.9 % | 3.5 % | **esperar** (el peor caso lo deja en 3.5 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 7700X | nuevo | 2.908 | 3.500 | 16.9 % | 20.4 % | 14.4 % | 15.8 % | 7.7 % | 3.6 % | **esperar** (el peor caso lo deja en 3.6 %) | — |
 | Ryzen 5 9600X | nuevo | 2.209 | 2.650 | 16.6 % | 20.0 % | 14.1 % | 15.2 % | 7.2 % | 2.7 % | **esperar** (el peor caso lo deja en 2.7 %) | — |
@@ -77,61 +77,59 @@ Solo nuevos, sin el 7700X (ya comprado), ordenados por margen en el peor caso. L
 
 Plata = costo por unidad × 2 (pedido por defecto; con 4 u el courier B baja el costo por unidad). Ojo con el SSD NVMe 2TB: compara siempre la misma gama (el más barato de eBay puede ser Gen3 o sin marca y los locales Gen4 de marca); mira qué anuncio y qué precios locales usa la tabla de hoy y no lo des por firme sin decidir cuál se compara.
 
-<!-- secciones a mano del 04/12 repuestas por la nube el 05/12; el Analista las revisa con los precios de hoy -->
-## Oferta ya enviada a la tienda amiga: 5800XT a Bs 3.100 y RAM DDR4 32GB a Bs 2.650 · 04/12
+## Oferta ya enviada a la tienda amiga: 5800XT a Bs 3.100 y RAM DDR4 32GB a Bs 2.650 · 05/12
 
-Revisado a las 16:30: sin cambios (USDT 12,095, courier B USD 32/kg, 5800XT USD 219 y RAM 32GB USD 169,95 en eBay), 5800XT 800 g y RAM 120 g. Margen = ganancia / precio de venta. **El 5800XT no llega a 13 %. La RAM llega solo con 2 unidades por el courier B o sin tax.**
+Revisado a las 16:19 con USDT 12,14, courier B USD 32/kg, 5800XT USD 219 y RAM 32GB USD 169,95 en eBay (API de hoy). Margen = ganancia / precio de venta. **El 5800XT no llega a 13 %. La RAM llega solo con 2 unidades por el courier B o sin tax.**
 
 | Caso | 5800XT (USD 219) costo | a Bs 3.100 | desde (13 %) | RAM 32GB costo | a Bs 2.650 | desde (13 %) |
 |---|---|---|---|---|---|---|
-| Courier A con tax 7 %, 1 o 2 u | 2.955 | **4,7 %** (Bs 145) | 3.400 | 2.320 | **12,4 %** (Bs 330) | 2.670 |
-| Courier B, 1 u (sin tax) | 3.229 | -4,2 % (-129) | 3.720 | 2.443 | 7,8 % (207) | 2.810 |
-| Courier B, 2 u | 3.036 | 2,1 % (64) | 3.490 | 2.249 | **15,1 %** (401) | 2.590 |
-| Courier A sin tax (no comprobado) | 2.770 | 10,7 % (330) | 3.190 | 2.176 | 17,9 % (474) | 2.510 |
+| Courier A con tax 7 %, 1 o 2 u | 2.966 | **4,3 %** (Bs 134) | 3.410 | 2.329 | **12,1 %** (Bs 321) | 2.680 |
+| Courier B, 1 u (sin tax) | 3.241 | -4,6 % (-141) | 3.730 | 2.452 | 7,5 % (198) | 2.820 |
+| Courier B, 2 u | 3.047 | 1,7 % (53) | 3.510 | 2.257 | **14,8 %** (393) | 2.600 |
+| Courier A sin tax (no comprobado) | 2.780 | 10,3 % (320) | 3.200 | 2.185 | 17,6 % (465) | 2.520 |
 
-- **La página del 5800XT mostraba USD 249 el 03/12** (la API sigue en 219 a las 16:23; hoy no se miró la página). A 249, courier A con tax: costo 3.343, a 3.100 se **pierde** 243 (-7,9 %); el 13 % pide 3.850.
-- Paquete de los dos en una caja del courier B (5800XT a 219): 1 de cada uno 8,1 %; 2 de cada uno 9,8 %. Tampoco llega.
-- RAM: es KingBank (marca poco conocida), USD 169,95. **Hoy hay un kit XPG 2x16 3200 en Marketplace a Bs 2.600**, por debajo de los 2.650 ofrecidos.
-- La tabla de arriba pone el 5800XT en "no traer" (venta 3.230, 8,5 %) contando a Cyrex dos veces; con un precio por tienda daría venta 3.610 (tarea 12-03-26).
+- **La página del 5800XT mostraba USD 249 el 03/12** (la API sigue en 219 hoy; la página no se miró hoy). A 249, courier A con tax: costo 3.356, a 3.100 se **pierde** 256 (-8,3 %); el 13 % pide 3.860.
+- Paquete de los dos en una caja del courier B (5800XT a 219): 1 de cada uno 7,7 %; 2 de cada uno 9,4 %. Tampoco llega.
+- RAM: es KingBank (marca poco conocida). El 04/12 había un kit XPG 2x16 3200 en Marketplace a Bs 2.600, por debajo de los 2.650 ofrecidos (hoy no se volvió a mirar).
+- La tabla de arriba pone el 5800XT en "no traer" (venta 3.230, 8,2 %) contando a Cyrex dos veces; con un precio por tienda la venta sería más alta (tarea 12-03-26, pendiente).
 - No cerrar ninguno de los dos precios sin ver el total de eBay en el pago.
 
-## Grupo de clientes: por pedido, precios del 04/12 16:30
+## Grupo de clientes: por pedido, precios del 05/12
 
-Costo de 1 unidad, courier más barato (A con tax), 15 % de margen. Publica WhatsApp; sigue faltando la foto (no se publicó nada).
+Costo de 1 unidad, courier más barato (A con tax), 15 % de margen. Publica WhatsApp.
 
-| Producto | eBay (USD con envío) | Costo Bs | Precio grupo | Ganancia | Local: mediana / más barato | Unidades vistas |
+| Producto | eBay (USD con envío) | Costo Bs | Precio grupo | Ganancia | Local: mediana / más barato | Unidades vistas (fecha) |
 |---|---|---|---|---|---|---|
-| Ryzen 5 7600X, nuevo | [155,00](https://www.ebay.com/itm/336882078477) | 2.127 | **2.510** | 383 | 2.686 / 2.550 | 1 |
-| Intel Core i5-12400F, nuevo | [127,39](https://www.ebay.com/itm/920150064587) | 1.763 | **2.080** | 317 | 2.260 / 2.050 | 1 |
+| Ryzen 5 7600X, nuevo | [155,00](https://www.ebay.com/itm/336882078477) | 2.135 | **2.520** | 385 | 2.698 / 2.550 | 1 (03/12) |
+| Intel Core i5-12400F, nuevo | [127,39](https://www.ebay.com/itm/920150064587) | 1.770 | **2.090** | 320 | 2.260 / 2.050 | 1 (04/12) |
 
-**Sacar la RAM DDR4 16GB a Bs 1.210:** el kit PNY de USD 69,99 se agotó. Con el G.Skill de USD 109,99 cuesta Bs 1.544 (1 u): a 1.210 se pierden Bs 334, y con 15 % habría que pedir 1.820, sobre la mediana local (1.500). No hay tercer producto firme (el 9600X pediría 2.670 y las tiendas venden desde 2.450).
+Con el dólar de hoy suben Bs 10 cada uno; si ya se dijo 2.510 y 2.080, quedan en 14,9 % de margen. La RAM DDR4 16GB nueva sigue fuera: a Bs 1.210 se perderían Bs 340 (cuesta 1.550 con el G.Skill de USD 109,99).
 
-## Segundo pedido (ana-6), rehecho el 04/12 16:30 · decide Santi
+## Segundo pedido (ana-6), revisado el 05/12 · decide Santi
 
 Plata considerada: Bs 12.000 (la RTX no se cuenta hasta venderse). Una caja del courier B (sin tax). Venta: la sugerida de la tabla de hoy. Nada se compró ni se ofreció.
 
-**Cambio de la tarde: la RAM DDR4 16GB nueva sale del pedido.** Pasó de USD 69,99 (agotado) a 109,99: margen -7,3 % con la venta de 1.420. El Cazador ve uno de USD 99,99: apenas 1 % de margen (el tope para 15 % es USD 83). Las opciones E1, E2 y E3 de la mañana ya no valen.
-
 | Opción | Qué se trae (1 u de cada uno) | Plata Bs | Venta Bs | Ganancia | Margen | Peor caso |
 |---|---|---|---|---|---|---|
-| F1 | 7600X (USD 155) + 12400F (127,39) | 3.803 | 4.700 | 897 | 19,1 % | 5,5 % |
-| F2 | F1 + 2.º 7600X (USD 159,90, precio de la mañana, no dice sellado) | 5.930 | 7.260 | 1.330 | 18,3 % | 4,7 % |
-| D | F1 + 7800X3D (USD 305,81) | 7.695 | 9.820 | 2.125 | 21,6 % | 9,0 % |
-| C | 9950X3D (USD 568,11) + 7600X (155) | 9.133 | 11.300 | 2.167 | 19,2 % | 6,7 % |
+| F1 | 7600X (USD 155) + 12400F (127,39) | 3.817 | 4.700 | 883 | 18,8 % | 5,2 % |
+| F2 | F1 + 2.º 7600X (USD 159,90, precio del 04/12, no dice sellado) | 5.952 | 7.260 | 1.308 | 18,0 % | 4,3 % |
+| D | F1 + 7800X3D (USD 298,99) | 7.641 | 9.820 | 2.179 | 22,2 % | 9,5 % |
+| C | 9950X3D (USD 575) + 7600X (155) | 9.251 | 11.300 | 2.049 | 18,1 % | 5,4 % |
 
-- **Mi lectura: esperar.** Solo queda 1 unidad vista de cada anuncio barato y no hay demanda confirmada (0 sueltos y 0 "busco" de 7600X y 12400F en Marketplace hoy: puede ser hueco o falta de interés).
-- Si Santi quiere comprar ya: F1 (poca plata, aguanta el peor caso por poco). D rinde más, pero antes hay que confirmar que el 7800X3D está sellado y cuántos hay. F2 no: peor caso 4,7 %.
-- **SSD 2TB: el "traer" de la tabla no vale** (usa un Fikwot, marca poco conocida). Con el Kingston NV3 Gen4 (USD 274,99, visto a la mañana) deja 10,7 % a 3.940 y -3,4 % en el peor caso: **no traer**.
-- RAM DDR4 32GB nueva: 17,3 % y peor caso 3,8 %: esperar. 5800X3D nuevo (USD 349,99, el anterior de 330 se agotó): 5,8 %, no traer. 5800XT: no traer.
-- SSD 1TB usado (USD 99,99): 7,1 %, no traer. 12400F usado (USD 109,99): la tabla da 31,7 %, pero faltan 2 tiendas recientes: esperar. 5700G usado (USD 159,99): sin precio local de usados.
+- **Sigue en esperar:** no hay unidades nuevas confirmadas (7600X: 1, vista el 03/12; 12400F: 1, vista el 04/12; los dos anuncios siguen publicados hoy) y la demanda no está confirmada (04/12: ningún 7600X ni 12400F suelto en Marketplace; puede ser hueco o falta de interés).
+- Si Santi quiere comprar ya: F1 (poca plata, pasa el peor caso por muy poco). D rinde más, pero antes hay que confirmar que el 7800X3D de USD 298,99 está sellado y cuántos hay. F2 no: peor caso 4,3 %.
+- **SSD 2TB: el "traer" de la tabla no vale** (usa un Netac PCIe Gen3, no es la gama de los locales). Con el Kingston NV3 Gen4 (USD 274,99, precio del 04/12): costo 3.533, 10,3 % a 3.940 y -3,6 % si además bajan el local, suben dólar y courier: **no traer**.
+- RAM DDR4 32GB nueva (17,0 %, peor 3,5 %): esperar. 5800X3D nuevo (5,5 %), 5800XT, SSD 1TB usado (6,7 %): no traer. Los usados con margen alto (12400F, RAM 16GB y 32GB) no tienen 2 tiendas recientes: esperar; las RAM usadas baratas de hoy son de marcas poco conocidas (PUSKILL, Timetec).
 - Rehacer la cuenta el día de la compra.
 
-## RTX 4060 8GB: estado 04/12 (v-3, día 6) · solo recomendación, decide Santi
+## RTX 4060 8GB: estado 05/12 (v-3, día 7) · solo recomendación, decide Santi
 
 - Costo Bs 4.550. Marketplace **Bs 5.100** (ganancia 550, 10,8 %); grupo 5.050 (500, 9,9 %). Piso 4.950 (400, 8,1 %).
-- Tarde (16:40): 290 clics (+16 desde la mañana), 8 chats, ninguno nuevo; 1 sin leer (a la mañana ofrecía 3.000, muy bajo el piso). 6 días sin renovar (renovar ~06/12).
-- Competencia: ninguna otra 4060 suelta más barata a la vista hoy (solo en PC armada). Ayer se vio una 3070 Ti a 5.000. Interés sí, demanda a este precio sin confirmar.
-- **Recomiendo bajar hoy a 5.000 en Marketplace (450, 9,0 %) y 4.950 en el grupo (400, 8,1 %)**: es el día 6 del plan y a 5.100 no cerró. Necesita el OK de Santi (tareas 12-03-28 y -29, sin aprobar). Nunca bajo 4.950.
+- Hoy 16:16 (Marketplace): 317 clics (+27), 9 chats, 1 interesado nuevo que atiende Santi (le escribió Bs 5.050 con envío y prueba; sin respuesta a esa hora), 1 sin leer bajo el piso. Sin venta. No se pudo renovar (queda para el lunes 07/12).
+- Competencia: **5.100 sigue bien**. En la última mirada (04/12) no había otra 4060 suelta, y las gráficas nuevas de tienda vistas el 01/12 cuestan más (RTX 5050 desde 5.660, 5060 desde 6.360). Presionan las usadas de otra serie (03/12: 3060 Ti 4.000 a 5.300, 3070 Ti 5.000). Una MSI 4060 usada a 4.800 se vio el 30/11 y el 02/12; el 04/12 ya no apareció.
+- Pero en 7 días no cerró: el precio compite, la venta a ese precio no está confirmada.
+- **Recomiendo no mover el anuncio hoy** mientras Santi atiende al interesado a 5.050 (con envío, el margen real es menor que 9,9 %: restar lo que cueste). Si no cierra, el lunes 07/12 renovar y bajar a **5.000** en Marketplace (450, 9,0 %) y 4.950 en el grupo (400, 8,1 %), con el OK de Santi. Nunca bajo 4.950.
+- La oferta de Bs 4.990 con envío para los 5 chats que ya habían preguntado valía hasta hoy sábado (tarea 12-03-20).
 
 ## Anterior
 
