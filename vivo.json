@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-07"
  },
- "actualizado": "2026-12-07 10:59",
+ "actualizado": "2026-12-07 11:00",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -38,9 +38,9 @@
    "hora": "10:55"
   },
   "oficina": {
-   "estado": "trabajando",
-   "texto": "Regenerar y publicar la oficina",
-   "hora": "10:59"
+   "estado": "terminó",
+   "texto": "Datos regenerados; sin publicar (permiso)",
+   "hora": "11:00"
   }
  }
 }
