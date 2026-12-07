@@ -36,6 +36,11 @@
    "estado": "terminó",
    "texto": "Sin venta nueva; caja recalculada",
    "hora": "10:55"
+  },
+  "oficina": {
+   "estado": "trabajando",
+   "texto": "Regenerar y publicar la oficina",
+   "hora": "10:59"
   }
  }
 }
