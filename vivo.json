@@ -1,52 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "10:35",
-  "fecha": "2026-12-07",
-  "hasta": "11:01"
+  "desde": "18:02",
+  "fecha": "2026-12-07"
  },
- "actualizado": "2026-12-07 11:01",
- "agentes": {
-  "ebay": {
-   "estado": "terminó",
-   "texto": "1 mediana de vendidos y 3 anuncios revisados",
-   "hora": "10:38"
-  },
-  "wa": {
-   "estado": "terminó",
-   "texto": "2 seguimientos y resumen en el grupo",
-   "hora": "10:42"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX renovada, 1 tienda nueva, demanda AM4",
-   "hora": "10:50"
-  },
-  "cat": {
-   "estado": "terminó",
-   "texto": "21 precios de 4 webs",
-   "hora": "10:53"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "RTX: mantener; 3 candidatos nuevos",
-   "hora": "10:59"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "Sin venta nueva; caja recalculada",
-   "hora": "10:55"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "Datos regenerados; sin publicar (permiso)",
-   "hora": "11:00"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "Aviso enviado a Santi",
-   "hora": "11:01"
-  }
- }
+ "actualizado": "2026-12-07 18:02",
+ "agentes": {}
 }
