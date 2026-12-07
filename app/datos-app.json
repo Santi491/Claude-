@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06 07:54",
+ "generado": "2026-12-06 20:16",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -2122,7 +2122,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 32,
+   "acciones": 34,
    "serie": [
     3,
     10,
@@ -2130,15 +2130,31 @@
     7,
     3,
     2,
-    0
+    2
    ],
-   "ultima": "Informe diario de las 20:00 subido al Doc: RTX 4060 día 7 sin venta (317 clics, 9 chats), gru-2 0/3 por fotos, oficina web sin publicar. 4 tareas nuevas de rutina aprobadas, 3 propuestas esperan OK, 0 mensajes del chat, ",
-   "cuando": "2026-12-05 20:25"
+   "ultima": "Resumen semanal subido al Doc: 7700X vendidos, RTX 4060 día 8 sin venta, objetivos gru-2/gru-3/v-9 sin llegar. 3 tareas de rutina aprobadas, 0 propuestas nuevas, 0 mensajes del chat, 1 nota de libreta cerrada y 1 anotada",
+   "cuando": "2026-12-06 20:25"
+  },
+  {
+   "agente": "ebay",
+   "nombre": "Rastreador eBay",
+   "acciones": 12,
+   "serie": [
+    1,
+    3,
+    2,
+    2,
+    2,
+    1,
+    1
+   ],
+   "ultima": "API: 24 precios nuevos y 24 usados de hoy; 1 corregido (7800X3D usado: el anuncio de USD 250 es delidded/modificado, lo cambié por el de USD 269,99 paymore_bustleton). Dudas: 7600 nuevo USD 261,69 es OEM/Tray. Respuesta ",
+   "cuando": "2026-12-06 07:58"
   },
   {
    "agente": "ana",
    "nombre": "Analista",
-   "acciones": 15,
+   "acciones": 16,
    "serie": [
     1,
     3,
@@ -2146,10 +2162,26 @@
     3,
     3,
     2,
-    0
+    1
    ],
-   "ultima": "Sábado ligero: análisis rehecho (USDT 12,14, cambios de eBay de las 16:16). RTX 4060: Bs 5.100 sigue bien frente a la competencia (margen 10,8 %); no mover hoy; si no cierra, 5.000 el lunes con OK de Santi (9,0 %), nunca",
-   "cuando": "2026-12-05 16:19"
+   "ultima": "Traer (margen sobre venta, 2 u): SSD NVMe 2TB 33,6 % (ojo: Gen3 en eBay, no es la gama local; no vale), 7800X3D 25,4 % (peor 13,6 %), 9600X 20,6 %, 265K 19,2 %, 7600X 19,0 %, 12400F 18,8 %, 9950X3D 18,0 %. Esperar: 7700X",
+   "cuando": "2026-12-06 07:58"
+  },
+  {
+   "agente": "nube",
+   "nombre": "Informe diario",
+   "acciones": 6,
+   "serie": [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ultima": "Revisión diaria hecha: dólar USDT 12,12 (oficial/paralelo del 28/11), eBay API, comparación, análisis, alertas, Excel/PDF del día, informe e informe del día.",
+   "cuando": "2026-12-06 07:58"
   },
   {
    "agente": "pedidos",
@@ -2214,38 +2246,6 @@
    ],
    "ultima": "Sábado ligero: sin chats de negocio sin leer, 2 seguimientos, 0 chats nuevos; grupo: 1 publicación (resumen), 0 consultas, 0 miembros nuevos",
    "cuando": "2026-12-05 16:15"
-  },
-  {
-   "agente": "ebay",
-   "nombre": "Rastreador eBay",
-   "acciones": 11,
-   "serie": [
-    1,
-    3,
-    2,
-    2,
-    2,
-    1,
-    0
-   ],
-   "ultima": "API: 24 precios nuevos y 24 usados; 0 filas corregidas (dudas: 7600 nuevo OEM/Tray, 7800X3D usado delidded)",
-   "cuando": "2026-12-05 07:54"
-  },
-  {
-   "agente": "nube",
-   "nombre": "Informe diario",
-   "acciones": 5,
-   "serie": [
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
-    0
-   ],
-   "ultima": "Revisión diaria hecha: dólar USDT 12.14, Excel/PDF, informe 2026-12-05",
-   "cuando": "2026-12-05 07:54"
   },
   {
    "agente": "dem",
@@ -2534,7 +2534,7 @@
   {
    "parte": "nube",
    "nombre": "Nube · revisión 7:52",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "07:52"
   },
   {
@@ -2552,7 +2552,7 @@
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -7750,6 +7750,33 @@
   },
   {
    "tipo": "plan",
+   "ref": "2026-12-06-1",
+   "agente": "ana",
+   "titulo": "Lunes 07/12: sumar a analisis.md el kit Corsair Vengeance DDR5 32GB (2x16) 6000 CL38 (CMG32GX5M2D6000Z38) con eBay nuevo (USD 450 hoy, tope del cazador 425) y el precio local; decir si conviene con el courier B solo o junto a otras cosas",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-07"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-06-2",
+   "agente": "mkt",
+   "titulo": "Lunes 07/12: contar cuántos miembros nuevos entraron al grupo de clientes y de dónde (solo cantidades) y avanzar gru-3; si hay interesados nuevos en la RTX 4060, pasarlos a Santi el mismo día por el chat",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-07"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-06-3",
+   "agente": "gerente",
+   "titulo": "Lunes 07/12: contar a Santi cómo cerró la semana cada objetivo, cerrar ger-1 y recordarle el OK de precio de la RTX (28, 29 y 35) y la carpeta del proyecto en las tareas programadas",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-07"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-04-3",
    "agente": "wa",
    "titulo": "Sábado ligero (16:00): leer los No leídos, contestar lo pendiente y hacer solo los seguimientos que marque agenda.py respetando la fecha de la ficha (Global PC no hasta ~09/12); resumen de la mañana en el grupo; sin chats nuevos",
@@ -8664,33 +8691,6 @@
    "titulo": "Contestar a las 3 tiendas que escribieron y esperan respuesta (Cyrex Store, EQUIPAMIENTO MODERNO, Importadora ITA): leer el chat, anotar precios y fotos, y responder si hace falta (sin ofrecer ventas)",
    "estado": "hecho",
    "decision": "auto (rutina) · 25/11 16:10-16:15 (wa): Cyrex Store, EQUIPAMIENTO MODERNO e Importadora ITA, chats leídos; sin precios ni fotos nuevas y sin mensaje que contestar (Cyrex solo saludó y debe la respuesta; EQUIPAMIENTO cerró con NOP el 20/11; ITA cerró el 19/11 y avisa si le llega más); no se les escribió",
-   "fecha": "2026-11-25"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-25-15",
-   "agente": "mkt",
-   "titulo": "Publicar los 4 Ryzen 7 7700X en Marketplace a Bs 3350 c/u (nuevos sellados; 20 etiquetas) (precio fijado por Santi en la app; piso Bs 3000), con las fotos de Santi de la PC; avisarle cada interesado el mismo día",
-   "estado": "hecho",
-   "decision": "App 25/11 18:43; Santi en sesión 25/11 20:10: precio Bs 3350, están sellados, 20 etiquetas",
-   "fecha": "2026-11-25"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-25-16",
-   "agente": "mkt",
-   "titulo": "Publicar los 4 Ryzen 7 7700X en Marketplace a Bs 3350 c/u (nuevos sellados; 20 etiquetas) (precio fijado por Santi en la app; piso Bs 3000), con las fotos de Santi de la PC; avisarle cada interesado el mismo día",
-   "estado": "hecho",
-   "decision": "App 25/11 18:43; Santi en sesión 25/11 20:10: precio Bs 3350, están sellados, 20 etiquetas; duplicada de la 15",
-   "fecha": "2026-11-25"
-  },
-  {
-   "tipo": "idea",
-   "ref": "24",
-   "agente": "mkt",
-   "titulo": "Volver a mirar los componentes de Cyrex Store el viernes 27/11, antes de fijar o publicar el precio del 7700X",
-   "estado": "aprobada",
-   "decision": "auto (rutina) Gerente 25/11: tarea 2026-11-25-11",
    "fecha": "2026-11-25"
   }
  ],
@@ -9981,6 +9981,26 @@
    "tipo": "compromiso",
    "fuente": "ronda",
    "resumen": "Lunes 07/12: contarle a Santi cómo cerró la semana cada objetivo y ver si decidió el precio de la RTX 4060 y puso la carpeta del proyecto en las tareas programadas",
+   "vence": "2026-12-07",
+   "estado": "cumplida",
+   "cerrado": "06/12 20:15: 06/12: domingo, repaso semanal en el resumen; precio de la RTX y carpeta siguen sin decisión, se repite el lunes"
+  },
+  {
+   "id": "129",
+   "fecha": "2026-12-06",
+   "tipo": "dato",
+   "fuente": "santi",
+   "resumen": "06/12: el socio vio un kit Corsair Vengeance DDR5 32GB (2x16) 6000 CL38 (CMG32GX5M2D6000Z38) a USD 400 (eBay nuevo hoy USD 450; tope del cazador USD 425). Análisis en sesión: puesto Bs 5.040 a 5.410 según envío y si va con otras cosas en la caja del courier B; margen ~14-20 % vendiendo a Bs 6.300, ~8-13 % a 5.800. Falta: link, vendedor, si es nuevo sellado y si el envío está incluido. No se compró nada",
+   "vence": "2026-12-09",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "130",
+   "fecha": "2026-12-06",
+   "tipo": "compromiso",
+   "fuente": "ronda",
+   "resumen": "Lunes 07/12: contar cómo cerró la semana cada objetivo, repetir OK de precio de la RTX y carpeta del proyecto; revisar kit Corsair DDR5 con el link del socio",
    "vence": "2026-12-07",
    "estado": "abierta",
    "cerrado": ""
@@ -14281,7 +14301,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-05 16:21",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-06 07:54"
+  "armado": "2026-12-06 20:16"
  },
  "clientes": [
   {
@@ -18741,6 +18761,10 @@
  ],
  "informes_nube": [
   {
+   "fecha": "2026-12-06",
+   "ruta": "informes/2026-12-06.md"
+  },
+  {
    "fecha": "2026-12-05",
    "ruta": "informes/2026-12-05.md"
   },
@@ -18855,10 +18879,6 @@
   {
    "fecha": "2026-11-06",
    "ruta": "informes/2026-11-06.md"
-  },
-  {
-   "fecha": "2026-11-05",
-   "ruta": "informes/2026-11-05.md"
   }
  ],
  "catalogos": [
@@ -30514,12 +30534,6 @@
   "respondieron": 30,
   "serie": [
    {
-    "fecha": "2026-11-13",
-    "nuevos": 0,
-    "respuestas": 14.0,
-    "con_precio": 5.0
-   },
-   {
     "fecha": "2026-11-14",
     "nuevos": 0,
     "respuestas": 0,
@@ -30637,6 +30651,12 @@
     "fecha": "2026-12-05",
     "nuevos": 1.0,
     "respuestas": 1.0,
+    "con_precio": 0
+   },
+   {
+    "fecha": "2026-12-06",
+    "nuevos": 0,
+    "respuestas": 0,
     "con_precio": 0
    }
   ]
@@ -30907,16 +30927,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-07",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-12-06",
+   "fecha": "2026-12-07",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2026-12-07",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-06",
@@ -30933,10 +30960,10 @@
    "carpeta": "Tabla diaria"
   },
   {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
+   "titulo": "Informe diario 2026-12-06",
+   "tipo": "Informe de la nube",
    "fecha": "2026-12-06",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/informes/2026-12-06.md",
    "carpeta": "Informes"
   },
   {
@@ -31176,16 +31203,14 @@
    "fecha": "2026-11-24",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-11-24.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Informe diario 2026-11-24",
-   "tipo": "Informe de la nube",
-   "fecha": "2026-11-24",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/informes/2026-11-24.md",
-   "carpeta": "Informes"
   }
  ],
  "informes": [
+  {
+   "fecha": "2026-12-06",
+   "tipo": "semanal",
+   "url": "https://docs.google.com/document/d/1DMlXu_K9b8qdV1ZVMBfGiuPqUv4ZW8WHXkNZs_dxIyE/edit"
+  },
   {
    "fecha": "2026-12-05",
    "tipo": "diario",
@@ -31330,11 +31355,6 @@
    "fecha": "2026-11-06",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1lUjtSvLreEeDvBTnMkPhNkWUu3Udcn5nlq0NnS6vRdw/edit"
-  },
-  {
-   "fecha": "2026-11-05",
-   "tipo": "diario",
-   "url": "https://docs.google.com/document/d/1FSD2POCC0aZVUJfOihk4ufpLIlj1iQQR4ocXMFST_sE/edit"
   }
  ],
  "memoria": [
@@ -31808,11 +31828,18 @@
    "fecha": "2026-12-03"
   },
   {
-   "id": "128",
+   "id": "129",
+   "tipo": "dato",
+   "resumen": "06/12: el socio vio un kit Corsair Vengeance DDR5 32GB (2x16) 6000 CL38 (CMG32GX5M2D6000Z38) a USD 400 (eBay nuevo hoy USD 450; tope del cazador USD 425). Análisis en sesión: puesto Bs 5.040 a 5.410 según envío y si va con otras cosas en la caja del courier B; margen ~14-20 % vendiendo a Bs 6.300, ~8-13 % a 5.800. Falta: link, vendedor, si es nuevo sellado y si el envío está incluido. No se compró nada",
+   "vence": "2026-12-09",
+   "fecha": "2026-12-06"
+  },
+  {
+   "id": "130",
    "tipo": "compromiso",
-   "resumen": "Lunes 07/12: contarle a Santi cómo cerró la semana cada objetivo y ver si decidió el precio de la RTX 4060 y puso la carpeta del proyecto en las tareas programadas",
+   "resumen": "Lunes 07/12: contar cómo cerró la semana cada objetivo, repetir OK de precio de la RTX y carpeta del proyecto; revisar kit Corsair DDR5 con el link del socio",
    "vence": "2026-12-07",
-   "fecha": "2026-12-05"
+   "fecha": "2026-12-06"
   }
  ],
  "chat": [
@@ -33111,10 +33138,10 @@
   },
   {
    "fecha": "2026-12-06",
-   "nube": "pendiente",
+   "nube": "ok",
    "manana": "no toca",
    "pc": "no toca",
-   "gerente": "pendiente"
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -33139,22 +33166,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Si la RTX no se cierra, decide antes del lunes si baja a Bs 5.000 (grupo 4.950): apruebo 28 29 35",
-   "por_que": "317 clics y 9 chats sin venta; el piso es Bs 4.950",
+   "texto": "Da el OK al precio de la RTX 4060: Bs 5.000 (grupo 4.950) con apruebo 28 29 35",
+   "por_que": "Día 8 sin venta, 317 clics y 9 chats; el piso es Bs 4.950",
    "accion": "venta"
   },
   {
-   "texto": "Ponle la carpeta agente-importacion a las tareas programadas en la app de Claude",
-   "por_que": "La web sigue en la versión del 02/12 y las ofertas con foto del grupo van 0 de 3",
+   "texto": "Ponle la carpeta agente-importacion a las tareas programadas de las rondas",
+   "por_que": "Sin eso la oficina web sigue en la versión del 02/12 y las ofertas con foto van 0 de 3",
    "accion": "tarea"
   },
   {
-   "texto": "Confirma que ninguno de los 5 miembros del grupo de clientes es una tienda",
-   "por_que": "WhatsApp lo preguntó el 04/12 y el grupo es solo para clientes finales",
-   "accion": ""
+   "texto": "Pásale al Analista el link del kit Corsair DDR5 que vio tu socio",
+   "por_que": "Hasta confirmar sellado y vendedor no se puede decir si conviene",
+   "accion": "compra"
   }
  ],
- "recomendaciones_cuando": "2026-12-05 20:25",
+ "recomendaciones_cuando": "2026-12-06 20:20",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
