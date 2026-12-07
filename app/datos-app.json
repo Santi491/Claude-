@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07 10:59",
+ "generado": "2026-12-07 18:12",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -849,24 +849,6 @@
    "via": "B 1 kg"
   },
   {
-   "producto": "Intel Core Ultra 7 265K",
-   "condicion": "nuevo",
-   "ebay_usd": 249.99,
-   "costo_bs": 3226,
-   "local_bs": 4210,
-   "sugerido_bs": 3990,
-   "margen": 19.1,
-   "peor": 6.3,
-   "recomendacion": "traer",
-   "por_que": "aguanta el peor caso (6.3 %)",
-   "link": "https://www.ebay.com/itm/267864864298",
-   "courier_usd": 16.0,
-   "tc": 12.13,
-   "ganancia_bs": 764,
-   "precios_locales": 11,
-   "via": "B 1 kg"
-  },
-  {
    "producto": "Intel Core i5-12400F",
    "condicion": "nuevo",
    "ebay_usd": 127.39,
@@ -905,18 +887,18 @@
   {
    "producto": "RAM DDR4 16GB (2x8) 3200",
    "condicion": "usado",
-   "ebay_usd": 59.99,
-   "costo_bs": 900,
+   "ebay_usd": 71.04,
+   "costo_bs": 1038,
    "local_bs": 1590,
    "sugerido_bs": 1510,
-   "margen": 40.4,
-   "peor": 28.7,
+   "margen": 31.2,
+   "peor": 18.1,
    "recomendacion": "esperar",
    "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
-   "link": "https://www.ebay.com/itm/377710428724",
-   "courier_usd": 14.2,
+   "link": "https://www.ebay.com/itm/407418080364",
+   "courier_usd": 14.55,
    "tc": 12.13,
-   "ganancia_bs": 610,
+   "ganancia_bs": 472,
    "precios_locales": 2,
    "via": "A"
   },
@@ -990,6 +972,24 @@
    "tc": 12.13,
    "ganancia_bs": 595,
    "precios_locales": 18,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "Intel Core Ultra 7 265K",
+   "condicion": "nuevo",
+   "ebay_usd": 258.29,
+   "costo_bs": 3327,
+   "local_bs": 4210,
+   "sugerido_bs": 3990,
+   "margen": 16.6,
+   "peor": 3.4,
+   "recomendacion": "esperar",
+   "por_que": "el peor caso lo deja en 3.4 %",
+   "link": "https://www.ebay.com/itm/257880879477",
+   "courier_usd": 16.0,
+   "tc": 12.13,
+   "ganancia_bs": 663,
+   "precios_locales": 11,
    "via": "B 1 kg"
   },
   {
@@ -1085,18 +1085,18 @@
   {
    "producto": "Ryzen 7 7700X",
    "condicion": "usado",
-   "ebay_usd": 150.0,
-   "costo_bs": 2014,
+   "ebay_usd": 149.99,
+   "costo_bs": 2013,
    "local_bs": 3687,
    "sugerido_bs": 3500,
    "margen": 42.5,
    "peor": 32.9,
    "recomendacion": "sin datos",
    "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/840197887266",
+   "link": "https://www.ebay.com/itm/117560866905",
    "courier_usd": 16.0,
    "tc": 12.13,
-   "ganancia_bs": 1486,
+   "ganancia_bs": 1487,
    "precios_locales": 18,
    "via": "B 1 kg"
   },
@@ -1191,6 +1191,24 @@
    "via": "A"
   },
   {
+   "producto": "Ryzen 7 5700G",
+   "condicion": "usado",
+   "ebay_usd": 136.68,
+   "costo_bs": 1890,
+   "local_bs": 2647,
+   "sugerido_bs": 2510,
+   "margen": 24.7,
+   "peor": 11.8,
+   "recomendacion": "sin datos",
+   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
+   "link": "https://www.ebay.com/itm/860213370670",
+   "courier_usd": 19.1,
+   "tc": 12.13,
+   "ganancia_bs": 620,
+   "precios_locales": 10,
+   "via": "A"
+  },
+  {
    "producto": "Intel Core i5-14400F",
    "condicion": "usado",
    "ebay_usd": 129.99,
@@ -1245,24 +1263,6 @@
    "via": "B 1 kg"
   },
   {
-   "producto": "Ryzen 5 5600X",
-   "condicion": "usado",
-   "ebay_usd": 114.85,
-   "costo_bs": 1604,
-   "local_bs": 2106,
-   "sugerido_bs": 2000,
-   "margen": 19.8,
-   "peor": 5.8,
-   "recomendacion": "sin datos",
-   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/880186878695",
-   "courier_usd": 17.35,
-   "tc": 12.13,
-   "ganancia_bs": 396,
-   "precios_locales": 2,
-   "via": "A"
-  },
-  {
    "producto": "Intel Core Ultra 7 265K",
    "condicion": "usado",
    "ebay_usd": 249.99,
@@ -1299,40 +1299,40 @@
    "via": "B 1 kg"
   },
   {
-   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+   "producto": "Ryzen 5 5600X",
    "condicion": "usado",
-   "ebay_usd": 400.73,
-   "costo_bs": 5055,
-   "local_bs": 6200,
-   "sugerido_bs": 5890,
-   "margen": 14.2,
-   "peor": 1.0,
+   "ebay_usd": 119.99,
+   "costo_bs": 1679,
+   "local_bs": 2106,
+   "sugerido_bs": 2000,
+   "margen": 16.1,
+   "peor": 1.4,
    "recomendacion": "sin datos",
    "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/801010734098",
-   "courier_usd": 16.0,
+   "link": "https://www.ebay.com/itm/860213145576",
+   "courier_usd": 18.4,
    "tc": 12.13,
-   "ganancia_bs": 835,
-   "precios_locales": 4,
-   "via": "B 1 kg"
+   "ganancia_bs": 321,
+   "precios_locales": 2,
+   "via": "A"
   },
   {
-   "producto": "Ryzen 7 5700G",
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "condicion": "usado",
-   "ebay_usd": 160.93,
-   "costo_bs": 2205,
-   "local_bs": 2647,
-   "sugerido_bs": 2510,
-   "margen": 12.2,
-   "peor": -2.8,
+   "ebay_usd": 415.0,
+   "costo_bs": 5228,
+   "local_bs": 6200,
+   "sugerido_bs": 5890,
+   "margen": 11.2,
+   "peor": -2.4,
    "recomendacion": "sin datos",
    "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/377710619347",
-   "courier_usd": 20.85,
+   "link": "https://www.ebay.com/itm/257888076135",
+   "courier_usd": 16.0,
    "tc": 12.13,
-   "ganancia_bs": 305,
-   "precios_locales": 10,
-   "via": "A"
+   "ganancia_bs": 662,
+   "precios_locales": 4,
+   "via": "B 1 kg"
   },
   {
    "producto": "Ryzen 9 9950X",
@@ -1784,8 +1784,8 @@
     "producto": "Intel Core Ultra 7 265K",
     "tope_usd": 264,
     "mediana_bs": 4220,
-    "hoy_usd": 249.99,
-    "link": "https://www.ebay.com/itm/267864864298",
+    "hoy_usd": 258.29,
+    "link": "https://www.ebay.com/itm/257880879477",
     "bajo_tope": true
    },
    {
@@ -1956,6 +1956,15 @@
   },
   {
    "tipo": "necesidad",
+   "ref": "76",
+   "agente": "mkt",
+   "fecha": "2026-12-07",
+   "titulo": "Decidir las 'Ofertas de la semana por pedido': ningún grupo de PC dice permitir tiendas o importadores. ¿Publicamos en los que no lo dicen ni exigen precio (Zona Gamer, Comunidad Ryzen, PC GAMER COMPRA Y VENTA, entre otros) o se deja?",
+   "detalle": "Hacer la publicación semanal que hace crecer el grupo de clientes (tarea 2026-12-03-23)",
+   "plazo": ""
+  },
+  {
+   "tipo": "necesidad",
    "ref": "74",
    "agente": "fin",
    "fecha": "2026-12-04",
@@ -1979,8 +1988,8 @@
    "fecha": "2026-12-03",
    "titulo": "Día 6: bajar la RTX 4060 de Bs 5.100 a Bs 5.000 en Marketplace (línea del grupo: 4.950) y anotarlo en publicaciones.csv; solo con el OK de Santi, nunca bajo 4.950",
    "detalle": "Analista 03/12 tarde: 259 clics y sin venta; meta venderla antes del 05/12",
-   "plazo": "2026-12-07",
-   "fecha_para": "2026-12-07"
+   "plazo": "2026-12-12",
+   "fecha_para": "2026-12-10"
   },
   {
    "tipo": "plan",
@@ -1989,8 +1998,8 @@
    "fecha": "2026-12-03",
    "titulo": "Después de la 28: RTX 4060 en el grupo de clientes a Bs 4.950 (precio de grupo); solo con el OK de Santi",
    "detalle": "Precio de grupo = Bs 50 menos que Marketplace, sin bajar del piso 4.950",
-   "plazo": "2026-12-07",
-   "fecha_para": "2026-12-07"
+   "plazo": "2026-12-12",
+   "fecha_para": "2026-12-10"
   },
   {
    "tipo": "plan",
@@ -1999,8 +2008,8 @@
    "fecha": "2026-12-03",
    "titulo": "Día 6 de la RTX 4060: dejar listo para Santi el cierre (lista de quienes preguntaron o guardaron, texto con fecha límite y post final del grupo); publicar solo con su OK de precio (tareas 28 y 29)",
    "detalle": "Plan de venta, día 6: 259 clics y 6 chats, sin venta; piso Bs 4.950 y meta de vender antes del sábado 05/12",
-   "plazo": "2026-12-07",
-   "fecha_para": "2026-12-07"
+   "plazo": "2026-12-12",
+   "fecha_para": "2026-12-10"
   },
   {
    "tipo": "necesidad",
@@ -2147,41 +2156,41 @@
  ],
  "equipo": [
   {
-   "agente": "ana",
-   "nombre": "Analista",
-   "acciones": 17,
+   "agente": "ebay",
+   "nombre": "Rastreador eBay",
+   "acciones": 14,
    "serie": [
     3,
-    3,
-    3,
-    3,
+    2,
+    2,
     2,
     1,
-    2
+    1,
+    3
    ],
-   "ultima": "Traer (margen): 7800X3D 25,4 %, 9600X 20,8 %, 7600X 19,3 %. 5800XT ya no (8,8 %, el de USD 175 se agotó). Kit Corsair 6000 CL38: no a USD 456. Candidatos: 14900K, 285K, 225F. RTX 4060: mantener 5.100 hasta el 10/12. La a",
-   "cuando": "2026-12-07 11:05"
+   "ultima": "Revisión de anuncios del día: 49 revisados, 6 cambiaron y se reemplazaron",
+   "cuando": "2026-12-07 18:12"
   },
   {
-   "agente": "fin",
-   "nombre": "Finanzas",
-   "acciones": 10,
+   "agente": "ana",
+   "nombre": "Analista",
+   "acciones": 18,
    "serie": [
-    2,
-    2,
-    2,
+    3,
+    3,
+    3,
+    3,
     2,
     1,
-    0,
-    1
+    3
    ],
-   "ultima": "Ronda mañana 07/12: sin venta ni reserva avisadas por Santi (chat y actividad sin aviso); ventas.csv sin cambios; tarea 2026-12-05-5 no marcada hecho. Caja: cobrado Bs 12.000, invertido Bs 15.170, neta Bs -3.170; RTX 406",
-   "cuando": "2026-12-07 10:55"
+   "ultima": "Comparación y reportes recalculados. No se envió la alerta 5700G usado +23%: revisar contra qué precio local compara antes de decidir con ella",
+   "cuando": "2026-12-07 18:12"
   },
   {
    "agente": "pedidos",
    "nombre": "Pedidos",
-   "acciones": 9,
+   "acciones": 10,
    "serie": [
     1,
     2,
@@ -2189,15 +2198,31 @@
     2,
     1,
     0,
-    1
+    2
    ],
-   "ultima": "Mañana: sin pedidos en camino (todos entregados): no se lanzó el agente Pedidos",
-   "cuando": "2026-12-07 10:54"
+   "ultima": "Sin pedidos activos",
+   "cuando": "2026-12-07 18:12"
+  },
+  {
+   "agente": "fin",
+   "nombre": "Finanzas",
+   "acciones": 11,
+   "serie": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    0,
+    2
+   ],
+   "ultima": "5 unidades compradas, 4 vendidas, 1 RTX 4060 en stock, ganancia real Bs 1.380",
+   "cuando": "2026-12-07 18:12"
   },
   {
    "agente": "mkt",
    "nombre": "Marketplace",
-   "acciones": 15,
+   "acciones": 16,
    "serie": [
     3,
     3,
@@ -2205,15 +2230,15 @@
     2,
     1,
     0,
-    2
+    3
    ],
-   "ultima": "Catálogos: Cyrex y Geek revisadas, sin RTX 4060; RTX 5060 desde Bs 5.810 (Geek). Infobest sin productos en su web.",
-   "cuando": "2026-12-07 10:53"
+   "ultima": "Tarde: RTX 397 clics (+11), 10 chats, ninguno nuevo. Ofertas de la semana: no se publicó; revisadas las reglas de los grupos de PC y ninguno dice permitir tiendas o importadores (varios exigen precio y foto real). Se pid",
+   "cuando": "2026-12-07 18:10"
   },
   {
    "agente": "dem",
    "nombre": "Analista de demanda",
-   "acciones": 9,
+   "acciones": 10,
    "serie": [
     2,
     2,
@@ -2221,31 +2246,15 @@
     2,
     0,
     0,
-    1
-   ],
-   "ultima": "Demanda AM4: sin cambios de oferta salvo 1 5600X usado nuevo (sin precio) y el 5500 de 1.450 marcado Agotado. 5700X desde 2.400; DDR4 2x16 desde 2.500. RTX 4060 sin competencia. 0 busco.",
-   "cuando": "2026-12-07 10:50"
-  },
-  {
-   "agente": "ebay",
-   "nombre": "Rastreador eBay",
-   "acciones": 13,
-   "serie": [
-    3,
-    2,
-    2,
-    2,
-    1,
-    1,
     2
    ],
-   "ultima": "tarea 2026-12-05-1 hecha: 7800X3D sellado (2 disp.), 7600X 1 disp., 12400F sin cantidad; ventas: 1 de 5 (7800X3D usado mediana 253,50)",
-   "cuando": "2026-12-07 10:45"
+   "ultima": "Tarde: AM4 ya contado a las 11:00 (sin repetir). Búsqueda de 'busco' en 3 grupos de PC: 1 (GTX 980), ninguno de AM4.",
+   "cuando": "2026-12-07 18:10"
   },
   {
    "agente": "wa",
    "nombre": "WhatsApp",
-   "acciones": 11,
+   "acciones": 12,
    "serie": [
     2,
     3,
@@ -2253,10 +2262,26 @@
     2,
     1,
     0,
+    2
+   ],
+   "ultima": "Tarde 07/12: 3 chats sin leer revisados (1 tienda respondió que no tiene; contestada); 1 chat nuevo (Infobest, saludo automático; 1 del día); sin seguimientos; grupo: sin consultas ni compradores, sin ofertas por pedido ",
+   "cuando": "2026-12-07 18:07"
+  },
+  {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 32,
+   "serie": [
+    10,
+    7,
+    7,
+    3,
+    2,
+    2,
     1
    ],
-   "ultima": "Mañana 07/12: sin chats de negocio sin leer; 2 seguimientos (Win Tecnologías, Pixel & Core); 0 chats nuevos; resumen en el grupo; RTX con foto y por pedido sin publicar (foto rechazada por permiso); 1 solicitud de ingres",
-   "cuando": "2026-12-07 10:43"
+   "ultima": "Fin de ronda del lunes: cierre semanal de objetivos y aviso enviado; verificar todo sin errores; OK de la RTX movido al 10/12; tareas de código de local y foto del grupo al 08/12; ger-1 cerrado; 3 recomendaciones. Sin vi",
+   "cuando": "2026-12-07 11:01"
   },
   {
    "agente": "nube",
@@ -2273,22 +2298,6 @@
    ],
    "ultima": "Revisión diaria hecha: dólar USDT 12,13, Excel y PDF, informe del día",
    "cuando": "2026-12-07 07:55"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 31,
-   "serie": [
-    10,
-    7,
-    7,
-    3,
-    2,
-    2,
-    0
-   ],
-   "ultima": "Resumen semanal subido al Doc: 7700X vendidos, RTX 4060 día 8 sin venta, objetivos gru-2/gru-3/v-9 sin llegar. 3 tareas de rutina aprobadas, 0 propuestas nuevas, 0 mensajes del chat, 1 nota de libreta cerrada y 1 anotada",
-   "cuando": "2026-12-06 20:25"
   }
  ],
  "objetivos": [
@@ -2335,18 +2344,6 @@
    "objetivo": "Mediana de ventas completadas de los 5 mejores productos cada semana (tipo vendido)",
    "meta": "5",
    "avance": 1,
-   "hasta": "2026-12-06",
-   "cumplido": false,
-   "vencido": false,
-   "estado": ""
-  },
-  {
-   "id": "ger-1",
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "objetivo": "Contarle a Santi cada lunes el avance de cada objetivo y avisarle cuando cambie la etapa",
-   "meta": "1",
-   "avance": null,
    "hasta": "2026-12-06",
    "cumplido": false,
    "vencido": false,
@@ -2519,13 +2516,13 @@
   {
    "parte": "manana",
    "nombre": "PC · ronda 10:30",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "10:30"
   },
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "pendiente",
+   "estado": "en curso",
    "hora": "16:00"
   },
   {
@@ -7677,6 +7674,15 @@
  "decididas": [
   {
    "tipo": "plan",
+   "ref": "2026-12-05-5",
+   "agente": "fin",
+   "titulo": "Lunes 07/12: registrar la venta o reserva de la RTX 4060 el mismo día que Santi la avise y recalcular caja y plata para el segundo pedido",
+   "estado": "aprobado",
+   "decision": "auto (rutina) · Gerente 07/12: sin venta avisada; sigue abierta",
+   "fecha": "2026-12-10"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-03-24",
    "agente": "wa",
    "titulo": "Miércoles 09/12: primera publicación de contenido útil en el grupo (\"¿Qué PC armo con Bs X?\") y contestar las dudas en el grupo (skill whatsapp)",
@@ -7690,8 +7696,8 @@
    "agente": "local",
    "titulo": "Que ebay.py descarte RAM de laptop (SO-DIMM) y kits mezclados al buscar RAM de escritorio, y los anuncios cuyo número de parte no es del modelo (12400 sin F)",
    "estado": "aprobado",
-   "decision": "auto (rutina) · reprogramada Gerente 02/12 al 03/12 (código de local, no hecha en la ronda) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12",
-   "fecha": "2026-12-07"
+   "decision": "auto (rutina) · reprogramada Gerente 02/12 al 03/12 (código de local, no hecha en la ronda) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12",
+   "fecha": "2026-12-08"
   },
   {
    "tipo": "plan",
@@ -7699,8 +7705,44 @@
    "agente": "wa",
    "titulo": "Si la sesión ya tiene acceso a fotos-privadas: publicar en el grupo la RTX 4060 con foto y la 1ª oferta por pedido (≥15 %, con foto); si no, no se rodea y se avisa a Santi",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 02/12: sigue sin permiso de fotos-privadas en la sesión; reprogramada al 03/12 · 02/12 16:21 wa: un intento de file_upload desde fotos-privadas, rechazado (la sesión no puede leer la carpeta); no se rodeó ni se publicó · 03/12 10:40 wa: un intento de file_upload, rechazado; stock salió sin foto; oferta por pedido pendiente del segundo turno · Gerente 03/12: reprogramada al 04/12; la sesión de la ronda sigue sin poder leer las fotos (necesidad abierta, Santi) · 03/12 16:20 wa: un intento de file_upload desde fotos-privadas\\grupo, rechazado (la sesión no puede leer la carpeta para subir); no se rodeó; ofertas por pedido NO publicadas · 04/12 10:43 wa: un intento de file_upload, rechazado; RTX con foto y oferta por pedido NO publicadas; sigue 0/3 · Gerente 04/12: reprogramada al 07/12; depende de la carpeta en las tareas programadas · 07/12 10:41 wa: un intento de file_upload, rechazado; no se rodeó; RTX con foto y oferta por pedido NO publicadas (sin oferta verificada de hoy)",
-   "fecha": "2026-12-07"
+   "decision": "auto (rutina) · Gerente 02/12: sigue sin permiso de fotos-privadas en la sesión; reprogramada al 03/12 · 02/12 16:21 wa: un intento de file_upload desde fotos-privadas, rechazado (la sesión no puede leer la carpeta); no se rodeó ni se publicó · 03/12 10:40 wa: un intento de file_upload, rechazado; stock salió sin foto; oferta por pedido pendiente del segundo turno · Gerente 03/12: reprogramada al 04/12; la sesión de la ronda sigue sin poder leer las fotos (necesidad abierta, Santi) · 03/12 16:20 wa: un intento de file_upload desde fotos-privadas\\grupo, rechazado (la sesión no puede leer la carpeta para subir); no se rodeó; ofertas por pedido NO publicadas · 04/12 10:43 wa: un intento de file_upload, rechazado; RTX con foto y oferta por pedido NO publicadas; sigue 0/3 · Gerente 04/12: reprogramada al 07/12; depende de la carpeta en las tareas programadas · 07/12 10:41 wa: un intento de file_upload, rechazado; no se rodeó; RTX con foto y oferta por pedido NO publicadas (sin oferta verificada de hoy) · Gerente 07/12: sin acceso a fotos-privadas; reprogramada al 08/12 (falta la carpeta del proyecto)",
+   "fecha": "2026-12-08"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-02-6",
+   "agente": "local",
+   "titulo": "Que analista.py --md conserve las secciones escritas a mano de analisis.md (propuesta del segundo pedido y RTX 4060) al regenerar",
+   "estado": "aprobado",
+   "decision": "auto (rutina) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 03/12 tarde: volvió a pasar (analisis.md regenerado 16:32 sin las secciones escritas a mano de hoy); sube a prioridad alta · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12",
+   "fecha": "2026-12-08"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-03-26",
+   "agente": "local",
+   "titulo": "Que analista.py cuente una sola vez por tienda aunque cambie la fuente (web / WhatsApp)",
+   "estado": "aprobado",
+   "decision": "auto (rutina) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12",
+   "fecha": "2026-12-08"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-04-1",
+   "agente": "local",
+   "titulo": "Que cazador.py muestre la ayuda con --help y no busque ni avise si recibe una opción que no conoce",
+   "estado": "aprobado",
+   "decision": "auto (rutina) · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12",
+   "fecha": "2026-12-08"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-04-5",
+   "agente": "local",
+   "titulo": "Que agenda.py respete la fecha de la ficha (\"no escribir hasta DD/MM\") antes de marcar un seguimiento; y que tampoco marque seguimiento si nuestro último mensaje solo agradece o cierra la charla",
+   "estado": "aprobado",
+   "decision": "auto (rutina) · Gerente 05/12: no hecha (código de local); reprogramada al 07/12 y sumada la idea de wa del 05/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12",
+   "fecha": "2026-12-08"
   },
   {
    "tipo": "plan",
@@ -7709,15 +7751,6 @@
    "titulo": "Seguimiento de demanda AM4 en cada ronda completa hasta el 19/12: contar en Marketplace Cochabamba (Quillacollo y Sacaba aparte) los anuncios de Ryzen 7 5800X3D, 5800XT, 5700X, 5700G y 5700X3D; Ryzen 5 5600X, 5600G, 5600 y 5500; RAM DDR4 32GB (2x16) 3200 (nuevos, desaparecidos, precio mínimo y mediano) en demanda.csv, y los posts 'busco'. El viernes, ranking de cuáles se mueven más (demanda.py) en actividad.csv",
    "estado": "aprobado",
    "decision": "Sesión Mac 02/12 · 02/12 tarde dem: primer conteo AM4 en demanda.csv (5700X 3, 5700G 2, 5800X3D 2, 5600G 1, 5500 1, DDR4 32GB 1; 5800XT, 5700X3D, 5600X, 5600: 0; 0 busco) · 03/12 11:06 dem: conteo del día en demanda.csv y demanda.py corrido (sigue cada ronda completa hasta el 19/12) · 03/12 16:25 dem: revisión de anuncios de 24 h: sin cambios AM4 ni DDR4 2x16 desde la mañana; 0 busco · Gerente 03/12 tarde: sigue el 04/12 · 04/12 dem: conteo del día y ranking del viernes en actividad.csv; sin desaparecidos desde el 02/12 · 04/12 tarde dem: anuncios de 24 h sin procesadores sueltos nuevos y sin DDR4 2x16 distinta de la ya contada; sin filas nuevas · Gerente 04/12: sigue en la próxima ronda completa (07/12) · 07/12 dem: conteo del día en demanda.csv; sigue hasta el 19/12",
-   "fecha": "2026-12-07"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-02-6",
-   "agente": "local",
-   "titulo": "Que analista.py --md conserve las secciones escritas a mano de analisis.md (propuesta del segundo pedido y RTX 4060) al regenerar",
-   "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 03/12 tarde: volvió a pasar (analisis.md regenerado 16:32 sin las secciones escritas a mano de hoy); sube a prioridad alta · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12",
    "fecha": "2026-12-07"
   },
   {
@@ -7731,38 +7764,11 @@
   },
   {
    "tipo": "plan",
-   "ref": "2026-12-03-26",
-   "agente": "local",
-   "titulo": "Que analista.py cuente una sola vez por tienda aunque cambie la fuente (web / WhatsApp)",
-   "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12",
-   "fecha": "2026-12-07"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-04-1",
-   "agente": "local",
-   "titulo": "Que cazador.py muestre la ayuda con --help y no busque ni avise si recibe una opción que no conoce",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
-   "fecha": "2026-12-07"
-  },
-  {
-   "tipo": "plan",
    "ref": "2026-12-04-2",
    "agente": "mkt",
    "titulo": "Renovar el anuncio de la RTX 4060: el sábado 05/12 si ya deja; si no, el lunes 07/12 (el domingo no se trabaja)",
    "estado": "hecho",
    "decision": "auto (rutina) · 05/12 16:16 mkt: Facebook aún no deja renovar (falta 1 día); queda para el lunes 07/12 · 07/12 mkt: anuncio renovado sin cambiar precio",
-   "fecha": "2026-12-07"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-04-5",
-   "agente": "local",
-   "titulo": "Que agenda.py respete la fecha de la ficha (\"no escribir hasta DD/MM\") antes de marcar un seguimiento; y que tampoco marque seguimiento si nuestro último mensaje solo agradece o cierra la charla",
-   "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 05/12: no hecha (código de local); reprogramada al 07/12 y sumada la idea de wa del 05/12",
    "fecha": "2026-12-07"
   },
   {
@@ -7803,15 +7809,6 @@
   },
   {
    "tipo": "plan",
-   "ref": "2026-12-05-5",
-   "agente": "fin",
-   "titulo": "Lunes 07/12: registrar la venta o reserva de la RTX 4060 el mismo día que Santi la avise y recalcular caja y plata para el segundo pedido",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
-   "fecha": "2026-12-07"
-  },
-  {
-   "tipo": "plan",
    "ref": "2026-12-06-1",
    "agente": "ana",
    "titulo": "Lunes 07/12: sumar a analisis.md el kit Corsair Vengeance DDR5 32GB (2x16) 6000 CL38 (CMG32GX5M2D6000Z38) con eBay nuevo (USD 450 hoy, tope del cazador 425) y el precio local; decir si conviene con el courier B solo o junto a otras cosas",
@@ -7833,8 +7830,8 @@
    "ref": "2026-12-06-3",
    "agente": "gerente",
    "titulo": "Lunes 07/12: contar a Santi cómo cerró la semana cada objetivo, cerrar ger-1 y recordarle el OK de precio de la RTX (28, 29 y 35) y la carpeta del proyecto en las tareas programadas",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "hecho",
+   "decision": "auto (rutina) · Gerente 07/12: mensaje enviado por Telegram con el cierre de la semana, el OK de la RTX y la carpeta; ger-1 cerrado",
    "fecha": "2026-12-07"
   },
   {
@@ -9984,8 +9981,8 @@
    "fuente": "santi",
    "resumen": "Santi 03/12 (corrige la 117): la RTX 4060 baja a Bs 5.100 en Marketplace, no a 4.990. Bs 4.990 con envío fue solo la oferta privada a los 5 chats hasta el sábado 05/12",
    "vence": "2026-12-05",
-   "estado": "abierta",
-   "cerrado": ""
+   "estado": "descartada",
+   "cerrado": "07/12 11:01: la oferta privada venció el 05/12"
   },
   {
    "id": "123",
@@ -10064,71 +10061,21 @@
    "fuente": "ronda",
    "resumen": "Lunes 07/12: contar cómo cerró la semana cada objetivo, repetir OK de precio de la RTX y carpeta del proyecto; revisar kit Corsair DDR5 con el link del socio",
    "vence": "2026-12-07",
+   "estado": "cumplida",
+   "cerrado": "07/12 11:01: 07/12: cierre semanal, OK de la RTX y carpeta en el mensaje; kit Corsair revisado por el Analista (no conviene a USD 456)"
+  },
+  {
+   "id": "131",
+   "fecha": "2026-12-07",
+   "tipo": "compromiso",
+   "fuente": "ronda",
+   "resumen": "Jueves 10/12: si la RTX 4060 sigue sin venderse, pedir a Santi el OK para bajar a Bs 5.000 (grupo 4.950)",
+   "vence": "2026-12-10",
    "estado": "abierta",
    "cerrado": ""
   }
  ],
  "movimientos": [
-  {
-   "fecha": "2026-12-02",
-   "tipo": "local",
-   "producto": "Ryzen 7 5800XT",
-   "concepto": "Tienda · La Baticueva-Tec",
-   "detalle": "nuevo",
-   "valor": 4211.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-12-02",
-   "tipo": "local",
-   "producto": "RAM DDR4 32GB (2x16) 3200",
-   "concepto": "Tienda · i-Trendy",
-   "detalle": "no cuenta: otro modelo (1x32GB ADATA) · no cuenta para el cálculo",
-   "valor": 2970.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-12-02",
-   "tipo": "local",
-   "producto": "RAM DDR4 16GB (2x8) 3200",
-   "concepto": "Tienda · i-Trendy",
-   "detalle": "no cuenta: falta confirmar tipo, kit 2x8 y velocidad · no cuenta para el cálculo",
-   "valor": 1590.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-12-02",
-   "tipo": "local",
-   "producto": "Ryzen 7 5800X3D",
-   "concepto": "Marketplace",
-   "detalle": "nuevo",
-   "valor": 4900.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-12-02",
-   "tipo": "local",
-   "producto": "Ryzen 7 5700X",
-   "concepto": "Marketplace",
-   "detalle": "nuevo/sin dato",
-   "valor": 2560.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-12-02",
-   "tipo": "local",
-   "producto": "Ryzen 7 5700X",
-   "concepto": "Marketplace",
-   "detalle": "nuevo/sin dato (oferta)",
-   "valor": 2650.0,
-   "antes": null,
-   "moneda": "Bs"
-  },
   {
    "fecha": "2026-12-02",
    "tipo": "local",
@@ -13614,7 +13561,7 @@
    "tipo": "ebay",
    "producto": "Intel Core Ultra 7 265K",
    "concepto": "eBay nuevo",
-   "detalle": "API · vendedor a_different_store 98.1%; Intel Core Ultra 7 265K Desktop Processor 20-Core 5.5GHz LGA",
+   "detalle": "API · vendedor a_different_store 98.1%; Intel Core Ultra 7 265K Desktop Processor 20-Core 5.5GHz LGA; vendido o agotado al revisar a las 18:",
    "valor": 249.99,
    "antes": 249.99,
    "moneda": "USD"
@@ -13884,7 +13831,7 @@
    "tipo": "ebay",
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "concepto": "eBay usado",
-   "detalle": "API · vendedor vansetup 100.0%; CORSAIR VENGEANCE RGB 32GB (2x16GB) DDR5 6000MHz C36 UDIMM D",
+   "detalle": "API · vendedor vansetup 100.0%; CORSAIR VENGEANCE RGB 32GB (2x16GB) DDR5 6000MHz C36 UDIMM D; vendido o agotado al revisar a las 18:10",
    "valor": 400.73,
    "antes": 420.0,
    "moneda": "USD"
@@ -13894,7 +13841,7 @@
    "tipo": "ebay",
    "producto": "RAM DDR4 16GB (2x8) 3200",
    "concepto": "eBay usado",
-   "detalle": "API · vendedor serverlabgears 100.0%; Micron 16GB 2x8GB DDR4-3200 UDIMM MTA8ATF1G64AZ-3G2J1 Deskto",
+   "detalle": "API · vendedor serverlabgears 100.0%; Micron 16GB 2x8GB DDR4-3200 UDIMM MTA8ATF1G64AZ-3G2J1 Deskto; vendido o agotado al revisar a las 18:10",
    "valor": 59.99,
    "antes": 75.57,
    "moneda": "USD"
@@ -13924,7 +13871,7 @@
    "tipo": "ebay",
    "producto": "Ryzen 7 7700X",
    "concepto": "eBay usado",
-   "detalle": "API · vendedor vault95market 100.0%; AMD Ryzen 7 7700X Raphael AM5 8-Core 16-Thread Boxed Process",
+   "detalle": "API · vendedor vault95market 100.0%; AMD Ryzen 7 7700X Raphael AM5 8-Core 16-Thread Boxed Process; vendido o agotado al revisar a las 18:10",
    "valor": 150.0,
    "antes": 170.0,
    "moneda": "USD"
@@ -14024,7 +13971,7 @@
    "tipo": "ebay",
    "producto": "Ryzen 7 5700G",
    "concepto": "eBay usado",
-   "detalle": "API · vendedor wcaton 99.0%; AMD Ryzen 7 5700G Processor (4.6 GHz, 8 Cores, Socket AM4)",
+   "detalle": "API · vendedor wcaton 99.0%; AMD Ryzen 7 5700G Processor (4.6 GHz, 8 Cores, Socket AM4); vendido o agotado al revisar a las 18:10",
    "valor": 160.93,
    "antes": 139.99,
    "moneda": "USD"
@@ -14064,9 +14011,69 @@
    "tipo": "ebay",
    "producto": "Ryzen 5 5600X",
    "concepto": "eBay usado",
-   "detalle": "API · vendedor ocramarco1 100.0%; AMD Ryzen 5 5600X Ryzen 5 Processor CPU MPN 100-000000065",
+   "detalle": "API · vendedor ocramarco1 100.0%; AMD Ryzen 5 5600X Ryzen 5 Processor CPU MPN 100-000000065; vendido o agotado al revisar a las 18:10",
    "valor": 114.85,
    "antes": 129.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "ebay",
+   "producto": "Intel Core Ultra 7 265K",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor ricky23233 100.0%; Intel Core Ultra 7 265K 20-Core 5.5 GHz LGA1851 Unlocked Des",
+   "valor": 258.29,
+   "antes": 249.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "ebay",
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor spawn2627 99.0%; Corsair VENGEANCE RGB 32GB (2x16GB) DDR5-6000  CL36 CMH32GX5",
+   "valor": 415.0,
+   "antes": 400.73,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "ebay",
+   "producto": "RAM DDR4 16GB (2x8) 3200",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor anthow-53 100.0%; Corsair Vengeance LPX 16GB (2x8GB) DDR4-3200 DIMM RAM CMK16G",
+   "valor": 71.04,
+   "antes": 59.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 7700X",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor kingofalldeals 99.9%; AMD Ryzen 7 7700X CPU Without Cooler AM5 Processor 100-10000",
+   "valor": 149.99,
+   "antes": 150.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 5600X",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor fivestar8701 99.6%; AMD Ryzen 5 5600X Ryzen 5 Processor CPU MPN 100-000000065",
+   "valor": 119.99,
+   "antes": 114.85,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "ebay",
+   "producto": "Ryzen 7 5700G",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor keystone_enterprises 99.7%; AMD Ryzen 7 5700G 3.80GHz Socket AM4 8 Core Vega 8 CPU",
+   "valor": 136.68,
+   "antes": 160.93,
    "moneda": "USD"
   }
  ],
@@ -14163,11 +14170,11 @@
    "producto": "Intel Core Ultra 7 265K",
    "cat": "CPU",
    "peso_g": 300.0,
-   "nuevo_usd": 249.99,
+   "nuevo_usd": 258.29,
    "usado_usd": 249.99,
    "mkt_bs": 4200.0,
    "tienda_bs": 3950.0,
-   "nuevo_link": "https://www.ebay.com/itm/267864864298",
+   "nuevo_link": "https://www.ebay.com/itm/257880879477",
    "usado_link": "https://www.ebay.com/itm/920215276151"
   },
   {
@@ -14186,22 +14193,22 @@
    "cat": "RAM",
    "peso_g": 150.0,
    "nuevo_usd": 449.99,
-   "usado_usd": 400.73,
+   "usado_usd": 415.0,
    "mkt_bs": 5800.0,
    "tienda_bs": 6700.0,
    "nuevo_link": "https://www.ebay.com/itm/117558857906",
-   "usado_link": "https://www.ebay.com/itm/801010734098"
+   "usado_link": "https://www.ebay.com/itm/257888076135"
   },
   {
    "producto": "RAM DDR4 16GB (2x8) 3200",
    "cat": "RAM",
    "peso_g": 120.0,
    "nuevo_usd": 106.8,
-   "usado_usd": 59.99,
+   "usado_usd": 71.04,
    "mkt_bs": 540.0,
    "tienda_bs": 1420.0,
    "nuevo_link": "https://www.ebay.com/itm/377697014325",
-   "usado_link": "https://www.ebay.com/itm/377710428724"
+   "usado_link": "https://www.ebay.com/itm/407418080364"
   },
   {
    "producto": "SSD NVMe 1TB",
@@ -14230,11 +14237,11 @@
    "cat": "CPU",
    "peso_g": 350.0,
    "nuevo_usd": 223.53,
-   "usado_usd": 150.0,
+   "usado_usd": 149.99,
    "mkt_bs": 3000.0,
    "tienda_bs": 3462.6,
    "nuevo_link": "https://www.ebay.com/itm/298329666244",
-   "usado_link": "https://www.ebay.com/itm/840197887266"
+   "usado_link": "https://www.ebay.com/itm/117560866905"
   },
   {
    "producto": "Ryzen 5 7500F",
@@ -14318,11 +14325,11 @@
    "cat": "CPU",
    "peso_g": 450.0,
    "nuevo_usd": 357.98,
-   "usado_usd": 114.85,
+   "usado_usd": 119.99,
    "mkt_bs": null,
    "tienda_bs": 2090.0,
    "nuevo_link": "https://www.ebay.com/itm/143828053877",
-   "usado_link": "https://www.ebay.com/itm/880186878695"
+   "usado_link": "https://www.ebay.com/itm/860213145576"
   },
   {
    "producto": "Ryzen 5 5600G",
@@ -14340,11 +14347,11 @@
    "cat": "CPU",
    "peso_g": 450.0,
    "nuevo_usd": 213.98,
-   "usado_usd": 160.93,
+   "usado_usd": 136.68,
    "mkt_bs": 2600.0,
    "tienda_bs": 2440.0,
    "nuevo_link": "https://www.ebay.com/itm/256499771759",
-   "usado_link": "https://www.ebay.com/itm/377710619347"
+   "usado_link": "https://www.ebay.com/itm/860213370670"
   },
   {
    "producto": "RAM DDR4 32GB (2x16) 3200",
@@ -14359,11 +14366,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-07 10:35",
+  "ultima_ronda": "2026-12-07 18:02",
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-05 16:21",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-07 10:59"
+  "armado": "2026-12-07 18:12"
  },
  "clientes": [
   {
@@ -15728,13 +15735,13 @@
   },
   {
    "tienda": "Win Tecnologías",
-   "grupo": "E · Por calificar",
-   "prioridad": "media",
-   "por_que": "04/12: primer mensaje enviado; sin respuesta",
+   "grupo": "D · No apuntar por ahora",
+   "prioridad": "baja",
+   "por_que": "07/12: respondió que no tiene ninguno de los componentes consultados",
    "productos": "",
    "precio_ref_bs": null,
-   "proximo_paso": "Esperar respuesta",
-   "actualizado": "2026-12-04"
+   "proximo_paso": "Solo observar",
+   "actualizado": "2026-12-07"
   },
   {
    "tienda": "Grupo Facebook: POTOSÍ-BOLIVIA compra y venta de PCs, laptops, accesorios y hardware",
@@ -15755,6 +15762,16 @@
    "precio_ref_bs": null,
    "proximo_paso": "Volver a compartir al renovar (7 días)",
    "actualizado": "2026-12-04"
+  },
+  {
+   "tienda": "Infobest",
+   "grupo": "E · Por calificar",
+   "prioridad": "media",
+   "por_que": "07/12: primer mensaje enviado; solo saludo automático",
+   "productos": "",
+   "precio_ref_bs": null,
+   "proximo_paso": "Esperar respuesta",
+   "actualizado": "2026-12-07"
   }
  ],
  "publicaciones": [
@@ -15952,6 +15969,19 @@
    "clics": "386",
    "mensajes": "10",
    "notas": "Renovada sin cambiar precio (Facebook ya muestra Renovar en 7 días). 386 clics (+69 desde 05/12 16:16). 10 chats del anuncio o por la RTX: 1 interesado nuevo hoy, ya contestado por Santi; el del sábado quedó con Santi fuera de Messenger; 1 sin leer (bajo el piso). Competencia 4060 en Cochabamba: 0"
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "18:10",
+   "producto": "RTX 4060 8GB",
+   "pedido_id": "real-3",
+   "accion": "editada",
+   "precio_bs": "5100",
+   "cantidad": "1",
+   "titulo": "RTX 4060 8GB Inno3D Twin X2 como nueva con caja",
+   "clics": "397",
+   "mensajes": "10",
+   "notas": "Tarde, sin cambios en el anuncio: 397 clics (+11 desde 10:50). 10 chats, ninguno nuevo desde la mañana; sigue 1 sin leer (bajo el piso)."
   }
  ],
  "tiendas": [
@@ -18821,32 +18851,32 @@
    "id": "T117",
    "tienda": "Win Tecnologías",
    "ciudad": "Quillacollo",
-   "estado": "consultada",
+   "estado": "respondió",
    "vende": "por verificar (Google Maps: tienda de informática; entrega a domicilio)",
-   "ultima": "2026-12-04",
-   "enviados": 2,
-   "recibidos": 0,
+   "ultima": "2026-12-07",
+   "enviados": 3,
+   "recibidos": 1,
    "con_precio": 0,
    "ultimo_mensaje": "2026-12-07",
    "lista": true,
    "fria": false,
-   "grupo": "E · Por calificar",
+   "grupo": "D · No apuntar por ahora",
    "precios": []
   },
   {
    "id": "T118",
    "tienda": "Infobest",
    "ciudad": "Cochabamba",
-   "estado": "sin contactar",
+   "estado": "consultada",
    "vende": "por verificar (web: laptops, almacenamiento y PC de escritorio y componentes)",
-   "ultima": "",
-   "enviados": 0,
-   "recibidos": 0,
+   "ultima": "2026-12-07",
+   "enviados": 1,
+   "recibidos": 1,
    "con_precio": 0,
-   "ultimo_mensaje": "",
+   "ultimo_mensaje": "2026-12-07",
    "lista": false,
    "fria": false,
-   "grupo": "",
+   "grupo": "E · Por calificar",
    "precios": []
   }
  ],
@@ -21889,7 +21919,7 @@
    {
     "fecha": "2026-12-07",
     "nuevo": 223.53,
-    "usado": 150.0,
+    "usado": 149.99,
     "mkt": null,
     "tienda": 3517.7
    }
@@ -22508,7 +22538,7 @@
    {
     "fecha": "2026-12-07",
     "nuevo": 213.98,
-    "usado": 160.93,
+    "usado": 136.68,
     "mkt": null,
     "tienda": 2644.34
    }
@@ -23617,7 +23647,7 @@
    {
     "fecha": "2026-12-07",
     "nuevo": 357.98,
-    "usado": 114.85,
+    "usado": 119.99,
     "mkt": null,
     "tienda": 2122.75
    }
@@ -24360,7 +24390,7 @@
    {
     "fecha": "2026-12-07",
     "nuevo": 106.8,
-    "usado": 59.99,
+    "usado": 71.04,
     "mkt": null,
     "tienda": 1758.85
    }
@@ -25627,7 +25657,7 @@
    },
    {
     "fecha": "2026-12-07",
-    "nuevo": 249.99,
+    "nuevo": 258.29,
     "usado": 249.99,
     "mkt": null,
     "tienda": null
@@ -25945,7 +25975,7 @@
    {
     "fecha": "2026-12-07",
     "nuevo": 449.99,
-    "usado": 400.73,
+    "usado": 415.0,
     "mkt": null,
     "tienda": null
    }
@@ -30938,7 +30968,7 @@
   ],
   "responder": [],
   "frias": 26,
-  "respondieron": 31,
+  "respondieron": 32,
   "serie": [
    {
     "fecha": "2026-11-15",
@@ -32214,13 +32244,6 @@
    "fecha": "2026-12-03"
   },
   {
-   "id": "122",
-   "tipo": "preferencia",
-   "resumen": "Santi 03/12 (corrige la 117): la RTX 4060 baja a Bs 5.100 en Marketplace, no a 4.990. Bs 4.990 con envío fue solo la oferta privada a los 5 chats hasta el sábado 05/12",
-   "vence": "2026-12-05",
-   "fecha": "2026-12-03"
-  },
-  {
    "id": "123",
    "tipo": "preferencia",
    "resumen": "Santi 03/12, para que crezca el grupo de WhatsApp: (1) precio de grupo Bs 50 menos que Marketplace, nunca bajo el piso, dicho en el anuncio; (3) link del grupo en los comentarios a 'busco' de productos por pedido; (4) lunes 'Ofertas de la semana' por pedido sin precio en los grupos de Facebook que lo permiten; (6) miércoles contenido útil en el grupo y André contesta dudas. Santi pasa el link en sus chats de Messenger",
@@ -32242,11 +32265,11 @@
    "fecha": "2026-12-06"
   },
   {
-   "id": "130",
+   "id": "131",
    "tipo": "compromiso",
-   "resumen": "Lunes 07/12: contar cómo cerró la semana cada objetivo, repetir OK de precio de la RTX y carpeta del proyecto; revisar kit Corsair DDR5 con el link del socio",
-   "vence": "2026-12-07",
-   "fecha": "2026-12-06"
+   "resumen": "Jueves 10/12: si la RTX 4060 sigue sin venderse, pedir a Santi el OK para bajar a Bs 5.000 (grupo 4.950)",
+   "vence": "2026-12-10",
+   "fecha": "2026-12-07"
   }
  ],
  "chat": [
@@ -33546,8 +33569,8 @@
   {
    "fecha": "2026-12-07",
    "nube": "ok",
-   "manana": "en curso",
-   "pc": "pendiente",
+   "manana": "ok",
+   "pc": "en curso",
    "gerente": "pendiente"
   }
  ],
@@ -33573,22 +33596,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Da el OK al precio de la RTX 4060: Bs 5.000 (grupo 4.950) con apruebo 28 29 35",
-   "por_que": "Día 8 sin venta, 317 clics y 9 chats; el piso es Bs 4.950",
+   "texto": "Escríbele hoy al interesado del sábado y sigue al de esta mañana; yo mantendría 5.100 hasta el miércoles",
+   "por_que": "386 clics y 10 chats; si no se vende, el jueves 10 bajaría a 5.000 con tu OK (apruebo 28 29 35)",
    "accion": "venta"
   },
   {
    "texto": "Ponle la carpeta agente-importacion a las tareas programadas de las rondas",
-   "por_que": "Sin eso la oficina web sigue en la versión del 02/12 y las ofertas con foto van 0 de 3",
+   "por_que": "La oficina web no se publicó y las ofertas con foto del grupo cerraron 0 de 3",
    "accion": "tarea"
   },
   {
-   "texto": "Pásale al Analista el link del kit Corsair DDR5 que vio tu socio",
-   "por_que": "Hasta confirmar sellado y vendedor no se puede decir si conviene",
-   "accion": "compra"
+   "texto": "Aprueba o rechaza la solicitud de ingreso al grupo de clientes",
+   "por_que": "Hay 1 esperando y el grupo no llegó a la meta de miembros nuevos",
+   "accion": ""
   }
  ],
- "recomendaciones_cuando": "2026-12-06 20:20",
+ "recomendaciones_cuando": "2026-12-07 11:01",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,

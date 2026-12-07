@@ -8,8 +8,8 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Producto | eBay USD | Costo puesto 2 u (Bs/u) | Costo puesto 4 u (Bs/u) | Mejor local Bs | Ganancia 2 u | Ganancia 4 u | Estado |
 |---|---|---|---|---|---|---|---|
 | Ryzen 5 7600X | [155.00](https://www.ebay.com/itm/336882078477) | 2.074 (B 1 kg) | 2.074 (B 2 kg) | 2.550 | 476 (19%) | 476 (19%) | conviene |
-| Intel Core Ultra 7 265K | [249.99](https://www.ebay.com/itm/267864864298) | 3.226 (B 1 kg) | 3.178 (B 1.5 kg) | 3.950 | 724 (18%) | 772 (20%) | conviene |
 | Ryzen 9 9950X3D | [575.00](https://www.ebay.com/itm/960034562262) | 7.169 (B 1 kg) | 7.169 (B 2 kg) | 8.700 | 1.531 (18%) | 1.531 (18%) | conviene |
+| Intel Core Ultra 7 265K | [258.29](https://www.ebay.com/itm/257880879477) | 3.327 (B 1 kg) | 3.279 (B 1.5 kg) | 3.950 | 623 (16%) | 671 (17%) | conviene |
 | Intel Core i5-12400F | [127.39](https://www.ebay.com/itm/920150064587) | 1.739 (B 1 kg) | 1.691 (B 1.5 kg) | 2.050 | 311 (15%) | 359 (18%) | conviene |
 | SSD NVMe 2TB | [202.07](https://www.ebay.com/itm/336923993480) | 2.645 (B 1 kg) | 2.548 (B 1 kg) | 3.100 | 455 (15%) | 552 (18%) | justo |
 | Ryzen 5 9600X | [157.59](https://www.ebay.com/itm/267864777563) | 2.106 (B 1 kg) | 2.106 (B 2 kg) | 2.450 | 344 (14%) | 344 (14%) | justo |
@@ -36,20 +36,20 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 |---|---|---|---|---|---|---|---|
 | Ryzen 5 7600 | [118.00](https://www.ebay.com/itm/298467923186) | 1.625 (B 1 kg) | 1.625 (B 2 kg) | 2.800 | 1.175 (42%) | 1.175 (42%) | conviene |
 | Ryzen 5 7600X | [114.90](https://www.ebay.com/itm/168896344062) | 1.588 (B 1 kg) | 1.588 (B 2 kg) | 2.550 | 962 (38%) | 962 (38%) | conviene |
-| Ryzen 7 7700X | [150.00](https://www.ebay.com/itm/840197887266) | 2.014 (B 1 kg) | 2.014 (B 2 kg) | 3.000 | 986 (33%) | 986 (33%) | conviene |
+| Ryzen 7 7700X | [149.99](https://www.ebay.com/itm/117560866905) | 2.013 (B 1 kg) | 2.013 (B 2 kg) | 3.000 | 987 (33%) | 987 (33%) | conviene |
 | SSD NVMe 2TB | [164.99](https://www.ebay.com/itm/860201391650) | 2.195 (B 1 kg) | 2.098 (B 1 kg) | 3.100 | 905 (29%) | 1.002 (32%) | conviene |
 | Ryzen 7 5800XT | [178.99](https://www.ebay.com/itm/237175294768) | 2.444 (A) | 2.444 (A) | 3.392 | 947 (28%) | 947 (28%) | conviene |
-| Ryzen 5 5600X | [114.85](https://www.ebay.com/itm/880186878695) | 1.604 (A) | 1.604 (A) | 2.090 | 486 (23%) | 486 (23%) | conviene |
 | Ryzen 9 9950X3D | [538.99](https://www.ebay.com/itm/820389771333) | 6.732 (B 1 kg) | 6.732 (B 2 kg) | 8.700 | 1.968 (23%) | 1.968 (23%) | conviene |
+| Ryzen 7 5700G | [136.68](https://www.ebay.com/itm/860213370670) | 1.890 (A) | 1.890 (A) | 2.440 | 550 (23%) | 550 (23%) | conviene |
 | Intel Core i5-14400F | [129.99](https://www.ebay.com/itm/801003333186) | 1.771 (B 1 kg) | 1.722 (B 1.5 kg) | 2.280 | 510 (22%) | 558 (24%) | conviene |
 | Intel Core i5-12400F | [115.64](https://www.ebay.com/itm/960170203190) | 1.597 (B 1 kg) | 1.548 (B 1.5 kg) | 2.050 | 453 (22%) | 502 (24%) | conviene |
 | Intel Core i5-13400 | [133.59](https://www.ebay.com/itm/336878088706) | 1.815 (B 1 kg) | 1.766 (B 1.5 kg) | 2.300 | 485 (21%) | 534 (23%) | conviene |
 | Ryzen 5 9600X | [144.94](https://www.ebay.com/itm/227647171407) | 1.952 (B 1 kg) | 1.952 (B 2 kg) | 2.450 | 498 (20%) | 498 (20%) | conviene |
 | Ryzen 7 7800X3D | [269.99](https://www.ebay.com/itm/128194921758) | 3.469 (B 1 kg) | 3.469 (B 2 kg) | 4.350 | 881 (20%) | 881 (20%) | conviene |
 | Ryzen 7 5800X3D | [307.41](https://www.ebay.com/itm/920182597480) | 3.923 (B 1 kg) | 3.923 (B 2 kg) | 4.900 | 977 (20%) | 977 (20%) | conviene |
+| Ryzen 5 5600X | [119.99](https://www.ebay.com/itm/860213145576) | 1.679 (A) | 1.679 (A) | 2.090 | 411 (20%) | 411 (20%) | conviene |
 | Intel Core Ultra 7 265K | [249.99](https://www.ebay.com/itm/920215276151) | 3.226 (B 1 kg) | 3.178 (B 1.5 kg) | 3.950 | 724 (18%) | 772 (20%) | conviene |
-| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [400.73](https://www.ebay.com/itm/801010734098) | 5.055 (B 1 kg) | 4.958 (B 1 kg) | 5.800 | 745 (13%) | 842 (15%) | justo |
-| Ryzen 7 5700G | [160.93](https://www.ebay.com/itm/377710619347) | 2.205 (A) | 2.195 (B 2.5 kg) | 2.440 | 235 (10%) | 245 (10%) | justo |
+| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [415.00](https://www.ebay.com/itm/257888076135) | 5.228 (B 1 kg) | 5.131 (B 1 kg) | 5.800 | 572 (10%) | 669 (12%) | justo |
 | Ryzen 5 7500F | [114.94](https://www.ebay.com/itm/227647133598) | 1.588 (B 1 kg) | 1.588 (B 2 kg) | 1.755 | 167 (10%) | 167 (10%) | justo |
 | RAM DDR4 32GB (2x16) 3200 | [176.00](https://www.ebay.com/itm/880184636873) | 2.329 (B 1 kg) | 2.232 (B 1 kg) | 2.500 | 171 (7%) | 268 (11%) | justo |
 | Ryzen 9 9950X | [419.95](https://www.ebay.com/itm/128139308246) | 5.288 (B 1 kg) | 5.288 (B 2 kg) | 5.580 | 292 (5%) | 292 (5%) | justo |
@@ -57,7 +57,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | SSD NVMe 1TB | [79.99](https://www.ebay.com/itm/960274326299) | 1.159 (A) | 1.067 (B 1 kg) | 1.100 | -59 (-5%) | 33 (3%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [394.90](https://www.ebay.com/itm/880127792085) | 4.984 (B 1 kg) | 4.887 (B 1 kg) | 4.500 | -484 (-11%) | -387 (-9%) | no conviene |
 | Ryzen 5 5600G | [139.99](https://www.ebay.com/itm/326864868775) | 1.938 (A) | 1.938 (A) | 1.600 | -338 (-21%) | -338 (-21%) | no conviene |
-| RAM DDR4 16GB (2x8) 3200 | [59.99](https://www.ebay.com/itm/377710428724) | 900 (A) | 825 (B 1 kg) | 540 | -360 (-67%) | -285 (-53%) | no conviene |
+| RAM DDR4 16GB (2x8) 3200 | [71.04](https://www.ebay.com/itm/407418080364) | 1.038 (A) | 959 (B 1 kg) | 540 | -498 (-92%) | -419 (-78%) | no conviene |
 
 ## Detalle por vendedor (eBay nuevo)
 
@@ -187,22 +187,22 @@ eBay nuevo: USD 149.99 con envío en EE.UU. (eBay API; vendedor antonline 99.4%;
 | SMART CUBE (WhatsApp) | nuevo sellado; llevando 2 rebajan Bs 50 c/u (Bs 3.030) | 3.080 | 1.067 (35%) | 2026-10-15 |
 
 ### Intel Core Ultra 7 265K
-eBay nuevo: USD 249.99 con envío en EE.UU. (eBay API; vendedor a_different_store 98.1%; Intel Core Ultra 7 265K Desktop Processor 20-Core 5.5GHz LGA, 2026-12-07). Costo puesto: **Bs 3.226**/u en pedido de 2, **Bs 3.178**/u en pedido de 4.
+eBay nuevo: USD 258.29 con envío en EE.UU. (eBay API; vendedor ricky23233 100.0%; Intel Core Ultra 7 265K 20-Core 5.5 GHz LGA1851 Unlocked Des, 2026-12-07). Costo puesto: **Bs 3.327**/u en pedido de 2, **Bs 3.279**/u en pedido de 4.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
-| MSR Computers (web; fecha de actualización desconocida) · [ver](https://msrcomputers.framer.website/) | nuevo | 3.950 | 724 (18%) | 2026-10-11 |
-| PC Armagedon (WhatsApp) | nuevo | 4.010 | 784 (20%) | 2026-11-13 |
-| OverCity (WhatsApp) | nuevo OEM | 4.100 | 874 (21%) | 2026-10-19 |
-| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | estado sin dato (\"últimas unidades\") | 4.170 | 944 (23%) | 2026-11-03 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=core%20ultra%207%20265k) | sellado | 4.200 | 974 (23%) | 2026-12-03 |
-| Punto Tecnológico / Supermall (web) · [ver](https://www.puntotecnologic.com/categories/procesadores) | nuevo | 4.210 | 984 (23%) | 2026-11-12 |
-| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo/no indica | 4.220 | 994 (24%) | 2026-11-12 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=intel%20core%20ultra%207%20265k) | sellado (caja sellada); Cochabamba | 4.250 | 1.024 (24%) | 2026-11-10 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1098070649594906/) | sellado | 4.250 | 1.024 (24%) | 2026-11-11 |
-| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/procesadores) | stock bajo (web; por WhatsApp dijeron que el 265K solo está en Santa Cruz) | 4.290 | 1.064 (25%) | 2026-10-12 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 4.380 | 1.154 (26%) | 2026-12-01 |
-| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo | 4.390 | 1.164 (27%) | 2026-12-01 |
+| MSR Computers (web; fecha de actualización desconocida) · [ver](https://msrcomputers.framer.website/) | nuevo | 3.950 | 623 (16%) | 2026-10-11 |
+| PC Armagedon (WhatsApp) | nuevo | 4.010 | 683 (17%) | 2026-11-13 |
+| OverCity (WhatsApp) | nuevo OEM | 4.100 | 773 (19%) | 2026-10-19 |
+| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | estado sin dato (\"últimas unidades\") | 4.170 | 843 (20%) | 2026-11-03 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=core%20ultra%207%20265k) | sellado | 4.200 | 873 (21%) | 2026-12-03 |
+| Punto Tecnológico / Supermall (web) · [ver](https://www.puntotecnologic.com/categories/procesadores) | nuevo | 4.210 | 883 (21%) | 2026-11-12 |
+| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo/no indica | 4.220 | 893 (21%) | 2026-11-12 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=intel%20core%20ultra%207%20265k) | sellado (caja sellada); Cochabamba | 4.250 | 923 (22%) | 2026-11-10 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1098070649594906/) | sellado | 4.250 | 923 (22%) | 2026-11-11 |
+| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/procesadores) | stock bajo (web; por WhatsApp dijeron que el 265K solo está en Santa Cruz) | 4.290 | 963 (22%) | 2026-10-12 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 4.380 | 1.053 (24%) | 2026-12-01 |
+| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo | 4.390 | 1.063 (24%) | 2026-12-01 |
 
 ### Corsair Vengeance RGB DDR5 32GB (2x16) 6000
 eBay nuevo: USD 449.99 con envío en EE.UU. (eBay API; vendedor monksflips 99.8%; CORSAIR Vengeance RGB 32GB (2x16GB) DDR5 6000MHz CL36 AMD EX, 2026-12-07). Costo puesto: **Bs 5.652**/u en pedido de 2, **Bs 5.555**/u en pedido de 4.
