@@ -5,12 +5,17 @@
   "desde": "18:02",
   "fecha": "2026-12-07"
  },
- "actualizado": "2026-12-07 18:02",
+ "actualizado": "2026-12-07 18:05",
  "agentes": {
   "wa": {
+   "estado": "terminó",
+   "texto": "1 respuesta, 1 tienda nueva; grupo sin consultas",
+   "hora": "18:05"
+  },
+  "mkt": {
    "estado": "trabajando",
-   "texto": "Respuestas, seguimientos y ofertas del grupo",
-   "hora": "18:02"
+   "texto": "Messenger, demanda AM4 y ofertas de la semana",
+   "hora": "18:05"
   }
  }
 }
