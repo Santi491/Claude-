@@ -168,7 +168,8 @@
   "baja|SSD NVMe 1TB|usado|2026-12-07": "2026-12-07 07:54",
   "baja|Ryzen 7 7700X|usado|2026-12-07": "2026-12-07 07:54",
   "baja|Ryzen 7 5800XT|nuevo|2026-12-07": "2026-12-07 07:54",
-  "conviene|Ryzen 7 5800XT|nuevo|2026-12-07": "2026-12-07 07:54"
+  "conviene|Ryzen 7 5800XT|nuevo|2026-12-07": "2026-12-07 07:54",
+  "conviene|Ryzen 5 5600X|usado|2026-12-07": "2026-12-07 10:58"
  },
  "conviene": {
   "Ryzen 5 7600|nuevo": false,
@@ -205,12 +206,12 @@
   "Ryzen 9 9950X3D|usado": true,
   "Ryzen 7 5800X3D|nuevo": false,
   "Ryzen 7 5800X3D|usado": true,
-  "Ryzen 7 5800XT|nuevo": true,
+  "Ryzen 7 5800XT|nuevo": false,
   "Ryzen 7 5800XT|usado": true,
   "Ryzen 7 5700X|nuevo": false,
   "Ryzen 7 5700X|usado": false,
   "Ryzen 5 5600X|nuevo": false,
-  "Ryzen 5 5600X|usado": false,
+  "Ryzen 5 5600X|usado": true,
   "Ryzen 5 5600G|nuevo": false,
   "Ryzen 5 5600G|usado": false,
   "Ryzen 7 5700G|nuevo": false,
@@ -219,11 +220,7 @@
   "RAM DDR4 32GB (2x16) 3200|usado": false
  },
  "ultimas": [
-  "⬇ RAM DDR4 16GB (2x8) 3200 (usado) bajó 21% en eBay: USD 75.57 → 59.99",
-  "⬇ SSD NVMe 1TB (usado) bajó 16% en eBay: USD 95.00 → 79.99",
-  "⬇ Ryzen 7 7700X (usado) bajó 12% en eBay: USD 170.00 → 150.00",
-  "⬇ Ryzen 7 5800XT (nuevo) bajó 20% en eBay: USD 219.00 → 175.00",
-  "✅ Ahora conviene Ryzen 7 5800XT (nuevo): +29% · costo puesto Bs 2.393 vs Bs 3.392 en Cochabamba"
+  "✅ Ahora conviene Ryzen 5 5600X (usado): +23% · costo puesto Bs 1.604 vs Bs 2.090 en Cochabamba"
  ],
- "revisado": "2026-12-07 07:54"
+ "revisado": "2026-12-07 10:58"
 }

@@ -7,17 +7,17 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 
 | Producto | eBay USD | Costo puesto 2 u (Bs/u) | Costo puesto 4 u (Bs/u) | Mejor local Bs | Ganancia 2 u | Ganancia 4 u | Estado |
 |---|---|---|---|---|---|---|---|
-| Ryzen 7 5800XT | [175.00](https://www.ebay.com/itm/900108519978) | 2.393 (A) | 2.393 (A) | 3.392 | 999 (29%) | 999 (29%) | conviene |
 | Ryzen 5 7600X | [155.00](https://www.ebay.com/itm/336882078477) | 2.074 (B 1 kg) | 2.074 (B 2 kg) | 2.550 | 476 (19%) | 476 (19%) | conviene |
 | Intel Core Ultra 7 265K | [249.99](https://www.ebay.com/itm/267864864298) | 3.226 (B 1 kg) | 3.178 (B 1.5 kg) | 3.950 | 724 (18%) | 772 (20%) | conviene |
 | Ryzen 9 9950X3D | [575.00](https://www.ebay.com/itm/960034562262) | 7.169 (B 1 kg) | 7.169 (B 2 kg) | 8.700 | 1.531 (18%) | 1.531 (18%) | conviene |
 | Intel Core i5-12400F | [127.39](https://www.ebay.com/itm/920150064587) | 1.739 (B 1 kg) | 1.691 (B 1.5 kg) | 2.050 | 311 (15%) | 359 (18%) | conviene |
 | SSD NVMe 2TB | [202.07](https://www.ebay.com/itm/336923993480) | 2.645 (B 1 kg) | 2.548 (B 1 kg) | 3.100 | 455 (15%) | 552 (18%) | justo |
-| Intel Core i5-14400F | [149.99](https://www.ebay.com/itm/126275456933) | 2.013 (B 1 kg) | 1.965 (B 1.5 kg) | 2.350 | 337 (14%) | 385 (16%) | justo |
 | Ryzen 5 9600X | [157.59](https://www.ebay.com/itm/267864777563) | 2.106 (B 1 kg) | 2.106 (B 2 kg) | 2.450 | 344 (14%) | 344 (14%) | justo |
 | Ryzen 7 5800X3D | [333.50](https://www.ebay.com/itm/137988357981) | 4.239 (B 1 kg) | 4.239 (B 2 kg) | 4.900 | 661 (13%) | 661 (13%) | justo |
-| RAM DDR4 32GB (2x16) 3200 | [169.95](https://www.ebay.com/itm/900134942016) | 2.256 (B 1 kg) | 2.159 (B 1 kg) | 2.600 | 344 (13%) | 441 (17%) | justo |
+| Ryzen 7 5800XT | [219.00](https://www.ebay.com/itm/205115899627) | 2.964 (A) | 2.964 (A) | 3.392 | 428 (13%) | 428 (13%) | justo |
 | Ryzen 7 7800X3D | [298.99](https://www.ebay.com/itm/366860229226) | 3.821 (B 1 kg) | 3.821 (B 2 kg) | 4.350 | 529 (12%) | 529 (12%) | justo |
+| Intel Core i5-14400F | [149.99](https://www.ebay.com/itm/126275456933) | 2.013 (B 1 kg) | 1.965 (B 1.5 kg) | 2.280 | 267 (12%) | 316 (14%) | justo |
+| RAM DDR4 32GB (2x16) 3200 | [169.95](https://www.ebay.com/itm/900134942016) | 2.256 (B 1 kg) | 2.159 (B 1 kg) | 2.500 | 244 (10%) | 341 (14%) | justo |
 | Ryzen 7 7700X | [223.53](https://www.ebay.com/itm/298329666244) | 2.905 (B 1 kg) | 2.905 (B 2 kg) | 3.000 | 95 (3%) | 95 (3%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [449.99](https://www.ebay.com/itm/117558857906) | 5.652 (B 1 kg) | 5.555 (B 1 kg) | 5.800 | 148 (3%) | 245 (4%) | no conviene |
 | Ryzen 7 5700X | [175.67](https://www.ebay.com/itm/336482000381) | 2.325 (B 1 kg) | 2.325 (B 2 kg) | 2.350 | 25 (1%) | 25 (1%) | no conviene |
@@ -39,19 +39,19 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 7 7700X | [150.00](https://www.ebay.com/itm/840197887266) | 2.014 (B 1 kg) | 2.014 (B 2 kg) | 3.000 | 986 (33%) | 986 (33%) | conviene |
 | SSD NVMe 2TB | [164.99](https://www.ebay.com/itm/860201391650) | 2.195 (B 1 kg) | 2.098 (B 1 kg) | 3.100 | 905 (29%) | 1.002 (32%) | conviene |
 | Ryzen 7 5800XT | [178.99](https://www.ebay.com/itm/237175294768) | 2.444 (A) | 2.444 (A) | 3.392 | 947 (28%) | 947 (28%) | conviene |
-| Intel Core i5-14400F | [129.99](https://www.ebay.com/itm/801003333186) | 1.771 (B 1 kg) | 1.722 (B 1.5 kg) | 2.350 | 579 (25%) | 628 (27%) | conviene |
+| Ryzen 5 5600X | [114.85](https://www.ebay.com/itm/880186878695) | 1.604 (A) | 1.604 (A) | 2.090 | 486 (23%) | 486 (23%) | conviene |
 | Ryzen 9 9950X3D | [538.99](https://www.ebay.com/itm/820389771333) | 6.732 (B 1 kg) | 6.732 (B 2 kg) | 8.700 | 1.968 (23%) | 1.968 (23%) | conviene |
+| Intel Core i5-14400F | [129.99](https://www.ebay.com/itm/801003333186) | 1.771 (B 1 kg) | 1.722 (B 1.5 kg) | 2.280 | 510 (22%) | 558 (24%) | conviene |
 | Intel Core i5-12400F | [115.64](https://www.ebay.com/itm/960170203190) | 1.597 (B 1 kg) | 1.548 (B 1.5 kg) | 2.050 | 453 (22%) | 502 (24%) | conviene |
 | Intel Core i5-13400 | [133.59](https://www.ebay.com/itm/336878088706) | 1.815 (B 1 kg) | 1.766 (B 1.5 kg) | 2.300 | 485 (21%) | 534 (23%) | conviene |
 | Ryzen 5 9600X | [144.94](https://www.ebay.com/itm/227647171407) | 1.952 (B 1 kg) | 1.952 (B 2 kg) | 2.450 | 498 (20%) | 498 (20%) | conviene |
 | Ryzen 7 7800X3D | [269.99](https://www.ebay.com/itm/128194921758) | 3.469 (B 1 kg) | 3.469 (B 2 kg) | 4.350 | 881 (20%) | 881 (20%) | conviene |
 | Ryzen 7 5800X3D | [307.41](https://www.ebay.com/itm/920182597480) | 3.923 (B 1 kg) | 3.923 (B 2 kg) | 4.900 | 977 (20%) | 977 (20%) | conviene |
 | Intel Core Ultra 7 265K | [249.99](https://www.ebay.com/itm/920215276151) | 3.226 (B 1 kg) | 3.178 (B 1.5 kg) | 3.950 | 724 (18%) | 772 (20%) | conviene |
-| Ryzen 5 5600X | [129.00](https://www.ebay.com/itm/960281270650) | 1.796 (A) | 1.796 (A) | 2.090 | 294 (14%) | 294 (14%) | justo |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [400.73](https://www.ebay.com/itm/801010734098) | 5.055 (B 1 kg) | 4.958 (B 1 kg) | 5.800 | 745 (13%) | 842 (15%) | justo |
-| RAM DDR4 32GB (2x16) 3200 | [176.00](https://www.ebay.com/itm/880184636873) | 2.329 (B 1 kg) | 2.232 (B 1 kg) | 2.600 | 271 (10%) | 368 (14%) | justo |
 | Ryzen 7 5700G | [160.93](https://www.ebay.com/itm/377710619347) | 2.205 (A) | 2.195 (B 2.5 kg) | 2.440 | 235 (10%) | 245 (10%) | justo |
 | Ryzen 5 7500F | [114.94](https://www.ebay.com/itm/227647133598) | 1.588 (B 1 kg) | 1.588 (B 2 kg) | 1.755 | 167 (10%) | 167 (10%) | justo |
+| RAM DDR4 32GB (2x16) 3200 | [176.00](https://www.ebay.com/itm/880184636873) | 2.329 (B 1 kg) | 2.232 (B 1 kg) | 2.500 | 171 (7%) | 268 (11%) | justo |
 | Ryzen 9 9950X | [419.95](https://www.ebay.com/itm/128139308246) | 5.288 (B 1 kg) | 5.288 (B 2 kg) | 5.580 | 292 (5%) | 292 (5%) | justo |
 | Ryzen 7 5700X | [176.34](https://www.ebay.com/itm/820412636828) | 2.333 (B 1 kg) | 2.333 (B 2 kg) | 2.350 | 17 (1%) | 17 (1%) | no conviene |
 | SSD NVMe 1TB | [79.99](https://www.ebay.com/itm/960274326299) | 1.159 (A) | 1.067 (B 1 kg) | 1.100 | -59 (-5%) | 33 (3%) | no conviene |
@@ -97,6 +97,7 @@ eBay nuevo: USD 298.99 con envío en EE.UU. (eBay API; vendedor justdeals12 99.8
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sellado; Cochabamba | 4.800 | 979 (20%) | 2026-11-09 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sellado | 4.800 | 979 (20%) | 2026-11-12 |
 | Marketplace Cochabamba (tienda sin confirmar) | nuevo (anuncio multi-modelo "9800X3D, 7800X3D, 8700G"; precio desde) | 4.860 | 1.039 (21%) | 2026-10-21 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 5.000 | 1.179 (24%) | 2026-12-07 |
 | Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2669179450145313/) | no indicado | 5.190 | 1.369 (26%) | 2026-10-11 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=Ryzen%207%207800X3D) | nuevo/sin dato | 5.190 | 1.369 (26%) | 2026-10-30 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | nuevo/no indica | 5.190 | 1.369 (26%) | 2026-11-12 |
@@ -115,6 +116,7 @@ eBay nuevo: USD 298.99 con envío en EE.UU. (eBay API; vendedor justdeals12 99.8
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo BOX (web: USD 480 a 11,80) | 5.664 | 1.843 (33%) | 2026-10-16 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 5.731 | 1.910 (33%) | 2026-11-12 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 5.779 | 1.958 (34%) | 2026-11-25 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 5.822 | 2.002 (34%) | 2026-12-07 |
 | SMART CUBE (WhatsApp) | nuevo sellado, facturado; llevando 2 rebajan Bs 50 c/u (Bs 5.840) | 5.890 | 2.069 (35%) | 2026-10-15 |
 | ADN Gamer Store (WhatsApp) | nuevo en caja (box); garantía sin dato (se preguntó) | 6.162 | 2.341 (38%) | 2026-10-22 |
 | ADN Gamer Store (WhatsApp) | nuevo (estado y garantía sin confirmar; se preguntó) | 6.193 | 2.372 (38%) | 2026-10-21 |
@@ -146,6 +148,8 @@ eBay nuevo: USD 127.39 con envío en EE.UU. (eBay API; vendedor atx_storellc 100
 | PC Armagedon (WhatsApp) | nuevo | 2.050 | 311 (15%) | 2026-11-13 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | oem | 2.054 | 314 (15%) | 2026-11-12 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | oem | 2.071 | 332 (16%) | 2026-11-25 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.086 | 347 (17%) | 2026-12-07 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.183 | 444 (20%) | 2026-12-07 |
 | OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | estado sin dato (\"en stock\") | 2.250 | 511 (23%) | 2026-11-03 |
 | OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo/no indica | 2.250 | 511 (23%) | 2026-11-12 |
 | OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo | 2.250 | 511 (23%) | 2026-12-01 |
@@ -163,6 +167,7 @@ eBay nuevo: USD 149.99 con envío en EE.UU. (eBay API; vendedor antonline 99.4%;
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.280 | 267 (12%) | 2026-12-07 |
 | OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo | 2.350 | 337 (14%) | 2026-12-01 |
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 2.360 | 347 (15%) | 2026-11-18 |
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 2.360 | 347 (15%) | 2026-11-24 |
@@ -241,6 +246,7 @@ eBay nuevo: USD 106.80 con envío en EE.UU. (eBay API; vendedor dealingdiscounts
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | usado/no indica | 1.680 | 190 (11%) | 2026-11-11 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=memoria-ram) | nuevo/no indica | 1.731 | 242 (14%) | 2026-11-12 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=memoria-ram) | nuevo/no indica | 1.746 | 256 (15%) | 2026-11-25 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=memoria-ram) | nuevo/no indica | 1.759 | 269 (15%) | 2026-12-07 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=memoria-ram) | nuevo/no indica | 1.970 | 481 (24%) | 2026-11-12 |
 | Compucenter (WhatsApp) · [ver](https://compucenter.store/) | nuevo (Corsair Vengeance RGB DDR4 16GB 3600; no dice si es 2x8; Bs 2.560 con factura) | 2.150 | 660 (31%) | 2026-10-12 |
 | Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/memoria-ram) | disponible (web; Corsair Vengeance RGB Pro TUF Gaming 2x8 3200) | 2.160 | 670 (31%) | 2026-10-12 |
@@ -304,6 +310,7 @@ eBay nuevo: USD 108.00 con envío en EE.UU. (eBay API; vendedor nickt3311 100.0%
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 1.860 | 356 (19%) | 2026-12-01 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.880 | 376 (20%) | 2026-11-12 |
 | INTEGRAL TU-PC (WhatsApp) | nuevo/sin dato | 1.880 | 376 (20%) | 2026-11-25 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.880 | 376 (20%) | 2026-12-07 |
 | Cyrex Store (WhatsApp) | nuevo | 1.884 | 380 (20%) | 2026-11-13 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.898 | 394 (21%) | 2026-11-12 |
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.898 | 394 (21%) | 2026-11-12 |
@@ -312,6 +319,7 @@ eBay nuevo: USD 108.00 con envío en EE.UU. (eBay API; vendedor nickt3311 100.0%
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.914 | 410 (21%) | 2026-11-25 |
 | La Baticueva-Tec (WhatsApp) | sellado | 1.920 | 416 (22%) | 2026-11-28 |
 | HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.925 | 421 (22%) | 2026-12-03 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.929 | 425 (22%) | 2026-12-07 |
 | La Baticueva-Tec (WhatsApp) | nuevo/no indica | 1.933 | 429 (22%) | 2026-11-27 |
 | Soft Computers (WhatsApp) | sin dato | 1.950 | 446 (23%) | 2026-11-04 |
 | Tienda Supermall (Marketplace) (WhatsApp) | nuevo | 1.960 | 456 (23%) | 2026-11-20 |
@@ -356,6 +364,7 @@ eBay nuevo: USD 202.07 con envío en EE.UU. (eBay API; vendedor vkarageozian 100
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 4.119 | 1.474 (36%) | 2026-11-12 |
 | Microworld (WhatsApp) | nuevo | 4.147 | 1.502 (36%) | 2026-11-13 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 4.154 | 1.509 (36%) | 2026-11-25 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 4.185 | 1.540 (37%) | 2026-12-07 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%202tb) | nuevo/sin dato | 4.260 | 1.615 (38%) | 2026-11-26 |
 | Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | disponible (web; Hiksemi Futurex M.2 2TB) | 4.560 | 1.915 (42%) | 2026-10-12 |
 | ELVYCOMP (WhatsApp) | nuevo/sellado sin confirmar | 4.880 | 2.235 (46%) | 2026-11-10 |
@@ -381,11 +390,13 @@ eBay nuevo: USD 223.53 con envío en EE.UU. (eBay API; vendedor kerriskloset 99.
 | Geek Store Bolivia (WhatsApp) | nuevo sellado (caja) | 3.480 | 575 (17%) | 2026-10-21 |
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 3.492 | 586 (17%) | 2026-11-25 |
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 3.503 | 598 (17%) | 2026-11-27 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 3.518 | 612 (17%) | 2026-12-07 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/producto/procesador-amd-ryzen-7-7700x-box) | nuevo BOX sellado (sin cooler) | 3.667 | 762 (21%) | 2026-10-20 |
 | Cyrex Store (WhatsApp) | nuevo BOX (según foto de su chat; solo queda 1 unidad) | 3.674 | 768 (21%) | 2026-10-23 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 3.701 | 796 (22%) | 2026-11-12 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 3.732 | 827 (22%) | 2026-11-25 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 3.745 | 839 (22%) | 2026-11-27 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 3.760 | 855 (23%) | 2026-12-07 |
 | La Baticueva-Tec (WhatsApp) | sellado | 3.840 | 935 (24%) | 2026-11-28 |
 | La Baticueva-Tec (WhatsApp) | nuevo/no indica | 3.866 | 960 (25%) | 2026-11-27 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/887277370696710/) | sellado | 4.000 | 1.095 (27%) | 2026-10-20 |
@@ -402,6 +413,7 @@ eBay nuevo: USD 131.98 con envío en EE.UU. (eBay API; vendedor desolate_puppy 9
 |---|---|---|---|---|
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 1.755 | -40 (-2%) | 2026-11-12 |
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 1.770 | -25 (-1%) | 2026-11-25 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 1.783 | -12 (-1%) | 2026-12-07 |
 
 ### Ryzen 5 9600X
 eBay nuevo: USD 157.59 con envío en EE.UU. (eBay API; vendedor greenlight3 100.0%; AMD Ryzen 5 9600X Up to 5.4GHz 6 Cores 12 Threads Zen 5 AM5 , 2026-12-07). Costo puesto: **Bs 2.106**/u en pedido de 2, **Bs 2.106**/u en pedido de 4.
@@ -426,8 +438,10 @@ eBay nuevo: USD 157.59 con envío en EE.UU. (eBay API; vendedor greenlight3 100.
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%205%209600x) | sellado | 2.800 | 694 (25%) | 2026-11-12 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.806 | 700 (25%) | 2026-11-12 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.829 | 724 (26%) | 2026-11-25 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.851 | 745 (26%) | 2026-12-07 |
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 2.854 | 748 (26%) | 2026-11-12 |
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 2.878 | 772 (27%) | 2026-11-25 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 2.899 | 793 (27%) | 2026-12-07 |
 | Marketplace Quillacollo (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%205%209600x) | sellado | 2.900 | 794 (27%) | 2026-11-17 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1727830561850919/) | nuevo/sin dato | 2.900 | 794 (27%) | 2026-11-30 |
 | ADN Gamer Store (WhatsApp) | nuevo | 3.035 | 929 (31%) | 2026-12-01 |
@@ -448,6 +462,7 @@ eBay nuevo: USD 155.00 con envío en EE.UU. (eBay API; vendedor patbr-3756 100.0
 | Cyrex Store América (WhatsApp) | nuevo | 2.678 | 603 (23%) | 2026-11-04 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.686 | 612 (23%) | 2026-11-12 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.709 | 635 (23%) | 2026-11-25 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.729 | 655 (24%) | 2026-12-07 |
 | ADN Gamer Store (WhatsApp) | nuevo | 2.916 | 842 (29%) | 2026-12-01 |
 | NPC Technology (WhatsApp) | no indica | 3.000 | 926 (31%) | 2026-11-18 |
 | Viadata Computadoras (WhatsApp) | nuevo | 3.300 | 1.226 (37%) | 2026-10-20 |
@@ -482,13 +497,14 @@ eBay nuevo: USD 333.50 con envío en EE.UU. (eBay API; vendedor nickt3311 100.0%
 | OverCity | no indica | 4.970 | 731 (15%) | 2026-11-12 |
 
 ### Ryzen 7 5800XT
-eBay nuevo: USD 175.00 con envío en EE.UU. (eBay API; vendedor finched1 100.0%; AMD Ryzen 7 5800XT 3.80GHz 8 Core 100-000001582 16 Thread AM, 2026-12-07). Costo puesto: **Bs 2.393**/u en pedido de 2, **Bs 2.393**/u en pedido de 4.
+eBay nuevo: USD 219.00 con envío en EE.UU. (eBay API; vendedor best_buy 99.2%; AMD - Ryzen 7 5800XT 8-Core - 16-Thread 3.8 GHz (4.8 GHz Max, 2026-12-07). Costo puesto: **Bs 2.964**/u en pedido de 2, **Bs 2.964**/u en pedido de 4.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
-| Cyrex Store (WhatsApp) | nuevo | 3.392 | 999 (29%) | 2026-12-03 |
-| Cyrex Store | nuevo | 3.403 | 1.010 (30%) | 2026-11-12 |
-| La Baticueva-Tec (WhatsApp) | nuevo | 4.211 | 1.818 (43%) | 2026-12-02 |
+| Cyrex Store (WhatsApp) | nuevo | 3.392 | 428 (13%) | 2026-12-03 |
+| Cyrex Store | nuevo | 3.403 | 439 (13%) | 2026-11-12 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 3.457 | 493 (14%) | 2026-12-07 |
+| La Baticueva-Tec (WhatsApp) | nuevo | 4.211 | 1.247 (30%) | 2026-12-02 |
 
 ### Ryzen 7 5700X
 eBay nuevo: USD 175.67 con envío en EE.UU. (eBay API; vendedor memoryc_deals 99.3%; AMD Ryzen 7 5700X processor 3.4 GHz 32 MB L3, 2026-12-07). Costo puesto: **Bs 2.325**/u en pedido de 2, **Bs 2.325**/u en pedido de 4.
@@ -500,6 +516,8 @@ eBay nuevo: USD 175.67 con envío en EE.UU. (eBay API; vendedor memoryc_deals 99
 | Cyrex Store | oem | 2.388 | 63 (3%) | 2026-11-12 |
 | Geek Store Bolivia | no indica | 2.388 | 63 (3%) | 2026-11-12 |
 | Marketplace Cochabamba (particular) | nuevo/sin dato (oferta) | 2.400 | 75 (3%) | 2026-11-27 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1695497485493105/) | nuevo/sin dato | 2.400 | 75 (3%) | 2026-12-07 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 2.426 | 101 (4%) | 2026-12-07 |
 | particular | nuevo | 2.500 | 175 (7%) | 2026-11-12 |
 | PC Armagedon (WhatsApp) | nuevo | 2.500 | 175 (7%) | 2026-12-02 |
 | Marketplace Cochabamba (particular) | nuevo (oferta) | 2.540 | 215 (8%) | 2026-11-16 |
@@ -516,6 +534,7 @@ eBay nuevo: USD 357.98 con envío en EE.UU. (eBay API; vendedor electronics-stor
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
 | Cyrex Store | oem | 2.090 | -2.543 (-122%) | 2026-11-12 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.123 | -2.511 (-118%) | 2026-12-07 |
 
 ### Ryzen 5 5600G
 eBay nuevo: USD 195.00 con envío en EE.UU. (eBay API; vendedor sale2day 99.8%; AMD RYZEN 5 6 CORE PROCESSOR 5600G 3.9GHZ/4.4GHZ 65W AM4 100, 2026-12-07). Costo puesto: **Bs 2.652**/u en pedido de 2, **Bs 2.608**/u en pedido de 4.
@@ -524,7 +543,9 @@ eBay nuevo: USD 195.00 con envío en EE.UU. (eBay API; vendedor sale2day 99.8%; 
 |---|---|---|---|---|
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2674351369732730/) | nuevo/sin dato | 1.600 | -1.052 (-66%) | 2026-12-04 |
 | Marketplace Cochabamba (particular) | nuevo/sin dato | 1.670 | -982 (-59%) | 2026-11-30 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.208 | -445 (-20%) | 2026-12-07 |
 | Geek Store Bolivia | no indica | 2.209 | -443 (-20%) | 2026-11-12 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 2.244 | -408 (-18%) | 2026-12-07 |
 | Cyrex Store | oem | 2.257 | -395 (-18%) | 2026-11-12 |
 
 ### Ryzen 7 5700G
@@ -537,6 +558,7 @@ eBay nuevo: USD 213.98 con envío en EE.UU. (eBay API; vendedor asusparts2022 99
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1165757959168036/) | nuevo/sin dato | 2.600 | -287 (-11%) | 2026-12-02 |
 | Cyrex Store | nuevo | 2.603 | -284 (-11%) | 2026-11-12 |
 | Cyrex Store América (WhatsApp) | nuevo | 2.605 | -282 (-11%) | 2026-12-03 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.644 | -242 (-9%) | 2026-12-07 |
 | OverCity | no indica | 2.650 | -237 (-9%) | 2026-11-12 |
 | Soft Computers (WhatsApp) | nuevo | 2.673 | -214 (-8%) | 2026-12-03 |
 | Punto Tecnológico / Supermall | nuevo | 2.760 | -127 (-5%) | 2026-12-01 |
@@ -549,6 +571,7 @@ eBay nuevo: USD 169.95 con envío en EE.UU. (eBay API; vendedor dutchessgoods 99
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1190132130366330/) | nuevo/sin dato | 2.500 | 244 (10%) | 2026-12-07 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1190132130366330/) | nuevo/sin dato | 2.600 | 344 (13%) | 2026-12-04 |
 | Cyrex Store | no indica | 2.866 | 610 (21%) | 2026-11-12 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2048803585989322/) | usado | 3.500 | 1.244 (36%) | 2026-12-02 |

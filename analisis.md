@@ -5,36 +5,36 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 
 | Producto | Cond. | Costo Bs/u | Venta sugerida | Margen | Recargo | Dólar +3 % | Courier +20 % | Local −10 % | Peor caso | Recomendación | Falta |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| SSD NVMe 2TB | nuevo | 2.645 | 3.940 | 32.9 % | 48.9 % | 30.8 % | 31.9 % | 25.5 % | 22.1 % | **traer** (aguanta el peor caso (22.1 %)) | 1 anuncio(s) de particular sin marca o configuración descartado(s) |
-| Ryzen 7 5800XT | nuevo | 2.393 | 3.230 | 25.9 % | 35.0 % | 23.7 % | 24.3 % | 17.5 % | 13.1 % | **traer** (aguanta el peor caso (13.1 %)) | — |
+| SSD NVMe 2TB | nuevo | 2.645 | 3.960 | 33.2 % | 49.7 % | 31.2 % | 32.2 % | 25.7 % | 22.3 % | **traer** (aguanta el peor caso (22.3 %)) | 1 anuncio(s) de particular sin marca o configuración descartado(s) |
 | Ryzen 7 7800X3D | nuevo | 3.821 | 5.120 | 25.4 % | 34.0 % | 23.1 % | 24.6 % | 16.9 % | 13.6 % | **traer** (aguanta el peor caso (13.6 %)) | — |
-| Ryzen 5 9600X | nuevo | 2.106 | 2.650 | 20.5 % | 25.9 % | 18.2 % | 19.1 % | 11.5 % | 7.2 % | **traer** (aguanta el peor caso (7.2 %)) | — |
+| Ryzen 5 9600X | nuevo | 2.106 | 2.660 | 20.8 % | 26.3 % | 18.5 % | 19.4 % | 11.9 % | 7.6 % | **traer** (aguanta el peor caso (7.6 %)) | — |
+| Ryzen 5 7600X | nuevo | 2.074 | 2.570 | 19.3 % | 23.9 % | 16.9 % | 17.8 % | 10.2 % | 5.8 % | **traer** (aguanta el peor caso (5.8 %)) | — |
 | Intel Core Ultra 7 265K | nuevo | 3.226 | 3.990 | 19.1 % | 23.7 % | 16.7 % | 18.2 % | 10.1 % | 6.3 % | **traer** (aguanta el peor caso (6.3 %)) | — |
-| Ryzen 5 7600X | nuevo | 2.074 | 2.560 | 19.0 % | 23.4 % | 16.5 % | 17.5 % | 9.8 % | 5.4 % | **traer** (aguanta el peor caso (5.4 %)) | — |
 | Intel Core i5-12400F | nuevo | 1.739 | 2.140 | 18.7 % | 23.0 % | 16.3 % | 16.9 % | 9.9 % | 5.1 % | **traer** (aguanta el peor caso (5.1 %)) | — |
 | Ryzen 9 9950X3D | nuevo | 7.169 | 8.740 | 18.0 % | 21.9 % | 15.5 % | 17.5 % | 8.8 % | 5.5 % | **traer** (aguanta el peor caso (5.5 %)) | — |
 | RAM DDR4 16GB (2x8) 3200 | usado | 900 | 1.510 | 40.4 % | 67.8 % | 38.6 % | 38.1 % | 33.3 % | 28.7 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | RAM DDR4 32GB (2x16) 3200 | usado | 2.329 | 3.320 | 29.9 % | 42.6 % | 27.7 % | 28.7 % | 22.1 % | 18.4 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core i5-12400F | usado | 1.597 | 2.230 | 28.4 % | 39.7 % | 26.2 % | 26.7 % | 20.2 % | 15.8 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | SSD NVMe 1TB | usado | 1.159 | 1.510 | 23.2 % | 30.2 % | 20.9 % | 20.7 % | 14.1 % | 8.6 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| RAM DDR4 32GB (2x16) 3200 | nuevo | 2.256 | 2.720 | 17.1 % | 20.6 % | 14.6 % | 15.6 % | 7.9 % | 3.5 % | **esperar** (el peor caso lo deja en 3.5 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 7700X | nuevo | 2.905 | 3.500 | 17.0 % | 20.5 % | 14.5 % | 15.9 % | 7.8 % | 3.7 % | **esperar** (el peor caso lo deja en 3.7 %) | — |
 | SSD NVMe 1TB | nuevo | 1.504 | 1.800 | 16.4 % | 19.7 % | 13.9 % | 14.3 % | 7.2 % | 1.9 % | **esperar** (el peor caso lo deja en 1.9 %) | 3 anuncio(s) de particular sin marca o configuración descartado(s), 3 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
-| Intel Core i5-14400F | nuevo | 2.013 | 2.320 | 13.2 % | 15.2 % | 10.6 % | 11.5 % | 3.7 % | -1.1 % | **esperar** (el peor caso lo deja en -1.1 %) | — |
+| RAM DDR4 32GB (2x16) 3200 | nuevo | 2.256 | 2.590 | 12.9 % | 14.8 % | 10.3 % | 11.4 % | 3.2 % | -1.4 % | **esperar** (el peor caso lo deja en -1.4 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| Intel Core i5-14400F | nuevo | 2.013 | 2.310 | 12.8 % | 14.7 % | 10.2 % | 11.2 % | 2.7 % | -2.1 % | **esperar** (el peor caso lo deja en -2.1 %) | — |
 | Ryzen 7 5800X3D | nuevo | 4.239 | 4.700 | 9.8 % | 10.9 % | 7.1 % | 9.0 % | -0.2 % | -4.2 % | **esperar** (el peor caso lo deja en -4.2 %) | — |
-| Ryzen 5 7500F | usado | 1.588 | 1.670 | 4.9 % | 5.1 % | 2.0 % | 2.6 % | -5.9 % | -11.7 % | **no traer** (margen 5% con el precio sugerido) | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
+| Ryzen 7 5800XT | nuevo | 2.964 | 3.250 | 8.8 % | 9.7 % | 6.1 % | 6.9 % | -1.2 % | -6.3 % | **no traer** (margen 9% con el precio sugerido) | — |
+| Ryzen 5 5600G | usado | 1.938 | 2.090 | 7.3 % | 7.8 % | 4.5 % | 5.0 % | -3.1 % | -8.8 % | **no traer** (margen 7% con el precio sugerido) | precio local de usados (se comparó con nuevos) |
+| Ryzen 5 7500F | usado | 1.588 | 1.680 | 5.5 % | 5.8 % | 2.6 % | 3.1 % | -5.2 % | -11.0 % | **no traer** (margen 5% con el precio sugerido) | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | nuevo | 5.652 | 5.890 | 4.0 % | 4.2 % | 1.2 % | 3.4 % | -6.7 % | -10.6 % | **no traer** (margen 4% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 5700X | nuevo | 2.325 | 2.370 | 1.9 % | 1.9 % | -1.0 % | 0.3 % | -9.2 % | -14.3 % | **no traer** (margen 2% con el precio sugerido) | — |
 | Ryzen 7 5700X | usado | 2.333 | 2.370 | 1.6 % | 1.6 % | -1.4 % | -0.1 % | -9.5 % | -14.7 % | **no traer** (margen 2% con el precio sugerido) | precio local de usados (se comparó con nuevos) |
 | RAM DDR4 16GB (2x8) 3200 | nuevo | 1.490 | 1.420 | -4.9 % | -4.7 % | -8.0 % | -7.6 % | -16.4 % | -23.0 % | **no traer** (margen -5% con el precio sugerido) | 1 anuncio(s) de particular sin marca o configuración descartado(s), 4 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | Ryzen 9 9950X | nuevo | 6.126 | 5.830 | -5.1 % | -4.8 % | -8.2 % | -5.7 % | -16.7 % | -20.9 % | **no traer** (margen -5% con el precio sugerido) | — |
-| Ryzen 5 5600G | usado | 1.938 | 1.840 | -5.3 % | -5.1 % | -8.5 % | -7.9 % | -17.5 % | -24.0 % | **no traer** (margen -5% con el precio sugerido) | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
-| Ryzen 5 7500F | nuevo | 1.795 | 1.670 | -7.5 % | -7.0 % | -10.7 % | -9.8 % | -19.7 % | -25.9 % | **no traer** (margen -7% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| Ryzen 5 7500F | nuevo | 1.795 | 1.680 | -6.8 % | -6.4 % | -10.1 % | -9.2 % | -18.9 % | -25.1 % | **no traer** (margen -7% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 5700G | nuevo | 2.887 | 2.510 | -15.0 % | -13.0 % | -18.5 % | -17.3 % | -27.7 % | -34.2 % | **no traer** (margen -15% con el precio sugerido) | — |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | usado | 4.984 | 4.270 | -16.7 % | -14.3 % | -20.2 % | -17.6 % | -29.8 % | -34.7 % | **no traer** (margen -17% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 7600 | nuevo | 3.368 | 2.700 | -24.8 % | -19.8 % | -28.5 % | -26.2 % | -38.6 % | -44.4 % | **no traer** (margen -25% con el precio sugerido) | — |
-| Ryzen 5 5600G | nuevo | 2.652 | 1.840 | -44.1 % | -30.6 % | -48.5 % | -47.3 % | -60.7 % | -69.1 % | **no traer** (margen -44% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| Ryzen 5 5600X | nuevo | 4.633 | 1.980 | -134.0 % | -57.3 % | -141.0 % | -137.0 % | -160.3 % | -171.5 % | **no traer** (margen -134% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| Ryzen 5 5600G | nuevo | 2.652 | 2.090 | -26.9 % | -21.2 % | -30.7 % | -29.6 % | -41.1 % | -48.5 % | **no traer** (margen -27% con el precio sugerido) | — |
+| Ryzen 5 5600X | nuevo | 4.633 | 2.000 | -131.7 % | -56.8 % | -138.6 % | -134.6 % | -157.4 % | -168.5 % | **no traer** (margen -132% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | SSD NVMe 2TB | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), 1 anuncio(s) de particular sin marca o configuración descartado(s) |
 | Ryzen 7 7700X | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 5 7600 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
@@ -45,12 +45,12 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Intel Core i5-14400F | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 9 9950X3D | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Intel Core i5-13400 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
+| Ryzen 5 5600X | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core Ultra 7 265K | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 7 5800X3D | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 5700G | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 9 9950X | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
-| Ryzen 5 5600X | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 5600 | nuevo | — | — | — | — | — | — | — | — | sin datos | precio local |
 | Ryzen 5 5600 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), precio local |
 | Ryzen 7 5700X3D | nuevo | — | — | — | — | — | — | — | — | sin datos | precio de eBay nuevo, precio local |
@@ -71,13 +71,48 @@ Solo nuevos, sin el 7700X (ya comprado), ordenados por margen en el peor caso. L
 
 | # | Producto | Costo Bs/u | Plata para 2 u (Bs / USD) | Venta sugerida | Ganancia/u | Margen | Peor caso | Estado |
 |---|---|---|---|---|---|---|---|---|
-| 1 | SSD NVMe 2TB | 2.645 | 5.290 / 436 | 3.940 | 1.295 | 32.9 % | 22.1 % | traer |
+| 1 | SSD NVMe 2TB | 2.645 | 5.290 / 436 | 3.960 | 1.315 | 33.2 % | 22.3 % | traer |
 | 2 | Ryzen 7 7800X3D | 3.821 | 7.642 / 630 | 5.120 | 1.299 | 25.4 % | 13.6 % | traer |
-| 3 | Ryzen 7 5800XT | 2.393 | 4.786 / 395 | 3.230 | 837 | 25.9 % | 13.1 % | traer |
+| 3 | Ryzen 5 9600X | 2.106 | 4.212 / 347 | 2.660 | 554 | 20.8 % | 7.6 % | traer |
 
 Plata = costo por unidad × 2 (pedido por defecto; con 4 u el courier B baja el costo por unidad). Ojo con el SSD NVMe 2TB: compara siempre la misma gama (el más barato de eBay puede ser Gen3 o sin marca y los locales Gen4 de marca); mira qué anuncio y qué precios locales usa la tabla de hoy y no lo des por firme sin decidir cuál se compara.
 
 _(Secciones escritas a mano del 05/12, conservadas al regenerar; sus números son del 05/12 y no se recalcularon.)_
+
+## Kit Corsair Vengeance RGB DDR5 32GB (2x16) 6000 CL38, CMG32GX5M2D6000Z38 · 07/12 (tarea 12-06-1)
+
+**No traer a los precios de hoy; esperar un anuncio a USD 400 o menos.** USDT 12,13. eBay nuevo con ese código (API 07/12): [USD 440 + 16,39](https://www.ebay.com/itm/198850249884), 2 unidades; el título no dice CL ni sellado. Hay uno usado a USD 420. El de USD 400 que vio el socio no tiene link.
+
+| Costo puesto | Bs | a 5.890 | a 6.300 | a 7.000 | 15 % desde |
+|---|---|---|---|---|---|
+| USD 456,39, courier B solo (1 kg) | 5.924 | -0,6 % | 6,0 % | 15,4 % | 6.970 |
+| USD 456,39, caja compartida (USD 16 de courier) | 5.730 | 2,7 % | 9,0 % | 18,1 % | 6.750 |
+| USD 400 con envío, courier B solo | 5.240 | 11,0 % | 16,8 % | 25,1 % | 6.170 |
+| USD 400 con envío, caja compartida | 5.046 | 14,3 % | 19,9 % | 27,9 % | 5.940 |
+
+- Precio local: **no hay del mismo código ni CL38**. Lo más cercano es una sola tienda (Punto Tecnológico, 01/12): Corsair Vengeance RGB 6000 CL40 a Bs 7.460 (poco stock). Otras marcas 2x16 6000: Viper 5.660, G.Skill 6.710. La tabla de arriba sugiere vender a 5.890; con los últimos 30 días, unos 6.300.
+- Peor caso (local -10 %, dólar +3 %, courier +20 %) sobre 6.300: a USD 400 da 3,4 % solo y 7,6 % compartido; a USD 456 pierde.
+- Solo conviene junto a otras cosas, a USD 400 o menos, nuevo y sellado. Solo en la caja, no.
+
+## Grupo de clientes: por pedido, 07/12
+
+1 unidad, courier más barato, 15 % de margen, anuncios nuevos disponibles hoy en la API. Publica WhatsApp.
+
+| Producto | eBay (USD con envío) | Costo Bs | Precio grupo | Ganancia | Local: mediana / más barato |
+|---|---|---|---|---|---|
+| Ryzen 5 7600X | [155,00](https://www.ebay.com/itm/336882078477) | 2.133 | **2.510** | 377 | 2.709 / 2.550 |
+| Intel Core i5-12400F | [127,39](https://www.ebay.com/itm/920150064587) | 1.768 | **2.090** | 322 | 2.260 / 2.050 |
+| Ryzen 7 7800X3D | [298,99](https://www.ebay.com/itm/366860229226) | 4.002 | **4.710** | 708 | 5.390 / 4.350 |
+
+- Primero el 7600X (queda bajo el más barato). El 12400F y el 7800X3D están bajo la mediana, pero hay alguno más barato.
+- 7800X3D: la ficha de la API dice "New Sealed box", 2 disponibles, vendedor justdeals12 (99,8 %). La página muestra "Justelectronics1"; puede ser el nombre de la tienda de la misma cuenta, no está comprobado. Antes de comprar, mirar el perfil del vendedor.
+- También cumplen: 9950X3D a 8.670 (mediana 9.200) y 265K a 3.960 (mediana 4.210); piden mucha plata por unidad.
+
+## RTX 4060 8GB: 07/12 (v-3) · solo recomendación, decide Santi
+
+- **Mantener 5.100 unos días** (grupo 5.050, piso 4.950). Costo 4.550: a 5.100 margen 10,8 %.
+- Hoy: renovado, 386 clics (+69), 10 chats, 1 interesado nuevo ya contestado; sin otra 4060 en Cochabamba; RTX 5060 8GB nueva desde Bs 5.810 (Bs 710 más).
+- Si no se vende al jueves 10/12: bajar a **5.000** (9,0 %). Esto reemplaza lo del 05/12 (bajar hoy). Nunca bajo 4.950.
 
 ## Oferta ya enviada a la tienda amiga: 5800XT a Bs 3.100 y RAM DDR4 32GB a Bs 2.650 · 05/12
 
