@@ -5,7 +5,7 @@
   "desde": "18:02",
   "fecha": "2026-12-07"
  },
- "actualizado": "2026-12-07 18:10",
+ "actualizado": "2026-12-07 18:12",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -16,6 +16,21 @@
    "estado": "terminó",
    "texto": "RTX 397 clics; ofertas de la semana esperan a Santi",
    "hora": "18:10"
+  },
+  "ana": {
+   "estado": "terminó",
+   "texto": "Comparación y finanzas al día",
+   "hora": "18:12"
+  },
+  "oficina": {
+   "estado": "terminó",
+   "texto": "Datos regenerados; web sin publicar",
+   "hora": "18:12"
+  },
+  "gerente": {
+   "estado": "trabajando",
+   "texto": "Control y mensaje de fin de ronda",
+   "hora": "18:12"
   }
  }
 }
