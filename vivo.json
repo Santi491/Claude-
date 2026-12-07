@@ -1,47 +1,16 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "16:08",
-  "fecha": "2026-12-05",
-  "hasta": "16:23"
+  "desde": "10:35",
+  "fecha": "2026-12-07"
  },
- "actualizado": "2026-12-05 16:23",
+ "actualizado": "2026-12-07 10:38",
  "agentes": {
-  "wa": {
+  "ebay": {
    "estado": "terminó",
-   "texto": "2 seguimientos y resumen en el grupo",
-   "hora": "16:13"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX 317 clics, un interesado nuevo",
-   "hora": "16:16"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "sin pedidos activos",
-   "hora": "16:16"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "análisis al día; 5.100 sigue bien",
-   "hora": "16:20"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "sin ventas nuevas",
-   "hora": "16:20"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "regenerada, sin publicar",
-   "hora": "16:21"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "aviso enviado",
-   "hora": "16:22"
+   "texto": "1 mediana de vendidos y 3 anuncios revisados",
+   "hora": "10:38"
   }
  }
 }
