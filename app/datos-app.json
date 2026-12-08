@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08 16:24",
+ "generado": "2026-12-08 16:27",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -2201,6 +2201,22 @@
    "cuando": "2026-12-08 16:28"
   },
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 26,
+   "serie": [
+    7,
+    7,
+    3,
+    2,
+    2,
+    3,
+    2
+   ],
+   "ultima": "Ronda de la tarde: aviso de fin de ronda enviado con aclaración de la alerta 5800X3D; 3 recomendaciones; 6 tareas pasan al 09/12. Oficina web sin publicar",
+   "cuando": "2026-12-08 16:26"
+  },
+  {
    "agente": "fin",
    "nombre": "Finanzas",
    "acciones": 11,
@@ -2263,22 +2279,6 @@
    ],
    "ultima": "Ronda de la tarde: 1 respuesta contestada (pide cotización), 0 seguimientos (charlas cerradas; Global PC desde el 09/12), 0 chats nuevos (sin tiendas con WhatsApp pendientes); grupo: 0 publicaciones, 0 consultas, 0 miemb",
    "cuando": "2026-12-08 16:14"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 25,
-   "serie": [
-    7,
-    7,
-    3,
-    2,
-    2,
-    3,
-    1
-   ],
-   "ultima": "Ronda de la mañana: aviso de fin de ronda enviado, 3 recomendaciones, 5 propuestas vencidas reprogramadas y la de fotos del grupo pasa al 09/12",
-   "cuando": "2026-12-08 10:50"
   },
   {
    "agente": "pedidos",
@@ -7830,11 +7830,29 @@
   },
   {
    "tipo": "plan",
+   "ref": "2026-12-01-2",
+   "agente": "local",
+   "titulo": "Que ebay.py descarte RAM de laptop (SO-DIMM) y kits mezclados al buscar RAM de escritorio, y los anuncios cuyo número de parte no es del modelo (12400 sin F)",
+   "estado": "aprobado",
+   "decision": "auto (rutina) · reprogramada Gerente 02/12 al 03/12 (código de local, no hecha en la ronda) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12",
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-01-7",
    "agente": "wa",
    "titulo": "Si la sesión ya tiene acceso a fotos-privadas: publicar en el grupo la RTX 4060 con foto y la 1ª oferta por pedido (≥15 %, con foto); si no, no se rodea y se avisa a Santi",
    "estado": "aprobado",
    "decision": "auto (rutina) · Gerente 02/12: sigue sin permiso de fotos-privadas en la sesión; reprogramada al 03/12 · 02/12 16:21 wa: un intento de file_upload desde fotos-privadas, rechazado (la sesión no puede leer la carpeta); no se rodeó ni se publicó · 03/12 10:40 wa: un intento de file_upload, rechazado; stock salió sin foto; oferta por pedido pendiente del segundo turno · Gerente 03/12: reprogramada al 04/12; la sesión de la ronda sigue sin poder leer las fotos (necesidad abierta, Santi) · 03/12 16:20 wa: un intento de file_upload desde fotos-privadas\\grupo, rechazado (la sesión no puede leer la carpeta para subir); no se rodeó; ofertas por pedido NO publicadas · 04/12 10:43 wa: un intento de file_upload, rechazado; RTX con foto y oferta por pedido NO publicadas; sigue 0/3 · Gerente 04/12: reprogramada al 07/12; depende de la carpeta en las tareas programadas · 07/12 10:41 wa: un intento de file_upload, rechazado; no se rodeó; RTX con foto y oferta por pedido NO publicadas (sin oferta verificada de hoy) · Gerente 07/12: sin acceso a fotos-privadas; reprogramada al 08/12 (falta la carpeta del proyecto) · 08/12 10:39 wa: un intento de file_upload, rechazado (la sesión no puede leer fotos-privadas); no se rodeó; RTX con foto y oferta por pedido NO publicadas; avisado a Santi · Gerente 08/12: sigue sin acceso a las fotos; pasa al 09/12",
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-02-6",
+   "agente": "local",
+   "titulo": "Que analista.py --md conserve las secciones escritas a mano de analisis.md (propuesta del segundo pedido y RTX 4060) al regenerar",
+   "estado": "aprobado",
+   "decision": "auto (rutina) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 03/12 tarde: volvió a pasar (analisis.md regenerado 16:32 sin las secciones escritas a mano de hoy); sube a prioridad alta · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12",
    "fecha": "2026-12-09"
   },
   {
@@ -7848,30 +7866,12 @@
   },
   {
    "tipo": "plan",
-   "ref": "2026-12-01-2",
-   "agente": "local",
-   "titulo": "Que ebay.py descarte RAM de laptop (SO-DIMM) y kits mezclados al buscar RAM de escritorio, y los anuncios cuyo número de parte no es del modelo (12400 sin F)",
-   "estado": "aprobado",
-   "decision": "auto (rutina) · reprogramada Gerente 02/12 al 03/12 (código de local, no hecha en la ronda) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12",
-   "fecha": "2026-12-08"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-02-6",
-   "agente": "local",
-   "titulo": "Que analista.py --md conserve las secciones escritas a mano de analisis.md (propuesta del segundo pedido y RTX 4060) al regenerar",
-   "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 03/12 tarde: volvió a pasar (analisis.md regenerado 16:32 sin las secciones escritas a mano de hoy); sube a prioridad alta · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12",
-   "fecha": "2026-12-08"
-  },
-  {
-   "tipo": "plan",
    "ref": "2026-12-03-26",
    "agente": "local",
    "titulo": "Que analista.py cuente una sola vez por tienda aunque cambie la fuente (web / WhatsApp)",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12",
-   "fecha": "2026-12-08"
+   "decision": "auto (rutina) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12",
+   "fecha": "2026-12-09"
   },
   {
    "tipo": "plan",
@@ -7879,8 +7879,8 @@
    "agente": "local",
    "titulo": "Que cazador.py muestre la ayuda con --help y no busque ni avise si recibe una opción que no conoce",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12",
-   "fecha": "2026-12-08"
+   "decision": "auto (rutina) · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12",
+   "fecha": "2026-12-09"
   },
   {
    "tipo": "plan",
@@ -7888,8 +7888,17 @@
    "agente": "local",
    "titulo": "Que agenda.py respete la fecha de la ficha (\"no escribir hasta DD/MM\") antes de marcar un seguimiento; y que tampoco marque seguimiento si nuestro último mensaje solo agradece o cierra la charla",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 05/12: no hecha (código de local); reprogramada al 07/12 y sumada la idea de wa del 05/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12",
-   "fecha": "2026-12-08"
+   "decision": "auto (rutina) · Gerente 05/12: no hecha (código de local); reprogramada al 07/12 y sumada la idea de wa del 05/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12",
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-07-3",
+   "agente": "dem",
+   "titulo": "Medir en Marketplace la demanda (anuncios activos, desaparecidos, \"busco\") de Intel i9-14900K, Core Ultra 9 285K y Core Ultra 5 225F antes de que Santi decida agregarlos",
+   "estado": "aprobado",
+   "decision": "auto (rutina) · 08/12 dem: primer conteo (14900K 1 usado, 285K 0, 225F 0, 0 busco); desaparecidos se ven al recontar antes del 10/12 · Gerente 08/12: falta recontar desaparecidos; pasa al 09/12",
+   "fecha": "2026-12-09"
   },
   {
    "tipo": "plan",
@@ -7907,15 +7916,6 @@
    "titulo": "Martes 08/12: seguir la RTX 4060 (clics, chats, competencia) y pasarle a Santi por el chat cada interesado el mismo día; sin tocar el precio sin su OK",
    "estado": "hecho",
    "decision": "auto (rutina) · 08/12 mkt: 412 clics, 10 chats, ningún interesado nuevo; competencia 0; precio sin tocar",
-   "fecha": "2026-12-08"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-07-3",
-   "agente": "dem",
-   "titulo": "Medir en Marketplace la demanda (anuncios activos, desaparecidos, \"busco\") de Intel i9-14900K, Core Ultra 9 285K y Core Ultra 5 225F antes de que Santi decida agregarlos",
-   "estado": "aprobado",
-   "decision": "auto (rutina) · 08/12 dem: primer conteo (14900K 1 usado, 285K 0, 225F 0, 0 busco); desaparecidos se ven al recontar antes del 10/12",
    "fecha": "2026-12-08"
   },
   {
@@ -14517,7 +14517,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-05 16:21",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-08 16:24"
+  "armado": "2026-12-08 16:27"
  },
  "clientes": [
   {
@@ -34128,22 +34128,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Mantén la RTX 4060 en 5.100 y déjame tu OK para bajarla a 5.000 el jueves si no se vende (apruebo 28 29 35)",
-   "por_que": "412 clics, 10 chats y sin competencia; costo 4.550, piso 4.950",
-   "accion": "venta"
-  },
-  {
-   "texto": "No compres un 5800X3D aunque te llegue la alerta de que conviene",
-   "por_que": "Su +15 % compara contra un particular; con la mediana es 11,4 % y en el peor caso pierde 2,3 %",
+   "texto": "No compres el 5800X3D por la alerta de que conviene",
+   "por_que": "Con la mediana local deja 11,6 % y en el peor caso pierde 2 %",
    "accion": ""
   },
   {
-   "texto": "Ponle la carpeta agente-importacion a las tareas programadas y revisa la solicitud para entrar al grupo",
-   "por_que": "La RTX sigue sin salir con foto en el grupo y hay 1 persona esperando",
+   "texto": "Pon la carpeta agente-importacion en las tareas programadas de la ronda",
+   "por_que": "Sin ella no se publica la oficina web ni sale la RTX con foto en el grupo",
    "accion": "tarea"
+  },
+  {
+   "texto": "Mantén la RTX 4060 en 5.100 y el jueves 10 decide si bajamos a 5.000",
+   "por_que": "424 clics y sin interesados nuevos; el piso es 4.950",
+   "accion": "venta"
   }
  ],
- "recomendaciones_cuando": "2026-12-08 10:50",
+ "recomendaciones_cuando": "2026-12-08 16:26",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
