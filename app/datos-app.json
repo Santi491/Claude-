@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08 10:49",
+ "generado": "2026-12-08 10:51",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -2083,7 +2083,7 @@
    "fecha": "2026-12-02",
    "titulo": "Que alertas.py use el criterio del Analista en \"Ahora conviene\": que no avise si el producto está en esperar por peor caso o si el precio local usado tiene más de 14 días",
    "detalle": "02/12: 5800XT y DDR4 32GB avisaron por Telegram con un precio de Cyrex del 12/11 y el 265K (01/12) salió \"conviene\" estando en esperar; Santi se puede confundir",
-   "plazo": "2026-12-07",
+   "plazo": "2026-12-12",
    "fecha_para": "2026-12-03"
   },
   {
@@ -2149,7 +2149,7 @@
    "fecha": "2026-11-18",
    "titulo": "Que analista.py limite la mediana local a 30 días como cazador.py (hoy analista.py no la limita)",
    "detalle": "Analista 18/11: dos criterios distintos dan medianas distintas para el mismo producto (7700X: 3.574 en analista)",
-   "plazo": "2026-12-07",
+   "plazo": "2026-12-14",
    "fecha_para": "2026-11-19"
   },
   {
@@ -2159,7 +2159,7 @@
    "fecha": "2026-11-16",
    "titulo": "Que agenda.py excluya de 'Pedir lista completa' a las tiendas que ya dijeron que no venden componentes (hoy WhatsApp las salta a mano). Ampliar: también las que su ficha marca como \"no vende\" o \"no volver a escribir\" (18/11: INAV, KANG MIN, COMPUMUNDO, Smash Games, BitCate, Accesorios Technology salen en agenda.py y WhatsApp no les escribió)",
    "detalle": "WhatsApp 16/11: saltó las que ya dijeron que no venden (Quillacollo solo laptops, i2C) al pedir la lista completa; es cambio de código",
-   "plazo": "2026-12-07",
+   "plazo": "2026-12-14",
    "fecha_para": "2026-11-17"
   },
   {
@@ -2169,7 +2169,7 @@
    "fecha": "2026-11-14",
    "titulo": "Arreglar la coordinación de la PC: cuando la Ronda de la tarde arranca y hay pedido-pc.json del vigilante, que la ronda tome el pedido y lo borre (hoy se cedieron el trabajo una a la otra); y revisar por qué la tarea de las 16:00 arrancó a las 18:06 con la PC prendida desde las 14:43",
    "detalle": "actividad.csv 14/11 18:07: Ronda de la tarde y Pedidos del Gerente no trabajaron; la ronda ligera salió recién a las 18:22 (vigilante la relanzó a las 18:00)",
-   "plazo": "2026-12-07",
+   "plazo": "2026-12-14",
    "fecha_para": "2026-11-16"
   },
   {
@@ -2179,7 +2179,7 @@
    "fecha": "2026-11-10",
    "titulo": "Santi: decidir si se reescribe el historial de git para sacar del repo público la captura de WhatsApp y las personas Mixamo subidas el 06/11",
    "detalle": "Ya no están en el árbol pero siguen en el historial; el repo es público (necesidad del 06/11)",
-   "plazo": "2026-12-07",
+   "plazo": "2026-12-14",
    "fecha_para": "2026-11-16"
   }
  ],
@@ -2199,6 +2199,22 @@
    ],
    "ultima": "Comparar, análisis y reportes con USDT 12,03. 285K, 14900K y 225F: ninguno entra al 2.º pedido (pasan el peor caso con la mediana; sin demanda y precios locales viejos o pocos; 14900K y 225F no aguantan contra la tienda ",
    "cuando": "2026-12-08 11:00"
+  },
+  {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 25,
+   "serie": [
+    7,
+    7,
+    3,
+    2,
+    2,
+    3,
+    1
+   ],
+   "ultima": "Ronda de la mañana: aviso de fin de ronda enviado, 3 recomendaciones, 5 propuestas vencidas reprogramadas y la de fotos del grupo pasa al 09/12",
+   "cuando": "2026-12-08 10:50"
   },
   {
    "agente": "fin",
@@ -2311,22 +2327,6 @@
    ],
    "ultima": "Revisión diaria hecha: dólar USDT 12,07, eBay, comparación, análisis, Excel/PDF, informe",
    "cuando": "2026-12-08 07:58"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 24,
-   "serie": [
-    7,
-    7,
-    3,
-    2,
-    2,
-    3,
-    0
-   ],
-   "ultima": "Informe diario 07/12: RTX día 10 sin venta, 6 tareas nuevas (4 de rutina aprobadas, 2 esperan a Santi), 1 reprogramada, 0 mensajes del chat por contestar, 0 notas de libreta cerradas ni anotadas, 3 recomendaciones",
-   "cuando": "2026-12-07 20:21"
   }
  ],
  "objetivos": [
@@ -2545,7 +2545,7 @@
   {
    "parte": "manana",
    "nombre": "PC · ronda 10:30",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "10:30"
   },
   {
@@ -7831,6 +7831,15 @@
   },
   {
    "tipo": "plan",
+   "ref": "2026-12-01-7",
+   "agente": "wa",
+   "titulo": "Si la sesión ya tiene acceso a fotos-privadas: publicar en el grupo la RTX 4060 con foto y la 1ª oferta por pedido (≥15 %, con foto); si no, no se rodea y se avisa a Santi",
+   "estado": "aprobado",
+   "decision": "auto (rutina) · Gerente 02/12: sigue sin permiso de fotos-privadas en la sesión; reprogramada al 03/12 · 02/12 16:21 wa: un intento de file_upload desde fotos-privadas, rechazado (la sesión no puede leer la carpeta); no se rodeó ni se publicó · 03/12 10:40 wa: un intento de file_upload, rechazado; stock salió sin foto; oferta por pedido pendiente del segundo turno · Gerente 03/12: reprogramada al 04/12; la sesión de la ronda sigue sin poder leer las fotos (necesidad abierta, Santi) · 03/12 16:20 wa: un intento de file_upload desde fotos-privadas\\grupo, rechazado (la sesión no puede leer la carpeta para subir); no se rodeó; ofertas por pedido NO publicadas · 04/12 10:43 wa: un intento de file_upload, rechazado; RTX con foto y oferta por pedido NO publicadas; sigue 0/3 · Gerente 04/12: reprogramada al 07/12; depende de la carpeta en las tareas programadas · 07/12 10:41 wa: un intento de file_upload, rechazado; no se rodeó; RTX con foto y oferta por pedido NO publicadas (sin oferta verificada de hoy) · Gerente 07/12: sin acceso a fotos-privadas; reprogramada al 08/12 (falta la carpeta del proyecto) · 08/12 10:39 wa: un intento de file_upload, rechazado (la sesión no puede leer fotos-privadas); no se rodeó; RTX con foto y oferta por pedido NO publicadas; avisado a Santi · Gerente 08/12: sigue sin acceso a las fotos; pasa al 09/12",
+   "fecha": "2026-12-09"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-03-24",
    "agente": "wa",
    "titulo": "Miércoles 09/12: primera publicación de contenido útil en el grupo (\"¿Qué PC armo con Bs X?\") y contestar las dudas en el grupo (skill whatsapp)",
@@ -7845,15 +7854,6 @@
    "titulo": "Que ebay.py descarte RAM de laptop (SO-DIMM) y kits mezclados al buscar RAM de escritorio, y los anuncios cuyo número de parte no es del modelo (12400 sin F)",
    "estado": "aprobado",
    "decision": "auto (rutina) · reprogramada Gerente 02/12 al 03/12 (código de local, no hecha en la ronda) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12",
-   "fecha": "2026-12-08"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-01-7",
-   "agente": "wa",
-   "titulo": "Si la sesión ya tiene acceso a fotos-privadas: publicar en el grupo la RTX 4060 con foto y la 1ª oferta por pedido (≥15 %, con foto); si no, no se rodea y se avisa a Santi",
-   "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 02/12: sigue sin permiso de fotos-privadas en la sesión; reprogramada al 03/12 · 02/12 16:21 wa: un intento de file_upload desde fotos-privadas, rechazado (la sesión no puede leer la carpeta); no se rodeó ni se publicó · 03/12 10:40 wa: un intento de file_upload, rechazado; stock salió sin foto; oferta por pedido pendiente del segundo turno · Gerente 03/12: reprogramada al 04/12; la sesión de la ronda sigue sin poder leer las fotos (necesidad abierta, Santi) · 03/12 16:20 wa: un intento de file_upload desde fotos-privadas\\grupo, rechazado (la sesión no puede leer la carpeta para subir); no se rodeó; ofertas por pedido NO publicadas · 04/12 10:43 wa: un intento de file_upload, rechazado; RTX con foto y oferta por pedido NO publicadas; sigue 0/3 · Gerente 04/12: reprogramada al 07/12; depende de la carpeta en las tareas programadas · 07/12 10:41 wa: un intento de file_upload, rechazado; no se rodeó; RTX con foto y oferta por pedido NO publicadas (sin oferta verificada de hoy) · Gerente 07/12: sin acceso a fotos-privadas; reprogramada al 08/12 (falta la carpeta del proyecto) · 08/12 10:39 wa: un intento de file_upload, rechazado (la sesión no puede leer fotos-privadas); no se rodeó; RTX con foto y oferta por pedido NO publicadas; avisado a Santi",
    "fecha": "2026-12-08"
   },
   {
@@ -14514,11 +14514,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-08 10:35",
+  "ultima_ronda": "2026-12-08 10:51",
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-05 16:21",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-08 10:49"
+  "armado": "2026-12-08 10:51"
  },
  "clientes": [
   {
@@ -33827,7 +33827,7 @@
   {
    "fecha": "2026-12-08",
    "nube": "ok",
-   "manana": "en curso",
+   "manana": "ok",
    "pc": "pendiente",
    "gerente": "pendiente"
   }
@@ -33854,22 +33854,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Mañana en la ronda: sigue a los dos interesados de la RTX y dime si apruebas bajarla a 5.000 el jueves",
-   "por_que": "397 clics y 10 chats sin venta; costo 4.550, piso 4.950",
+   "texto": "Mantén la RTX 4060 en 5.100 y déjame tu OK para bajarla a 5.000 el jueves si no se vende (apruebo 28 29 35)",
+   "por_que": "412 clics, 10 chats y sin competencia; costo 4.550, piso 4.950",
    "accion": "venta"
   },
   {
-   "texto": "Ponle la carpeta agente-importacion a las tareas programadas de las rondas",
-   "por_que": "La oficina web lleva sin publicarse desde el 02/12 y las ofertas con foto cerraron 0 de 3",
-   "accion": "tarea"
+   "texto": "No compres un 5800X3D aunque te llegue la alerta de que conviene",
+   "por_que": "Su +15 % compara contra un particular; con la mediana es 11,4 % y en el peor caso pierde 2,3 %",
+   "accion": ""
   },
   {
-   "texto": "Aprueba la solicitud de ingreso al grupo y decide si agregamos 14900K, 285K y 225F a la lista",
-   "por_que": "Margen potencial 23 a 32 por ciento, falta medir la demanda",
-   "accion": ""
+   "texto": "Ponle la carpeta agente-importacion a las tareas programadas y revisa la solicitud para entrar al grupo",
+   "por_que": "La RTX sigue sin salir con foto en el grupo y hay 1 persona esperando",
+   "accion": "tarea"
   }
  ],
- "recomendaciones_cuando": "2026-12-07 20:20",
+ "recomendaciones_cuando": "2026-12-08 10:50",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
