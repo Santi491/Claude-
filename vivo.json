@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-08"
  },
- "actualizado": "2026-12-08 16:24",
+ "actualizado": "2026-12-08 16:26",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -38,9 +38,9 @@
    "hora": "16:24"
   },
   "oficina": {
-   "estado": "trabajando",
-   "texto": "regenerar y publicar",
-   "hora": "16:24"
+   "estado": "terminó",
+   "texto": "regenerada, sin publicar",
+   "hora": "16:26"
   }
  }
 }
