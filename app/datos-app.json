@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07 18:12",
+ "generado": "2026-12-07 20:16",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -894,7 +894,7 @@
    "margen": 31.2,
    "peor": 18.1,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/407418080364",
    "courier_usd": 14.55,
    "tc": 12.13,
@@ -912,7 +912,7 @@
    "margen": 29.9,
    "peor": 18.4,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/880184636873",
    "courier_usd": 16.0,
    "tc": 12.13,
@@ -930,7 +930,7 @@
    "margen": 28.4,
    "peor": 15.8,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/960170203190",
    "courier_usd": 16.0,
    "tc": 12.13,
@@ -948,7 +948,7 @@
    "margen": 23.2,
    "peor": 8.6,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/960274326299",
    "courier_usd": 15.6,
    "tc": 12.13,
@@ -1380,7 +1380,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1416,7 +1416,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1452,7 +1452,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1928,6 +1928,26 @@
  },
  "decidir": [
   {
+   "tipo": "plan",
+   "ref": "2026-12-07-5",
+   "agente": "gerente",
+   "fecha": "2026-12-07",
+   "titulo": "Santi: agregar a vigilar.csv el i9-14900K, el Ultra 9 285K y el Ultra 5 225F (después de ver su demanda)",
+   "detalle": "Margen potencial 32 %, 25 % y 24 % con 4-5 tiendas locales cada uno; cambia la lista de productos",
+   "plazo": "2026-12-12",
+   "fecha_para": "2026-12-08"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-07-6",
+   "agente": "gerente",
+   "fecha": "2026-12-07",
+   "titulo": "Santi: aprobar o rechazar la solicitud de ingreso al grupo de clientes y decidir si las \"Ofertas de la semana\" se publican en los grupos de PC que no las prohíben",
+   "detalle": "Hay 1 solicitud esperando desde el 06/12; ningún grupo dice permitir tiendas; gru-2 0 de 3",
+   "plazo": "2026-12-10",
+   "fecha_para": "2026-12-08"
+  },
+  {
    "tipo": "idea",
    "ref": "32",
    "agente": "ana",
@@ -2156,6 +2176,22 @@
  ],
  "equipo": [
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 34,
+   "serie": [
+    10,
+    7,
+    7,
+    3,
+    2,
+    2,
+    3
+   ],
+   "ultima": "Informe diario 07/12: RTX día 10 sin venta, 6 tareas nuevas (4 de rutina aprobadas, 2 esperan a Santi), 1 reprogramada, 0 mensajes del chat por contestar, 0 notas de libreta cerradas ni anotadas, 3 recomendaciones",
+   "cuando": "2026-12-07 20:21"
+  },
+  {
    "agente": "ebay",
    "nombre": "Rastreador eBay",
    "acciones": 14,
@@ -2266,22 +2302,6 @@
    ],
    "ultima": "Tarde 07/12: 3 chats sin leer revisados (1 tienda respondió que no tiene; contestada); 1 chat nuevo (Infobest, saludo automático; 1 del día); sin seguimientos; grupo: sin consultas ni compradores, sin ofertas por pedido ",
    "cuando": "2026-12-07 18:07"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 32,
-   "serie": [
-    10,
-    7,
-    7,
-    3,
-    2,
-    2,
-    1
-   ],
-   "ultima": "Fin de ronda del lunes: cierre semanal de objetivos y aviso enviado; verificar todo sin errores; OK de la RTX movido al 10/12; tareas de código de local y foto del grupo al 08/12; ger-1 cerrado; 3 recomendaciones. Sin vi",
-   "cuando": "2026-12-07 11:01"
   },
   {
    "agente": "nube",
@@ -2522,13 +2542,13 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "16:00"
   },
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -7746,6 +7766,42 @@
   },
   {
    "tipo": "plan",
+   "ref": "2026-12-07-1",
+   "agente": "wa",
+   "titulo": "Martes 08/12 (ronda de la mañana): leer No leídos, hacer los seguimientos de agenda.py (respetando la fecha de la ficha de Global PC) y pasar a \"fría\" las tiendas con 2 seguimientos sin respuesta; resumen en el grupo",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-08"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-07-2",
+   "agente": "mkt",
+   "titulo": "Martes 08/12: seguir la RTX 4060 (clics, chats, competencia) y pasarle a Santi por el chat cada interesado el mismo día; sin tocar el precio sin su OK",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-08"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-07-3",
+   "agente": "dem",
+   "titulo": "Medir en Marketplace la demanda (anuncios activos, desaparecidos, \"busco\") de Intel i9-14900K, Core Ultra 9 285K y Core Ultra 5 225F antes de que Santi decida agregarlos",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-08"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-07-4",
+   "agente": "ana",
+   "titulo": "Cuando entre la demanda de la tarea 3, decir si el 285K, el 14900K o el 225F aguantan el peor caso con 1 y 2 unidades y si alguno entra en el segundo pedido; regenerar analisis.md sin borrar lo escrito a mano",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-08"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-02-2",
    "agente": "dem",
    "titulo": "Seguimiento de demanda AM4 en cada ronda completa hasta el 19/12: contar en Marketplace Cochabamba (Quillacollo y Sacaba aparte) los anuncios de Ryzen 7 5800X3D, 5800XT, 5700X, 5700G y 5700X3D; Ryzen 5 5600X, 5600G, 5600 y 5500; RAM DDR4 32GB (2x16) 3200 (nuevos, desaparecidos, precio mínimo y mediano) en demanda.csv, y los posts 'busco'. El viernes, ranking de cuáles se mueven más (demanda.py) en actividad.csv",
@@ -7759,7 +7815,7 @@
    "agente": "mkt",
    "titulo": "Lunes 07/12 (ronda de la tarde): primera publicación \"Ofertas de la semana por pedido\" (3 productos del Analista, sin precio, con el link del grupo) en los grupos de PC que lo permiten (skill marketplace)",
    "estado": "aprobado",
-   "decision": "Santi 03/12 10:27",
+   "decision": "Santi 03/12 10:27 · Gerente 07/12: reprogramada, ningún grupo dice permitir tiendas; espera la decisión de Santi (necesidad de Marketplace)",
    "fecha": "2026-12-07"
   },
   {
@@ -8714,42 +8770,6 @@
    "titulo": "Dejar lista la publicación de los 7700X (título, descripción, cantidad 4) en publicaciones.csv como borrador en las notas, sin publicar hasta que Santi dé precio y fotos; seguir el precio y los días en línea de la competencia (v-1, v-4)",
    "estado": "hecho",
    "decision": "auto (rutina) · 25/11 11:02 (mkt): borrador en publicaciones.csv (accion borrador; título, descripción, etiquetas, cantidad 4), sin publicar: faltan precio y fotos de Santi (carpeta vacía) y confirmar si están sellados. Competencia en la zona: 1 anuncio sellado a 4.000, día 36",
-   "fecha": "2026-11-25"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-25-7",
-   "agente": "pedidos",
-   "titulo": "Calcular los días reales de puerta a puerta de real-1 y real-2 (compra 20/10 hasta llegada a Cochabamba 24/11), dejarlo en las notas del pedido y pasarlo a entregado solo cuando Santi avise que lo recogió (v-7)",
-   "estado": "hecho",
-   "decision": "auto (rutina) · hecho 25/11 11:06 (PC, Pedidos): 35 días reales de puerta a puerta (compra 20/10 hasta llegada a Cochabamba 24/11, aviso de Santi). Notas de los 2 Ryzen 7 7700X actualizadas. Estado sin cambio en 'en Cochabamba': Santi todavía no avisó que lo recogió",
-   "fecha": "2026-11-25"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-25-8",
-   "agente": "mkt",
-   "titulo": "Demanda: sacar el ranking semanal de los 5 productos que más se mueven (demanda.py) y dejarlo en actividad.csv (dem-2, vence el 29/11)",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 25/11 11:02 (dem): ranking en actividad.csv: SSD NVMe 1TB, 7800X3D, DDR4 16GB, 7700X, 9600X (señal de interés, sin venta comprobada)",
-   "fecha": "2026-11-25"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-25-9",
-   "agente": "wa",
-   "titulo": "Si Santi levanta la regla de no ofrecer ventas: ofrecer los 7700X a las tiendas de los grupos A y B (clientes-potenciales.csv) y avisarle a cada interesada (él cierra el trato); mientras no la levante, no se ofrece nada (v-2)",
-   "estado": "rechazado",
-   "decision": "reprogramada Gerente 27/11 al 30/11 (sin decidir; sigue sirviendo: 0 ventas de 4). No se ofrece nada mientras Santi no levante la regla · vencida (Gerente 30/11): los 4 7700X se vendieron el 29/11",
-   "fecha": "2026-11-25"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-25-10",
-   "agente": "wa",
-   "titulo": "Contestar a las 3 tiendas que escribieron y esperan respuesta (Cyrex Store, EQUIPAMIENTO MODERNO, Importadora ITA): leer el chat, anotar precios y fotos, y responder si hace falta (sin ofrecer ventas)",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 25/11 16:10-16:15 (wa): Cyrex Store, EQUIPAMIENTO MODERNO e Importadora ITA, chats leídos; sin precios ni fotos nuevas y sin mensaje que contestar (Cyrex solo saludó y debe la respuesta; EQUIPAMIENTO cerró con NOP el 20/11; ITA cerró el 19/11 y avisa si le llega más); no se les escribió",
    "fecha": "2026-11-25"
   }
  ],
@@ -14366,11 +14386,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-07 18:02",
+  "ultima_ronda": "2026-12-07 18:13",
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-05 16:21",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-07 18:12"
+  "armado": "2026-12-07 20:16"
  },
  "clientes": [
   {
@@ -30953,9 +30973,9 @@
  },
  "whatsapp": {
   "tiendas_total": 118.0,
-  "contactadas_7d": 31.0,
-  "respondieron_7d": 23.0,
-  "tasa_7d": 0.742,
+  "contactadas_7d": 32.0,
+  "respondieron_7d": 24.0,
+  "tasa_7d": 0.75,
   "lista_pedida": 76,
   "lista_faltan": 1,
   "seguimiento": [
@@ -31092,8 +31112,8 @@
    },
    {
     "fecha": "2026-12-07",
-    "nuevos": 1.0,
-    "respuestas": 1.0,
+    "nuevos": 2.0,
+    "respuestas": 2.0,
     "con_precio": 0
    }
   ]
@@ -31364,16 +31384,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-12-07",
+   "fecha": "2026-12-08",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2026-12-08",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-07",
@@ -31388,13 +31415,6 @@
    "fecha": "2026-12-07",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-07.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
-   "fecha": "2026-12-07",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
-   "carpeta": "Informes"
   },
   {
    "titulo": "Informe diario 2026-12-07",
@@ -31644,6 +31664,11 @@
  ],
  "informes": [
   {
+   "fecha": "2026-12-07",
+   "tipo": "diario",
+   "url": "https://docs.google.com/document/d/1QDd0w9qb2hGmGwXKHk_7WMu1IJGCkZh-ySANbr5xypU/edit"
+  },
+  {
    "fecha": "2026-12-06",
    "tipo": "semanal",
    "url": "https://docs.google.com/document/d/1DMlXu_K9b8qdV1ZVMBfGiuPqUv4ZW8WHXkNZs_dxIyE/edit"
@@ -31787,11 +31812,6 @@
    "fecha": "2026-11-07",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1-SVpsBH5uKdAjaUP5keFI2w42IOXOmiuGbwgYeTHCk8/edit"
-  },
-  {
-   "fecha": "2026-11-06",
-   "tipo": "diario",
-   "url": "https://docs.google.com/document/d/1lUjtSvLreEeDvBTnMkPhNkWUu3Udcn5nlq0NnS6vRdw/edit"
   }
  ],
  "memoria": [
@@ -33570,8 +33590,8 @@
    "fecha": "2026-12-07",
    "nube": "ok",
    "manana": "ok",
-   "pc": "en curso",
-   "gerente": "pendiente"
+   "pc": "ok",
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -33596,22 +33616,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Escríbele hoy al interesado del sábado y sigue al de esta mañana; yo mantendría 5.100 hasta el miércoles",
-   "por_que": "386 clics y 10 chats; si no se vende, el jueves 10 bajaría a 5.000 con tu OK (apruebo 28 29 35)",
+   "texto": "Mañana en la ronda: sigue a los dos interesados de la RTX y dime si apruebas bajarla a 5.000 el jueves",
+   "por_que": "397 clics y 10 chats sin venta; costo 4.550, piso 4.950",
    "accion": "venta"
   },
   {
    "texto": "Ponle la carpeta agente-importacion a las tareas programadas de las rondas",
-   "por_que": "La oficina web no se publicó y las ofertas con foto del grupo cerraron 0 de 3",
+   "por_que": "La oficina web lleva sin publicarse desde el 02/12 y las ofertas con foto cerraron 0 de 3",
    "accion": "tarea"
   },
   {
-   "texto": "Aprueba o rechaza la solicitud de ingreso al grupo de clientes",
-   "por_que": "Hay 1 esperando y el grupo no llegó a la meta de miembros nuevos",
-   "accion": ""
+   "texto": "Aprueba la solicitud de ingreso al grupo y decide si agregamos 14900K, 285K y 225F a la lista",
+   "por_que": "Margen potencial 23 a 32 ",
+   "accion": null
   }
  ],
- "recomendaciones_cuando": "2026-12-07 11:01",
+ "recomendaciones_cuando": "2026-12-07 20:20",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
