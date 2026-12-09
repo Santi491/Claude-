@@ -7,7 +7,7 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Ryzen 7 7800X3D | nuevo | 3.792 | 5.120 | 25.9 % | 35.0 % | 23.7 % | 25.2 % | 17.6 % | 14.2 % | **traer** (aguanta el peor caso (14.2 %)) | — |
 | SSD NVMe 2TB | nuevo | 2.956 | 3.960 | 25.4 % | 34.0 % | 23.1 % | 24.4 % | 17.0 % | 13.4 % | **traer** (aguanta el peor caso (13.4 %)) | 1 anuncio(s) de particular sin marca o configuración descartado(s) |
-| Ryzen 5 9600X | nuevo | 2.042 | 2.660 | 23.2 % | 30.3 % | 20.9 % | 21.8 % | 14.6 % | 10.3 % | **traer** (aguanta el peor caso (10.3 %)) | — |
+| Ryzen 5 9600X | nuevo | 2.042 | 2.670 | 23.5 % | 30.8 % | 21.2 % | 22.1 % | 14.9 % | 10.7 % | **traer** (aguanta el peor caso (10.7 %)) | — |
 | Ryzen 9 9950X3D | nuevo | 6.814 | 8.740 | 22.0 % | 28.3 % | 19.7 % | 21.6 % | 13.3 % | 10.2 % | **traer** (aguanta el peor caso (10.2 %)) | — |
 | Ryzen 5 7600X | nuevo | 2.047 | 2.570 | 20.4 % | 25.6 % | 18.0 % | 18.9 % | 11.4 % | 7.0 % | **traer** (aguanta el peor caso (7.0 %)) | — |
 | Intel Core i5-12400F | nuevo | 1.726 | 2.140 | 19.3 % | 24.0 % | 16.9 % | 17.5 % | 10.5 % | 5.8 % | **traer** (aguanta el peor caso (5.8 %)) | — |
@@ -18,8 +18,8 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Intel Core i5-14400F | nuevo | 1.999 | 2.310 | 13.5 % | 15.6 % | 10.9 % | 11.8 % | 3.5 % | -1.4 % | **esperar** (el peor caso lo deja en -1.4 %) | — |
 | RAM DDR4 32GB (2x16) 3200 | usado | 2.059 | 2.370 | 13.1 % | 15.1 % | 10.5 % | 11.5 % | 3.3 % | -1.4 % | **esperar** (el peor caso lo deja en -1.4 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 5800X3D | nuevo | 4.154 | 4.710 | 11.8 % | 13.4 % | 9.2 % | 11.0 % | 2.0 % | -1.8 % | **esperar** (el peor caso lo deja en -1.8 %) | — |
+| SSD NVMe 1TB | nuevo | 1.601 | 1.810 | 11.5 % | 13.0 % | 8.9 % | 9.4 % | 1.8 % | -3.6 % | **esperar** (el peor caso lo deja en -3.6 %) | 3 anuncio(s) de particular sin marca o configuración descartado(s), 3 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | SSD NVMe 1TB | usado | 1.336 | 1.510 | 11.5 % | 13.0 % | 8.8 % | 8.9 % | 1.0 % | -4.9 % | **esperar** (el peor caso lo deja en -4.9 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| SSD NVMe 1TB | nuevo | 1.601 | 1.800 | 11.0 % | 12.4 % | 8.4 % | 8.9 % | 1.2 % | -4.3 % | **esperar** (el peor caso lo deja en -4.3 %) | 3 anuncio(s) de particular sin marca o configuración descartado(s), 3 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | Ryzen 7 5800XT | nuevo | 2.942 | 3.250 | 9.5 % | 10.5 % | 6.8 % | 7.6 % | -0.4 % | -5.6 % | **esperar** (el peor caso lo deja en -5.6 %) | — |
 | RAM DDR4 32GB (2x16) 3200 | nuevo | 2.239 | 2.470 | 9.4 % | 10.3 % | 6.6 % | 7.8 % | -0.8 % | -5.7 % | **esperar** (el peor caso lo deja en -5.7 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 9 9950X | usado | 5.430 | 5.830 | 6.9 % | 7.4 % | 4.1 % | 6.2 % | -3.4 % | -7.3 % | **no traer** (margen 7% con el precio sugerido) | precio local de usados (se comparó con nuevos) |
@@ -73,6 +73,6 @@ Solo nuevos, sin el 7700X (ya comprado), ordenados por margen en el peor caso. L
 |---|---|---|---|---|---|---|---|---|
 | 1 | Ryzen 7 7800X3D | 3.792 | 7.584 / 630 | 5.120 | 1.328 | 25.9 % | 14.2 % | traer |
 | 2 | SSD NVMe 2TB | 2.956 | 5.912 / 491 | 3.960 | 1.004 | 25.4 % | 13.4 % | traer |
-| 3 | Ryzen 5 9600X | 2.042 | 4.084 / 339 | 2.660 | 618 | 23.2 % | 10.3 % | traer |
+| 3 | Ryzen 5 9600X | 2.042 | 4.084 / 339 | 2.670 | 628 | 23.5 % | 10.7 % | traer |
 
 Plata = costo por unidad × 2 (pedido por defecto; con 4 u el courier B baja el costo por unidad). Ojo con el SSD NVMe 2TB: compara siempre la misma gama (el más barato de eBay puede ser Gen3 o sin marca y los locales Gen4 de marca); mira qué anuncio y qué precios locales usa la tabla de hoy y no lo des por firme sin decidir cuál se compara.

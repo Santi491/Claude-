@@ -23,7 +23,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 5 7500F | [131.98](https://www.ebay.com/itm/266430926789) | 1.782 (B 1 kg) | 1.782 (B 2 kg) | 1.755 | -26 (-2%) | -26 (-2%) | no conviene |
 | RAM DDR4 32GB (2x16) 3200 | [169.95](https://www.ebay.com/itm/900134942016) | 2.239 (B 1 kg) | 2.143 (B 1 kg) | 2.200 | -39 (-2%) | 57 (3%) | no conviene |
 | Ryzen 9 9950X | [489.99](https://www.ebay.com/itm/800893981003) | 6.092 (B 1 kg) | 6.092 (B 2 kg) | 5.580 | -512 (-9%) | -512 (-9%) | no conviene |
-| Ryzen 5 7600 | [261.69](https://www.ebay.com/itm/206756824832) | 3.343 (B 1 kg) | 3.343 (B 2 kg) | 2.800 | -543 (-19%) | -543 (-19%) | no conviene |
+| Ryzen 5 7600 | [261.69](https://www.ebay.com/itm/801022882817) | 3.343 (B 1 kg) | 3.343 (B 2 kg) | 2.800 | -543 (-19%) | -543 (-19%) | no conviene |
 | Ryzen 7 5700G | [259.99](https://www.ebay.com/itm/336927971779) | 3.419 (B 1.5 kg) | 3.371 (B 2.5 kg) | 2.440 | -979 (-40%) | -931 (-38%) | no conviene |
 | SSD NVMe 1TB | [117.00](https://www.ebay.com/itm/287787947056) | 1.601 (B 1 kg) | 1.505 (B 1 kg) | 1.100 | -501 (-46%) | -405 (-37%) | no conviene |
 | Ryzen 5 5600G | [195.00](https://www.ebay.com/itm/147671597349) | 2.633 (A) | 2.589 (B 2.5 kg) | 1.600 | -1.033 (-65%) | -989 (-62%) | no conviene |
@@ -358,6 +358,7 @@ eBay nuevo: USD 117.00 con envío en EE.UU. (eBay API; vendedor moiace_29 100.0%
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2891757594521096/) | Lexar NM790 1TB con disipador (estado sin dato) | 2.500 | 899 (36%) | 2026-10-19 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%202tb%20nvme) | Lexar NM790 1TB con disipador (estado sin dato); Cochabamba | 2.500 | 899 (36%) | 2026-11-06 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2239095353600921/) | nuevo/sin dato | 2.500 | 899 (36%) | 2026-11-27 |
+| Infobest (WhatsApp) | nuevo | 2.700 | 1.099 (41%) | 2026-12-09 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 3.000 | 1.399 (47%) | 2026-11-23 |
 | Marketplace Cochabamba (particular) | Samsung 9100 PRO 1TB PCIe 5.0 (gama alta; estado sin dato) | 3.050 | 1.449 (47%) | 2026-10-21 |
 
@@ -462,6 +463,8 @@ eBay nuevo: USD 153.59 con envío en EE.UU. (eBay API; vendedor greenlight3 100.
 | ADN Gamer Store (WhatsApp) | nuevo | 3.035 | 993 (33%) | 2026-12-01 |
 | NPC Technology (WhatsApp) | no indica | 3.200 | 1.158 (36%) | 2026-11-18 |
 | ELVYCOMP (WhatsApp) | nuevo | 3.430 | 1.388 (40%) | 2026-11-09 |
+| Infobest (WhatsApp) | nuevo | 4.000 | 1.958 (49%) | 2026-12-09 |
+| Infobest (WhatsApp) | nuevo | 4.300 | 2.258 (53%) | 2026-12-09 |
 
 ### Ryzen 5 7600X
 eBay nuevo: USD 153.99 con envío en EE.UU. (eBay API; vendedor patbr-3756 100.0%; AMD Ryzen 5 7600X AM5 Socket 105W Desktop CPU Processor, 2026-12-09). Costo puesto: **Bs 2.047**/u en pedido de 2, **Bs 2.047**/u en pedido de 4.
@@ -548,6 +551,7 @@ eBay nuevo: USD 170.00 con envío en EE.UU. (eBay API; vendedor 3c-market 100.0%
 | particulares (2 anuncios) | nuevo | 2.555 | 316 (12%) | 2026-11-23 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1817241512661173/) | nuevo/sin dato | 2.560 | 321 (13%) | 2026-12-02 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2080387325959536/) | nuevo/sin dato (oferta) | 2.650 | 411 (15%) | 2026-12-02 |
+| Infobest (WhatsApp) | nuevo | 3.600 | 1.361 (38%) | 2026-12-09 |
 
 ### Ryzen 5 5600X
 eBay nuevo: USD 357.98 con envío en EE.UU. (eBay API; vendedor electronics-store 99.6%; AMD Ryzen 5 5600X (6-Core 12-Thread) Unlocked with Cooler - , 2026-12-09). Costo puesto: **Bs 4.599**/u en pedido de 2, **Bs 4.551**/u en pedido de 4.
