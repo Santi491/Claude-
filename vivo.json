@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-10"
  },
- "actualizado": "2026-12-10 16:17",
+ "actualizado": "2026-12-10 16:18",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -21,6 +21,11 @@
    "estado": "terminó",
    "texto": "RTX sin interesado nuevo, demanda al día",
    "hora": "16:17"
+  },
+  "pedidos": {
+   "estado": "trabajando",
+   "texto": "Revisando guías activas",
+   "hora": "16:18"
   }
  }
 }
