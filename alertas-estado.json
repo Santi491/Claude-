@@ -183,7 +183,8 @@
   "baja|RAM DDR4 16GB (2x8) 3200|nuevo|2026-12-10": "2026-12-10 07:54",
   "baja|SSD NVMe 2TB|nuevo|2026-12-10": "2026-12-10 07:54",
   "conviene|SSD NVMe 2TB|nuevo|2026-12-10": "2026-12-10 07:54",
-  "baja|Ryzen 7 5700G|usado|2026-12-10": "2026-12-10 07:54"
+  "baja|Ryzen 7 5700G|usado|2026-12-10": "2026-12-10 07:54",
+  "conviene|Ryzen 7 5800X3D|nuevo|2026-12-10": "2026-12-10 16:20"
  },
  "conviene": {
   "Ryzen 5 7600|nuevo": false,
@@ -197,7 +198,7 @@
   "Intel Core i5-13400|usado": true,
   "Intel Core i5-14400F|nuevo": false,
   "Intel Core i5-14400F|usado": true,
-  "Intel Core Ultra 7 265K|nuevo": true,
+  "Intel Core Ultra 7 265K|nuevo": false,
   "Intel Core Ultra 7 265K|usado": true,
   "Corsair Vengeance RGB DDR5 32GB (2x16) 5600|usado": false,
   "Corsair Vengeance RGB DDR5 32GB (2x16) 6000|nuevo": false,
@@ -206,7 +207,7 @@
   "RAM DDR4 16GB (2x8) 3200|usado": false,
   "SSD NVMe 1TB|nuevo": false,
   "SSD NVMe 1TB|usado": false,
-  "SSD NVMe 2TB|nuevo": true,
+  "SSD NVMe 2TB|nuevo": false,
   "SSD NVMe 2TB|usado": true,
   "Ryzen 7 7700X|nuevo": false,
   "Ryzen 7 7700X|usado": true,
@@ -218,7 +219,7 @@
   "Ryzen 5 7600X|usado": true,
   "Ryzen 9 9950X3D|nuevo": true,
   "Ryzen 9 9950X3D|usado": true,
-  "Ryzen 7 5800X3D|nuevo": false,
+  "Ryzen 7 5800X3D|nuevo": true,
   "Ryzen 7 5800X3D|usado": true,
   "Ryzen 7 5800XT|nuevo": false,
   "Ryzen 7 5800XT|usado": true,
@@ -234,10 +235,7 @@
   "RAM DDR4 32GB (2x16) 3200|usado": false
  },
  "ultimas": [
-  "⬇ RAM DDR4 16GB (2x8) 3200 (nuevo) bajó 19% en eBay: USD 106.90 → 86.81",
-  "⬇ SSD NVMe 2TB (nuevo) bajó 22% en eBay: USD 229.50 → 179.99",
-  "✅ Ahora conviene SSD NVMe 2TB (nuevo): +24% · costo puesto Bs 2.350 vs Bs 3.100 en Cochabamba",
-  "⬇ Ryzen 7 5700G (usado) bajó 11% en eBay: USD 189.00 → 168.71"
+  "✅ Ahora conviene Ryzen 7 5800X3D (nuevo): +15% · costo puesto Bs 4.149 vs Bs 4.900 en Cochabamba"
  ],
- "revisado": "2026-12-10 10:54"
+ "revisado": "2026-12-10 16:21"
 }
