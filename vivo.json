@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-10"
  },
- "actualizado": "2026-12-10 16:21",
+ "actualizado": "2026-12-10 16:23",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -38,9 +38,14 @@
    "hora": "16:21"
   },
   "oficina": {
-   "estado": "trabajando",
-   "texto": "Regenerando y publicando",
-   "hora": "16:21"
+   "estado": "terminó",
+   "texto": "Datos regenerados; publicación bloqueada",
+   "hora": "16:22"
+  },
+  "gerente": {
+   "estado": "terminó",
+   "texto": "Aviso de fin de ronda enviado",
+   "hora": "16:23"
   }
  }
 }
