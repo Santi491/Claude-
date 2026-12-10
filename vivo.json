@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-10"
  },
- "actualizado": "2026-12-10 16:14",
+ "actualizado": "2026-12-10 16:15",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -16,6 +16,11 @@
    "estado": "terminó",
    "texto": "Respuestas al día, 1 chat nuevo",
    "hora": "16:14"
+  },
+  "mkt": {
+   "estado": "trabajando",
+   "texto": "Anuncio RTX, Messenger y demanda",
+   "hora": "16:15"
   }
  }
 }
