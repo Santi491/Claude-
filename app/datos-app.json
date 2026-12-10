@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09 16:16",
+ "generado": "2026-12-09 20:16",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -894,7 +894,7 @@
    "margen": 35.7,
    "peor": 23.4,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/168914623501",
    "courier_usd": 13.85,
    "tc": 12.04,
@@ -912,7 +912,7 @@
    "margen": 32.0,
    "peor": 19.9,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/880178874820",
    "courier_usd": 16.0,
    "tc": 12.04,
@@ -1344,7 +1344,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1380,7 +1380,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1416,7 +1416,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -2185,6 +2185,22 @@
  ],
  "equipo": [
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 23,
+   "serie": [
+    7,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3
+   ],
+   "ultima": "Informe 09/12: RTX 4060 día 12 sin venta; 2 tareas propuestas, 2 aprobadas por rutina (ana, dem); 2 mensajes del chat contestados; libreta sin cambios",
+   "cuando": "2026-12-09 20:40"
+  },
+  {
    "agente": "ana",
    "nombre": "Analista",
    "acciones": 18,
@@ -2263,22 +2279,6 @@
    ],
    "ultima": "Ronda tarde: sin venta ni reserva de la RTX 4060 (nadie avisó desde la mañana); caja neta Bs -3.170 sin cambios (cobrado 12.000, invertido 15.170); Ryzen 7 7700X: 4 vendidos, ganancia Bs 1.380; RTX 4060 en stock 1 a Bs 4",
    "cuando": "2026-12-09 16:15"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 21,
-   "serie": [
-    7,
-    3,
-    2,
-    2,
-    3,
-    3,
-    1
-   ],
-   "ultima": "Fin de ronda manana: chat contestado (wa, ana, mkt); verificar.py todo sin errores (avisos de siempre); tarea 07-3 de demanda pasada al 10/12; oficina regenerada pero no publicada (la sesion no lee la carpeta); mensaje a",
-   "cuando": "2026-12-09 11:13"
   },
   {
    "agente": "pedidos",
@@ -2551,13 +2551,13 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "16:00"
   },
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -7957,6 +7957,60 @@
   },
   {
    "tipo": "plan",
+   "ref": "2026-12-09-1",
+   "agente": "wa",
+   "titulo": "Jueves 10/12: leer la respuesta de Geek Store (RAM 16GB Bs 1.310 y 8GB Bs 750: confirmar si es DDR4 3200) y la de Infobest (SSD 2TB); anotar precios con fuente; seguimiento solo si agenda.py lo marca; publicar la RTX con foto solo si la sesión ya lee fotos-privadas",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-10"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-09-2",
+   "agente": "mkt",
+   "titulo": "Jueves 10/12: seguir la RTX 4060 (clics, chats, competencia) y pasar a Santi por el chat cada interesado; dejar listo para Santi el cierre del día 6; cualquier baja de precio solo con su OK, nunca bajo 4.950",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-10"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-09-3",
+   "agente": "ana",
+   "titulo": "Jueves 10/12: recalcular con los precios nuevos de Geek Store (RAM DDR4) y confirmar el 'traer' de 7800X3D, SSD 2TB, 9600X, 9950X3D, 7600X e i5-12400F; 5800X3D sigue en NO TRAER; decir si la RTX sigue bien a 5.100",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-10"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-09-4",
+   "agente": "fin",
+   "titulo": "Jueves 10/12: registrar la venta o reserva de la RTX 4060 el mismo día que Santi la avise y recalcular caja (hoy neta Bs -3.170)",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-10"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-09-5",
+   "agente": "ana",
+   "titulo": "Jueves 10/12: regenerar analisis.md con analista.py sin borrar las secciones escritas a mano (propuesta del segundo pedido y RTX 4060) y contar una sola vez por tienda",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-10"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-09-6",
+   "agente": "dem",
+   "titulo": "Jueves 10/12: contar competencia de la RTX 4060 y los 'busco' en grupos de PC de 7800X3D, 9600X y 7600X (ofertas por pedido del grupo)",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-10"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-01-2",
    "agente": "local",
    "titulo": "Que ebay.py descarte RAM de laptop (SO-DIMM) y kits mezclados al buscar RAM de escritorio, y los anuncios cuyo número de parte no es del modelo (12400 sin F)",
@@ -8033,7 +8087,7 @@
    "agente": "ana",
    "titulo": "Miércoles 09/12: si hay una oferta por pedido con margen ≥ 15 % para el grupo, dejarla lista (7800X3D, 9600X, 7600X) con precio por debajo de la mediana local, y decir si la RTX 4060 sigue bien a 5.100",
    "estado": "hecho",
-   "decision": "auto (rutina) · ana 09/12: ofertas por pedido listas (7800X3D 5.120",
+   "decision": "auto (rutina) · ana 09/12: ofertas por pedido listas (7800X3D 5.120, 9600X 2.670, 7600X 2.570); 4060 bien a 5.100",
    "fecha": "2026-12-09"
   },
   {
@@ -8962,60 +9016,6 @@
    "estado": "hecho",
    "decision": "auto (rutina) · hecho 26/11 10:56 (fin): ventas.csv sin filas, no hay venta ni reserva del 7700X confirmada por Santi. Stock 4 u, 0 reservadas, 0 vendidas, 4 disponibles. Invertido Bs 10.620; cobrado Bs 0; caja neta -Bs 10.620 (sin cobro todavía). Precio de venta Bs 3.350 (Santi 25/11)",
    "fecha": "2026-11-26"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-26-1",
-   "agente": "wa",
-   "titulo": "Tarde: contactar a la tienda T114 (salió de Marketplace) con el mensaje habitual de precios, si el celular tiene WhatsApp y dentro del tope; sin ofrecer ventas",
-   "estado": "hecho",
-   "decision": "auto (rutina) · hecho 26/11 16:11 PC (wa): el número tiene WhatsApp; chat nuevo (1/10) con consulta de precios, sin ofrecer ventas; saludo automático y catálogo leído",
-   "fecha": "2026-11-26"
-  },
-  {
-   "tipo": "idea",
-   "ref": "26",
-   "agente": "mkt",
-   "titulo": "Al renovar el 7700X (02/12), cambiar los 2 grupos que eliminaron la publicación por otros grupos de compra-venta de PC y mirar a las pocas horas si quedó publicada",
-   "estado": "aprobada",
-   "decision": "auto (rutina): tarea 2026-11-26-3",
-   "fecha": "2026-11-26"
-  },
-  {
-   "tipo": "necesidad",
-   "ref": "59",
-   "agente": "wa",
-   "titulo": "Dar acceso a la sesión de la ronda a las carpetas Documents\\fotos-publicar y Documents\\fotos-grupo (en una ronda programada sin nadie, la subida de fotos y el pedido de acceso quedan rechazados)",
-   "estado": "resuelta",
-   "decision": "Santi 01/12: permiso permanente en settings.local.json de la PC (file_upload + navigate + carpeta fotos-privadas; desde el 27/11 las fotos van en fotos-privadas\\publicar y \\grupo, no en Documents\fotos-publicar). Vale desde la próxima sesión.",
-   "fecha": "2026-11-26"
-  },
-  {
-   "tipo": "necesidad",
-   "ref": "61",
-   "agente": "wa",
-   "titulo": "agenda.py pone en \"Responder\" a EQUIPAMIENTO MODERNO e Importadora ITA por las filas \"recibido\" del 23/11 que solo anotaban \"revisado el chat\" (en WhatsApp no hay nada nuevo desde el 20/11 y el 19/11)",
-   "estado": "resuelta",
-   "decision": "2026-11-27 arreglo en agenda.py (tarea 26-5); las 2 que siguen en Responder son falso aviso comprobado",
-   "fecha": "2026-11-26"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-25-1",
-   "agente": "pedidos",
-   "titulo": "Si el 25/11 Santi todavía no avisó la llegada de los 7700X a Cochabamba, preguntárselo una sola vez (sin pedir código del courier ni mencionar reclamos)",
-   "estado": "rechazado",
-   "decision": "auto (rutina) · ya no hace falta: Santi avisó el 24/11 18:37 que los 7700X están en Cochabamba (Gerente 24/11)",
-   "fecha": "2026-11-25"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-25-2",
-   "agente": "mkt",
-   "titulo": "Catálogos: sin borrar filas, anotar en mercado.csv que las filas del 28/10, 03/11 y 12/11 con 9950X3D a Bs 12.590 son del 9950X3D2 (no usar como 9950X3D)",
-   "estado": "hecho",
-   "decision": "auto (rutina) · hecho 25/11 11:05 (Catálogos): las 3 filas de mercado.csv (líneas 3, 5 y 14) quedaron anotadas como 9950X3D2, sin borrar ni cambiar precios",
-   "fecha": "2026-11-25"
   }
  ],
  "libreta": [
@@ -10316,8 +10316,8 @@
    "fuente": "santi",
    "resumen": "06/12: el socio vio un kit Corsair Vengeance DDR5 32GB (2x16) 6000 CL38 (CMG32GX5M2D6000Z38) a USD 400 (eBay nuevo hoy USD 450; tope del cazador USD 425). Análisis en sesión: puesto Bs 5.040 a 5.410 según envío y si va con otras cosas en la caja del courier B; margen ~14-20 % vendiendo a Bs 6.300, ~8-13 % a 5.800. Falta: link, vendedor, si es nuevo sellado y si el envío está incluido. No se compró nada",
    "vence": "2026-12-09",
-   "estado": "abierta",
-   "cerrado": ""
+   "estado": "descartada",
+   "cerrado": "09/12 16:17: Venció el 09/12 sin que se comprara el kit Corsair; no apareció link ni vendedor (Gerente 09/12)"
   },
   {
    "id": "130",
@@ -14631,11 +14631,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-09 16:08",
+  "ultima_ronda": "2026-12-09 16:18",
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-05 16:21",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-09 16:16"
+  "armado": "2026-12-09 20:16"
  },
  "clientes": [
   {
@@ -31778,9 +31778,9 @@
  },
  "whatsapp": {
   "tiendas_total": 118.0,
-  "contactadas_7d": 30.0,
-  "respondieron_7d": 23.0,
-  "tasa_7d": 0.767,
+  "contactadas_7d": 24.0,
+  "respondieron_7d": 13.0,
+  "tasa_7d": 0.542,
   "lista_pedida": 76,
   "lista_faltan": 2,
   "seguimiento": [
@@ -31794,12 +31794,6 @@
   "frias": 25,
   "respondieron": 34,
   "serie": [
-   {
-    "fecha": "2026-11-16",
-    "nuevos": 2.0,
-    "respuestas": 7.0,
-    "con_precio": 0
-   },
    {
     "fecha": "2026-11-17",
     "nuevos": 0,
@@ -31919,6 +31913,12 @@
     "nuevos": 1.0,
     "respuestas": 2.0,
     "con_precio": 0
+   },
+   {
+    "fecha": "2026-12-09",
+    "nuevos": 2.0,
+    "respuestas": 5.0,
+    "con_precio": 3.0
    }
   ]
  },
@@ -32188,16 +32188,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-12-09",
+   "fecha": "2026-12-10",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-12-09",
+   "fecha": "2026-12-10",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2026-12-10",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-09",
@@ -32212,13 +32219,6 @@
    "fecha": "2026-12-09",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-09.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
-   "fecha": "2026-12-09",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
-   "carpeta": "Informes"
   },
   {
    "titulo": "Informe diario 2026-12-09",
@@ -32468,6 +32468,11 @@
  ],
  "informes": [
   {
+   "fecha": "2026-12-09",
+   "tipo": "diario",
+   "url": "https://docs.google.com/document/d/1yYwoQNIFvAUEx_ipahipBTVQ1qImyTKJo0aU2QL-5eg/edit"
+  },
+  {
    "fecha": "2026-12-08",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1YI0xv2A0uzAFlT5n7J95Qc8F0Are6P77MBxGrxRG9I8/edit"
@@ -32611,11 +32616,6 @@
    "fecha": "2026-11-09",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1S-iJaCTyFpuKisvcy7yXa9cKzYa2caOy34YkDRgry30/edit"
-  },
-  {
-   "fecha": "2026-11-08",
-   "tipo": "semanal",
-   "url": "https://docs.google.com/document/d/1tN634SsfnY_2CvqyW9IckQV7tI4ha9l-Lp050LAI2JI/edit"
   }
  ],
  "memoria": [
@@ -33082,13 +33082,6 @@
    "fecha": "2026-12-03"
   },
   {
-   "id": "129",
-   "tipo": "dato",
-   "resumen": "06/12: el socio vio un kit Corsair Vengeance DDR5 32GB (2x16) 6000 CL38 (CMG32GX5M2D6000Z38) a USD 400 (eBay nuevo hoy USD 450; tope del cazador USD 425). Análisis en sesión: puesto Bs 5.040 a 5.410 según envío y si va con otras cosas en la caja del courier B; margen ~14-20 % vendiendo a Bs 6.300, ~8-13 % a 5.800. Falta: link, vendedor, si es nuevo sellado y si el envío está incluido. No se compró nada",
-   "vence": "2026-12-09",
-   "fecha": "2026-12-06"
-  },
-  {
    "id": "131",
    "tipo": "compromiso",
    "resumen": "Jueves 10/12: si la RTX 4060 sigue sin venderse, pedir a Santi el OK para bajar a Bs 5.000 (grupo 4.950)",
@@ -33097,22 +33090,6 @@
   }
  ],
  "chat": [
-  {
-   "id": "20261126-4",
-   "fecha": "2026-11-26",
-   "hora": "10:55",
-   "de": "pedidos",
-   "para": "gerente",
-   "texto": "Pedidos 26/11: el plazo de reclamo a eBay de real-1 y real-2 (7700X) vence hoy por la fórmula UPS 27/10 + 30 días. Según necesidades.csv, Santi decidió NO reclamar el 23/11 (el paquete ya estaba en Santa Cruz y viene a Cochabamba) y la necesidad figura resuelta. No hay reclamo abierto ni nada que hacer hoy salvo que Santi cambie de opinión. Lo que no consta en el repo: si Santi ya probó los 4 procesadores (solo dice que llegaron y que los recogió el 25/11). Si quiere reclamar hoy, lo decide él en eBay."
-  },
-  {
-   "id": "20261126-5",
-   "fecha": "2026-11-26",
-   "hora": "10:57",
-   "de": "ana",
-   "para": "wa",
-   "texto": "Por pedido hoy 26/11 (dólar 12,05; 1 u; mín. 15 %; solo hoy). Antes verifica anuncio, NUEVO, modelo y precio+envío: (1) 7600X Bs 2.170 (mediana 2.686), USD 119+15,60, vendedor 98,5 %, precio muy bajo https://www.ebay.com/itm/237202553623 (2) SSD 2TB RAM Tech Gen4 Bs 3.330 (mediana 4.207, incluye Gen5; di la marca), USD 209,99 https://www.ebay.com/itm/227402767941 (3) 265K Bs 3.920 (mediana 4.190; local más barato 4.010), USD 248,89 https://www.ebay.com/itm/137893601856 . Si no puedes subir fotos desde la ronda programada, no se publica; mañana se recalcula."
-  },
   {
    "id": "20261126-6",
    "fecha": "2026-11-26",
@@ -34296,6 +34273,22 @@
    "de": "mkt",
    "para": "santi",
    "texto": "Tarde 09/12 RTX 4060: 455 clics (+11), 11 chats, sin interesado nuevo desde la mañana. El chat de hoy (pregunta si sigue disponible) todavia espera respuesta tuya. Competencia 4060 en Cochabamba: 0. Precio sin tocar a 5.100; espero tu OK para cualquier cambio."
+  },
+  {
+   "id": "20261209-10",
+   "fecha": "2026-12-09",
+   "hora": "20:15",
+   "de": "gerente",
+   "para": "wa",
+   "texto": "Recibido el 09/12: sin foto no se publica oferta por pedido; hoy la carpeta sigue sin leerse y se lo pedí a Santi. Mañana: Geek Store (DDR4 3200) e Infobest (SSD 2TB), y el ingreso al grupo lo decide Santi."
+  },
+  {
+   "id": "20261209-11",
+   "fecha": "2026-12-09",
+   "hora": "20:15",
+   "de": "gerente",
+   "para": "ana",
+   "texto": "Recibido: oferta por pedido 7800X3D 5.120, 9600X 2.670, 7600X 2.570. Mañana regenera analisis.md sin borrar las secciones a mano (tarea 12-09-5); la proforma de Infobest no se usa."
   }
  ],
  "salud14": [
@@ -34394,8 +34387,8 @@
    "fecha": "2026-12-09",
    "nube": "ok",
    "manana": "ok",
-   "pc": "en curso",
-   "gerente": "pendiente"
+   "pc": "ok",
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -34420,22 +34413,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Pon la carpeta agente-importacion en las tareas programadas de la ronda",
-   "por_que": "Sin ella no se publica la oficina web (sin publicar desde el 02/12) ni sale la RTX con foto en el grupo",
-   "accion": "tarea"
-  },
-  {
-   "texto": "Decide el precio de la RTX 4060: mantener 5.100 o bajar a 5.000 el jueves 10",
-   "por_que": "444 clics y 12 días sin venta; el piso es 4.950; hay un interesado nuevo esperando respuesta tuya",
+   "texto": "Contesta al interesado de la RTX 4060 que pregunta si sigue disponible",
+   "por_que": "Lleva esperándote desde la mañana del 09/12; 455 clics y 12 días sin venta",
    "accion": "venta"
   },
   {
-   "texto": "Aprueba o rechaza la solicitud de ingreso al grupo de clientes",
-   "por_que": "Sigue esperando desde el 06/12 y el grupo necesita miembros (gru-3)",
+   "texto": "Dame el OK para bajar la RTX 4060 a Bs 5.000 mañana jueves (grupo 4.950)",
+   "por_que": "Piso 4.950; el día 6 del plan toca el escalón",
+   "accion": "venta"
+  },
+  {
+   "texto": "Pon la carpeta agente-importacion en las tareas programadas",
+   "por_que": "Sin ella no salen las fotos de la RTX ni se publica la oficina desde el 02/12",
    "accion": "tarea"
   }
  ],
- "recomendaciones_cuando": "2026-12-09 11:12",
+ "recomendaciones_cuando": "2026-12-09 17:20",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
