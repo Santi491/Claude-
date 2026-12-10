@@ -1,52 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "10:35",
-  "fecha": "2026-12-10",
-  "hasta": "10:57"
+  "desde": "16:08",
+  "fecha": "2026-12-10"
  },
- "actualizado": "2026-12-10 10:57",
- "agentes": {
-  "wa": {
-   "estado": "terminó",
-   "texto": "grupo: resumen; Geek Store confirmó RAM DDR4 3200",
-   "hora": "10:39"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX 4060: 481 clics; 1 tienda nueva",
-   "hora": "10:48"
-  },
-  "cat": {
-   "estado": "terminó",
-   "texto": "HooperBolivia sin cambios de precio",
-   "hora": "10:51"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "sin pedidos activos",
-   "hora": "10:51"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "6 productos conviene traer; RTX: proponer 5.000",
-   "hora": "10:54"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "sin venta nueva; caja neta Bs -3.170",
-   "hora": "10:53"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "regenerada; sin publicar (sin acceso a la carpeta)",
-   "hora": "10:55"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "aviso a Santi enviado",
-   "hora": "10:57"
-  }
- }
+ "actualizado": "2026-12-10 16:08",
+ "agentes": {}
 }
