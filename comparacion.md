@@ -26,7 +26,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 5 7600 | [261.69](https://www.ebay.com/itm/801022882817) | 3.330 (B 1 kg) | 3.330 (B 2 kg) | 2.800 | -530 (-19%) | -530 (-19%) | no conviene |
 | Ryzen 7 5700G | [259.99](https://www.ebay.com/itm/336927971779) | 3.405 (B 1.5 kg) | 3.357 (B 2.5 kg) | 2.440 | -965 (-40%) | -917 (-38%) | no conviene |
 | SSD NVMe 1TB | [117.00](https://www.ebay.com/itm/287787947056) | 1.595 (B 1 kg) | 1.499 (B 1 kg) | 1.100 | -495 (-45%) | -399 (-36%) | no conviene |
-| Ryzen 5 5600G | [195.00](https://www.ebay.com/itm/860220086304) | 2.622 (A) | 2.578 (B 2.5 kg) | 1.600 | -1.022 (-64%) | -978 (-61%) | no conviene |
+| Ryzen 5 5600G | [195.00](https://www.ebay.com/itm/860220086304) | 2.622 (A) | 2.578 (B 2.5 kg) | 1.520 | -1.102 (-72%) | -1.058 (-70%) | no conviene |
 | Ryzen 5 5600X | [357.98](https://www.ebay.com/itm/143828053877) | 4.580 (B 1.5 kg) | 4.532 (B 2.5 kg) | 2.090 | -2.490 (-119%) | -2.442 (-117%) | no conviene |
 | RAM DDR4 16GB (2x8) 3200 | [86.81](https://www.ebay.com/itm/920237894497) | 1.228 (A) | 1.137 (B 1 kg) | 540 | -688 (-127%) | -597 (-111%) | no conviene |
 
@@ -54,8 +54,8 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | RAM DDR4 32GB (2x16) 3200 | [157.45](https://www.ebay.com/itm/257892306101) | 2.080 (B 1 kg) | 1.984 (B 1 kg) | 2.200 | 120 (5%) | 216 (10%) | justo |
 | Ryzen 9 9950X | [434.99](https://www.ebay.com/itm/257573828939) | 5.407 (B 1 kg) | 5.407 (B 2 kg) | 5.580 | 173 (3%) | 173 (3%) | no conviene |
 | Ryzen 7 5700X | [176.34](https://www.ebay.com/itm/820412636828) | 2.306 (B 1 kg) | 2.306 (B 2 kg) | 2.350 | 44 (2%) | 44 (2%) | no conviene |
-| Ryzen 5 5600G | [126.99](https://www.ebay.com/itm/137997340267) | 1.739 (A) | 1.739 (A) | 1.600 | -139 (-9%) | -139 (-9%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [394.90](https://www.ebay.com/itm/880127792085) | 4.927 (B 1 kg) | 4.831 (B 1 kg) | 4.500 | -427 (-9%) | -331 (-7%) | no conviene |
+| Ryzen 5 5600G | [126.99](https://www.ebay.com/itm/137997340267) | 1.739 (A) | 1.739 (A) | 1.520 | -219 (-14%) | -219 (-14%) | no conviene |
 | SSD NVMe 1TB | [99.65](https://www.ebay.com/itm/227654825719) | 1.387 (B 1 kg) | 1.291 (B 1 kg) | 1.100 | -287 (-26%) | -191 (-17%) | no conviene |
 | RAM DDR4 16GB (2x8) 3200 | [66.73](https://www.ebay.com/itm/168914623501) | 966 (A) | 896 (B 1 kg) | 540 | -426 (-79%) | -356 (-66%) | no conviene |
 
@@ -91,6 +91,7 @@ eBay nuevo: USD 298.99 con envío en EE.UU. (eBay API; vendedor justdeals12 99.8
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/29029553683371087/) | usado (como nuevo) | 4.400 | 623 (14%) | 2026-11-16 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/29029553683371087/) | nuevo/sin dato | 4.400 | 623 (14%) | 2026-11-30 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sin dato; Cochabamba | 4.500 | 723 (16%) | 2026-11-06 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 4.700 | 923 (20%) | 2026-12-10 |
 | Tienda Supermall (WhatsApp) · [ver](https://www.facebook.com/marketplace/item/1292124363069503/) | no indicado (la tienda lo ofrece como "7700x3d"; foto de caja 7800X3D; stock bajo; garantía 6 meses; confirmar modelo) | 4.760 | 983 (21%) | 2026-10-12 |
 | Marketplace Cochabamba (particular/vendedor) · [ver](https://www.facebook.com/marketplace/item/2555034215012611/) | nuevo sellado (según anuncio) | 4.800 | 1.023 (21%) | 2026-10-11 |
 | Marketplace Cochabamba (particular/vendedor; Messenger) · [ver](https://www.facebook.com/marketplace/item/2555034215012611/) | nuevo sellado de fábrica, confirmado por el vendedor (último en stock; precio ya rebajado) | 4.800 | 1.023 (21%) | 2026-10-13 |
@@ -98,6 +99,7 @@ eBay nuevo: USD 298.99 con envío en EE.UU. (eBay API; vendedor justdeals12 99.8
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sellado; Cochabamba (mismo vendedor del 13/10 probablemente) | 4.800 | 1.023 (21%) | 2026-11-03 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sellado; Cochabamba | 4.800 | 1.023 (21%) | 2026-11-09 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sellado | 4.800 | 1.023 (21%) | 2026-11-12 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1120454734084428/) | sellado | 4.800 | 1.023 (21%) | 2026-12-10 |
 | Marketplace Cochabamba (tienda sin confirmar) | nuevo (anuncio multi-modelo "9800X3D, 7800X3D, 8700G"; precio desde) | 4.860 | 1.083 (22%) | 2026-10-21 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 5.000 | 1.223 (24%) | 2026-12-07 |
 | Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2669179450145313/) | no indicado | 5.190 | 1.413 (27%) | 2026-10-11 |
@@ -327,6 +329,7 @@ eBay nuevo: USD 117.00 con envío en EE.UU. (eBay API; vendedor moiace_29 100.0%
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.898 | 304 (16%) | 2026-11-12 |
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.898 | 304 (16%) | 2026-11-12 |
 | Compubol (WhatsApp) | nuevo/sin dato | 1.900 | 305 (16%) | 2026-11-26 |
+| HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.906 | 311 (16%) | 2026-12-10 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.914 | 320 (17%) | 2026-11-25 |
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.914 | 320 (17%) | 2026-11-25 |
 | La Baticueva-Tec (WhatsApp) | sellado | 1.920 | 325 (17%) | 2026-11-28 |
@@ -334,6 +337,7 @@ eBay nuevo: USD 117.00 con envío en EE.UU. (eBay API; vendedor moiace_29 100.0%
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.929 | 334 (17%) | 2026-12-07 |
 | La Baticueva-Tec (WhatsApp) | nuevo/no indica | 1.933 | 338 (17%) | 2026-11-27 |
 | Soft Computers (WhatsApp) | sin dato | 1.950 | 355 (18%) | 2026-11-04 |
+| HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.954 | 359 (18%) | 2026-12-10 |
 | Tienda Supermall (Marketplace) (WhatsApp) | nuevo | 1.960 | 365 (19%) | 2026-11-20 |
 | HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.974 | 379 (19%) | 2026-12-03 |
 | Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2817371738643128/) | no indicado (Crucial P310 1TB) | 2.000 | 405 (20%) | 2026-10-11 |
@@ -567,6 +571,7 @@ eBay nuevo: USD 195.00 con envío en EE.UU. (eBay API; vendedor sale2day 100.0%;
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1177592105250429/) | usado | 1.520 | -1.102 (-72%) | 2026-12-10 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2674351369732730/) | nuevo/sin dato | 1.600 | -1.022 (-64%) | 2026-12-04 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2674351369732730/) | usado | 1.600 | -1.022 (-64%) | 2026-12-08 |
 | Marketplace Cochabamba (particular) | nuevo/sin dato | 1.670 | -952 (-57%) | 2026-11-30 |

@@ -29,11 +29,11 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Ryzen 7 5700X | usado | 2.306 | 2.370 | 2.7 % | 2.8 % | -0.2 % | 1.1 % | -8.3 % | -13.4 % | **no traer** (margen 3% con el precio sugerido) | precio local de usados (se comparó con nuevos) |
 | Ryzen 9 9950X | nuevo | 6.067 | 5.830 | -4.1 % | -3.9 % | -7.2 % | -4.7 % | -15.6 % | -19.8 % | **no traer** (margen -4% con el precio sugerido) | — |
 | Ryzen 5 7500F | nuevo | 1.774 | 1.680 | -5.6 % | -5.3 % | -8.8 % | -7.9 % | -17.5 % | -23.6 % | **no traer** (margen -6% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| Ryzen 5 5600G | usado | 1.739 | 1.520 | -14.4 % | -12.6 % | -17.8 % | -17.3 % | -27.9 % | -35.0 % | **no traer** (margen -14% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | nuevo | 6.786 | 5.890 | -15.2 % | -13.2 % | -18.7 % | -15.9 % | -28.0 % | -32.6 % | **no traer** (margen -15% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | usado | 4.927 | 4.270 | -15.4 % | -13.3 % | -18.8 % | -16.3 % | -28.3 % | -33.2 % | **no traer** (margen -15% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| Ryzen 5 5600G | usado | 1.739 | 1.480 | -17.5 % | -14.9 % | -21.0 % | -20.4 % | -30.8 % | -38.0 % | **no traer** (margen -18% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 7600 | nuevo | 3.330 | 2.700 | -23.3 % | -18.9 % | -27.0 % | -24.7 % | -37.0 % | -42.8 % | **no traer** (margen -23% con el precio sugerido) | — |
-| Ryzen 5 5600G | nuevo | 2.622 | 2.090 | -25.4 % | -20.3 % | -29.2 % | -28.1 % | -39.4 % | -46.7 % | **no traer** (margen -25% con el precio sugerido) | — |
+| Ryzen 5 5600G | nuevo | 2.622 | 2.090 | -25.4 % | -20.3 % | -29.2 % | -28.1 % | -39.4 % | -46.7 % | **no traer** (margen -25% con el precio sugerido) | 1 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | Ryzen 7 5700G | nuevo | 3.405 | 2.520 | -35.1 % | -26.0 % | -39.2 % | -37.4 % | -50.0 % | -57.1 % | **no traer** (margen -35% con el precio sugerido) | — |
 | Ryzen 5 5600X | nuevo | 4.580 | 2.000 | -129.0 % | -56.3 % | -135.9 % | -131.9 % | -154.4 % | -165.4 % | **no traer** (margen -129% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 7600 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
@@ -76,3 +76,65 @@ Solo nuevos, sin el 7700X (ya comprado), ordenados por margen en el peor caso. L
 | 3 | Ryzen 7 7800X3D | 3.777 | 7.554 / 630 | 5.120 | 1.343 | 26.2 % | 14.6 % | traer |
 
 Plata = costo por unidad × 2 (pedido por defecto; con 4 u el courier B baja el costo por unidad). Ojo con el SSD NVMe 2TB: compara siempre la misma gama (el más barato de eBay puede ser Gen3 o sin marca y los locales Gen4 de marca); mira qué anuncio y qué precios locales usa la tabla de hoy y no lo des por firme sin decidir cuál se compara.
+
+## Segundo pedido y por pedido, 10/12 (tareas 12-09-3 y 12-09-5) · decide Santi
+
+USDT 11,99; eBay revisado hoy. Margen = ganancia / precio de venta. Nada se compró ni se ofreció.
+
+- **Segundo pedido: sigue en esperar** hasta vender la RTX 4060 (caja neta Bs -3.170). Los "traer" de la tabla se mantienen contando un precio por tienda.
+- **SSD 2TB nuevo:** hoy es un [PNY CS2142 Gen4 sellado a USD 179,99](https://www.ebay.com/itm/840208441402), de marca y comparable. La mediana incluye Samsung Gen5: contra el Kingston NV3 (Bs 3.860, el más barato) a Bs 3.660 el margen es 35,8 %, no 40,7 %.
+- **7800X3D:** traer, con cuidado. Un precio por tienda o anuncio: 23,4 % (peor caso 11,3 %) con 2 u; 19,8 % (6,3 %) con 1 u. Hoy hay particulares a Bs 4.700 y 4.800: vendiendo a 4.700 quedan 19,6 % (2 u).
+- **9600X** 24,7 % (peor 12,2 %), **7600X** 21,3 % (8,2 %), **12400F** 21,0 % (7,7 %), **9950X3D** 31,1 % (20,6 %): traer. El anuncio de [9950X3D a USD 498](https://www.ebay.com/itm/840066604585) no dice nuevo ni sellado en el título: confirmar antes.
+- **5800X3D: no traer** (8,8 %, peor -5,3 %).
+- **RAM DDR4 3200** (Geek Store confirmó: 2x8 Bs 1.500, 2x16 Bs 2.620): esperar. 16GB 13,5 % (peor -1,8 %); 32GB 9,7 % (-4,8 %).
+
+### Ofertas por pedido para el grupo, hoy (1 unidad; publicar solo con el OK de Santi)
+
+| Producto | eBay (USD con envío) | Costo Bs | Precio grupo | Ganancia | Margen | Local con el que compite |
+|---|---|---|---|---|---|---|
+| Ryzen 5 9600X | [153,59](https://www.ebay.com/itm/267864777563) | 2.084 | **2.540** | 456 | 18,0 % | tienda más barata 2.560; un particular 2.450 |
+| Ryzen 5 7600X | [153,99](https://www.ebay.com/itm/336882078477) | 2.095 | **2.540** | 445 | 17,5 % | más barata 2.550 |
+| Ryzen 7 7800X3D | [298,99](https://www.ebay.com/itm/366860229226) | 3.956 | **4.690** | 734 | 15,7 % | particulares 4.700 y 4.800 hoy; hubo 4.350 y 4.400 el 30/11 |
+
+Precio válido solo hoy. Confirmar sellado y total en eBay antes de cerrar (el título del 7600X no dice nuevo).
+
+## RTX 4060 8GB: 10/12 (v-3) · solo recomendación, decide Santi
+
+- **Bajar hoy a Bs 5.000** en Marketplace (ganancia 450, 9,0 %) y 4.950 en el grupo (400, 8,1 %), con el OK de Santi. Nunca bajo 4.950.
+- Hoy está a 5.100 (550, 10,8 %): 481 clics, 11 chats, sin interesado nuevo y sin venta. Era la fecha acordada para bajar.
+- No hay otra 4060, 4060 Ti ni 3080 suelta en Cochabamba, pero una RTX 5050 nueva bajó de Bs 5.000 a 4.700. Las 5060 Ti 8GB (6.550 y 6.600) no presionan.
+
+## 285K, 14900K y 225F: ¿entran al segundo pedido? · 08/12 (tarea 12-07-4) · decide Santi
+
+**Ninguno entra.** Los números con la mediana de tiendas pasan el peor caso, pero no hay demanda (Marketplace Cochabamba 08/12, 30 días: 14900K 1 anuncio usado, 285K 0, 225F 0; ningún "busco") y los precios locales son pocos o viejos. Los tres siguen fuera de vigilar.csv.
+
+USDT 12,03; eBay nuevo con envío (API 08/12); courier más barato; 350 g; venta = 5 % bajo la referencia local. Solo tiendas de Cochabamba que venden sueltos (sin Santa Cruz ni MSR).
+
+| Producto | eBay USD | Referencia local Bs | Costo Bs/u (1 u / 2 u) | Margen 1 u / 2 u | Peor caso 1 u / 2 u | Plata 2 u Bs |
+|---|---|---|---|---|---|---|
+| Core Ultra 9 285K | [469,99](https://www.ebay.com/itm/900141419779) | mediana 8.310 | 6.039 / 5.846 | 23,5 / 25,9 % | 11,3 / 14,6 % | 11.693 |
+| i9-14900K | [394,95](https://www.ebay.com/itm/257824112647) | mediana 7.760 | 5.136 / 4.944 | 30,3 / 32,9 % | 19,0 / 22,6 % | 9.887 |
+| i9-14900K | igual | tienda más barata 5.973 (13/11) | 5.136 / 4.944 | 9,4 / 12,8 % | **-5,3 / -0,6 %** | 9.887 |
+| i9-14900K | igual | usado de Marketplace 5.250 | 5.136 / 4.944 | -3,1 / 0,7 % | **-19,9 / -14,5 %** | 9.887 |
+| Core Ultra 5 225F | [129,99](https://www.ebay.com/itm/127573394350) | mediana 2.449 | 1.794 / 1.756 | 22,7 / 24,3 % | 9,3 / 11,6 % | 3.513 |
+| Core Ultra 5 225F | igual | más barata 2.260 (OEM, 12/11) | 1.794 / 1.756 | 16,2 / 17,9 % | **1,8 / 4,2 %** | 3.513 |
+
+- 285K: aguanta con 1 y 2, pero sus precios locales son del 12/11 (26 días), 0 anuncios y es el que más plata inmoviliza.
+- 14900K: aguanta solo con la mediana; con la tienda más barata o contra el usado publicado, no. Un solo precio de tienda de los últimos 14 días.
+- 225F: aguanta con la mediana, no contra la más barata; varios locales son OEM. Es el más barato para probar por pedido si alguien lo pide.
+- Antes de comprar cualquiera: confirmar que el anuncio es nuevo y sellado (el título no lo dice).
+
+## Kit Corsair Vengeance RGB DDR5 32GB (2x16) 6000 CL38, CMG32GX5M2D6000Z38 · 07/12 (tarea 12-06-1)
+
+**No traer a los precios de hoy; esperar un anuncio a USD 400 o menos.** USDT 12,13. eBay nuevo con ese código (API 07/12): [USD 440 + 16,39](https://www.ebay.com/itm/198850249884), 2 unidades; el título no dice CL ni sellado. Hay uno usado a USD 420. El de USD 400 que vio el socio no tiene link.
+
+| Costo puesto | Bs | a 5.890 | a 6.300 | a 7.000 | 15 % desde |
+|---|---|---|---|---|---|
+| USD 456,39, courier B solo (1 kg) | 5.924 | -0,6 % | 6,0 % | 15,4 % | 6.970 |
+| USD 456,39, caja compartida (USD 16 de courier) | 5.730 | 2,7 % | 9,0 % | 18,1 % | 6.750 |
+| USD 400 con envío, courier B solo | 5.240 | 11,0 % | 16,8 % | 25,1 % | 6.170 |
+| USD 400 con envío, caja compartida | 5.046 | 14,3 % | 19,9 % | 27,9 % | 5.940 |
+
+- Precio local: **no hay del mismo código ni CL38**. Lo más cercano es una sola tienda (Punto Tecnológico, 01/12): Corsair Vengeance RGB 6000 CL40 a Bs 7.460 (poco stock). Otras marcas 2x16 6000: Viper 5.660, G.Skill 6.710. La tabla de arriba sugiere vender a 5.890; con los últimos 30 días, unos 6.300.
+- Peor caso (local -10 %, dólar +3 %, courier +20 %) sobre 6.300: a USD 400 da 3,4 % solo y 7,6 % compartido; a USD 456 pierde.
+- Solo conviene junto a otras cosas, a USD 400 o menos, nuevo y sellado. Solo en la caja, no.
