@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-11"
  },
- "actualizado": "2026-12-11 11:02",
+ "actualizado": "2026-12-11 11:03",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -23,14 +23,14 @@
    "hora": "11:01"
   },
   "cat": {
-   "estado": "trabajando",
-   "texto": "catálogo nuevo de una tienda",
-   "hora": "11:01"
+   "estado": "terminó",
+   "texto": "catálogo y webs revisados, sin componentes sueltos",
+   "hora": "11:03"
   },
   "pedidos": {
-   "estado": "trabajando",
-   "texto": "revisar pedidos",
-   "hora": "11:02"
+   "estado": "terminó",
+   "texto": "sin pedidos activos",
+   "hora": "11:03"
   }
  }
 }
