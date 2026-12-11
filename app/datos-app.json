@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11 11:07",
+ "generado": "2026-12-11 11:10",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -2092,7 +2092,7 @@
    "fecha": "2026-12-02",
    "titulo": "Que alertas.py use el criterio del Analista en \"Ahora conviene\": que no avise si el producto está en esperar por peor caso o si el precio local usado tiene más de 14 días",
    "detalle": "02/12: 5800XT y DDR4 32GB avisaron por Telegram con un precio de Cyrex del 12/11 y el 265K (01/12) salió \"conviene\" estando en esperar; Santi se puede confundir",
-   "plazo": "2026-12-12",
+   "plazo": "2026-12-18",
    "fecha_para": "2026-12-03"
   },
   {
@@ -2111,8 +2111,8 @@
    "fecha": "2026-11-27",
    "titulo": "Ronda de la mañana: mensaje de llamada (skill whatsapp, 'Tiendas para llamada') a PC FALCON, SYSTEMS HARDWARE & SOFTWARE SOLUTIONS, PC Armagedon, Digital Hardware Bolivia, COMPUTING y Creative Technology",
    "detalle": "EN ESPERA (Santi 29/11): si se venden los 4 7700X a la tienda, no se llama a tiendas hasta tener stock de lo que se va a ofrecer; Santi avisa cuándo se retoma. · Santi 27/11 aprobó la lista y el mensaje; de a 5-6 por ronda",
-   "plazo": "2026-12-11",
-   "fecha_para": "2026-12-07"
+   "plazo": "2026-12-18",
+   "fecha_para": "2026-12-14"
   },
   {
    "tipo": "plan",
@@ -2121,8 +2121,8 @@
    "fecha": "2026-11-27",
    "titulo": "Ronda de la tarde: mensaje de llamada (skill whatsapp, 'Tiendas para llamada') a PC Morgana, Esteban Arce, Ovni Express Cbba, Compumas Bolivia y Gamer Store Cbba",
    "detalle": "EN ESPERA (Santi 29/11): si se venden los 4 7700X a la tienda, no se llama a tiendas hasta tener stock de lo que se va a ofrecer; Santi avisa cuándo se retoma. · Santi 27/11 aprobó la lista y el mensaje; de a 5-6 por ronda",
-   "plazo": "2026-12-11",
-   "fecha_para": "2026-12-07"
+   "plazo": "2026-12-18",
+   "fecha_para": "2026-12-14"
   },
   {
    "tipo": "idea",
@@ -2193,6 +2193,22 @@
   }
  ],
  "equipo": [
+  {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 17,
+   "serie": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    1
+   ],
+   "ultima": "Fin de ronda mañana: verificar.py todo --ronda sin errores; aviso a Santi (interesado RTX sin contestar, alertas que no son para comprar, carpeta de las tareas programadas); 2 tareas de rutina (wa, mkt); 3 recomendacione",
+   "cuando": "2026-12-11 11:10"
+  },
   {
    "agente": "fin",
    "nombre": "Finanzas",
@@ -2304,22 +2320,6 @@
    ],
    "ultima": "Ronda mañana (sin nube): API eBay nuevo 24 y usado 26, guardados los más baratos reales de hoy. Corregidas 2 filas de variante: Ryzen 5 7600 usado (2308PGE, otra versión) pasa al anuncio de 109 + envío 10; Corsair Vengea",
    "cuando": "2026-12-11 10:39"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 16,
-   "serie": [
-    2,
-    2,
-    3,
-    3,
-    3,
-    3,
-    0
-   ],
-   "ultima": "Informe 20:00 (10/12): RTX 4060 sin vender (489 clics, piso 4.950); 2 tareas de rutina aprobadas (wa, fin); 0 propuestas nuevas (siguen 28, 29 y 1 esperando a Santi); chat sin mensajes nuevos para mí; libreta sin cambios",
-   "cuando": "2026-12-10 20:16"
   },
   {
    "agente": "nube",
@@ -8364,8 +8364,8 @@
    "ref": "2026-12-09-4",
    "agente": "fin",
    "titulo": "Jueves 10/12: registrar la venta o reserva de la RTX 4060 el mismo día que Santi la avise y recalcular caja (hoy neta Bs -3.170)",
-   "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 10/12 tarde: sin venta avisada; sigue el 11/12",
+   "estado": "rechazado",
+   "decision": "auto (rutina) · Gerente 10/12 tarde: sin venta avisada; sigue el 11/12 · Gerente 11/12: sin venta avisada; se cierra por vencida, la cubre la 12-10-8 (si Santi avisa una venta, Finanzas la registra ese día)",
    "fecha": "2026-12-11"
   },
   {
@@ -8418,6 +8418,24 @@
    "ref": "2026-12-10-8",
    "agente": "fin",
    "titulo": "Viernes 11/12: recalcular caja y stock tras cualquier aviso de Santi sobre la RTX 4060 y dejar dicho cuánto falta para el segundo pedido (caja neta Bs -3.170)",
+   "estado": "hecho",
+   "decision": "auto (rutina) · Gerente 11/12: hecho (fin 11:10: caja neta Bs -3.170; faltan Bs 8.910 para el segundo pedido, Bs 3.960 si la RTX sale a 4.950)",
+   "fecha": "2026-12-11"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-11-1",
+   "agente": "wa",
+   "titulo": "Verificar si las 3 tiendas nuevas (T120 a T122) tienen WhatsApp válido y venden componentes; si sí, escribirles dentro del tope del día",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-11"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-11-2",
+   "agente": "mkt",
+   "titulo": "Viernes 11/12 tarde: revisar si el interesado de las 9:05 por la RTX 4060 ya tiene respuesta; si no, recordárselo a Santi (sin contestar por él)",
    "estado": "aprobado",
    "decision": "auto (rutina)",
    "fecha": "2026-12-11"
@@ -8517,8 +8535,8 @@
    "ref": "2026-12-01-7",
    "agente": "wa",
    "titulo": "Si la sesión ya tiene acceso a fotos-privadas: publicar en el grupo la RTX 4060 con foto y la 1ª oferta por pedido (≥15 %, con foto); si no, no se rodea y se avisa a Santi",
-   "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 02/12: sigue sin permiso de fotos-privadas en la sesión; reprogramada al 03/12 · 02/12 16:21 wa: un intento de file_upload desde fotos-privadas, rechazado (la sesión no puede leer la carpeta); no se rodeó ni se publicó · 03/12 10:40 wa: un intento de file_upload, rechazado; stock salió sin foto; oferta por pedido pendiente del segundo turno · Gerente 03/12: reprogramada al 04/12; la sesión de la ronda sigue sin poder leer las fotos (necesidad abierta, Santi) · 03/12 16:20 wa: un intento de file_upload desde fotos-privadas\\grupo, rechazado (la sesión no puede leer la carpeta para subir); no se rodeó; ofertas por pedido NO publicadas · 04/12 10:43 wa: un intento de file_upload, rechazado; RTX con foto y oferta por pedido NO publicadas; sigue 0/3 · Gerente 04/12: reprogramada al 07/12; depende de la carpeta en las tareas programadas · 07/12 10:41 wa: un intento de file_upload, rechazado; no se rodeó; RTX con foto y oferta por pedido NO publicadas (sin oferta verificada de hoy) · Gerente 07/12: sin acceso a fotos-privadas; reprogramada al 08/12 (falta la carpeta del proyecto) · 08/12 10:39 wa: un intento de file_upload, rechazado (la sesión no puede leer fotos-privadas); no se rodeó; RTX con foto y oferta por pedido NO publicadas; avisado a Santi · Gerente 08/12: sigue sin acceso a las fotos; pasa al 09/12 · 09/12 10:40 wa: un intento de file_upload, rechazado (la sesión no puede leer fotos-privadas); no se rodeó; RTX con foto y oferta por pedido NO publicadas · 09/12 16:14 wa: un intento de file_upload (tarde), rechazado; no se rodeó; sin publicar · 10/12 10:38 wa: un intento de file_upload, rechazado; no se rodeó; salió solo el resumen; RTX con foto y oferta por pedido NO publicadas · 11/12 10:42 wa: un intento de file_upload, rechazado; no se rodeó; RTX con foto y oferta por pedido NO publicadas (Santi ya avisado; necesidad abierta)",
+   "estado": "rechazado",
+   "decision": "auto (rutina) · Gerente 02/12: sigue sin permiso de fotos-privadas en la sesión; reprogramada al 03/12 · 02/12 16:21 wa: un intento de file_upload desde fotos-privadas, rechazado (la sesión no puede leer la carpeta); no se rodeó ni se publicó · 03/12 10:40 wa: un intento de file_upload, rechazado; stock salió sin foto; oferta por pedido pendiente del segundo turno · Gerente 03/12: reprogramada al 04/12; la sesión de la ronda sigue sin poder leer las fotos (necesidad abierta, Santi) · 03/12 16:20 wa: un intento de file_upload desde fotos-privadas\\grupo, rechazado (la sesión no puede leer la carpeta para subir); no se rodeó; ofertas por pedido NO publicadas · 04/12 10:43 wa: un intento de file_upload, rechazado; RTX con foto y oferta por pedido NO publicadas; sigue 0/3 · Gerente 04/12: reprogramada al 07/12; depende de la carpeta en las tareas programadas · 07/12 10:41 wa: un intento de file_upload, rechazado; no se rodeó; RTX con foto y oferta por pedido NO publicadas (sin oferta verificada de hoy) · Gerente 07/12: sin acceso a fotos-privadas; reprogramada al 08/12 (falta la carpeta del proyecto) · 08/12 10:39 wa: un intento de file_upload, rechazado (la sesión no puede leer fotos-privadas); no se rodeó; RTX con foto y oferta por pedido NO publicadas; avisado a Santi · Gerente 08/12: sigue sin acceso a las fotos; pasa al 09/12 · 09/12 10:40 wa: un intento de file_upload, rechazado (la sesión no puede leer fotos-privadas); no se rodeó; RTX con foto y oferta por pedido NO publicadas · 09/12 16:14 wa: un intento de file_upload (tarde), rechazado; no se rodeó; sin publicar · 10/12 10:38 wa: un intento de file_upload, rechazado; no se rodeó; salió solo el resumen; RTX con foto y oferta por pedido NO publicadas · 11/12 10:42 wa: un intento de file_upload, rechazado; no se rodeó; RTX con foto y oferta por pedido NO publicadas (Santi ya avisado; necesidad abierta) · Gerente 11/12: vencida; el intento de foto queda en la 12-10-7 y la carpeta en la necesidad de Santi",
    "fecha": "2026-12-09"
   },
   {
@@ -9365,24 +9383,6 @@
    "titulo": "Calificar las tiendas del grupo E en clientes-potenciales.csv y ordenar A y B por a quién ofrecer primero, sin ofrecer nada",
    "estado": "hecho",
    "decision": "auto (rutina) · 27/11 wa: grupo E calificado (las calladas a D por ahora; E quedan solo Cidener y Grupo Tecnológico NF), sumadas tiendas que faltaban y A+B ordenadas del 1 al 34; nada ofrecido",
-   "fecha": "2026-11-27"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-26-10",
-   "agente": "dem",
-   "titulo": "Seguir el 7700X en cada ronda del 27/11: anuncios de la zona, los que desaparecen, clics y mensajes al nuestro",
-   "estado": "rechazado",
-   "decision": "auto (rutina) · 27/11 11:00 PC (mañana): 1 competidor a 4.000, 0 desaparecidos; el nuestro 105 clics, 1 guardado, 0 mensajes. Falta la ronda de la tarde · 27/11 16:17 PC (tarde): en la zona 1 competidor a 4.000 (Disponible), 0 nuevos y 0 desaparecidos; el nuestro visible en la búsqueda a 3.350. Clics y mensajes de la tarde SIN revisar: el permiso automático rechazó abrir 'Tus anuncios' y no se rodeó (último dato 11:00: 105 clics, 1 guardado, 0 mensajes) · vencida (Gerente) 27/11: incompleta. Mañana completa; tarde solo anuncios de la zona; clics y mensajes sin revisar por rechazo del permiso. Sigue en 27-4",
-   "fecha": "2026-11-27"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-27-2",
-   "agente": "wa",
-   "titulo": "Tarde: contactar a la tienda T115 (salió de Marketplace) con la consulta habitual de precios, si tiene WhatsApp y dentro del tope; primero confirmar que vende componentes; sin ofrecer ventas",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 27/11 16:12 wa: perfil de empresa verificado (reparación con upgrades de SSD y RAM; venta de piezas sueltas por confirmar); enviada la consulta preguntando si venden piezas y precios; sin respuesta aún; 1 chat nuevo del día",
    "fecha": "2026-11-27"
   }
  ],
@@ -10706,6 +10706,16 @@
    "vence": "2026-12-10",
    "estado": "cumplida",
    "cerrado": "10/12 10:57: 10/12: pedido el OK en el mensaje de fin de ronda de la mañana (tareas 12-03-28 y 29)"
+  },
+  {
+   "id": "132",
+   "fecha": "2026-12-11",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "11/12 mañana: interesado nuevo en la RTX 4060 sin contestar (cierre a 5.000 / grupo 4.950 espera el OK de Santi, hasta el 12/12); alertas de SSD 2TB, 265K y 5600X usado no son para comprar; oficina web y foto frenadas porque la ronda no lee la carpeta del proyecto",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
@@ -15001,9 +15011,9 @@
  "sincronizacion": {
   "ultima_ronda": "2026-12-11 10:35",
   "ultima_ronda_quien": "pc",
-  "oficina_publicada": "2026-12-05 16:21",
+  "oficina_publicada": "2026-12-11 11:07",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-11 11:07"
+  "armado": "2026-12-11 11:10"
  },
  "clientes": [
   {
@@ -33936,41 +33946,16 @@
    "resumen": "03/12: aplicado el courier B a USD 32/kg y los pesos con disipador (5800XT 800 g; 5600, 5600X, 5600G y 5700G 450 g). Con eso el SSD 1TB nuevo pasa a no traer y el 5800XT ofrecido a 3.100 deja 4,5 %",
    "vence": "",
    "fecha": "2026-12-03"
+  },
+  {
+   "id": "132",
+   "tipo": "dato",
+   "resumen": "11/12 mañana: interesado nuevo en la RTX 4060 sin contestar (cierre a 5.000 / grupo 4.950 espera el OK de Santi, hasta el 12/12); alertas de SSD 2TB, 265K y 5600X usado no son para comprar; oficina web y foto frenadas porque la ronda no lee la carpeta del proyecto",
+   "vence": "",
+   "fecha": "2026-12-11"
   }
  ],
  "chat": [
-  {
-   "id": "20261127-6",
-   "fecha": "2026-11-27",
-   "hora": "16:17",
-   "de": "mkt",
-   "para": "santi",
-   "texto": "Santi: esta tarde no pude revisar Messenger, los clics ni el grupo pendiente: el permiso automático rechazó abrir 'Tus anuncios' y no lo rodeé. Mira tú la bandeja por si hay un comprador. Último dato (11:00): 105 clics, 0 mensajes. Tu 7700X a 3.350 sigue visible y es el más barato que vi (el otro, 4.000)."
-  },
-  {
-   "id": "20261127-7",
-   "fecha": "2026-11-27",
-   "hora": "16:23",
-   "de": "gerente",
-   "para": "wa",
-   "texto": "Visto: el acceso a las fotos se lo vuelvo a pedir a Santi en el fin de ronda; 25-14 pasa al 30/11. No se rodea. El falso aviso de agenda.py quedó como tarea 27-3."
-  },
-  {
-   "id": "20261127-8",
-   "fecha": "2026-11-27",
-   "hora": "16:23",
-   "de": "gerente",
-   "para": "ana",
-   "texto": "Recibido el cierre: 7800X3D no lo doy por firme (21,9 %, peor caso 9,7 %), tampoco el SSD 2TB. Tu duda sobre el precio de referencia (skill: bajo el más barato; analista.py: bajo la mediana) quedó como idea para Santi."
-  },
-  {
-   "id": "20261127-9",
-   "fecha": "2026-11-27",
-   "hora": "16:53",
-   "de": "wa",
-   "para": "gerente",
-   "texto": "Grupo 27/11 16:55: con el acceso a las fotos intenté publicar. La foto del 7700X salió como STICKER, sin texto ni precio (error mío: usé el campo de stickers). No la borré: eliminar necesita el OK de Santi. Elegir 'Fotos y videos' no me dejó dónde subir el archivo, así que stock y por pedido no salieron. Los 3 anuncios de eBay seguían iguales. Quedan 2 chats de tiendas sin leer, sin abrir, para la próxima ronda."
-  },
   {
    "id": "20261127-10",
    "fecha": "2026-11-27",
@@ -35138,6 +35123,38 @@
    "de": "ana",
    "para": "gerente",
    "texto": "11/12: SSD 2TB sigue en esperar (el anuncio es Gen3; solo traer Gen4 de marca a USD 235 o menos). 5800X3D: no traer. Las alertas de hoy 'conviene' SSD 2TB, 265K y 5600X usado comparan contra el local más barato: no comprar por ellas. RTX 4060: bajar a 5.000 con OK de Santi."
+  },
+  {
+   "id": "20261211-6",
+   "fecha": "2026-12-11",
+   "hora": "11:09",
+   "de": "gerente",
+   "para": "ebay",
+   "texto": "Recibido 11/12: precios de hoy y las 2 variantes corregidas."
+  },
+  {
+   "id": "20261211-7",
+   "fecha": "2026-12-11",
+   "hora": "11:09",
+   "de": "gerente",
+   "para": "ana",
+   "texto": "Recibido 11/12: le digo a Santi que no compre por las alertas de hoy y que la RTX a 5.000 espera su OK."
+  },
+  {
+   "id": "20261211-8",
+   "fecha": "2026-12-11",
+   "hora": "11:09",
+   "de": "gerente",
+   "para": "wa",
+   "texto": "Tus avisos del 07 al 10/12 ya fueron a Santi: carpeta de las fotos (necesidad abierta) y solicitud del grupo (tarea 12-07-6), ambas esperando. Tienes la tarea de revisar T120 a T122."
+  },
+  {
+   "id": "20261211-9",
+   "fecha": "2026-12-11",
+   "hora": "11:09",
+   "de": "gerente",
+   "para": "mkt",
+   "texto": "Tus avisos de la RTX del 07 al 10/12 quedan cubiertos con el de hoy: el OK del cierre sigue en las tareas 12-03-28 y 29. El interesado de hoy va primero en mi mensaje."
   }
  ],
  "salud14": [
@@ -35262,17 +35279,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Dame el OK para cerrar la RTX 4060 a Bs 5.000 (grupo 4.950) hasta el sábado",
-   "por_que": "489 clics y 11 chats sin venta; el piso es 4.950",
+   "texto": "Contesta ya al interesado de la RTX 4060 que escribió hoy a las 9:05",
+   "por_que": "Es el contacto nuevo del día; el anuncio lleva 507 clics y 12 chats sin venta",
    "accion": "venta"
   },
   {
-   "texto": "Pon la carpeta agente-importacion en las dos tareas programadas de ronda",
+   "texto": "Decide si cerramos la RTX 4060 a Bs 5.000 (grupo 4.950) hasta mañana sábado",
+   "por_que": "La caja está en Bs -3.170 y el piso es 4.950",
+   "accion": "venta"
+  },
+  {
+   "texto": "Agrega la carpeta del proyecto a las tareas programadas de las rondas en la app de Claude",
    "por_que": "Sin ella no se publica la oficina web ni sale la foto de la RTX",
    "accion": "tarea"
   }
  ],
- "recomendaciones_cuando": "2026-12-10 20:16",
+ "recomendaciones_cuando": "2026-12-11 11:09",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
