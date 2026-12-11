@@ -6,5 +6,11 @@
   "fecha": "2026-12-11"
  },
  "actualizado": "2026-12-11 10:35",
- "agentes": {}
+ "agentes": {
+  "ebay": {
+   "estado": "trabajando",
+   "texto": "precios de eBay de hoy",
+   "hora": "10:35"
+  }
+ }
 }
