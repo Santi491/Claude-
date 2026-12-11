@@ -2,7 +2,7 @@ id,tienda,actualizado,tono,sabe,proxima
 T108,NPC Technology,2026-12-02,"dice estar saturado de mensajes; contesta tarde, en la mañana","02/12: procesadores (Intel y AMD) posiblemente llegan el 15/12, sin confirmar; hoy solo RAM DDR4 8GB Kingston Bs 800",no escribir hasta ~15/12 o que avise; ahí preguntar por procesadores
 T003,Compucenter,2026-11-18,"formal, responde al día siguiente",17/11: solo equipos de escritorio ensamblados HP y DELL; no vende sueltos; importa directo,no escribir más salvo que Santi lo pida (no vende componentes sueltos)
 T105,Importadora ITA,2026-11-20,"responde corto, a veces se olvida de revisar; amable",último NVMe 1TB Crucial E100 a 1.850 con 1 mes de garantía; mercadería llega el mes próximo,no escribir hasta que avise o hasta fines de diciembre
-T068,Global PC,2026-12-09,"formal, responde rápido",solo laptops y fundas (18/11); stock nuevo en ~3 semanas,"seguimiento 09/12 enviado; esperar; si no responde, un segundo a los 2 días"
+T068,Global PC,2026-12-11,"formal, responde rápido, manda saludo automático con catálogos",11/12: mandó catálogo del 10/12 con equipos nuevos y seminuevos (antes: solo laptops y fundas),se preguntó 11/12 si venden piezas sueltas; no insistir si no contesta
 T088,Orange Computer,2026-11-18,"corto, responde con emojis",Sacaba: sin procesadores ni RAM; solo SSD 1TB (04/11),no escribir más salvo que Santi lo pida
 T107,Digital Hardware Bolivia,2026-12-04,"responde corto (Ok, Muy bien)","sin stock en almacén, le llega mercadería esta semana",04/12 segundo seguimiento sin respuesta: no escribir más salvo que contesten
 T016,Tienda Supermall (Marketplace),2026-11-20,"responde rápido, directo",6 meses garantía con factura a precio mayor; vende 1 procesador por persona salvo llevando 3 piezas internas,leer cuánto sube con factura
@@ -44,4 +44,4 @@ T037,Shopping PC,2026-12-03,"corto, dice ""case""; responde rápido",03/12: sin 
 T089,HooperBolivia,2026-12-03,autorespuesta; contesta tarde,web con componentes de PC y precios en USD,"si contesta, preguntar cambio de hoy; si no, no insistir"
 T117,Win Tecnologías,2026-12-07,"muy corto, tutea ('amigo')",07/12: no tiene ninguno de los componentes consultados,no pedir lista; no insistir salvo que conteste
 T118,Infobest,2026-12-09,"formal, contesta en minutos; manda proforma PDF",09/12: 7600X no disponible; pendiente SSD NVMe 2TB,esperar respuesta del SSD 2TB; no insistir
-T119,Doctor Tech,2026-12-10,sin respuesta todavía,10/12: el número tiene WhatsApp; chat con mensajes temporales de 7 días,"si responde, leer y anotar en la ronda siguiente (se borra a los 7 días); seguimiento solo si agenda.py lo marca"
+T119,Doctor Tech,2026-12-11,sin respuesta todavía,10/12: el número tiene WhatsApp; chat con mensajes temporales de 7 días; 11/12: sin respuesta a si vende piezas sueltas,"no insistir; si responde, anotar enseguida (se borra a los 7 días)"
