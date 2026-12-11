@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-11"
  },
- "actualizado": "2026-12-11 11:08",
+ "actualizado": "2026-12-11 11:10",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -46,6 +46,11 @@
    "estado": "terminó",
    "texto": "datos regenerados; falta publicar la web",
    "hora": "11:08"
+  },
+  "gerente": {
+   "estado": "terminó",
+   "texto": "aviso de fin de ronda enviado",
+   "hora": "11:10"
   }
  }
 }
