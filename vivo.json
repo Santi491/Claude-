@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-11"
  },
- "actualizado": "2026-12-11 11:06",
+ "actualizado": "2026-12-11 11:07",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -41,6 +41,11 @@
    "estado": "terminó",
    "texto": "caja y stock al día",
    "hora": "11:06"
+  },
+  "oficina": {
+   "estado": "trabajando",
+   "texto": "regenerar y publicar la oficina",
+   "hora": "11:07"
   }
  }
 }
