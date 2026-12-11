@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-11"
  },
- "actualizado": "2026-12-11 16:13",
+ "actualizado": "2026-12-11 16:14",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -25,6 +25,11 @@
   "ana": {
    "estado": "trabajando",
    "texto": "recalcular y finanzas",
+   "hora": "16:13"
+  },
+  "fin": {
+   "estado": "trabajando",
+   "texto": "caja",
    "hora": "16:13"
   }
  }
