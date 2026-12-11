@@ -1,57 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "10:35",
-  "fecha": "2026-12-11",
-  "hasta": "11:10"
+  "desde": "16:08",
+  "fecha": "2026-12-11"
  },
- "actualizado": "2026-12-11 11:10",
- "agentes": {
-  "ebay": {
-   "estado": "terminó",
-   "texto": "precios de hoy listos (50 filas)",
-   "hora": "10:40"
-  },
-  "wa": {
-   "estado": "terminó",
-   "texto": "resumen del grupo y respuestas al día",
-   "hora": "10:45"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX 4060: 1 interesado nuevo; demanda y 3 tiendas nuevas",
-   "hora": "11:01"
-  },
-  "cat": {
-   "estado": "terminó",
-   "texto": "catálogo y webs revisados, sin componentes sueltos",
-   "hora": "11:03"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "sin pedidos activos",
-   "hora": "11:03"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "márgenes de hoy listos",
-   "hora": "11:06"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "caja y stock al día",
-   "hora": "11:06"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "datos regenerados; falta publicar la web",
-   "hora": "11:08"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "aviso de fin de ronda enviado",
-   "hora": "11:10"
-  }
- }
+ "actualizado": "2026-12-11 16:08",
+ "agentes": {}
 }
