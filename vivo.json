@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-11"
  },
- "actualizado": "2026-12-11 11:01",
+ "actualizado": "2026-12-11 11:02",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -26,6 +26,11 @@
    "estado": "trabajando",
    "texto": "catálogo nuevo de una tienda",
    "hora": "11:01"
+  },
+  "pedidos": {
+   "estado": "trabajando",
+   "texto": "revisar pedidos",
+   "hora": "11:02"
   }
  }
 }
