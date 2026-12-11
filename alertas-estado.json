@@ -184,7 +184,15 @@
   "baja|SSD NVMe 2TB|nuevo|2026-12-10": "2026-12-10 07:54",
   "conviene|SSD NVMe 2TB|nuevo|2026-12-10": "2026-12-10 07:54",
   "baja|Ryzen 7 5700G|usado|2026-12-10": "2026-12-10 07:54",
-  "conviene|Ryzen 7 5800X3D|nuevo|2026-12-10": "2026-12-10 16:20"
+  "conviene|Ryzen 7 5800X3D|nuevo|2026-12-10": "2026-12-10 16:20",
+  "baja|Ryzen 5 5600|usado|2026-12-11": "2026-12-11 11:05",
+  "baja|Intel Core i5-12400F|usado|2026-12-11": "2026-12-11 11:05",
+  "conviene|Intel Core Ultra 7 265K|nuevo|2026-12-11": "2026-12-11 11:05",
+  "baja|Corsair Vengeance RGB DDR5 32GB (2x16) 6000|nuevo|2026-12-11": "2026-12-11 11:05",
+  "conviene|SSD NVMe 2TB|nuevo|2026-12-11": "2026-12-11 11:05",
+  "baja|Ryzen 5 5600X|nuevo|2026-12-11": "2026-12-11 11:05",
+  "conviene|Ryzen 5 5600X|usado|2026-12-11": "2026-12-11 11:05",
+  "baja|Ryzen 7 5700G|nuevo|2026-12-11": "2026-12-11 11:05"
  },
  "conviene": {
   "Ryzen 5 7600|nuevo": false,
@@ -198,7 +206,7 @@
   "Intel Core i5-13400|usado": true,
   "Intel Core i5-14400F|nuevo": false,
   "Intel Core i5-14400F|usado": true,
-  "Intel Core Ultra 7 265K|nuevo": false,
+  "Intel Core Ultra 7 265K|nuevo": true,
   "Intel Core Ultra 7 265K|usado": true,
   "Corsair Vengeance RGB DDR5 32GB (2x16) 5600|usado": false,
   "Corsair Vengeance RGB DDR5 32GB (2x16) 6000|nuevo": false,
@@ -207,26 +215,26 @@
   "RAM DDR4 16GB (2x8) 3200|usado": false,
   "SSD NVMe 1TB|nuevo": false,
   "SSD NVMe 1TB|usado": false,
-  "SSD NVMe 2TB|nuevo": false,
+  "SSD NVMe 2TB|nuevo": true,
   "SSD NVMe 2TB|usado": true,
   "Ryzen 7 7700X|nuevo": false,
   "Ryzen 7 7700X|usado": true,
   "Ryzen 5 7500F|nuevo": false,
   "Ryzen 5 7500F|usado": false,
-  "Ryzen 5 9600X|nuevo": true,
+  "Ryzen 5 9600X|nuevo": false,
   "Ryzen 5 9600X|usado": false,
   "Ryzen 5 7600X|nuevo": true,
   "Ryzen 5 7600X|usado": true,
   "Ryzen 9 9950X3D|nuevo": true,
   "Ryzen 9 9950X3D|usado": true,
-  "Ryzen 7 5800X3D|nuevo": true,
+  "Ryzen 7 5800X3D|nuevo": false,
   "Ryzen 7 5800X3D|usado": true,
   "Ryzen 7 5800XT|nuevo": false,
   "Ryzen 7 5800XT|usado": true,
   "Ryzen 7 5700X|nuevo": false,
   "Ryzen 7 5700X|usado": false,
   "Ryzen 5 5600X|nuevo": false,
-  "Ryzen 5 5600X|usado": false,
+  "Ryzen 5 5600X|usado": true,
   "Ryzen 5 5600G|nuevo": false,
   "Ryzen 5 5600G|usado": false,
   "Ryzen 7 5700G|nuevo": false,
@@ -235,7 +243,14 @@
   "RAM DDR4 32GB (2x16) 3200|usado": false
  },
  "ultimas": [
-  "✅ Ahora conviene Ryzen 7 5800X3D (nuevo): +15% · costo puesto Bs 4.149 vs Bs 4.900 en Cochabamba"
+  "⬇ Ryzen 5 5600 (usado) bajó 13% en eBay: USD 134.99 → 117.77",
+  "⬇ Intel Core i5-12400F (usado) bajó 16% en eBay: USD 114.99 → 96.56",
+  "✅ Ahora conviene Intel Core Ultra 7 265K (nuevo): +17% · costo puesto Bs 3.286 vs Bs 3.950 en Cochabamba",
+  "⬇ Corsair Vengeance RGB DDR5 32GB (2x16) 6000 (nuevo) bajó 15% en eBay: USD 550.00 → 469.99",
+  "✅ Ahora conviene SSD NVMe 2TB (nuevo): +17% · costo puesto Bs 2.588 vs Bs 3.100 en Cochabamba",
+  "⬇ Ryzen 5 5600X (nuevo) bajó 49% en eBay: USD 357.98 → 182.99",
+  "✅ Ahora conviene Ryzen 5 5600X (usado): +17% · costo puesto Bs 1.727 vs Bs 2.090 en Cochabamba",
+  "⬇ Ryzen 7 5700G (nuevo) bajó 14% en eBay: USD 259.99 → 223.98"
  ],
- "revisado": "2026-12-10 16:21"
+ "revisado": "2026-12-11 11:05"
 }
