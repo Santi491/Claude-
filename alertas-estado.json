@@ -192,7 +192,12 @@
   "conviene|SSD NVMe 2TB|nuevo|2026-12-11": "2026-12-11 11:05",
   "baja|Ryzen 5 5600X|nuevo|2026-12-11": "2026-12-11 11:05",
   "conviene|Ryzen 5 5600X|usado|2026-12-11": "2026-12-11 11:05",
-  "baja|Ryzen 7 5700G|nuevo|2026-12-11": "2026-12-11 11:05"
+  "baja|Ryzen 7 5700G|nuevo|2026-12-11": "2026-12-11 11:05",
+  "baja|RAM DDR4 16GB (2x8) 3200|nuevo|2026-12-12": "2026-12-12 07:54",
+  "baja|RAM DDR4 16GB (2x8) 3200|usado|2026-12-12": "2026-12-12 07:54",
+  "baja|SSD NVMe 1TB|usado|2026-12-12": "2026-12-12 07:54",
+  "baja|Ryzen 5 7500F|usado|2026-12-12": "2026-12-12 07:54",
+  "conviene|Ryzen 5 7500F|usado|2026-12-12": "2026-12-12 07:54"
  },
  "conviene": {
   "Ryzen 5 7600|nuevo": false,
@@ -208,6 +213,7 @@
   "Intel Core i5-14400F|usado": true,
   "Intel Core Ultra 7 265K|nuevo": true,
   "Intel Core Ultra 7 265K|usado": true,
+  "Corsair Vengeance RGB DDR5 32GB (2x16) 5600|nuevo": false,
   "Corsair Vengeance RGB DDR5 32GB (2x16) 5600|usado": false,
   "Corsair Vengeance RGB DDR5 32GB (2x16) 6000|nuevo": false,
   "Corsair Vengeance RGB DDR5 32GB (2x16) 6000|usado": false,
@@ -220,7 +226,7 @@
   "Ryzen 7 7700X|nuevo": false,
   "Ryzen 7 7700X|usado": true,
   "Ryzen 5 7500F|nuevo": false,
-  "Ryzen 5 7500F|usado": false,
+  "Ryzen 5 7500F|usado": true,
   "Ryzen 5 9600X|nuevo": false,
   "Ryzen 5 9600X|usado": false,
   "Ryzen 5 7600X|nuevo": true,
@@ -234,7 +240,7 @@
   "Ryzen 7 5700X|nuevo": false,
   "Ryzen 7 5700X|usado": false,
   "Ryzen 5 5600X|nuevo": false,
-  "Ryzen 5 5600X|usado": true,
+  "Ryzen 5 5600X|usado": false,
   "Ryzen 5 5600G|nuevo": false,
   "Ryzen 5 5600G|usado": false,
   "Ryzen 7 5700G|nuevo": false,
@@ -243,14 +249,11 @@
   "RAM DDR4 32GB (2x16) 3200|usado": false
  },
  "ultimas": [
-  "⬇ Ryzen 5 5600 (usado) bajó 13% en eBay: USD 134.99 → 117.77",
-  "⬇ Intel Core i5-12400F (usado) bajó 16% en eBay: USD 114.99 → 96.56",
-  "✅ Ahora conviene Intel Core Ultra 7 265K (nuevo): +17% · costo puesto Bs 3.286 vs Bs 3.950 en Cochabamba",
-  "⬇ Corsair Vengeance RGB DDR5 32GB (2x16) 6000 (nuevo) bajó 15% en eBay: USD 550.00 → 469.99",
-  "✅ Ahora conviene SSD NVMe 2TB (nuevo): +17% · costo puesto Bs 2.588 vs Bs 3.100 en Cochabamba",
-  "⬇ Ryzen 5 5600X (nuevo) bajó 49% en eBay: USD 357.98 → 182.99",
-  "✅ Ahora conviene Ryzen 5 5600X (usado): +17% · costo puesto Bs 1.727 vs Bs 2.090 en Cochabamba",
-  "⬇ Ryzen 7 5700G (nuevo) bajó 14% en eBay: USD 259.99 → 223.98"
+  "⬇ RAM DDR4 16GB (2x8) 3200 (nuevo) bajó 10% en eBay: USD 103.33 → 92.50",
+  "⬇ RAM DDR4 16GB (2x8) 3200 (usado) bajó 11% en eBay: USD 74.64 → 66.64",
+  "⬇ SSD NVMe 1TB (usado) bajó 21% en eBay: USD 99.99 → 79.00",
+  "⬇ Ryzen 5 7500F (usado) bajó 14% en eBay: USD 115.73 → 99.19",
+  "✅ Ahora conviene Ryzen 5 7500F (usado): +21% · costo puesto Bs 1.378 vs Bs 1.755 en Cochabamba"
  ],
- "revisado": "2026-12-11 16:14"
+ "revisado": "2026-12-12 07:54"
 }
