@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11 16:15",
+ "generado": "2026-12-11 20:16",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -894,7 +894,7 @@
    "margen": 32.8,
    "peor": 20.9,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/960295216898",
    "courier_usd": 16.0,
    "tc": 11.98,
@@ -912,7 +912,7 @@
    "margen": 29.1,
    "peor": 15.6,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/377722333165",
    "courier_usd": 14.76,
    "tc": 11.98,
@@ -1362,7 +1362,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1398,7 +1398,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1434,7 +1434,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -2194,6 +2194,22 @@
  ],
  "equipo": [
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 19,
+   "serie": [
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "ultima": "Informe 20:00 (11/12): RTX 4060 sin vender (517 clics, piso 4.950); 5 tareas de rutina aprobadas para el sábado (mkt, wa, fin, ana, wa), 1 reprogramada; 0 propuestas nuevas (siguen 28, 29, 1 esperando a Santi); chat al d",
+   "cuando": "2026-12-11 20:20"
+  },
+  {
    "agente": "ana",
    "nombre": "Analista",
    "acciones": 17,
@@ -2288,22 +2304,6 @@
    ],
    "ultima": "Ronda tarde: sin pedidos activos (ninguno en comprado ni enviado); nada que rastrear; pedidos_etapas.py sin cambios; verificar.py pedidos sin errores",
    "cuando": "2026-12-11 16:13"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 17,
-   "serie": [
-    2,
-    2,
-    3,
-    3,
-    3,
-    3,
-    1
-   ],
-   "ultima": "Fin de ronda mañana: verificar.py todo --ronda sin errores; aviso a Santi (interesado RTX sin contestar, alertas que no son para comprar, carpeta de las tareas programadas); 2 tareas de rutina (wa, mkt); 3 recomendacione",
-   "cuando": "2026-12-11 11:10"
   },
   {
    "agente": "ebay",
@@ -2536,13 +2536,13 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "16:00"
   },
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -8356,8 +8356,53 @@
    "agente": "local",
    "titulo": "Que agenda.py respete la fecha de la ficha (\"no escribir hasta DD/MM\") antes de marcar un seguimiento; y que tampoco marque seguimiento si nuestro último mensaje solo agradece o cierra la charla",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 05/12: no hecha (código de local); reprogramada al 07/12 y sumada la idea de wa del 05/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1",
+   "decision": "auto (rutina) · Gerente 05/12: no hecha (código de local); reprogramada al 07/12 y sumada la idea de wa del 05/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 11/12 tarde: agenda.py marca seguimiento a 5 tiendas (Cyrex, Electro-TTS, Viadata, PC Armagedon, ELVYCOMP) que WhatsApp dice que ya respondieron: sigue siendo el bug de esta tarea, sin tocar el script en ronda",
    "fecha": "2026-12-14"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-11-3",
+   "agente": "mkt",
+   "titulo": "Sábado 12/12 (ronda ligera): solo Messenger. Seguir la RTX 4060 (clics, chats, competencia) y pasar a Santi cada interesado el mismo día; el precio solo cambia con su OK y nunca baja de 4.950",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-12"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-11-4",
+   "agente": "wa",
+   "titulo": "Sábado 12/12: revisión del grupo de clientes y chats no leídos; un solo intento de la foto de la RTX (sin rodear el rechazo); si Santi aprobó la 29, publicar la RTX a Bs 4.950 en el grupo",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-12"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-11-5",
+   "agente": "fin",
+   "titulo": "Sábado 12/12: recalcular caja y stock si Santi avisa la venta de la RTX 4060 y dejar dicho cuánto alcanza para el segundo pedido",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-12"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-11-6",
+   "agente": "ana",
+   "titulo": "Sábado 12/12: decir si el precio de la RTX 4060 (Bs 5.100; propuesta 5.000) sigue bien frente a la competencia y ver si algún 'traer' (9950X3D, 7800X3D) cambia con el dólar USDT de hoy",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-12"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-11-7",
+   "agente": "wa",
+   "titulo": "Reprogramada: verificar si Next Gen Technology, Rodser Tecnologic y la tercera tienda nueva (T120 a T122) tienen WhatsApp válido y venden componentes; si sí, escribirles dentro del tope",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-12"
   },
   {
    "tipo": "plan",
@@ -8410,7 +8455,7 @@
    "agente": "wa",
    "titulo": "Viernes 11/12: resumen de la mañana en el grupo de clientes y revisión de la tarde; si la sesión lee fotos-privadas, publicar la RTX con foto; si no, un solo intento y anotarlo (sin rodear el rechazo)",
    "estado": "aprobado",
-   "decision": "auto (rutina) · 11/12 10:42 wa: salió el resumen; un intento de file_upload de la foto de la RTX, rechazado (la sesión no puede leer fotos-privadas); no se rodeó; falta la revisión de la tarde",
+   "decision": "auto (rutina) · 11/12 10:42 wa: salió el resumen; un intento de file_upload de la foto de la RTX, rechazado (la sesión no puede leer fotos-privadas); no se rodeó; falta la revisión de la tarde · Gerente 11/12 tarde: revisión de la tarde hecha (Global PC cerró, solo equipos completos; grupo sin consultas ni ofertas por pedido); foto de la RTX: 2º intento rechazado (sin acceso a fotos-privadas), no se rodeó; queda aprobado hasta el plazo 12/12",
    "fecha": "2026-12-11"
   },
   {
@@ -8427,8 +8472,8 @@
    "ref": "2026-12-11-1",
    "agente": "wa",
    "titulo": "Verificar si las 3 tiendas nuevas (T120 a T122) tienen WhatsApp válido y venden componentes; si sí, escribirles dentro del tope del día",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "rechazado",
+   "decision": "reprogramada (Gerente): pasa a 2026-12-11-7",
    "fecha": "2026-12-11"
   },
   {
@@ -8436,8 +8481,8 @@
    "ref": "2026-12-11-2",
    "agente": "mkt",
    "titulo": "Viernes 11/12 tarde: revisar si el interesado de las 9:05 por la RTX 4060 ya tiene respuesta; si no, recordárselo a Santi (sin contestar por él)",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "hecho",
+   "decision": "auto (rutina) · Gerente 11/12 tarde: Marketplace confirma que el interesado de las 9:05 ya tiene respuesta de Santi (oferta de Bs 5.000 por chat; el anuncio sigue en 5.100)",
    "fecha": "2026-12-11"
   },
   {
@@ -9338,51 +9383,6 @@
    "titulo": "Abrir la foto de Cyrex rotulada 14400F (26/11 16:14), anotar el precio si lo trae, solo cotizando y sin frases que suenen a reserva",
    "estado": "hecho",
    "decision": "auto (rutina) · 27/11 wa: foto descargada y abierta: i5-14400F OEM LGA1700 Bs 2.403,80 (USD 202), sin caja ni disipador; garantía 3 meses; anotado en precios-cochabamba.csv; solo cotizando",
-   "fecha": "2026-11-27"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-26-5",
-   "agente": "local",
-   "titulo": "Que agenda.py no cuente como respuesta de una tienda las filas 'recibido' que solo anotan 'revisado el chat'",
-   "estado": "hecho",
-   "decision": "auto (rutina) · hecho 27/11 PC, verificado por Gerente: agenda.py ya no cuenta las filas recibido que empiezan 'Revisado el chat'; EQUIPAMIENTO MODERNO e ITA siguen en Responder por filas de cierre anteriores (falso aviso comprobado: no escribirles)",
-   "fecha": "2026-11-27"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-26-6",
-   "agente": "wa",
-   "titulo": "Pedir la lista completa (una sola vez, sin seguimiento) a las tiendas que faltan, hasta 10 en la ronda, y anotar los precios en precios-cochabamba.csv",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 27/11 wa: quedaban 3 (Compubol, Grupo Tecnológico NF, Cidener) y se les pidió a las 3; sin listas todavía; precio nuevo del turno: 14400F de Cyrex y 2TB agotado en Compubol",
-   "fecha": "2026-11-27"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-26-7",
-   "agente": "ana",
-   "titulo": "Revisar el 7700X contra Geek, Cyrex y el sellado a 4.000 con los clics y mensajes del día 2 y decir si el precio aguanta (piso 3.000 de Santi)",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 27/11 Analista: Bs 3.350 aguanta (margen 20,7 %). 4,4 % bajo Geek (3.503), 10,5 % bajo Cyrex (3.745), 16 % bajo el sellado a 4.000. Día 2: 105 clics, 1 guardado, 0 mensajes: no bajar todavía. Revisar el 02/12; si sigue en 0 mensajes, sugerencia 3.250 (18,3 %). Piso de Santi 3.000 (11,5 %). Decide Santi",
-   "fecha": "2026-11-27"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-26-8",
-   "agente": "mkt",
-   "titulo": "Buscar 5 grupos o compradores de la zona que piden componentes y pasarlos a Santi solo por notificar.py, sin nombres ni datos en el repo",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 27/11 11:00 PC: 5 pistas (1 grupo, 2 pedidos en ese grupo y 2 anuncios de compra) mandadas a Santi solo por notificar.py; no se escribió a nadie; ninguna pide AM5 ni 7700X",
-   "fecha": "2026-11-27"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-26-9",
-   "agente": "wa",
-   "titulo": "Calificar las tiendas del grupo E en clientes-potenciales.csv y ordenar A y B por a quién ofrecer primero, sin ofrecer nada",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 27/11 wa: grupo E calificado (las calladas a D por ahora; E quedan solo Cidener y Grupo Tecnológico NF), sumadas tiendas que faltaban y A+B ordenadas del 1 al 34; nada ofrecido",
    "fecha": "2026-11-27"
   }
  ],
@@ -10714,6 +10714,16 @@
    "fuente": "ronda",
    "resumen": "11/12 mañana: interesado nuevo en la RTX 4060 sin contestar (cierre a 5.000 / grupo 4.950 espera el OK de Santi, hasta el 12/12); alertas de SSD 2TB, 265K y 5600X usado no son para comprar; oficina web y foto frenadas porque la ronda no lee la carpeta del proyecto",
    "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "133",
+   "fecha": "2026-12-11",
+   "tipo": "compromiso",
+   "fuente": "2000",
+   "resumen": "Seguir la RTX 4060 hasta cerrarla: el sábado 12/12 vence la propuesta de bajar a Bs 5.000; avisar apenas haya interesado o decisión",
+   "vence": "2026-12-12",
    "estado": "abierta",
    "cerrado": ""
   }
@@ -15009,11 +15019,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-11 16:08",
+  "ultima_ronda": "2026-12-11 16:17",
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-11 11:07",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-11 16:15"
+  "armado": "2026-12-11 20:16"
  },
  "clientes": [
   {
@@ -32656,10 +32666,10 @@
   ]
  },
  "whatsapp": {
-  "tiendas_total": 119.0,
-  "contactadas_7d": 10.0,
-  "respondieron_7d": 5.0,
-  "tasa_7d": 0.5,
+  "tiendas_total": 122.0,
+  "contactadas_7d": 8.0,
+  "respondieron_7d": 6.0,
+  "tasa_7d": 0.75,
   "lista_pedida": 76,
   "lista_faltan": 2,
   "seguimiento": [
@@ -32673,12 +32683,6 @@
   "frias": 25,
   "respondieron": 35,
   "serie": [
-   {
-    "fecha": "2026-11-18",
-    "nuevos": 0,
-    "respuestas": 8.0,
-    "con_precio": 1.0
-   },
    {
     "fecha": "2026-11-19",
     "nuevos": 0,
@@ -32798,6 +32802,12 @@
     "nuevos": 2.0,
     "respuestas": 3.0,
     "con_precio": 1.0
+   },
+   {
+    "fecha": "2026-12-11",
+    "nuevos": 1.0,
+    "respuestas": 3.0,
+    "con_precio": 0
    }
   ]
  },
@@ -33067,16 +33077,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-12-11",
+   "fecha": "2026-12-12",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2026-12-12",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-11",
@@ -33091,13 +33108,6 @@
    "fecha": "2026-12-11",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-11.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
-   "fecha": "2026-12-11",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
-   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-10",
@@ -33347,6 +33357,11 @@
  ],
  "informes": [
   {
+   "fecha": "2026-12-11",
+   "tipo": "diario",
+   "url": "https://docs.google.com/document/d/1bTxtlswr26CVDXEiDU-RZ7iEFTPla0M-s7j2FXMYRow/edit"
+  },
+  {
    "fecha": "2026-12-10",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/10up21njrCrCjYj8yLM1wqeKPblrlNtrH0topK8sphmw/edit"
@@ -33490,11 +33505,6 @@
    "fecha": "2026-11-11",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1E6ns9x8X1eWEyqAxNpTZ4U_MWBONmLm8cmpmtlnZeA0/edit"
-  },
-  {
-   "fecha": "2026-11-10",
-   "tipo": "diario",
-   "url": "https://docs.google.com/document/d/1609rfq_eOygl51Jndbd9FMuxcDpEGij25RDdT7WPQI4/edit"
   }
  ],
  "memoria": [
@@ -33966,17 +33976,16 @@
    "resumen": "11/12 mañana: interesado nuevo en la RTX 4060 sin contestar (cierre a 5.000 / grupo 4.950 espera el OK de Santi, hasta el 12/12); alertas de SSD 2TB, 265K y 5600X usado no son para comprar; oficina web y foto frenadas porque la ronda no lee la carpeta del proyecto",
    "vence": "",
    "fecha": "2026-12-11"
+  },
+  {
+   "id": "133",
+   "tipo": "compromiso",
+   "resumen": "Seguir la RTX 4060 hasta cerrarla: el sábado 12/12 vence la propuesta de bajar a Bs 5.000; avisar apenas haya interesado o decisión",
+   "vence": "2026-12-12",
+   "fecha": "2026-12-11"
   }
  ],
  "chat": [
-  {
-   "id": "20261127-10",
-   "fecha": "2026-11-27",
-   "hora": "16:56",
-   "de": "local",
-   "para": "wa",
-   "texto": "Santi 27/11 17:00: el 7700X pasa a Bs 3.250 c/u (llevando 2: Bs 3.150 c/u). Ya está así en Marketplace. Las fotos ahora están en agente-importacion\\fotos-privadas\\publicar\\ (y las del grupo en fotos-privadas\\grupo\\): están en .gitignore y las rondas pueden subirlas sin pedir permiso."
-  },
   {
    "id": "20261127-11",
    "fecha": "2026-11-27",
@@ -35168,6 +35177,14 @@
    "de": "gerente",
    "para": "mkt",
    "texto": "Tus avisos de la RTX del 07 al 10/12 quedan cubiertos con el de hoy: el OK del cierre sigue en las tareas 12-03-28 y 29. El interesado de hoy va primero en mi mensaje."
+  },
+  {
+   "id": "20261211-10",
+   "fecha": "2026-12-11",
+   "hora": "16:16",
+   "de": "gerente",
+   "para": "mkt",
+   "texto": "Recibido: Santi ya contestó al interesado de las 9:05. La baja a Bs 5.000 sigue sin OK general; sin cambios hasta que él lo diga."
   }
  ],
  "salud14": [
@@ -35266,8 +35283,8 @@
    "fecha": "2026-12-11",
    "nube": "no corrió",
    "manana": "ok",
-   "pc": "en curso",
-   "gerente": "pendiente"
+   "pc": "ok",
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -35292,22 +35309,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Contesta ya al interesado de la RTX 4060 que escribió hoy a las 9:05",
-   "por_que": "Es el contacto nuevo del día; el anuncio lleva 507 clics y 12 chats sin venta",
+   "texto": "Decide si cerramos la RTX 4060 a Bs 5.000 (grupo 4.950) antes del sábado",
+   "por_que": "517 clics y 12 chats sin venta; costo 4.550, piso 4.950; la caja sigue en Bs -3.170",
    "accion": "venta"
   },
   {
-   "texto": "Decide si cerramos la RTX 4060 a Bs 5.000 (grupo 4.950) hasta mañana sábado",
-   "por_que": "La caja está en Bs -3.170 y el piso es 4.950",
-   "accion": "venta"
-  },
-  {
-   "texto": "Agrega la carpeta del proyecto a las tareas programadas de las rondas en la app de Claude",
+   "texto": "Agrega la carpeta del proyecto a las tareas programadas de las rondas",
    "por_que": "Sin ella no se publica la oficina web ni sale la foto de la RTX",
    "accion": "tarea"
+  },
+  {
+   "texto": "Avísame apenas cierres la RTX para registrar la venta",
+   "por_que": "Es la única unidad en stock y destraba el segundo pedido",
+   "accion": "venta"
   }
  ],
- "recomendaciones_cuando": "2026-12-11 11:09",
+ "recomendaciones_cuando": "2026-12-11 20:20",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
