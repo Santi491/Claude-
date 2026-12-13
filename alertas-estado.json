@@ -197,12 +197,14 @@
   "baja|RAM DDR4 16GB (2x8) 3200|usado|2026-12-12": "2026-12-12 07:54",
   "baja|SSD NVMe 1TB|usado|2026-12-12": "2026-12-12 07:54",
   "baja|Ryzen 5 7500F|usado|2026-12-12": "2026-12-12 07:54",
-  "conviene|Ryzen 5 7500F|usado|2026-12-12": "2026-12-12 07:54"
+  "conviene|Ryzen 5 7500F|usado|2026-12-12": "2026-12-12 07:54",
+  "conviene|Ryzen 7 7800X3D|nuevo|2026-12-13": "2026-12-13 07:54",
+  "conviene|Ryzen 7 5700G|usado|2026-12-13": "2026-12-13 07:54"
  },
  "conviene": {
   "Ryzen 5 7600|nuevo": false,
   "Ryzen 5 7600|usado": true,
-  "Ryzen 7 7800X3D|nuevo": false,
+  "Ryzen 7 7800X3D|nuevo": true,
   "Ryzen 7 7800X3D|usado": true,
   "Ryzen 9 9950X|nuevo": false,
   "Ryzen 9 9950X|usado": false,
@@ -244,16 +246,13 @@
   "Ryzen 5 5600G|nuevo": false,
   "Ryzen 5 5600G|usado": false,
   "Ryzen 7 5700G|nuevo": false,
-  "Ryzen 7 5700G|usado": false,
+  "Ryzen 7 5700G|usado": true,
   "RAM DDR4 32GB (2x16) 3200|nuevo": false,
   "RAM DDR4 32GB (2x16) 3200|usado": false
  },
  "ultimas": [
-  "⬇ RAM DDR4 16GB (2x8) 3200 (nuevo) bajó 10% en eBay: USD 103.33 → 92.50",
-  "⬇ RAM DDR4 16GB (2x8) 3200 (usado) bajó 11% en eBay: USD 74.64 → 66.64",
-  "⬇ SSD NVMe 1TB (usado) bajó 21% en eBay: USD 99.99 → 79.00",
-  "⬇ Ryzen 5 7500F (usado) bajó 14% en eBay: USD 115.73 → 99.19",
-  "✅ Ahora conviene Ryzen 5 7500F (usado): +21% · costo puesto Bs 1.378 vs Bs 1.755 en Cochabamba"
+  "✅ Ahora conviene Ryzen 7 7800X3D (nuevo): +19% · costo puesto Bs 3.536 vs Bs 4.350 en Cochabamba",
+  "✅ Ahora conviene Ryzen 7 5700G (usado): +17% · costo puesto Bs 2.023 vs Bs 2.440 en Cochabamba"
  ],
- "revisado": "2026-12-12 07:54"
+ "revisado": "2026-12-13 07:54"
 }
