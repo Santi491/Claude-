@@ -5,7 +5,7 @@
   "desde": "12:28",
   "fecha": "2026-12-14"
  },
- "actualizado": "2026-12-14 12:34",
+ "actualizado": "2026-12-14 12:35",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -16,6 +16,11 @@
    "estado": "terminó",
    "texto": "RTX a 4.950; 3 chats para Santi",
    "hora": "12:34"
+  },
+  "pedidos": {
+   "estado": "trabajando",
+   "texto": "rastreo de las RAM",
+   "hora": "12:35"
   }
  }
 }
