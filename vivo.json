@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-14"
  },
- "actualizado": "2026-12-14 16:13",
+ "actualizado": "2026-12-14 16:15",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -18,9 +18,9 @@
    "hora": "16:13"
   },
   "pedidos": {
-   "estado": "trabajando",
-   "texto": "rastreo de guías",
-   "hora": "16:13"
+   "estado": "terminó",
+   "texto": "1 pedido activo, sin movimiento nuevo",
+   "hora": "16:15"
   }
  }
 }
