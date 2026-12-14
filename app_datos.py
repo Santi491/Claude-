@@ -295,7 +295,7 @@ def costo_pedido(pid):
     return round((u + e) * tc, 2) if u and tc else None
 
 
-def capital(pedidos, ventas):
+def capital(pedidos, ventas, productos=None, planes=None):
     """Capital de Santi (14/12): la base = lo que puso (aportes - retiros); hoy = cuenta + unidades sin vender a costo.
     La cuenta parte del último saldo anotado y se mueve sola: + lo cobrado después, - lo que se compró (o el courier que se
     sumó) después. capital.csv guarda en cada saldo el costo de los pedidos y lo cobrado en ese momento."""
@@ -326,10 +326,31 @@ def capital(pedidos, ventas):
         x = {"pedido": p["id"], "producto": p["producto"], "unidades": q, "bs": round(q * p["costo_unit_bs"])}
         (camino if p["etapa"] < 5 else stock).append(x)
     hoy_bs = (cuenta or 0) + sum(x["bs"] for x in camino + stock)
+    # proyección (Santi 14/12): si se vende todo lo que queda, en el mejor y en el peor caso (sin tocar los CSV)
+    proy = []
+    por_id = {p["id"]: p for p in reales}
+    for x in camino + stock:
+        p = por_id[x["pedido"]]
+        pv = next((v for v in (planes or []) if v["producto"] == x["producto"]), None)
+        an = next((a for a in (productos or []) if a["producto"] == x["producto"] and a.get("condicion") == "nuevo"), None)
+        if pv and pv.get("piso"):
+            mejor, peor = pv.get("precio") or pv.get("arranque"), pv["piso"]
+            fm, fp = "el precio del anuncio hoy", "tu piso"
+        elif an and an.get("local_bs"):
+            mejor, peor = an["local_bs"], round((an.get("sugerido_bs") or an["local_bs"]) * 0.9)
+            fm, fp = "la mediana de Cochabamba", "5 % bajo la mediana y 10 % menos (venta lenta o a una tienda)"
+        else:
+            continue
+        courier = 0
+        if not num(next((r.get("envio_usd") for r in leer_csv("pedidos.csv") if r["id"] == p["id"]), None)) and an and an.get("courier_usd"):
+            courier = round(an["courier_usd"] * x["unidades"] * (an.get("tc") or 12))
+        proy.append({"producto": x["producto"], "pedido": x["pedido"], "unidades": x["unidades"], "costo": x["bs"],
+                     "courier_est": courier, "mejor": mejor, "peor": peor, "fuente_mejor": fm, "fuente_peor": fp,
+                     "estado": "en camino" if x in camino else "en stock"})
     return {"base": round(base), "cuenta": round(cuenta) if cuenta is not None else None,
             "cuenta_desde": f"{filas[idx]['fecha']} {filas[idx].get('hora', '')}" if idx is not None else "",
             "en_camino": camino, "en_stock": stock, "hoy": round(hoy_bs),
-            "invertido_acumulado": round(costo_now), "cobrado_acumulado": round(cobrado_now),
+            "invertido_acumulado": round(costo_now), "proyeccion": proy, "cobrado_acumulado": round(cobrado_now),
             "movimientos": [{"fecha": f["fecha"], "hora": f.get("hora", ""), "tipo": f["tipo"], "bs": num(f.get("monto_bs")), "nota": f.get("nota", "")} for f in filas]}
 
 
@@ -426,8 +447,8 @@ def main():
         "alertas": alertas or [],
     }
     out.update(extras(D, caz))
-    out["capital"] = capital(pedidos, out.get("ventas") or [])
     out["plan_venta"] = plan_venta(pedidos, out.get("ventas") or [], out.get("publicaciones") or [], hoy.strftime("%Y-%m-%d"))
+    out["capital"] = capital(pedidos, out.get("ventas") or [], productos, out["plan_venta"])
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     json.dump(out, open(SALIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # los mismos datos de los gráficos para la oficina web (oficina/graficos.js, Santi 20/11); ya pasaron el filtro de la app

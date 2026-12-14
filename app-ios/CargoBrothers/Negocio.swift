@@ -315,6 +315,7 @@ struct NegocioView: View {
             if let d = store.datos {
                 VStack(alignment: .leading, spacing: 14) {
                     resumen(d)
+                    if let c = d.capital, let p = c.proyeccion, !p.isEmpty { SiSeVendeTodo(c: c, items: p) }
                     dondeEsta(d)
                     enElTiempo(d)
                     porPedido(d)
@@ -796,5 +797,99 @@ struct InvertidoDetalle: View {
                 }.padding(16)
             }
         }.background(Tema.fondo).navigationTitle("Invertido").navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+// =====================================================================
+// Si se vende todo lo que queda (Santi 14/12): peor caso, mejor caso y tu escenario con un deslizador por producto
+// =====================================================================
+struct SiSeVendeTodo: View {
+    var c: Capital
+    var items: [Proyeccion]
+    @State private var precio: [String: Double] = [:]
+    @State private var abierto: String?
+
+    func total(_ f: (Proyeccion) -> Double) -> Double { (c.cuenta ?? 0) + items.reduce(0) { $0 + f($1) * $1.unidades - $1.courier_est } }
+    var peor: Double { total(\.peor) }
+    var mejor: Double { total(\.mejor) }
+    var tuyo: Double { total { precio[$0.id] ?? ($0.peor + $0.mejor) / 2 } }
+
+    var body: some View {
+        Tarjeta(titulo: "Si se vende todo lo que queda", icono: "chart.line.uptrend.xyaxis") {
+            HStack {
+                escenario("Peor caso", peor, Tema.ambar)
+                escenario("Tu escenario", tuyo, Tema.bronce)
+                escenario("Mejor caso", mejor, Tema.verde)
+            }
+            barra
+            Text("Tu capital base es \(F.bs(c.base)). Mové cada precio para armar tu escenario; tocá un producto para ver de dónde salen los números.")
+                .font(.caption).foregroundStyle(Tema.gris).fixedSize(horizontal: false, vertical: true)
+            ForEach(items) { x in fila(x) }
+            if let cu = c.cuenta { HStack { Text("Más lo que hay en la cuenta").font(.subheadline); Spacer(); Text(F.bs(cu)).font(.subheadline.monospacedDigit()) }.foregroundStyle(Tema.gris) }
+        }
+    }
+
+    func escenario(_ t: String, _ v: Double, _ col: Color) -> some View {
+        let g = v - c.base
+        return VStack(alignment: .leading, spacing: 2) {
+            Text(t).font(.caption2.weight(.semibold)).foregroundStyle(Tema.gris)
+            Text(F.bs(v)).font(.subheadline.weight(.semibold).monospacedDigit()).lineLimit(1).minimumScaleFactor(0.7)
+            Text("\(g >= 0 ? "+" : "−")\(F.bs(abs(g))) · \(F.pct(g / max(c.base, 1) * 100))").font(.caption.monospacedDigit()).foregroundStyle(g >= 0 ? col : Tema.rojo).lineLimit(1).minimumScaleFactor(0.7)
+        }.frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    // base → peor … mejor, con tu escenario marcado
+    var barra: some View {
+        let lo = min(c.base, peor) * 0.98, hi = mejor * 1.01
+        func x(_ v: Double, _ w: CGFloat) -> CGFloat { CGFloat((v - lo) / max(hi - lo, 1)) * w }
+        return GeometryReader { g in
+            let w = g.size.width
+            ZStack(alignment: .leading) {
+                Capsule().fill(Tema.linea).frame(height: 10)
+                Capsule().fill(LinearGradient(colors: [Tema.ambar, Tema.verde], startPoint: .leading, endPoint: .trailing))
+                    .frame(width: max(x(mejor, w) - x(peor, w), 4), height: 10).offset(x: x(peor, w))
+                Rectangle().fill(Tema.texto).frame(width: 2, height: 22).offset(x: x(c.base, w) - 1)
+                Text("base").font(.caption2).foregroundStyle(Tema.gris).offset(x: x(c.base, w) - 12, y: 18)
+                Circle().fill(Tema.bronce).overlay(Circle().stroke(.white, lineWidth: 2)).frame(width: 18, height: 18)
+                    .offset(x: x(tuyo, w) - 9).animation(.snappy, value: tuyo)
+            }.frame(height: 22)
+        }.frame(height: 40)
+    }
+
+    func fila(_ x: Proyeccion) -> some View {
+        let p = precio[x.id] ?? (x.peor + x.mejor) / 2
+        let costoU = (x.costo + x.courier_est) / max(x.unidades, 1)
+        let g = (p - costoU) * x.unidades
+        return VStack(alignment: .leading, spacing: 6) {
+            Button { withAnimation(.snappy) { abierto = abierto == x.id ? nil : x.id } } label: {
+                HStack {
+                    VStack(alignment: .leading, spacing: 1) {
+                        Text("\(Int(x.unidades)) × \(G.corto(x.producto))").font(.subheadline.weight(.semibold))
+                        Text("\(x.estado) · a \(F.bs(p)) c/u").font(.caption.monospacedDigit()).foregroundStyle(Tema.gris)
+                    }
+                    Spacer()
+                    VStack(alignment: .trailing, spacing: 1) {
+                        Text("\(g >= 0 ? "+" : "−")\(F.bs(abs(g)))").font(.subheadline.weight(.semibold).monospacedDigit()).foregroundStyle(g >= 0 ? Tema.verde : Tema.rojo)
+                        Text(F.pct(g / max(x.costo + x.courier_est, 1) * 100) + " sobre lo que costó").font(.caption2).foregroundStyle(Tema.gris)
+                    }
+                    Image(systemName: abierto == x.id ? "chevron.up" : "chevron.down").font(.caption).foregroundStyle(Tema.gris)
+                }.contentShape(Rectangle())
+            }.buttonStyle(.plain)
+            if x.mejor > x.peor {
+                Slider(value: Binding(get: { p }, set: { precio[x.id] = $0 }), in: x.peor...x.mejor, step: 10).tint(Tema.bronce)
+                    .onChange(of: precio[x.id]) { _, _ in UISelectionFeedbackGenerator().selectionChanged() }
+                HStack { Text("peor \(F.bs(x.peor))"); Spacer(); Text("mejor \(F.bs(x.mejor))") }.font(.caption2.monospacedDigit()).foregroundStyle(Tema.gris)
+            }
+            if abierto == x.id {
+                VStack(alignment: .leading, spacing: 3) {
+                    Text("Te costó \(F.bs(x.costo))\(x.courier_est > 0 ? " + courier estimado \(F.bs(x.courier_est)) (todavía no está cargado)" : "") = \(F.bs(costoU)) por unidad.")
+                    Text("Mejor caso: \(F.bs(x.mejor)), \(x.fuente_mejor).")
+                    Text("Peor caso: \(F.bs(x.peor)), \(x.fuente_peor).")
+                    Text("Para no perder: vender a más de \(F.bs(costoU)) c/u.").foregroundStyle(Tema.texto)
+                }.font(.caption).foregroundStyle(Tema.gris).padding(10)
+                .background(Tema.linea.opacity(0.5), in: RoundedRectangle(cornerRadius: 10))
+            }
+            Divider().overlay(Tema.linea)
+        }
     }
 }

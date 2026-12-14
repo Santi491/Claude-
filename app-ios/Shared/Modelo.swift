@@ -118,12 +118,18 @@ struct Datos: Codable {
 }
 
 struct CapitalItem: Codable, Hashable { var pedido: String; var producto: String; var unidades: Double; var bs: Double }
+struct Proyeccion: Codable, Hashable, Identifiable {
+    var producto: String; var pedido: String; var unidades: Double; var costo: Double; var courier_est: Double
+    var mejor: Double; var peor: Double; var fuente_mejor: String; var fuente_peor: String; var estado: String
+    var id: String { pedido }
+}
 struct CapitalMov: Codable, Hashable { var fecha: String; var hora: String; var tipo: String; var bs: Double?; var nota: String }
 /// Santi 14/12: la base = lo que puso; hoy = la cuenta + lo que no se vendió, a costo
 struct Capital: Codable, Hashable {
     var base: Double; var cuenta: Double?; var cuenta_desde: String
     var en_camino: [CapitalItem]; var en_stock: [CapitalItem]; var hoy: Double
     var invertido_acumulado: Double; var cobrado_acumulado: Double; var movimientos: [CapitalMov]
+    var proyeccion: [Proyeccion]?
 }
 struct PasoVenta: Codable, Hashable { var dia: Int; var titulo: String; var texto: String }
 struct PrecioPaso: Codable, Hashable { var fecha: String; var precio: Double; var accion: String }
