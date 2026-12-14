@@ -112,6 +112,16 @@ struct Datos: Codable {
     // gráficos (20/11)
     var ventas: [VentaReg]?
     var demanda_serie: [String: [DemandaDia]]?
+    // plan de venta del día (14/12)
+    var plan_venta: [PlanVenta]?
+}
+
+struct PasoVenta: Codable, Hashable { var dia: Int; var titulo: String; var texto: String }
+struct PrecioPaso: Codable, Hashable { var fecha: String; var precio: Double; var accion: String }
+struct PlanVenta: Codable, Identifiable, Hashable {
+    var producto: String; var dia1: String; var dia: Int; var stock: Int; var precio: Double?; var precios: [PrecioPaso]
+    var piso: Double?; var arranque: Double?; var costo: Double?; var pasos: [PasoVenta]
+    var id: String { producto }
 }
 
 struct VentaReg: Codable, Identifiable, Hashable { var fecha: String; var producto: String; var cantidad: Double; var precio_bs: Double?; var canal: String; var pedido_id: String; var estado: String; var cobrado_bs: Double?; var comision_bs: Double?

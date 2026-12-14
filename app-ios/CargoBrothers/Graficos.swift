@@ -440,6 +440,7 @@ struct AnuncioDetalle: View {
                     if serieAnuncio(a).count > 1 { GraficoAnuncio(a: a, alto: 220) } else { Text("El gráfico aparece cuando Marketplace anote los clics de un segundo día.").font(.subheadline).foregroundStyle(Tema.gris) }
                     Leyenda(items: [("clics acumulados", Tema.bronce), ("mensajes nuevos", Tema.verde)])
                 }
+                if diasAnuncio(a).count > 1 { PrecioInteres(a: a) }
                 let precios = a.filas.compactMap { f in G.n(f.precio_bs).flatMap { v in G.d(f.fecha).map { ($0, v) } } }
                 if Set(precios.map(\.1)).count > 1 {
                     Tarjeta(titulo: "Cambios de precio", icono: "tag") {

@@ -18,8 +18,12 @@ struct HoyView: View {
             if let d = store.datos {
                 NavigationLink { ScrollView { EquipoEnVivo().padding(16) }.background(Tema.fondo).navigationTitle("En vivo") } label: { LuzVivo() }.buttonStyle(.plain)
                 encabezado(d)
+                if let s = RondaFaltante.cual(d) { AvisoRonda(s: s) }
                 if let r = d.recomendaciones, !r.isEmpty { tarjetaGerente(r, cuando: d.recomendaciones_cuando ?? "") }
                 if let p = principal(d) { NavigationLink(value: p) { tarjetaPedido(p) }.buttonStyle(.plain) }
+                ForEach(d.plan_venta ?? []) { pv in
+                    NavigationLink { PlanVentaDetalle(p: pv) } label: { TarjetaPlanVenta(p: pv) }.buttonStyle(.plain)
+                }
                 if let p = principal(d), p.etapa >= 5, !p.entregado || (d.finanzas.unidades_en_stock ?? 0) > 0 {
                     Button { hoja = .prepararVenta } label: {
                         Label("Preparar la venta del \(p.producto)", systemImage: "tag").frame(maxWidth: .infinity).padding(.vertical, 6)
@@ -31,7 +35,7 @@ struct HoyView: View {
                 }
                 HStack(spacing: 12) {
                     NavigationLink { DolarView() } label: { tarjetaDolar(d) }.buttonStyle(.plain)
-                    NavigationLink { FinanzasView() } label: { tarjetaPlata(d) }.buttonStyle(.plain)
+                    NavigationLink { NegocioView() } label: { tarjetaPlata(d) }.buttonStyle(.plain)
                         .overlay(alignment: .topTrailing) {
                             // fuera del NavigationLink para que el toque no abra Finanzas
                             Button {

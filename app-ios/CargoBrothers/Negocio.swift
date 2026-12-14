@@ -1,0 +1,681 @@
+import SwiftUI
+import Charts
+
+// Santi 14/12: más estadísticas y herramientas, todo tocable y con detalle.
+// 1 · Plan de venta del día (por producto en stock)   2 · Caja y capital   3 · Ganancia real por pedido
+// 4 · Precio contra interés de cada anuncio          5 · Aviso si la ronda no arranca (Avisador + Hoy)
+
+// =====================================================================
+// 1 · Plan de venta del día
+// =====================================================================
+extension PlanVenta {
+    var paso: PasoVenta? { pasos.last { $0.dia <= dia } }
+    var fueraDelPlan: Bool { dia > (pasos.map(\.dia).max() ?? 8) }
+    var ganancia: Double? { precio.flatMap { p in costo.map { p - $0 } } }
+    /// clave corta para encontrar tareas del producto ("RTX 4060", "7700X")
+    var clave: String {
+        let w = producto.split(separator: " ").map(String.init)
+        if let x = w.first(where: { $0.rangeOfCharacter(from: .decimalDigits) != nil && $0.count >= 4 }) { return x }
+        return w.prefix(2).joined(separator: " ")
+    }
+}
+
+struct TarjetaPlanVenta: View {
+    var p: PlanVenta
+    var body: some View {
+        Tarjeta(titulo: "Plan de venta · \(G.corto(p.producto))", icono: "flag.checkered") {
+            HStack(alignment: .firstTextBaseline) {
+                Text("Día \(p.dia)").font(.system(size: 30, weight: .semibold, design: .rounded))
+                if p.fueraDelPlan { Chip(texto: "pasó el día 8", color: Tema.ambar) }
+                Spacer()
+                Image(systemName: "chevron.right").foregroundStyle(Tema.gris)
+            }
+            PuntosPlan(dia: p.dia, total: p.pasos.count)
+            if let x = p.paso {
+                Text(p.fueraDelPlan ? "Toca: renovar el anuncio y ofrecerlo a una tienda" : "Hoy toca: \(x.titulo.lowercased())")
+                    .font(.headline).foregroundStyle(Tema.bronce)
+            }
+            EscaleraMini(p: p)
+        }
+    }
+}
+
+/// los 8 días del plan como puntos: hechos, hoy y lo que viene
+struct PuntosPlan: View {
+    var dia: Int; var total: Int
+    var body: some View {
+        HStack(spacing: 6) {
+            ForEach(1...max(total, 1), id: \.self) { i in
+                let hecho = i < dia, hoy = i == min(dia, total)
+                Capsule().fill(hoy ? Tema.bronce : hecho ? Tema.bronce.opacity(0.45) : Tema.linea)
+                    .frame(height: hoy ? 9 : 7)
+                    .overlay(Text("\(i)").font(.system(size: 7, weight: .bold)).foregroundStyle(hoy ? Tema.sobreAcento : .clear))
+            }
+        }
+    }
+}
+
+/// arranque → precio de hoy → piso, en una barra
+struct EscaleraMini: View {
+    var p: PlanVenta
+    var body: some View {
+        if let a = p.arranque, let pi = p.piso, let x = p.precio, a > pi {
+            VStack(alignment: .leading, spacing: 4) {
+                GeometryReader { g in
+                    let f = CGFloat((a - min(max(x, pi), a)) / (a - pi))
+                    ZStack(alignment: .leading) {
+                        Capsule().fill(LinearGradient(colors: [Tema.verde.opacity(0.5), Tema.ambar.opacity(0.5), Tema.rojo.opacity(0.5)], startPoint: .leading, endPoint: .trailing)).frame(height: 6)
+                        Circle().fill(Tema.texto).frame(width: 14, height: 14).offset(x: max(0, f * g.size.width - 7))
+                    }
+                }.frame(height: 14)
+                HStack {
+                    Text("arranque \(F.bs(a))"); Spacer(); Text("hoy \(F.bs(x))").fontWeight(.semibold).foregroundStyle(Tema.texto); Spacer(); Text("piso \(F.bs(pi))")
+                }.font(.caption2.monospacedDigit()).foregroundStyle(Tema.gris)
+            }
+        }
+    }
+}
+
+struct PlanVentaDetalle: View {
+    var p: PlanVenta
+    @EnvironmentObject var store: Store
+    @State private var abierto: Int?
+    @State private var nuevo: Double = 0
+    @State private var sel: Date?
+    @State private var confirmar = false
+    @State private var enviado = false
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                Tarjeta(titulo: p.producto, icono: "flag.checkered") {
+                    HStack { cifra("Día \(p.dia)", "del plan"); cifra(F.bs(p.precio), "precio de hoy"); cifra("\(p.stock)", p.stock == 1 ? "unidad" : "unidades") }
+                    HStack {
+                        cifra(F.bs(p.ganancia), "ganás si se vende hoy", (p.ganancia ?? 0) >= 0 ? Tema.verde : Tema.rojo)
+                        cifra(F.bs(p.costo), "te costó")
+                        cifra(F.bs(p.piso), "piso", Tema.rojo)
+                    }
+                    Text("Día 1 = \(F.dia(p.dia1)), cuando lo publicamos.").font(.caption).foregroundStyle(Tema.gris)
+                }
+                pasos
+                escalera
+                probar
+                decisiones
+                if let d = store.datos, let a = anuncios(d).last(where: { $0.producto.hasPrefix(p.producto) || p.producto.hasPrefix($0.producto) }) {
+                    NavigationLink { AnuncioDetalle(a: a) } label: {
+                        Tarjeta {
+                            HStack {
+                                Label("Ver el anuncio: clics, mensajes y precio contra interés", systemImage: "megaphone").font(.subheadline.weight(.semibold))
+                                Spacer(); Image(systemName: "chevron.right").foregroundStyle(Tema.gris)
+                            }
+                        }
+                    }.buttonStyle(.plain)
+                }
+            }.padding(16)
+        }
+        .background(Tema.fondo).navigationTitle("Plan de venta").navigationBarTitleDisplayMode(.inline)
+        .onAppear { if nuevo == 0 { nuevo = p.precio ?? p.piso ?? 0 } }
+    }
+
+    // los pasos del plan: tocá uno para ver qué se hace
+    var pasos: some View {
+        Tarjeta(titulo: "Los pasos · tocá uno", icono: "list.number") {
+            ForEach(p.pasos, id: \.dia) { x in
+                let hecho = x.dia < p.dia && !(x.dia == p.pasos.last?.dia && p.fueraDelPlan), hoy = x.dia == p.paso?.dia
+                Button {
+                    withAnimation(.snappy) { abierto = abierto == x.dia ? nil : x.dia }
+                    UISelectionFeedbackGenerator().selectionChanged()
+                } label: {
+                    VStack(alignment: .leading, spacing: 6) {
+                        HStack(spacing: 10) {
+                            ZStack {
+                                Circle().fill(hoy ? Tema.bronce : hecho ? Tema.bronce.opacity(0.25) : Tema.linea).frame(width: 26, height: 26)
+                                if hecho && !hoy { Image(systemName: "checkmark").font(.caption2.weight(.bold)).foregroundStyle(Tema.bronce) }
+                                else { Text("\(x.dia)").font(.caption.weight(.bold)).foregroundStyle(hoy ? Tema.sobreAcento : Tema.gris) }
+                            }
+                            Text(x.titulo).font(.subheadline.weight(hoy ? .bold : .regular)).foregroundStyle(hoy ? Tema.texto : hecho ? Tema.gris : Tema.texto)
+                            if hoy { Chip(texto: p.fueraDelPlan ? "desde el día 8" : "hoy", color: Tema.bronce) }
+                            Spacer()
+                            Image(systemName: abierto == x.dia ? "chevron.up" : "chevron.down").font(.caption).foregroundStyle(Tema.gris)
+                        }
+                        if abierto == x.dia {
+                            Text(x.texto).font(.footnote).foregroundStyle(Tema.gris).padding(.leading, 36)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }.contentShape(Rectangle())
+                }.buttonStyle(.plain)
+            }
+        }
+    }
+
+    // la escalera de precios: mové el dedo para ver el precio de cada día
+    var escalera: some View {
+        let pts: [(Date, Double)] = p.precios.compactMap { x in G.d(x.fecha).map { ($0, x.precio) } } + (p.precio.flatMap { v in G.d(G.hoy).map { [($0, v)] } } ?? [])
+        let ys = pts.map(\.1) + [p.piso, p.costo, p.arranque].compactMap { $0 }
+        let lo = (ys.min() ?? 0) - 100, hi = (ys.max() ?? 1) + 100
+        let elegido = sel.flatMap { s in pts.last(where: { $0.0 <= s }) }
+        return Tarjeta(titulo: "Cómo fue bajando el precio", icono: "chart.line.downtrend.xyaxis") {
+            if let e = elegido, let s = sel {
+                Text("\(F.dia(G.s(s))): \(F.bs(e.1))\(p.costo.map { " · ganancia \(F.bs(e.1 - $0))" } ?? "")")
+                    .font(.subheadline.weight(.semibold).monospacedDigit())
+            } else {
+                Text("Mové el dedo sobre el gráfico para ver cada día").font(.caption).foregroundStyle(Tema.gris)
+            }
+            Chart {
+                ForEach(pts, id: \.0) { x in
+                    LineMark(x: .value("día", x.0, unit: .day), y: .value("Bs", x.1)).interpolationMethod(.stepEnd).foregroundStyle(Tema.bronce)
+                    PointMark(x: .value("día", x.0, unit: .day), y: .value("Bs", x.1)).foregroundStyle(Tema.bronce)
+                }
+                if let v = p.piso { RuleMark(y: .value("piso", v)).foregroundStyle(Tema.rojo).lineStyle(StrokeStyle(lineWidth: 1, dash: [4, 3]))
+                    .annotation(position: .bottom, alignment: .leading) { Text("piso").font(.caption2).foregroundStyle(Tema.rojo) } }
+                if let v = p.costo { RuleMark(y: .value("costo", v)).foregroundStyle(Tema.gris).lineStyle(StrokeStyle(lineWidth: 1, dash: [2, 3]))
+                    .annotation(position: .bottom, alignment: .leading) { Text("te costó").font(.caption2).foregroundStyle(Tema.gris) } }
+                if let s = sel { RuleMark(x: .value("sel", s, unit: .day)).foregroundStyle(Tema.gris.opacity(0.5)) }
+            }
+            .chartYScale(domain: lo...hi)
+            .chartXSelection(value: $sel)
+            .frame(height: 190)
+        }
+    }
+
+    // probar un precio y pedirlo
+    var probar: some View {
+        let lo = min(p.piso ?? 0, p.costo ?? 0, p.precio ?? 0) - 200, hi = max(p.arranque ?? 0, p.precio ?? 0) + 100
+        let g = p.costo.map { nuevo - $0 }
+        let bajoPiso = p.piso.map { nuevo < $0 } ?? false
+        return Tarjeta(titulo: "Probar otro precio", icono: "slider.horizontal.3") {
+            HStack(alignment: .firstTextBaseline) {
+                Text(F.bs(nuevo)).font(.system(size: 28, weight: .semibold, design: .rounded).monospacedDigit())
+                Spacer()
+                if let g { Text("\(g >= 0 ? "ganás" : "perdés") \(F.bs(abs(g)))").font(.headline.monospacedDigit()).foregroundStyle(g >= 0 ? Tema.verde : Tema.rojo) }
+            }
+            if lo < hi {
+                Slider(value: $nuevo, in: lo...hi, step: 10).tint(bajoPiso ? Tema.rojo : Tema.bronce)
+                    .onChange(of: nuevo) { _, _ in UISelectionFeedbackGenerator().selectionChanged() }
+            }
+            if let c = p.costo, nuevo > 0 { Text("\(F.pct((nuevo - c) / nuevo * 100)) sobre el precio de venta · en el grupo saldría \(F.bs(max(nuevo - 50, p.piso ?? 0)))").font(.caption).foregroundStyle(Tema.gris) }
+            if bajoPiso { Label("Está debajo del piso que fijaste (\(F.bs(p.piso))).", systemImage: "exclamationmark.triangle").font(.caption).foregroundStyle(Tema.rojo) }
+            if enviado {
+                Label("Listo: Marketplace lo cambia en la próxima ronda y el Gerente está avisado.", systemImage: "checkmark.circle.fill").font(.footnote).foregroundStyle(Tema.verde)
+            } else if nuevo != (p.precio ?? 0) {
+                Button { confirmar = true } label: { Text("Poner el anuncio a \(F.bs(nuevo))").frame(maxWidth: .infinity) }
+                    .buttonStyle(.borderedProminent).tint(bajoPiso ? Tema.rojo : Tema.bronce).foregroundStyle(Tema.sobreAcento)
+            }
+        }
+        .confirmationDialog("¿Cambiar el precio del \(p.producto) a \(F.bs(nuevo))?", isPresented: $confirmar, titleVisibility: .visible) {
+            Button("Sí, cambiarlo") { Task { enviado = await store.cambiarPrecio(producto: p.producto, precio: nuevo, piso: p.piso, antes: p.precio) } }
+            Button("Cancelar", role: .cancel) {}
+        } message: { Text(bajoPiso ? "Queda debajo del piso: solo vos podés decidirlo." : "Marketplace edita el anuncio y el grupo de WhatsApp en la próxima ronda.") }
+    }
+
+    // tareas del producto que esperan tu OK
+    @ViewBuilder var decisiones: some View {
+        if let d = store.datos {
+            let l = d.decidir.filter { $0.titulo.localizedCaseInsensitiveContains(p.clave) }
+            if !l.isEmpty {
+                Tarjeta(titulo: "Esperan tu OK", icono: "checkmark.seal") {
+                    ForEach(l) { x in
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text(x.titulo).font(.subheadline)
+                            if let e = store.enviadas[x.id] {
+                                Label("Mandaste \"\(e)\"", systemImage: "paperplane").font(.footnote).foregroundStyle(Tema.verde)
+                            } else {
+                                HStack {
+                                    Button { Task { await store.decidir(x, accion: "aprobar") } } label: { Text("Aprobar").frame(maxWidth: .infinity) }.buttonStyle(.borderedProminent).tint(Tema.verde)
+                                    Button { Task { await store.decidir(x, accion: "rechazar") } } label: { Text("Rechazar").frame(maxWidth: .infinity) }.buttonStyle(.bordered).tint(Tema.rojo)
+                                }
+                            }
+                        }
+                        Divider().overlay(Tema.linea)
+                    }
+                }
+            }
+        }
+    }
+}
+
+extension Store {
+    /// Santi cambia el precio de un producto que ya está publicado (no es el precio de arranque)
+    func cambiarPrecio(producto: String, precio: Double, piso: Double?, antes: Double?) async -> Bool {
+        let p = Accion.n(precio)
+        let grupo = Accion.n(max(precio - 50, piso ?? 0))
+        let tarea = "Cambiar el anuncio de \(producto) en Marketplace\(antes.map { " de Bs \(Accion.n($0))" } ?? "") a Bs \(p) (lo decidió Santi desde la app\(piso.map { "; piso Bs \(Accion.n($0))" } ?? "")) y anotarlo en publicaciones.csv (editada). En la descripción, el precio de grupo Bs \(grupo); WhatsApp lo publica en el grupo citando la publicación anterior"
+        let ok = await encargar(agente: "mkt", tarea: tarea, prioridad: "alta", para: Date(), obligatoria: true, motivo: "Santi cambió el precio desde la app (Plan de venta)")
+        if ok { _ = await escribir(a: "gerente", "Cambié el precio del \(producto) a Bs \(p) (grupo Bs \(grupo)). Que Marketplace y André lo actualicen en la próxima ronda.") }
+        return ok
+    }
+}
+
+// =====================================================================
+// 2 y 3 · La plata: dónde está, cómo creció y cuánto dejó cada pedido
+// =====================================================================
+struct Lote: Identifiable, Hashable {
+    var producto: String; var fecha: String; var pedidos: [Pedido]; var ventas: [VentaReg]
+    var id: String { producto + fecha }
+    var unidades: Int { pedidos.reduce(0) { $0 + $1.cantidad } }
+    var invertido: Double { pedidos.reduce(0.0) { $0 + ($1.costo_unit_bs ?? 0) * Double($1.cantidad) } }
+    var vendidas: [VentaReg] { ventas.filter { $0.estado == "vendida" } }
+    var nVendidas: Int { Int(vendidas.reduce(0) { $0 + $1.cantidad }) }
+    func costoDe(_ v: VentaReg) -> Double { (pedidos.first { $0.id == v.pedido_id }?.costo_unit_bs ?? invertido / Double(max(unidades, 1))) * v.cantidad }
+    var cobrado: Double { vendidas.reduce(0.0) { $0 + ($1.cobrado_bs ?? ($1.precio_bs ?? 0) * $1.cantidad) - ($1.comision_bs ?? 0) } }
+    var costoVendido: Double { vendidas.reduce(0.0) { $0 + costoDe($1) } }
+    var ganancia: Double? { nVendidas > 0 ? cobrado - costoVendido : nil }
+    var pct: Double? { ganancia.flatMap { costoVendido > 0 ? $0 / costoVendido * 100 : nil } }
+    var etapa: Int { pedidos.map(\.etapa).min() ?? 0 }
+    var enCamino: Bool { etapa < 5 }
+    var llegada: String? {
+        guard !enCamino else { return nil }
+        let ev = pedidos.flatMap(\.eventos).filter { $0.lugar.localizedCaseInsensitiveContains("Cochabamba") }.map(\.fecha)
+        return ev.min() ?? pedidos.map { String($0.actualizado.prefix(10)) }.min()
+    }
+    var primeraVenta: String? { vendidas.map(\.fecha).min() }
+    var ultimaVenta: String? { vendidas.map(\.fecha).max() }
+    var todoVendido: Bool { nVendidas >= unidades }
+    /// días con la plata puesta: de la compra a la última venta (o a hoy si queda stock)
+    var dias: Int { max(G.dias(fecha, todoVendido ? (ultimaVenta ?? G.hoy) : G.hoy), 1) }
+    var porDia: Double? { ganancia.map { $0 / Double(dias) } }
+    var estado: String { todoVendido ? "vendido todo" : enCamino ? "en camino" : nVendidas > 0 ? "vendiendo" : "en stock" }
+    var color: Color { todoVendido ? Tema.verde : enCamino ? Tema.ambar : Tema.bronce }
+}
+
+extension Datos {
+    var compras: [Lote] {
+        var g: [String: [Pedido]] = [:]
+        for p in reales { g[p.producto + "|" + p.fecha_compra, default: []].append(p) }
+        return g.values.map { l in
+            let ids = Set(l.map(\.id))
+            return Lote(producto: l[0].producto, fecha: l[0].fecha_compra, pedidos: l.sorted { $0.id < $1.id },
+                          ventas: (ventas ?? []).filter { ids.contains($0.pedido_id) || ($0.pedido_id.isEmpty && $0.producto == l[0].producto) })
+        }.sorted { $0.fecha < $1.fecha }
+    }
+}
+
+/// una porción de la plata: en camino, en stock o recuperada
+struct Porcion: Identifiable { var n: String; var bs: Double; var c: Color; var compras: [(Lote, Double)]; var id: String { n } }
+
+func porciones(_ d: Datos) -> [Porcion] {
+    var camino: [(Lote, Double)] = [], stock: [(Lote, Double)] = [], cobrado: [(Lote, Double)] = []
+    for c in d.compras {
+        let unit = c.invertido / Double(max(c.unidades, 1))
+        let quedan = Double(max(c.unidades - c.nVendidas, 0)) * unit
+        if quedan > 0 { if c.enCamino { camino.append((c, quedan)) } else { stock.append((c, quedan)) } }
+        if c.cobrado > 0 { cobrado.append((c, c.cobrado)) }
+    }
+    func t(_ l: [(Lote, Double)]) -> Double { l.reduce(0) { $0 + $1.1 } }
+    return [Porcion(n: "En camino", bs: t(camino), c: Tema.ambar, compras: camino),
+            Porcion(n: "En stock", bs: t(stock), c: Tema.bronce, compras: stock),
+            Porcion(n: "Ya cobrado", bs: t(cobrado), c: Tema.verde, compras: cobrado)].filter { $0.bs > 0 }
+}
+
+struct NegocioView: View {
+    @EnvironmentObject var store: Store
+    @State private var porcion: String?
+    @State private var anguloSel: Double?
+    @State private var fechaSel: Date?
+    @State private var barraSel: String?
+
+    var body: some View {
+        ScrollView {
+            if let d = store.datos {
+                VStack(alignment: .leading, spacing: 14) {
+                    resumen(d)
+                    dondeEsta(d)
+                    enElTiempo(d)
+                    porPedido(d)
+                    NavigationLink { FinanzasView() } label: {
+                        Tarjeta { HStack { Label("Ventas, stock y movimientos (Finanzas)", systemImage: "list.bullet.rectangle").font(.subheadline.weight(.semibold)); Spacer(); Image(systemName: "chevron.right").foregroundStyle(Tema.gris) } }
+                    }.buttonStyle(.plain)
+                    Text("Todo sale de pedidos.csv y ventas.csv: lo que registres en la app aparece apenas se sube. Los costos de un pedido en camino todavía no incluyen el courier si no está cargado.")
+                        .font(.caption).foregroundStyle(Tema.gris)
+                }.padding(16)
+            }
+        }
+        .background(Tema.fondo).navigationTitle("La plata").navigationBarTitleDisplayMode(.inline)
+    }
+
+    func resumen(_ d: Datos) -> some View {
+        let cs = d.compras
+        let gan = cs.compactMap(\.ganancia).reduce(0, +)
+        let inv = cs.reduce(0) { $0 + $1.invertido }
+        let primera = cs.map(\.fecha).min() ?? G.hoy
+        let meses = max(Double(G.dias(primera, G.hoy)) / 30.0, 1)
+        // capital promedio puesto: lo invertido por los días que estuvo puesto, sobre el período
+        let capDias = cs.reduce(0.0) { $0 + $1.invertido * Double($1.dias) }
+        let capProm = capDias / max(Double(G.dias(primera, G.hoy)), 1)
+        let rinde = capProm > 0 ? gan / capProm / meses * 100 : nil
+        return Tarjeta(titulo: "En una mirada", icono: "banknote") {
+            HStack { cifra(F.bs(inv), "invertido en total"); cifra(F.bs(gan), "ganancia real", gan >= 0 ? Tema.verde : Tema.rojo) }
+            HStack { cifra(F.bs(capProm), "capital trabajando (promedio)"); cifra(rinde.map { F.pct($0) } ?? "—", "rinde por mes", Tema.verde) }
+            Text("Desde la primera compra (\(F.dia(primera))). \"Rinde por mes\" = la ganancia sobre la plata que estuvo puesta, repartida en los meses.")
+                .font(.caption).foregroundStyle(Tema.gris)
+        }
+    }
+
+    // donut: tocá una porción
+    func dondeEsta(_ d: Datos) -> some View {
+        let ps = porciones(d)
+        let total = ps.reduce(0) { $0 + $1.bs }
+        let elegida = ps.first { $0.n == porcion }
+        return Tarjeta(titulo: "Dónde está la plata · tocá una porción", icono: "chart.pie") {
+            Chart(ps) { x in
+                SectorMark(angle: .value("Bs", x.bs), innerRadius: .ratio(0.62), angularInset: 2)
+                    .cornerRadius(5).foregroundStyle(x.c).opacity(porcion == nil || porcion == x.n ? 1 : 0.3)
+            }
+            .chartAngleSelection(value: $anguloSel)
+            .onChange(of: anguloSel) { _, v in
+                guard let v else { return }
+                var acc = 0.0
+                for x in ps { acc += x.bs; if v <= acc { if porcion != x.n { withAnimation(.snappy) { porcion = x.n }; UISelectionFeedbackGenerator().selectionChanged() }; break } }
+            }
+            .chartBackground { _ in
+                VStack(spacing: 0) {
+                    Text(F.bs(elegida?.bs ?? total)).font(.headline.monospacedDigit())
+                    Text(elegida?.n.lowercased() ?? "tu plata hoy").font(.caption2).foregroundStyle(Tema.gris)
+                }
+            }
+            .frame(height: 200)
+            HStack(spacing: 8) {
+                ForEach(ps) { x in
+                    Button { withAnimation(.snappy) { porcion = porcion == x.n ? nil : x.n } } label: {
+                        HStack(spacing: 5) { Circle().fill(x.c).frame(width: 8, height: 8); Text("\(x.n) \(Int((x.bs / max(total, 1) * 100).rounded())) %").font(.caption).lineLimit(1).fixedSize() }
+                            .padding(.horizontal, 8).padding(.vertical, 5)
+                            .background((porcion == x.n ? x.c.opacity(0.2) : Tema.linea), in: Capsule())
+                    }.buttonStyle(.plain)
+                }
+            }
+            if elegida == nil { Text("Tocá el círculo o un color para ver qué hay adentro.").font(.caption).foregroundStyle(Tema.gris) }
+            if let e = elegida {
+                ForEach(e.compras, id: \.0.id) { c, bs in
+                    NavigationLink { CompraDetalle(c: c) } label: {
+                        HStack {
+                            VStack(alignment: .leading, spacing: 1) {
+                                Text(c.producto).font(.subheadline.weight(.semibold))
+                                Text("comprado \(F.dia(c.fecha)) · \(c.estado)").font(.caption).foregroundStyle(Tema.gris)
+                            }
+                            Spacer()
+                            Text(F.bs(bs)).font(.subheadline.monospacedDigit())
+                            Image(systemName: "chevron.right").font(.caption).foregroundStyle(Tema.gris)
+                        }.contentShape(Rectangle())
+                    }.buttonStyle(.plain)
+                }
+            }
+        }
+    }
+
+    // capital en el tiempo: lo que salió y lo que volvió
+    struct PuntoCaja: Identifiable { var fecha: Date; var salio: Double; var volvio: Double; var evento: String; var id: Date { fecha } }
+    func serie(_ d: Datos) -> [PuntoCaja] {
+        var ev: [String: (Double, Double, [String])] = [:]
+        for c in d.compras { ev[c.fecha, default: (0, 0, [])].0 += c.invertido; ev[c.fecha]!.2.append("compra \(G.corto(c.producto))")
+            for v in c.vendidas { let x = (v.cobrado_bs ?? (v.precio_bs ?? 0) * v.cantidad) - (v.comision_bs ?? 0); ev[v.fecha, default: (0, 0, [])].1 += x; ev[v.fecha]!.2.append("venta \(Int(v.cantidad)) \(G.corto(c.producto))") } }
+        var s = 0.0, r = 0.0
+        var out = ev.keys.sorted().compactMap { k -> PuntoCaja? in
+            guard let f = G.d(k), let e = ev[k] else { return nil }
+            s += e.0; r += e.1
+            return PuntoCaja(fecha: f, salio: s, volvio: r, evento: e.2.joined(separator: " · "))
+        }
+        if let u = out.last, let h = G.d(G.hoy), u.fecha < h { out.append(PuntoCaja(fecha: h, salio: u.salio, volvio: u.volvio, evento: "hoy")) }
+        return out
+    }
+
+    func enElTiempo(_ d: Datos) -> some View {
+        let s = serie(d)
+        let e = fechaSel.flatMap { f in s.last { $0.fecha <= f } }
+        return Tarjeta(titulo: "Lo que salió y lo que volvió · mové el dedo", icono: "chart.xyaxis.line") {
+            if let e {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(F.dia(G.s(e.fecha))).font(.caption.weight(.semibold)).foregroundStyle(Tema.gris)
+                    HStack { cifra(F.bs(e.salio), "invertido hasta ahí", Tema.ambar); cifra(F.bs(e.volvio), "cobrado hasta ahí", Tema.verde); cifra(F.bs(e.salio - e.volvio), "puesto", Tema.texto) }
+                    if e.evento != "hoy" { Text(e.evento).font(.caption).foregroundStyle(Tema.gris) }
+                }
+            } else {
+                Text("Cada escalón es una compra (sale plata) o una venta (vuelve).").font(.caption).foregroundStyle(Tema.gris)
+            }
+            Chart {
+                ForEach(s) { x in
+                    LineMark(x: .value("día", x.fecha, unit: .day), y: .value("Bs", x.salio), series: .value("s", "invertido")).interpolationMethod(.stepEnd).foregroundStyle(Tema.ambar)
+                    AreaMark(x: .value("día", x.fecha, unit: .day), y: .value("Bs", x.volvio), series: .value("s", "cobrado")).interpolationMethod(.stepEnd).foregroundStyle(Tema.verde.opacity(0.25))
+                    LineMark(x: .value("día", x.fecha, unit: .day), y: .value("Bs", x.volvio), series: .value("s", "cobrado")).interpolationMethod(.stepEnd).foregroundStyle(Tema.verde)
+                }
+                if let f = fechaSel { RuleMark(x: .value("sel", f, unit: .day)).foregroundStyle(Tema.gris.opacity(0.5)) }
+            }
+            .chartXSelection(value: $fechaSel)
+            .chartYAxis { AxisMarks { v in AxisGridLine(); AxisValueLabel { if let x = v.as(Double.self) { Text(G.miles(x)) } } } }
+            .frame(height: 200)
+            Leyenda(items: [("invertido acumulado", Tema.ambar), ("cobrado acumulado", Tema.verde)])
+        }
+    }
+
+    // ganancia por pedido: tocá una barra o una fila
+    func porPedido(_ d: Datos) -> some View {
+        let cs = d.compras
+        return Tarjeta(titulo: "Ganancia real por pedido · tocá uno", icono: "chart.bar") {
+            let conG = cs.filter { $0.ganancia != nil }
+            if !conG.isEmpty {
+                Chart(conG) { c in
+                    BarMark(x: .value("pedido", G.corto(c.producto)), y: .value("%", c.pct ?? 0))
+                        .foregroundStyle(c.color.opacity(barraSel == nil || barraSel == G.corto(c.producto) ? 1 : 0.35)).cornerRadius(5)
+                        .annotation(position: .top) { Text(F.pct(c.pct)).font(.caption2.monospacedDigit()) }
+                }
+                .chartXSelection(value: $barraSel)
+                .frame(height: 150)
+            }
+            ForEach(cs) { c in
+                NavigationLink { CompraDetalle(c: c) } label: {
+                    HStack(spacing: 10) {
+                        RoundedRectangle(cornerRadius: 3).fill(c.color).frame(width: 4, height: 34)
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text("\(c.unidades) × \(c.producto)").font(.subheadline.weight(.semibold)).lineLimit(1)
+                            Text("\(F.dia(c.fecha)) · \(c.estado) · \(c.dias) días").font(.caption).foregroundStyle(Tema.gris)
+                        }
+                        Spacer()
+                        VStack(alignment: .trailing, spacing: 1) {
+                            Text(c.ganancia.map { F.bs($0) } ?? F.bs(c.invertido)).font(.subheadline.monospacedDigit().weight(.semibold))
+                                .foregroundStyle(c.ganancia == nil ? Tema.texto : (c.ganancia ?? 0) >= 0 ? Tema.verde : Tema.rojo)
+                            Text(c.ganancia == nil ? "invertido" : "ganancia").font(.caption2).foregroundStyle(Tema.gris)
+                        }
+                        Image(systemName: "chevron.right").font(.caption).foregroundStyle(Tema.gris)
+                    }
+                    .padding(6)
+                    .background(barraSel == G.corto(c.producto) ? Tema.bronce.opacity(0.12) : .clear, in: RoundedRectangle(cornerRadius: 10))
+                    .contentShape(Rectangle())
+                }.buttonStyle(.plain)
+            }
+        }
+    }
+}
+
+/// el detalle de una compra: su línea de tiempo, la plata y cada venta
+struct CompraDetalle: View {
+    var c: Lote
+    @EnvironmentObject var store: Store
+    @State private var hito: String?
+
+    struct Hito: Identifiable { var fecha: String; var titulo: String; var detalle: String; var icono: String; var color: Color; var id: String { fecha + titulo } }
+    var hitos: [Hito] {
+        var h = [Hito(fecha: c.fecha, titulo: "Compra", detalle: "\(c.unidades) unidades por \(F.bs(c.invertido)) (\(F.bs(c.invertido / Double(max(c.unidades, 1)))) c/u)", icono: "cart", color: Tema.ambar)]
+        if let l = c.llegada { h.append(Hito(fecha: l, titulo: "Llegó a Cochabamba", detalle: "\(G.dias(c.fecha, l)) días después de la compra", icono: "shippingbox", color: Tema.bronce)) }
+        for v in c.vendidas.sorted(by: { $0.fecha < $1.fecha }) {
+            let g = (v.cobrado_bs ?? (v.precio_bs ?? 0) * v.cantidad) - (v.comision_bs ?? 0) - c.costoDe(v)
+            h.append(Hito(fecha: v.fecha, titulo: "Venta de \(Int(v.cantidad))", detalle: "\(Int(v.cantidad)) × \(F.bs(v.precio_bs)) por \(v.canal) · ganancia \(F.bs(g))", icono: "banknote", color: Tema.verde))
+        }
+        if !c.todoVendido { h.append(Hito(fecha: G.hoy, titulo: "Hoy", detalle: "quedan \(c.unidades - c.nVendidas) por vender", icono: "clock", color: Tema.gris)) }
+        return h
+    }
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                Tarjeta(titulo: c.producto, icono: "cpu") {
+                    HStack { cifra(F.bs(c.invertido), "invertido"); cifra(F.bs(c.cobrado), "cobrado", Tema.verde); cifra("\(c.nVendidas)/\(c.unidades)", "vendidas") }
+                    HStack {
+                        cifra(c.ganancia.map { F.bs($0) } ?? "—", "ganancia", (c.ganancia ?? 0) >= 0 ? Tema.verde : Tema.rojo)
+                        cifra(c.pct.map { F.pct($0) } ?? "—", "sobre lo invertido")
+                        cifra(c.porDia.map { F.bs($0) } ?? "—", "por día puesto")
+                    }
+                    Chip(texto: c.estado, color: c.color)
+                }
+                Tarjeta(titulo: "Línea de tiempo · tocá un punto", icono: "timeline.selection") {
+                    linea
+                    ForEach(hitos) { x in
+                        Button { withAnimation(.snappy) { hito = hito == x.id ? nil : x.id } } label: {
+                            HStack(alignment: .top, spacing: 10) {
+                                Image(systemName: x.icono).foregroundStyle(x.color).frame(width: 22)
+                                VStack(alignment: .leading, spacing: 2) {
+                                    HStack { Text(x.titulo).font(.subheadline.weight(.semibold)); Spacer(); Text(F.dia(x.fecha)).font(.caption).foregroundStyle(Tema.gris) }
+                                    if hito == x.id || hito == nil { Text(x.detalle).font(.caption).foregroundStyle(Tema.gris) }
+                                }
+                            }
+                            .padding(6).background(hito == x.id ? x.color.opacity(0.12) : .clear, in: RoundedRectangle(cornerRadius: 10)).contentShape(Rectangle())
+                        }.buttonStyle(.plain)
+                    }
+                }
+                Tarjeta(titulo: "Los pedidos de esta compra", icono: "shippingbox") {
+                    ForEach(c.pedidos) { p in
+                        NavigationLink { PedidoDetalle(pedido: p) } label: {
+                            HStack {
+                                VStack(alignment: .leading, spacing: 1) {
+                                    Text("\(p.id) · \(p.cantidad) u").font(.subheadline.weight(.semibold))
+                                    Text("\(p.estado) · \(F.bs(p.costo_unit_bs)) c/u\(p.courier.map { $0.isEmpty ? "" : " · \($0)" } ?? "")").font(.caption).foregroundStyle(Tema.gris)
+                                }
+                                Spacer(); Image(systemName: "chevron.right").font(.caption).foregroundStyle(Tema.gris)
+                            }.contentShape(Rectangle())
+                        }.buttonStyle(.plain)
+                    }
+                }
+            }.padding(16)
+        }
+        .background(Tema.fondo).navigationTitle("La compra").navigationBarTitleDisplayMode(.inline)
+    }
+
+    // la barra de días: compra → llegada → ventas
+    var linea: some View {
+        let total = max(G.dias(c.fecha, hitos.last?.fecha ?? G.hoy), 1)
+        return VStack(alignment: .leading, spacing: 4) {
+            GeometryReader { g in
+                ZStack(alignment: .leading) {
+                    Capsule().fill(Tema.linea).frame(height: 6)
+                    if let l = c.llegada {
+                        Capsule().fill(Tema.ambar.opacity(0.6)).frame(width: g.size.width * CGFloat(G.dias(c.fecha, l)) / CGFloat(total), height: 6)
+                    }
+                    ForEach(hitos) { x in
+                        Circle().fill(x.color).frame(width: hito == x.id ? 16 : 11, height: hito == x.id ? 16 : 11)
+                            .offset(x: g.size.width * CGFloat(G.dias(c.fecha, x.fecha)) / CGFloat(total) - (hito == x.id ? 8 : 5.5))
+                            .onTapGesture { withAnimation(.snappy) { hito = hito == x.id ? nil : x.id } }
+                    }
+                }
+            }.frame(height: 16)
+            HStack { Text("día 0"); Spacer(); Text("día \(total)") }.font(.caption2).foregroundStyle(Tema.gris)
+        }
+    }
+}
+
+// =====================================================================
+// 4 · Precio contra interés de un anuncio
+// =====================================================================
+struct DiaAnuncio: Identifiable { var fecha: Date; var precio: Double?; var clics: Double; var mensajes: Double; var id: Date { fecha } }
+func diasAnuncio(_ a: Anuncio) -> [DiaAnuncio] {
+    var porDia: [String: (Double, Double, Double?)] = [:]
+    var precio: Double?
+    for f in a.filas {
+        if let p = G.n(f.precio_bs) { precio = p }
+        let c = G.n(f.clics) ?? porDia[f.fecha]?.0 ?? 0, m = G.n(f.mensajes) ?? porDia[f.fecha]?.1 ?? 0
+        porDia[f.fecha] = (max(porDia[f.fecha]?.0 ?? 0, c), max(porDia[f.fecha]?.1 ?? 0, m), precio)
+    }
+    var c0 = 0.0, m0 = 0.0, out: [DiaAnuncio] = []
+    for k in porDia.keys.sorted() {
+        guard let f = G.d(k), let v = porDia[k] else { continue }
+        let c = max(v.0, c0), m = max(v.1, m0)
+        out.append(DiaAnuncio(fecha: f, precio: v.2, clics: c - c0, mensajes: m - m0))
+        c0 = c; m0 = m
+    }
+    return out
+}
+
+struct PrecioInteres: View {
+    var a: Anuncio
+    @State private var sel: Date?
+    @State private var nivel: Double?
+    var body: some View {
+        let s = diasAnuncio(a)
+        let niveles = Array(Set(s.compactMap(\.precio))).sorted(by: >)
+        let elegido = sel.flatMap { x in s.min { abs($0.fecha.timeIntervalSince(x)) < abs($1.fecha.timeIntervalSince(x)) } }
+        Tarjeta(titulo: "Precio contra interés · mové el dedo", icono: "tag") {
+            if let e = elegido {
+                Text("\(F.dia(G.s(e.fecha))) · \(F.bs(e.precio)) · \(Int(e.clics)) clics · \(Int(e.mensajes)) mensajes").font(.subheadline.weight(.semibold).monospacedDigit())
+            } else {
+                Text("Cada barra son los clics nuevos de un día; el color es el precio que tenía ese día.").font(.caption).foregroundStyle(Tema.gris)
+            }
+            Chart(s) { x in
+                BarMark(x: .value("día", x.fecha, unit: .day), y: .value("clics", x.clics))
+                    .foregroundStyle(by: .value("precio", x.precio.map { F.bs($0) } ?? "sin precio"))
+                    .opacity(nivel == nil || nivel == x.precio ? 1 : 0.25)
+                if x.mensajes > 0 {
+                    PointMark(x: .value("día", x.fecha, unit: .day), y: .value("clics", x.clics))
+                        .symbol { Image(systemName: "bubble.left.fill").font(.system(size: 10)).foregroundStyle(Tema.verde) }
+                        .annotation(position: .top) { Text("\(Int(x.mensajes))").font(.caption2).foregroundStyle(Tema.verde) }
+                }
+                if let x = sel { RuleMark(x: .value("sel", x, unit: .day)).foregroundStyle(Tema.gris.opacity(0.4)) }
+            }
+            .chartXSelection(value: $sel)
+            .chartForegroundStyleScale(domain: niveles.map { F.bs($0) }, range: niveles.indices.map { i in [Tema.bronce, Tema.ambar, Tema.rojo, Tema.gris, Tema.verde][i % 5] })
+            .frame(height: 200)
+            Text("Globito verde = días con mensajes nuevos. Tocá un precio para ver solo esos días:").font(.caption).foregroundStyle(Tema.gris)
+            ForEach(niveles, id: \.self) { p in
+                let l = s.filter { $0.precio == p }
+                let cl = l.reduce(0) { $0 + $1.clics }, ms = l.reduce(0) { $0 + $1.mensajes }
+                Button { withAnimation(.snappy) { nivel = nivel == p ? nil : p }; UISelectionFeedbackGenerator().selectionChanged() } label: {
+                    HStack {
+                        Text(F.bs(p)).font(.subheadline.weight(.semibold).monospacedDigit())
+                        Spacer()
+                        Text("\(l.count) \(l.count == 1 ? "día" : "días") · \(F.num(cl / Double(max(l.count, 1)), 0)) clics/día · \(Int(ms)) mensajes").font(.caption.monospacedDigit()).foregroundStyle(Tema.gris)
+                    }
+                    .padding(8).background(nivel == p ? Tema.bronce.opacity(0.15) : Tema.linea.opacity(0.5), in: RoundedRectangle(cornerRadius: 10)).contentShape(Rectangle())
+                }.buttonStyle(.plain)
+            }
+        }
+    }
+}
+
+// =====================================================================
+// 5 · ¿Arrancó la ronda?
+// =====================================================================
+enum RondaFaltante {
+    /// la ronda que ya tendría que haber empezado y sigue "pendiente" (10:45–13:00 L-V; 16:15–18:00 L-S)
+    static func cual(_ d: Datos) -> Salud? {
+        let h = Int(F.bo("HHmm")) ?? 0, dia = Calendar(identifier: .gregorian).component(.weekday, from: Date()) // 1 = domingo
+        guard dia != 1 else { return nil }
+        if (1045...1300).contains(h), dia != 7, let s = d.salud.first(where: { $0.parte == "manana" }), s.estado == "pendiente" { return s }
+        if (1615...1800).contains(h), let s = d.salud.first(where: { $0.parte == "pc" }), s.estado == "pendiente" { return s }
+        return nil
+    }
+}
+
+struct AvisoRonda: View {
+    var s: Salud
+    @EnvironmentObject var store: Store
+    var body: some View {
+        Tarjeta {
+            HStack(spacing: 10) {
+                Image(systemName: "exclamationmark.triangle.fill").foregroundStyle(Tema.rojo).font(.title3)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("La \(s.nombre.replacingOccurrences(of: "PC · ", with: "")) no arrancó").font(.headline)
+                    Text("Puede que la PC esté apagada o sin corriente. La Raspberry vuelve a intentar sola; si querés, prendela ya.").font(.caption).foregroundStyle(Tema.gris)
+                }
+            }
+            Button { Task { await store.prenderPC() } } label: { Label("Prender la PC (Telegram)", systemImage: "power").frame(maxWidth: .infinity) }
+                .buttonStyle(.borderedProminent).tint(Tema.rojo)
+        }
+        .overlay(RoundedRectangle(cornerRadius: 18, style: .continuous).stroke(Tema.rojo.opacity(0.5)))
+    }
+}
+
+extension Store {
+    /// abre el chat del bot con "prender pc" escrito (Santi solo toca enviar)
+    func prenderPC() async {
+        UIPasteboard.general.string = "prender pc"
+        var comp = URLComponents(string: "https://t.me/\(botUsuario)")!
+        comp.queryItems = [URLQueryItem(name: "text", value: "prender pc")]
+        if !botUsuario.isEmpty, let url = comp.url { await UIApplication.shared.open(url) }
+    }
+}

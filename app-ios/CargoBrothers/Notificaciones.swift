@@ -223,6 +223,17 @@ enum Avisador {
         ud.set(Array(chat), forKey: "nov_chat"); ud.set(rec, forKey: "nov_rec"); ud.set(Array(pubs), forKey: "nov_pubs")
         guard avisar, !primera else { return }
 
+        // la ronda no arrancó (Santi 14/12): una sola vez por ronda y por día
+        if let s = RondaFaltante.cual(d) {
+            let clave = "nov_ronda_\(s.parte)_\(F.bo("yyyy-MM-dd"))"
+            if !ud.bool(forKey: clave) {
+                ud.set(true, forKey: clave)
+                await mandar(.ronda, titulo: "La \(s.nombre.replacingOccurrences(of: "PC · ", with: "")) no arrancó",
+                             sub: "PC de la casa", cuerpo: "Puede que esté apagada o sin corriente. Abrí la app para prenderla por Telegram.",
+                             imagen: foto("gerente"))
+            }
+        }
+
         for p in ofertas.subtracting(o0) {
             guard let t = d.cazador.topes.first(where: { $0.producto == p }) else { continue }
             await mandar(.oferta, titulo: "Oferta en eBay: \(p)", sub: "\(F.usd(t.hoy_usd)) · nuestro tope \(F.usd(t.tope_usd))",
