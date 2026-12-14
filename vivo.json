@@ -5,7 +5,7 @@
   "desde": "12:28",
   "fecha": "2026-12-14"
  },
- "actualizado": "2026-12-14 12:37",
+ "actualizado": "2026-12-14 12:39",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -23,14 +23,14 @@
    "hora": "12:37"
   },
   "ana": {
-   "estado": "trabajando",
-   "texto": "margen RTX y candidatos del lunes",
-   "hora": "12:37"
+   "estado": "terminó",
+   "texto": "RTX bien a 4.950; sin segundo pedido que valga hoy",
+   "hora": "12:39"
   },
   "fin": {
-   "estado": "trabajando",
-   "texto": "caja y stock",
-   "hora": "12:37"
+   "estado": "terminó",
+   "texto": "caja y stock al día; falta el courier de las RAM",
+   "hora": "12:38"
   }
  }
 }
