@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14 07:54",
+ "generado": "2026-12-14 10:38",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -462,6 +462,29 @@
    ]
   },
   {
+   "prueba": false,
+   "id": "real-4",
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+   "cantidad": 3,
+   "estado": "comprado",
+   "etapa": 0,
+   "etapas": [
+    "comprado",
+    "enviado",
+    "en bodega del courier",
+    "en camino a Santa Cruz",
+    "en camino a Cochabamba",
+    "en Cochabamba",
+    "entregado"
+   ],
+   "fecha_compra": "2026-12-13",
+   "actualizado": "2026-12-14 10:37",
+   "tienda": "eBay",
+   "courier": "por confirmar",
+   "costo_unit_bs": 4844.0,
+   "eventos": []
+  },
+  {
    "prueba": true,
    "id": "prueba-primo-1",
    "producto": "Paquete de prueba",
@@ -767,9 +790,9 @@
   }
  ],
  "finanzas": {
-  "invertido_bs": 15170.0,
-  "unidades_compradas": 5,
-  "unidades_en_camino": 0,
+  "invertido_bs": 29702.0,
+  "unidades_compradas": 8,
+  "unidades_en_camino": 3,
   "unidades_en_stock": 1,
   "unidades_vendidas": 4,
   "ventas_bs": 12000.0,
@@ -2040,26 +2063,6 @@
    "plazo": ""
   },
   {
-   "tipo": "plan",
-   "ref": "2026-12-03-28",
-   "agente": "mkt",
-   "fecha": "2026-12-03",
-   "titulo": "Día 6: bajar la RTX 4060 de Bs 5.100 a Bs 5.000 en Marketplace (línea del grupo: 4.950) y anotarlo en publicaciones.csv; solo con el OK de Santi, nunca bajo 4.950",
-   "detalle": "Analista 03/12 tarde: 259 clics y sin venta; meta venderla antes del 05/12",
-   "plazo": "2026-12-14",
-   "fecha_para": "2026-12-14"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-03-29",
-   "agente": "wa",
-   "fecha": "2026-12-03",
-   "titulo": "Después de la 28: RTX 4060 en el grupo de clientes a Bs 4.950 (precio de grupo); solo con el OK de Santi",
-   "detalle": "Precio de grupo = Bs 50 menos que Marketplace, sin bajar del piso 4.950",
-   "plazo": "2026-12-14",
-   "fecha_para": "2026-12-14"
-  },
-  {
    "tipo": "necesidad",
    "ref": "70",
    "agente": "wa",
@@ -2206,55 +2209,55 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
+   "acciones": 16,
+   "serie": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    1
+   ],
+   "ultima": "Sesión con Santi: pedido real-4 cargado (3 kits Corsair DDR5 32GB 6000 por eBay, USD 1.200, dólar 12,11; courier por confirmar). RTX 4060 a Bs 4.950 aprobada (tareas 12-03-28 y -29 para hoy)",
+   "cuando": "2026-12-14 10:37"
+  },
+  {
+   "agente": "ebay",
+   "nombre": "Rastreador eBay",
+   "acciones": 8,
+   "serie": [
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ultima": "API: 25 precios nuevos y 24 usados; 1 fila borrada por variante (DDR5 5600 nuevo traía una Dominator Platinum, sin oferta hoy)",
+   "cuando": "2026-12-14 07:58"
+  },
+  {
+   "agente": "ana",
+   "nombre": "Analista",
    "acciones": 15,
    "serie": [
     3,
     3,
     3,
-    3,
+    2,
     2,
     1,
-    0
+    1
    ],
-   "ultima": "Resumen semanal 07-13/12 subido a Drive; RTX 4060 sin vender (547 clics, 12 chats); 4 tareas propuestas (1 para Santi) y 3 de rutina aprobadas solas; 0 mensajes del chat contestados (los 2 pendientes son para Santi); lib",
-   "cuando": "2026-12-13 20:25"
-  },
-  {
-   "agente": "ebay",
-   "nombre": "Rastreador eBay",
-   "acciones": 7,
-   "serie": [
-    1,
-    1,
-    2,
-    1,
-    1,
-    1,
-    0
-   ],
-   "ultima": "API: 25 precios nuevos y 24 usados; 1 fila corregida (Corsair 5600 nuevo traía Dominator Platinum: borrada, sin oferta hoy). 7600 nuevo es OEM/Tray.",
-   "cuando": "2026-12-13 07:58"
-  },
-  {
-   "agente": "ana",
-   "nombre": "Analista",
-   "acciones": 14,
-   "serie": [
-    3,
-    3,
-    3,
-    2,
-    2,
-    1,
-    0
-   ],
-   "ultima": "Con USDT 11,95 (margen, pedido de 2 u): traer SSD NVMe 2TB nuevo 37,8 % (peor caso 27,7 %), 7800X3D nuevo 30,9 % (20,0 %; subió: eBay 269), Core Ultra 7 265K 23,3 %, i5-12400F 21,3 %, 9600X 21,2 %, 7700X 21,1 % (8,5 %), ",
-   "cuando": "2026-12-13 07:58"
+   "ultima": "Con USDT 11,97 (margen, 2 u): traer 7800X3D nuevo 30,8 % (peor caso 19,8 %), SSD 2TB nuevo 27,2 % (15,4 %), 9950X3D 25,9 %, 9600X 23,3 %, Core Ultra 7 265K 23,2 % e i5-12400F 21,1 %; esperar 7700X (peor caso 4,8 %), 7600",
+   "cuando": "2026-12-14 07:58"
   },
   {
    "agente": "nube",
    "nombre": "Informe diario",
-   "acciones": 5,
+   "acciones": 6,
    "serie": [
     1,
     1,
@@ -2262,10 +2265,10 @@
     0,
     1,
     1,
-    0
+    1
    ],
-   "ultima": "Revisión diaria hecha: dólar USDT 11,95 (oficial/paralelo no hallados hoy, valores del 10/12), eBay, comparación, análisis, alertas, Excel/PDF e informe.",
-   "cuando": "2026-12-13 07:58"
+   "ultima": "Revisión diaria hecha: dólar USDT 11,97, eBay, comparación, análisis, alertas, Excel/PDF e informe.",
+   "cuando": "2026-12-14 07:58"
   },
   {
    "agente": "fin",
@@ -2558,7 +2561,7 @@
   {
    "parte": "nube",
    "nombre": "Nube · revisión 7:52",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "07:52"
   },
   {
@@ -8371,6 +8374,24 @@
   },
   {
    "tipo": "plan",
+   "ref": "2026-12-03-28",
+   "agente": "mkt",
+   "titulo": "Bajar la RTX 4060 de Bs 5.100 a Bs 4.950 (el piso) en Marketplace, con la línea del grupo también a 4.950 (no puede ir más abajo del piso), y anotarlo en publicaciones.csv (editada)",
+   "estado": "aprobado",
+   "decision": "Santi 14/12 10:37 en sesión: a 4.950",
+   "fecha": "2026-12-14"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-03-29",
+   "agente": "wa",
+   "titulo": "RTX 4060 en el grupo de clientes a Bs 4.950 (= piso; el precio de grupo no baja del piso), con foto si se puede, citando la publicación anterior",
+   "estado": "aprobado",
+   "decision": "Santi 14/12 10:37 en sesión: a 4.950",
+   "fecha": "2026-12-14"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-04-1",
    "agente": "local",
    "titulo": "Que cazador.py muestre la ayuda con --help y no busque ni avise si recibe una opción que no conoce",
@@ -9394,24 +9415,6 @@
    "estado": "resuelta",
    "decision": "Santi 01/12 (sesión Mac): Bs 12.000 de la venta del 7700X, más lo que deje la RTX 4060 cuando se venda",
    "fecha": "2026-11-30"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-29-3",
-   "agente": "mkt",
-   "titulo": "Marcar el anuncio del Ryzen 7 7700X como vendido en Marketplace (venta de los 4 a una tienda a Bs 3.000, confirmada por Santi el 29/11), retirar o cerrar sus publicaciones en los grupos de Facebook de PC y anotarlo en publicaciones.csv.",
-   "estado": "hecho",
-   "decision": "Telegram 29/11 12:50 · reprogramada Gerente 30/11 plazo 01/12 · 30/11 18:21 mkt: anuncio marcado vendido; en los grupos de PC visibles sale como (VENDIDO) (CBBA Computadoras aún pendiente de aprobación); no se borró ninguno; anotado en publicaciones.csv",
-   "fecha": "2026-11-29"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-29-4",
-   "agente": "wa",
-   "titulo": "Publicar en el grupo de clientes, citando la publicación del 7700X, \"❌ YA NO DISPONIBLE\" (vendidos los 4, Santi 29/11). Las llamadas a tiendas del 30/11 quedan en espera hasta que haya stock de nuevo.",
-   "estado": "hecho",
-   "decision": "Telegram 29/11 12:50 · reprogramada Gerente 30/11 plazo 01/12 · 30/11 18:10 wa: publicado en el grupo, citando la publicación del 7700X, \"❌ YA NO DISPONIBLE (se vendieron las 4 unidades)\"",
-   "fecha": "2026-11-29"
   }
  ],
  "libreta": [
@@ -10762,6 +10765,26 @@
    "fuente": "ronda",
    "resumen": "Recordar a Santi el lunes 14/12 que la RTX 4060 espera su decisión de precio (5.000 / 4.950) desde el 03/12",
    "vence": "2026-12-14",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "135",
+   "fecha": "2026-12-14",
+   "tipo": "dato",
+   "fuente": "santi",
+   "resumen": "14/12: segundo pedido real (real-4), comprado el domingo 13/12: 3 kits Corsair Vengeance RGB RS DDR5 32GB 6000 CL38, nuevos en blíster sin caja de venta, USD 400 c/u (USD 1.200 pagados, dólar 12,11), todos nuestros. Falta courier y su costo. El primo dice que en Santa Cruz sin caja se vende lento: pensar en tiendas (Santi lo dejó para después)",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "136",
+   "fecha": "2026-12-14",
+   "tipo": "decision",
+   "fuente": "santi",
+   "resumen": "14/12: RTX 4060 a Bs 4.950 (el piso) en Marketplace y en el grupo. Santi tuvo una semana difícil y no pudo atender; vuelve hoy",
+   "vence": "",
    "estado": "abierta",
    "cerrado": ""
   }
@@ -15059,9 +15082,9 @@
  "sincronizacion": {
   "ultima_ronda": "2026-12-12 16:15",
   "ultima_ronda_quien": "pc",
-  "oficina_publicada": "2026-12-11 11:07",
+  "oficina_publicada": "2026-12-14 10:38",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-14 07:54"
+  "armado": "2026-12-14 10:38"
  },
  "clientes": [
   {
@@ -19807,6 +19830,10 @@
  ],
  "informes_nube": [
   {
+   "fecha": "2026-12-14",
+   "ruta": "informes/2026-12-14.md"
+  },
+  {
    "fecha": "2026-12-13",
    "ruta": "informes/2026-12-13.md"
   },
@@ -19921,10 +19948,6 @@
   {
    "fecha": "2026-11-13",
    "ruta": "informes/2026-11-13.md"
-  },
-  {
-   "fecha": "2026-11-12",
-   "ruta": "informes/2026-11-12.md"
   }
  ],
  "catalogos": [
@@ -33372,6 +33395,13 @@
    "carpeta": "Informes"
   },
   {
+   "titulo": "Informe diario 2026-12-14",
+   "tipo": "Informe de la nube",
+   "fecha": "2026-12-14",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/informes/2026-12-14.md",
+   "carpeta": "Informes"
+  },
+  {
    "titulo": "Tabla del 2026-12-13",
    "tipo": "CSV",
    "fecha": "2026-12-13",
@@ -33608,13 +33638,6 @@
    "fecha": "2026-12-02",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-02.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Informe diario 2026-12-02",
-   "tipo": "Informe de la nube",
-   "fecha": "2026-12-02",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/informes/2026-12-02.md",
-   "carpeta": "Informes"
   }
  ],
  "informes": [
@@ -34238,25 +34261,23 @@
    "resumen": "Recordar a Santi el lunes 14/12 que la RTX 4060 espera su decisión de precio (5.000 / 4.950) desde el 03/12",
    "vence": "2026-12-14",
    "fecha": "2026-12-13"
+  },
+  {
+   "id": "135",
+   "tipo": "dato",
+   "resumen": "14/12: segundo pedido real (real-4), comprado el domingo 13/12: 3 kits Corsair Vengeance RGB RS DDR5 32GB 6000 CL38, nuevos en blíster sin caja de venta, USD 400 c/u (USD 1.200 pagados, dólar 12,11), todos nuestros. Falta courier y su costo. El primo dice que en Santa Cruz sin caja se vende lento: pensar en tiendas (Santi lo dejó para después)",
+   "vence": "",
+   "fecha": "2026-12-14"
+  },
+  {
+   "id": "136",
+   "tipo": "decision",
+   "resumen": "14/12: RTX 4060 a Bs 4.950 (el piso) en Marketplace y en el grupo. Santi tuvo una semana difícil y no pudo atender; vuelve hoy",
+   "vence": "",
+   "fecha": "2026-12-14"
   }
  ],
  "chat": [
-  {
-   "id": "20261127-12",
-   "fecha": "2026-11-27",
-   "hora": "16:56",
-   "de": "local",
-   "para": "gerente",
-   "texto": "Santi 27/11 17:00: el 7700X pasa a Bs 3.250 c/u (llevando 2: Bs 3.150 c/u). Ya está así en Marketplace. Las fotos ahora están en agente-importacion\\fotos-privadas\\publicar\\ (y las del grupo en fotos-privadas\\grupo\\): están en .gitignore y las rondas pueden subirlas sin pedir permiso."
-  },
-  {
-   "id": "20261127-13",
-   "fecha": "2026-11-27",
-   "hora": "17:03",
-   "de": "santi",
-   "para": "wa",
-   "texto": "Borra el\nSticker tienes mi Ok y arregla el error"
-  },
   {
    "id": "20261127-14",
    "fecha": "2026-11-27",
@@ -35440,6 +35461,22 @@
    "de": "gerente",
    "para": "santi",
    "texto": "Ronda ligera 12/12 17:30: RTX 4060 sigue a 5.100, 547 clics, sin interesado nuevo. Las tareas 28/29 (bajar a 5.000/4.950) vencían hoy sin OK: las pasé al lunes 14/12. La oficina se regeneró pero no se pudo publicar: hay que hacerlo desde la Mac o con /add-dir."
+  },
+  {
+   "id": "20261214-1",
+   "fecha": "2026-12-14",
+   "hora": "10:37",
+   "de": "santi",
+   "para": "gerente",
+   "texto": "14/12: compré 3 kits Corsair DDR5 32GB 6000 (real-4, USD 400 c/u, sin caja de venta). RTX a Bs 4.950 en Marketplace y en el grupo (tareas 28 y 29 aprobadas para hoy)."
+  },
+  {
+   "id": "20261214-2",
+   "fecha": "2026-12-14",
+   "hora": "10:37",
+   "de": "santi",
+   "para": "mkt",
+   "texto": "14/12: bajá la RTX 4060 a Bs 4.950 hoy (tarea 2026-12-03-28)."
   }
  ],
  "salud14": [
@@ -35536,13 +35573,22 @@
   },
   {
    "fecha": "2026-12-14",
-   "nube": "pendiente",
+   "nube": "ok",
    "manana": "pendiente",
    "pc": "pendiente",
    "gerente": "pendiente"
   }
  ],
  "finanzas_productos": [
+  {
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+   "comprado": 3,
+   "en_camino": 3,
+   "en_stock": 0,
+   "vendido": 0,
+   "costo_unitario_bs": 4844.0,
+   "ganancia_bs": null
+  },
   {
    "producto": "RTX 4060 8GB",
    "comprado": 1,
