@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-14"
  },
- "actualizado": "2026-12-14 16:15",
+ "actualizado": "2026-12-14 16:16",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -21,6 +21,11 @@
    "estado": "terminó",
    "texto": "1 pedido activo, sin movimiento nuevo",
    "hora": "16:15"
+  },
+  "ana": {
+   "estado": "trabajando",
+   "texto": "analisis y candidatos",
+   "hora": "16:16"
   }
  }
 }
