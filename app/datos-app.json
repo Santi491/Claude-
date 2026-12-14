@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14 12:53",
+ "generado": "2026-12-14 12:57",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -487,7 +487,7 @@
      "fecha": "2026-12-10",
      "hora": "13:26",
      "lugar": "Doral, FL",
-     "evento": "Entregado (FedEx web): firmado en Doral, FL, origen Bryan, TX. Fecha anterior a la compra del 13/12: a confirmar",
+     "evento": "Entregado (FedEx web) en la casilla del courier en Doral, FL; salió de Bryan, TX",
      "lat": 25.82,
      "lon": -80.36
     },
@@ -495,7 +495,7 @@
      "fecha": "2026-12-14",
      "hora": "13:05",
      "lugar": "Doral, FL",
-     "evento": "Santi confirma: la entrega del 10/12 es este pedido; está en la casilla del courier A (la señora) esperando el envío a Bolivia",
+     "evento": "En bodega del courier A (la señora) esperando el envío a Bolivia; Santi confirmó que la entrega del 10/12 es este pedido",
      "lat": 25.82,
      "lon": -80.36
     }
@@ -10848,8 +10848,8 @@
    "fuente": "santi",
    "resumen": "14/12: Santi pidió que todos los gráficos de la app se toquen: se apoya el dedo, se desliza por fechas o barras y aparece una burbuja con los datos en grande que queda fija (Tocable.swift). Hecho en la app; ofrecerlo también para la oficina web.",
    "vence": "",
-   "estado": "abierta",
-   "cerrado": ""
+   "estado": "cumplida",
+   "cerrado": "14/12 12:53: Hecho también en la oficina web (v182, tocable.js)"
   },
   {
    "id": "140",
@@ -15167,7 +15167,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-14 12:41",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-14 12:53"
+  "armado": "2026-12-14 12:57"
  },
  "clientes": [
   {
@@ -34382,13 +34382,6 @@
    "id": "138",
    "tipo": "dato",
    "resumen": "Capital: lo que tiene Santi no es el \"invertido\" (Bs 29.702, todo lo comprado). Su capital base es Bs 19.968 (capital.csv), todo suyo, sin socio. El courier de las RAM se paga de la cuenta (Bs 886), no es plata nueva. Al hablarle de plata usá capital base y capital hoy a costo.",
-   "vence": "",
-   "fecha": "2026-12-14"
-  },
-  {
-   "id": "139",
-   "tipo": "pedido",
-   "resumen": "14/12: Santi pidió que todos los gráficos de la app se toquen: se apoya el dedo, se desliza por fechas o barras y aparece una burbuja con los datos en grande que queda fija (Tocable.swift). Hecho en la app; ofrecerlo también para la oficina web.",
    "vence": "",
    "fecha": "2026-12-14"
   },
