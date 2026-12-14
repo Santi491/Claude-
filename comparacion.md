@@ -24,7 +24,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 5 7500F | [131.98](https://www.ebay.com/itm/266430926789) | 1.771 (B 1 kg) | 1.771 (B 2 kg) | 1.755 | -16 (-1%) | -16 (-1%) | no conviene |
 | RAM DDR4 32GB (2x16) 3200 | [174.00](https://www.ebay.com/itm/204362790779) | 2.274 (B 1 kg) | 2.179 (B 1 kg) | 2.200 | -74 (-3%) | 21 (1%) | no conviene |
 | Ryzen 5 5600X | [182.99](https://www.ebay.com/itm/298557022128) | 2.463 (A) | 2.430 (B 2.5 kg) | 2.090 | -373 (-18%) | -340 (-16%) | no conviene |
-| Ryzen 5 7600 | [261.69](https://www.ebay.com/itm/801022882817) | 3.324 (B 1 kg) | 3.324 (B 2 kg) | 2.800 | -524 (-19%) | -524 (-19%) | no conviene |
+| Ryzen 5 7600 | [261.69](https://www.ebay.com/itm/801041616442) | 3.324 (B 1 kg) | 3.324 (B 2 kg) | 2.800 | -524 (-19%) | -524 (-19%) | no conviene |
 | Ryzen 7 5700G | [259.99](https://www.ebay.com/itm/336927971779) | 3.399 (B 1.5 kg) | 3.351 (B 2.5 kg) | 2.440 | -959 (-39%) | -911 (-37%) | no conviene |
 | SSD NVMe 1TB | [117.00](https://www.ebay.com/itm/287787947056) | 1.592 (B 1 kg) | 1.496 (B 1 kg) | 1.100 | -492 (-45%) | -396 (-36%) | no conviene |
 | Ryzen 5 5600G | [217.19](https://www.ebay.com/itm/287766382205) | 2.887 (A) | 2.839 (B 2.5 kg) | 1.520 | -1.367 (-90%) | -1.319 (-87%) | no conviene |
@@ -37,8 +37,8 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 5 7600 | [117.99](https://www.ebay.com/itm/800986265623) | 1.604 (B 1 kg) | 1.604 (B 2 kg) | 2.800 | 1.196 (43%) | 1.196 (43%) | conviene |
 | Ryzen 5 7600X | [120.00](https://www.ebay.com/itm/960270497446) | 1.628 (B 1 kg) | 1.628 (B 2 kg) | 2.550 | 922 (36%) | 922 (36%) | conviene |
 | Ryzen 7 5800XT | [169.00](https://www.ebay.com/itm/198855080328) | 2.284 (A) | 2.284 (A) | 3.392 | 1.107 (33%) | 1.107 (33%) | conviene |
-| Intel Core Ultra 7 265K | [212.92](https://www.ebay.com/itm/840212480535) | 2.740 (B 1 kg) | 2.692 (B 1.5 kg) | 3.950 | 1.210 (31%) | 1.258 (32%) | conviene |
 | Ryzen 7 7700X | [159.99](https://www.ebay.com/itm/128244473273) | 2.107 (B 1 kg) | 2.107 (B 2 kg) | 3.000 | 893 (30%) | 893 (30%) | conviene |
+| Intel Core Ultra 7 265K | [219.99](https://www.ebay.com/itm/336940679831) | 2.825 (B 1 kg) | 2.777 (B 1.5 kg) | 3.950 | 1.125 (28%) | 1.173 (30%) | conviene |
 | Intel Core i5-12400F | [109.00](https://www.ebay.com/itm/960295216898) | 1.496 (B 1 kg) | 1.448 (B 1.5 kg) | 2.050 | 554 (27%) | 602 (29%) | conviene |
 | Ryzen 9 9950X3D | [529.99](https://www.ebay.com/itm/820418351592) | 6.536 (B 1 kg) | 6.536 (B 2 kg) | 8.700 | 2.164 (25%) | 2.164 (25%) | conviene |
 | SSD NVMe 2TB | [180.00](https://www.ebay.com/itm/327500090155) | 2.346 (B 1 kg) | 2.250 (B 1 kg) | 3.100 | 754 (24%) | 850 (27%) | conviene |

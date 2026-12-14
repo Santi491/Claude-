@@ -39,8 +39,8 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Ryzen 7 7700X | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 5 7600X | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 7 7800X3D | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
-| Intel Core Ultra 7 265K | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 7 5800XT | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
+| Intel Core Ultra 7 265K | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 9 9950X3D | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Intel Core i5-14400F | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Intel Core i5-13400 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
@@ -63,7 +63,15 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 Costo = lo pagado por unidad con todo incluido (precio + envío × dólar de la compra). Rápido = 10 % de recargo sobre el costo; sugerido = 5 % bajo la mediana local; de tienda = la mediana local. Nada se ofrece a nadie sin que Santi lo diga.
 
 **RTX 4060 8GB: 1 u, costo Bs 4.550 c/u** (real-3) · sin precio local válido: no se calcula precio de venta
-Precio publicado (publicaciones.csv): Bs 5.100 · margen 10.8 % · ganancia Bs 550
+Precio publicado (publicaciones.csv): Bs 4.950 · margen 8.1 % · ganancia Bs 400
+
+**Corsair Vengeance RGB DDR5 32GB (2x16) 6000: 3 u, costo Bs 4.844 c/u** (real-4) · mediana local Bs 6.200 (4 precios, dólar 11.97)
+
+| Precio | Bs/u | Margen | Ganancia por lote |
+|---|---|---|---|
+| Rápido (mínimo del cálculo: 10 % de recargo) | 5.329 | 9.1 % | Bs 1.455 |
+| Sugerido (5 % bajo la mediana) | 5.890 | 17.8 % | Bs 3.138 |
+| Tope (de tienda: la mediana) | 6.200 | 21.9 % | Bs 4.068 |
 
 ## Segundo pedido: 3 mejores candidatos (ana-2, ana-4)
 
