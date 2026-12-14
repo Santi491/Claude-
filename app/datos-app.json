@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14 10:38",
+ "generado": "2026-12-14 12:40",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -478,11 +478,20 @@
     "entregado"
    ],
    "fecha_compra": "2026-12-13",
-   "actualizado": "2026-12-14 10:37",
+   "actualizado": "2026-12-14 12:36",
    "tienda": "eBay",
    "courier": "por confirmar",
    "costo_unit_bs": 4844.0,
-   "eventos": []
+   "eventos": [
+    {
+     "fecha": "2026-12-10",
+     "hora": "13:26",
+     "lugar": "Doral, FL",
+     "evento": "Entregado (FedEx web): firmado en Doral, FL, origen Bryan, TX. Fecha anterior a la compra del 13/12: a confirmar",
+     "lat": 25.82,
+     "lon": -80.36
+    }
+   ]
   },
   {
    "prueba": true,
@@ -1160,24 +1169,6 @@
    "via": "B 1 kg"
   },
   {
-   "producto": "Intel Core Ultra 7 265K",
-   "condicion": "usado",
-   "ebay_usd": 212.92,
-   "costo_bs": 2740,
-   "local_bs": 4210,
-   "sugerido_bs": 3990,
-   "margen": 31.3,
-   "peor": 20.3,
-   "recomendacion": "sin datos",
-   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
-   "link": "https://www.ebay.com/itm/840212480535",
-   "courier_usd": 16.0,
-   "tc": 11.97,
-   "ganancia_bs": 1250,
-   "precios_locales": 11,
-   "via": "B 1 kg"
-  },
-  {
    "producto": "Ryzen 7 5800XT",
    "condicion": "usado",
    "ebay_usd": 169.0,
@@ -1194,6 +1185,24 @@
    "ganancia_bs": 966,
    "precios_locales": 4,
    "via": "A"
+  },
+  {
+   "producto": "Intel Core Ultra 7 265K",
+   "condicion": "usado",
+   "ebay_usd": 219.99,
+   "costo_bs": 2825,
+   "local_bs": 4210,
+   "sugerido_bs": 3990,
+   "margen": 29.2,
+   "peor": 17.9,
+   "recomendacion": "sin datos",
+   "por_que": "sin oferta local de usados: en Cochabamba no hay usados para comparar",
+   "link": "https://www.ebay.com/itm/336940679831",
+   "courier_usd": 16.0,
+   "tc": 11.97,
+   "ganancia_bs": 1165,
+   "precios_locales": 11,
+   "via": "B 1 kg"
   },
   {
    "producto": "Ryzen 9 9950X3D",
@@ -1656,7 +1665,7 @@
    "peor": -42.5,
    "recomendacion": "no traer",
    "por_que": "margen -23% con el precio sugerido",
-   "link": "https://www.ebay.com/itm/801022882817",
+   "link": "https://www.ebay.com/itm/801041616442",
    "courier_usd": 16.0,
    "tc": 11.97,
    "ganancia_bs": -624,
@@ -1760,7 +1769,7 @@
     "tope_usd": 176,
     "mediana_bs": 2855,
     "hoy_usd": 261.69,
-    "link": "https://www.ebay.com/itm/801022882817",
+    "link": "https://www.ebay.com/itm/801041616442",
     "bajo_tope": false
    },
    {
@@ -1950,6 +1959,15 @@
   ]
  },
  "decidir": [
+  {
+   "tipo": "necesidad",
+   "ref": "78",
+   "agente": "pedidos",
+   "fecha": "2026-12-14",
+   "titulo": "Confirmar el pedido real-4: FedEx (guía cargada por Santi) muestra entrega firmada el 10/12 en Doral, FL, desde Bryan, TX, antes de la compra del 13/12. Además falta el courier (A o B) y el costo de envío",
+   "detalle": "Saber si la guía es de este pedido: si lo es, el reclamo a eBay vence el 09/01/2027 (provisorio) y el paquete ya está en Florida; si no, el estado sigue en comprado",
+   "plazo": ""
+  },
   {
    "tipo": "plan",
    "ref": "2026-12-13-4",
@@ -2207,9 +2225,105 @@
  ],
  "equipo": [
   {
+   "agente": "mkt",
+   "nombre": "Marketplace",
+   "acciones": 13,
+   "serie": [
+    3,
+    2,
+    3,
+    3,
+    1,
+    0,
+    1
+   ],
+   "ultima": "RTX 4060 bajada a Bs 4.950 (con linea del grupo), bandeja revisada: 3 chats con movimiento avisados a Santi, 480 clics. Barrido semanal no hecho (queda para la tarde)",
+   "cuando": "2026-12-14 12:58"
+  },
+  {
+   "agente": "dem",
+   "nombre": "Analista de demanda",
+   "acciones": 8,
+   "serie": [
+    2,
+    1,
+    2,
+    2,
+    0,
+    0,
+    1
+   ],
+   "ultima": "RTX 4060: 0 sueltas en Cochabamba (7 dias); 3080 10GB 5.500, 3070 4.500. 5800X3D: 1 (BOX 4.900), Quillacollo/Sacaba 0",
+   "cuando": "2026-12-14 12:58"
+  },
+  {
+   "agente": "ana",
+   "nombre": "Analista",
+   "acciones": 16,
+   "serie": [
+    3,
+    3,
+    3,
+    2,
+    2,
+    1,
+    2
+   ],
+   "ultima": "Ronda mañana: comparar, analisis y alertas (sin alertas nuevas). RTX 4060 costo Bs 4.550: margen 10,8 % a 5.100, 9,0 % a 5.000, 8,1 % a 4.950; sin RTX 4060 suelta en Cochabamba (usadas 3080 Bs 5.500, 3070 Bs 4.500), no h",
+   "cuando": "2026-12-14 12:40"
+  },
+  {
+   "agente": "fin",
+   "nombre": "Finanzas",
+   "acciones": 10,
+   "serie": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    0,
+    1
+   ],
+   "ultima": "Lunes 14/12 (Mac, ronda mañana): sin venta ni reserva de la RTX 4060 (Santi no avisó). Stock: 1 u RTX a costo Bs 4.550; 3 kits Corsair en camino (costo Bs 14.532, sin courier). Cobrado Bs 12.000, invertido Bs 29.702 (inc",
+   "cuando": "2026-12-14 12:38"
+  },
+  {
+   "agente": "pedidos",
+   "nombre": "Pedidos",
+   "acciones": 8,
+   "serie": [
+    1,
+    1,
+    2,
+    2,
+    1,
+    0,
+    1
+   ],
+   "ultima": "Ronda mañana (Mac): real-4 (3 kits DDR5, comprado 13/12) rastreado: FedEx muestra entrega 10/12 en Doral con fecha anterior a la compra, no coincide; 17track sin resultado. Estado sin cambio (comprado), anotado para Sant",
+   "cuando": "2026-12-14 12:36"
+  },
+  {
+   "agente": "wa",
+   "nombre": "WhatsApp",
+   "acciones": 10,
+   "serie": [
+    2,
+    2,
+    2,
+    2,
+    1,
+    0,
+    1
+   ],
+   "ultima": "Mac: WhatsApp Web con la sesión del agente; sin chats de tiendas sin leer; grupo: 2 miembros nuevos por link (1 el martes, 1 hoy), 0 consultas, 1 solicitud de ingreso ya entrada; 1 publicación (RTX 4060 a Bs 4.950, sin f",
+   "cuando": "2026-12-14 12:35"
+  },
+  {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 16,
+   "acciones": 18,
    "serie": [
     3,
     3,
@@ -2217,10 +2331,10 @@
     3,
     2,
     1,
-    1
+    3
    ],
-   "ultima": "Sesión con Santi: pedido real-4 cargado (3 kits Corsair DDR5 32GB 6000 por eBay, USD 1.200, dólar 12,11; courier por confirmar). RTX 4060 a Bs 4.950 aprobada (tareas 12-03-28 y -29 para hoy)",
-   "cuando": "2026-12-14 10:37"
+   "ultima": "Capital (Santi 14/12): nuevo capital.csv. Capital base Bs 19.968 (RAM Bs 11.129 + USD 281 a 12,11, RTX a costo Bs 4.550 y Bs 886 en la cuenta). La app muestra capital base, dónde está (en camino, stock, cuenta) e inverti",
+   "cuando": "2026-12-14 11:33"
   },
   {
    "agente": "ebay",
@@ -2239,22 +2353,6 @@
    "cuando": "2026-12-14 07:58"
   },
   {
-   "agente": "ana",
-   "nombre": "Analista",
-   "acciones": 15,
-   "serie": [
-    3,
-    3,
-    3,
-    2,
-    2,
-    1,
-    1
-   ],
-   "ultima": "Con USDT 11,97 (margen, 2 u): traer 7800X3D nuevo 30,8 % (peor caso 19,8 %), SSD 2TB nuevo 27,2 % (15,4 %), 9950X3D 25,9 %, 9600X 23,3 %, Core Ultra 7 265K 23,2 % e i5-12400F 21,1 %; esperar 7700X (peor caso 4,8 %), 7600",
-   "cuando": "2026-12-14 07:58"
-  },
-  {
    "agente": "nube",
    "nombre": "Informe diario",
    "acciones": 6,
@@ -2269,86 +2367,6 @@
    ],
    "ultima": "Revisión diaria hecha: dólar USDT 11,97, eBay, comparación, análisis, alertas, Excel/PDF e informe.",
    "cuando": "2026-12-14 07:58"
-  },
-  {
-   "agente": "fin",
-   "nombre": "Finanzas",
-   "acciones": 9,
-   "serie": [
-    2,
-    2,
-    2,
-    2,
-    1,
-    0,
-    0
-   ],
-   "ultima": "Ronda ligera: sin ventas nuevas; 4 vendidas (Bs 12.000 cobrados, ganancia real Bs 1.380), 1 RTX 4060 en stock disponible (Bs 4.550); dolar USDT 11.965",
-   "cuando": "2026-12-12 17:05"
-  },
-  {
-   "agente": "pedidos",
-   "nombre": "Pedidos",
-   "acciones": 7,
-   "serie": [
-    1,
-    1,
-    2,
-    2,
-    1,
-    0,
-    0
-   ],
-   "ultima": "Ronda ligera: sin pedidos activos (todos entregados); sin cambios desde la ronda anterior",
-   "cuando": "2026-12-12 16:52"
-  },
-  {
-   "agente": "mkt",
-   "nombre": "Marketplace",
-   "acciones": 12,
-   "serie": [
-    3,
-    2,
-    3,
-    3,
-    1,
-    0,
-    0
-   ],
-   "ultima": "Ronda ligera: Tus anuncios RTX 4060 547 clics (+30); bandeja sin interesados nuevos en la 4060; precio sin tocar; sin redes ni demanda",
-   "cuando": "2026-12-12 16:45"
-  },
-  {
-   "agente": "wa",
-   "nombre": "WhatsApp",
-   "acciones": 9,
-   "serie": [
-    2,
-    2,
-    2,
-    2,
-    1,
-    0,
-    0
-   ],
-   "ultima": "Ronda ligera: 1 chat sin leer (Global PC, cierre cordial) anotado; 1 seguimiento (Doctor Tech); grupo sin consultas; sin chats nuevos ni catalogos",
-   "cuando": "2026-12-12 16:40"
-  },
-  {
-   "agente": "dem",
-   "nombre": "Analista de demanda",
-   "acciones": 7,
-   "serie": [
-    2,
-    1,
-    2,
-    2,
-    0,
-    0,
-    0
-   ],
-   "ultima": "Sin repetir el conteo de las 11:00 (32 filas de hoy); 0 busco nuevos; competencia de gráficas igual que en la mañana",
-   "cuando": "2026-12-11 16:35"
   }
  ],
  "objetivos": [
@@ -2382,7 +2400,7 @@
    "nombre": "Analista de demanda",
    "objetivo": "Contar la demanda en todas las rondas completas (5 días por semana)",
    "meta": "5",
-   "avance": 0,
+   "avance": 1,
    "hasta": "2026-12-06",
    "cumplido": false,
    "vencido": false,
@@ -2567,7 +2585,7 @@
   {
    "parte": "manana",
    "nombre": "PC · ronda 10:30",
-   "estado": "pendiente",
+   "estado": "en curso",
    "hora": "10:30"
   },
   {
@@ -7704,6 +7722,14 @@
     "desaparecidos": 0,
     "min_bs": null,
     "med_bs": null
+   },
+   {
+    "fecha": "2026-12-14",
+    "anuncios": 0,
+    "nuevos": 0,
+    "desaparecidos": 0,
+    "min_bs": null,
+    "med_bs": null
    }
   ],
   "Ryzen 7 5800X3D": [
@@ -7765,6 +7791,14 @@
    },
    {
     "fecha": "2026-12-11",
+    "anuncios": 1.0,
+    "nuevos": 0,
+    "desaparecidos": 0,
+    "min_bs": 4900.0,
+    "med_bs": 4900.0
+   },
+   {
+    "fecha": "2026-12-14",
     "anuncios": 1.0,
     "nuevos": 0,
     "desaparecidos": 0,
@@ -8386,8 +8420,8 @@
    "ref": "2026-12-03-29",
    "agente": "wa",
    "titulo": "RTX 4060 en el grupo de clientes a Bs 4.950 (= piso; el precio de grupo no baja del piso), con foto si se puede, citando la publicación anterior",
-   "estado": "aprobado",
-   "decision": "Santi 14/12 10:37 en sesión: a 4.950",
+   "estado": "hecho",
+   "decision": "Santi 14/12 10:37 en sesión: a 4.950; 14/12 12:25 publicada a Bs 4.950 citando la del 11/12, sin foto (no hay en la Mac)",
    "fecha": "2026-12-14"
   },
   {
@@ -8431,8 +8465,8 @@
    "ref": "2026-12-12-3",
    "agente": "ana",
    "titulo": "Lunes 14/12: correr candidatos.py --ebay --proponer y proponer en ideas.csv hasta 3 productos para el segundo pedido (margen ≥ 20 %, peor caso ≥ 5 %, 2 tiendas o más)",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "hecho",
+   "decision": "hecho 14/12: candidatos.py --ebay --proponer, 0 propuestas (ninguno con 2 tiendas, margen >=20 % y peor caso >=5 %)",
    "fecha": "2026-12-14"
   },
   {
@@ -8440,8 +8474,8 @@
    "ref": "2026-12-12-4",
    "agente": "wa",
    "titulo": "Lunes 14/12: dejar en el chat interno un resumen del grupo de clientes (miembros nuevos, consultas, solicitud de ingreso pendiente) y contestar a las 7 tiendas sin respuesta con un solo seguimiento si toca según agenda.py",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "hecho",
+   "decision": "auto (rutina); 14/12 resumen al Gerente; seguimiento solo Doctor Tech (las otras ya respondieron)",
    "fecha": "2026-12-14"
   },
   {
@@ -8449,8 +8483,8 @@
    "ref": "2026-12-13-1",
    "agente": "fin",
    "titulo": "Lunes 14/12: recalcular caja y stock; si Santi avisa la venta de la RTX 4060, registrarla el mismo día; dejar dicho cuánto alcanza para el segundo pedido",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "hecho",
+   "decision": "auto (rutina) · hecho 14/12 (fin, Mac)",
    "fecha": "2026-12-14"
   },
   {
@@ -8467,8 +8501,8 @@
    "ref": "2026-12-13-3",
    "agente": "ana",
    "titulo": "Lunes 14/12: dejar en una línea el margen de la RTX 4060 a 5.100, 5.000 y 4.950 y si la competencia justifica bajar, para que Santi decida las tareas 03-28 y 03-29",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "hecho",
+   "decision": "hecho 14/12: RTX 4060 costo Bs 4.550; margen 10,8 % a 5.100, 9,0 % a 5.000, 8,1 % a 4.950. Sin RTX 4060 suelta en Cochabamba (usadas 3080 Bs 5.500, 3070 Bs 4.500): no hay competencia directa que obligue a bajar; Santi ya fijó 4.950 y esta publicada. Registro.",
    "fecha": "2026-12-14"
   },
   {
@@ -8512,8 +8546,8 @@
    "ref": "2026-12-11-7",
    "agente": "wa",
    "titulo": "Reprogramada: verificar si Next Gen Technology, Rodser Tecnologic y la tercera tienda nueva (T120 a T122) tienen WhatsApp válido y venden componentes; si sí, escribirles dentro del tope",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "hecho",
+   "decision": "auto (rutina); 14/12 12:30 las 3 con WhatsApp; chats nuevos enviados",
    "fecha": "2026-12-12"
   },
   {
@@ -10787,29 +10821,39 @@
    "vence": "",
    "estado": "abierta",
    "cerrado": ""
+  },
+  {
+   "id": "137",
+   "fecha": "2026-12-14",
+   "tipo": "nota",
+   "fuente": "santi",
+   "resumen": "App 14/12: Santi puede cambiar el precio de un anuncio desde Hoy → Plan de venta (crea tarea obligatoria para mkt y te escribe). Si queda bajo el piso, la app lo marca en rojo; igual es su decisión. La app le avisa si la ronda de 10:30 o 16:00 sigue pendiente 15 minutos después.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "138",
+   "fecha": "2026-12-14",
+   "tipo": "decision",
+   "fuente": "santi",
+   "resumen": "Capital: lo que tiene Santi no es el \"invertido\" (Bs 29.702, todo lo comprado). Su capital base es Bs 19.968 (capital.csv), todo suyo, sin socio. El courier de las RAM se paga de la cuenta (Bs 886), no es plata nueva. Al hablarle de plata usá capital base y capital hoy a costo.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "139",
+   "fecha": "2026-12-14",
+   "tipo": "pedido",
+   "fuente": "santi",
+   "resumen": "14/12: Santi pidió que todos los gráficos de la app se toquen: se apoya el dedo, se desliza por fechas o barras y aparece una burbuja con los datos en grande que queda fija (Tocable.swift). Hecho en la app; ofrecerlo también para la oficina web.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
-  {
-   "fecha": "2026-12-08",
-   "tipo": "ebay",
-   "producto": "Ryzen 9 9950X",
-   "concepto": "eBay usado",
-   "detalle": "API · vendedor evalueexpo 99.6%; AMD Ryzen 9 9950X Socket AM5 16-Core 32 Thread Desktop Proce",
-   "valor": 419.95,
-   "antes": 419.95,
-   "moneda": "USD"
-  },
-  {
-   "fecha": "2026-12-08",
-   "tipo": "ebay",
-   "producto": "Intel Core i5-12400F",
-   "concepto": "eBay usado",
-   "detalle": "API · vendedor mitchtrub12 100.0%; Intel Core i5-12400F 2.50GHz 6 Core SRL5Z 12 Thread LGA 1700",
-   "valor": 115.64,
-   "antes": 115.64,
-   "moneda": "USD"
-  },
   {
    "fecha": "2026-12-08",
    "tipo": "ebay",
@@ -14315,7 +14359,7 @@
    "tipo": "ebay",
    "producto": "Ryzen 5 7600",
    "concepto": "eBay nuevo",
-   "detalle": "API · vendedor nothingbutsavings 99.6%; AMD Ryzen 5 7600 6 Core 3.80GHz Socket AM5 OEM/Tray Processo",
+   "detalle": "API · vendedor nothingbutsavings 99.6%; AMD Ryzen 5 7600 6 Core 3.80GHz Socket AM5 OEM/Tray Processo; vendido o agotado al revisar a las 12:",
    "valor": 261.69,
    "antes": 261.69,
    "moneda": "USD"
@@ -14615,7 +14659,7 @@
    "tipo": "ebay",
    "producto": "Intel Core Ultra 7 265K",
    "concepto": "eBay usado",
-   "detalle": "API · vendedor mikep_7 100.0%; Intel Core Ultra 7 265K (SEQCW) CPU ",
+   "detalle": "API · vendedor mikep_7 100.0%; Intel Core Ultra 7 265K (SEQCW) CPU ; vendido o agotado al revisar a las 12:36",
    "valor": 212.92,
    "antes": 212.92,
    "moneda": "USD"
@@ -14789,6 +14833,26 @@
    "valor": 160.0,
    "antes": 176.0,
    "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-14",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 7600",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor nothingbutsavings 99.6%; AMD Ryzen 5 7600 6 Core 3.80GHz Socket AM5 OEM/Tray Processo",
+   "valor": 261.69,
+   "antes": 261.69,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-14",
+   "tipo": "ebay",
+   "producto": "Intel Core Ultra 7 265K",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor codyscollectives56 99.9%; Intel Core Ultra 7 265K SRQCW 20-Core LGA1851 Desktop CPU Pr",
+   "valor": 219.99,
+   "antes": 212.92,
+   "moneda": "USD"
   }
  ],
  "tabla": [
@@ -14822,7 +14886,7 @@
    "usado_usd": 117.99,
    "mkt_bs": 2000.0,
    "tienda_bs": 2800.0,
-   "nuevo_link": "https://www.ebay.com/itm/801022882817",
+   "nuevo_link": "https://www.ebay.com/itm/801041616442",
    "usado_link": "https://www.ebay.com/itm/800986265623"
   },
   {
@@ -14885,11 +14949,11 @@
    "cat": "CPU",
    "peso_g": 300.0,
    "nuevo_usd": 239.99,
-   "usado_usd": 212.92,
+   "usado_usd": 219.99,
    "mkt_bs": 4200.0,
    "tienda_bs": 3950.0,
    "nuevo_link": "https://www.ebay.com/itm/940161386777",
-   "usado_link": "https://www.ebay.com/itm/840212480535"
+   "usado_link": "https://www.ebay.com/itm/336940679831"
   },
   {
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 5600",
@@ -15080,11 +15144,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-12 16:15",
+  "ultima_ronda": "2026-12-14 12:28",
   "ultima_ronda_quien": "pc",
-  "oficina_publicada": "2026-12-14 10:38",
+  "oficina_publicada": "2026-12-14 12:41",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-14 11:36"
+  "armado": "2026-12-14 12:40"
  },
  "clientes": [
   {
@@ -16823,6 +16887,19 @@
    "clics": "547",
    "mensajes": "12",
    "notas": "Tarde ligera, sin cambios en el anuncio ni de precio: 547 clics (+30 desde 11/12 16:30). Bandeja: ningún interesado nuevo desde el de 11/12 9:05 (ya contestado por Santi); el único chat sin leer es de otro anuncio (ropa). Piso 4.950, baja a 5.000 sin OK (tarea 28)"
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "12:45",
+   "producto": "RTX 4060 8GB",
+   "pedido_id": "real-3",
+   "accion": "editada",
+   "precio_bs": "4950",
+   "cantidad": "1",
+   "titulo": "RTX 4060 8GB Inno3D Twin X2 como nueva con caja",
+   "clics": "480",
+   "mensajes": "",
+   "notas": "Mañana en la Mac, tarea 12-03-28 (Santi 14/12 10:37): precio de 5.100 a 4.950 (el piso) y línea del grupo de 5.050 a 4.950; guardado y verificado en Tus publicaciones (Bs.4.950). 480 clics. Bandeja: 3 chats con movimiento hoy (11:08, 11:44 y 12:22), avisado a Santi"
   }
  ],
  "tiendas": [
@@ -19769,13 +19846,13 @@
    "ciudad": "Cochabamba",
    "estado": "consultada",
    "vende": "por verificar (reparación, armado de PC, venta de accesorios y equipos)",
-   "ultima": "2026-12-12",
-   "enviados": 2,
+   "ultima": "2026-12-14",
+   "enviados": 3,
    "recibidos": 0,
    "con_precio": 0,
-   "ultimo_mensaje": "2026-12-12",
+   "ultimo_mensaje": "2026-12-14",
    "lista": false,
-   "fria": false,
+   "fria": true,
    "grupo": "E · Por calificar",
    "precios": []
   },
@@ -19783,13 +19860,13 @@
    "id": "T120",
    "tienda": "Next Gen Technology",
    "ciudad": "Cochabamba",
-   "estado": "sin contactar",
+   "estado": "consultada",
    "vende": "por verificar (Google Maps: accesorios informáticos)",
-   "ultima": "",
-   "enviados": 0,
+   "ultima": "2026-12-14",
+   "enviados": 1,
    "recibidos": 0,
    "con_precio": 0,
-   "ultimo_mensaje": "",
+   "ultimo_mensaje": "2026-12-14",
    "lista": false,
    "fria": false,
    "grupo": "",
@@ -19799,13 +19876,13 @@
    "id": "T121",
    "tienda": "Rodser Tecnologic",
    "ciudad": "Cochabamba",
-   "estado": "sin contactar",
+   "estado": "consultada",
    "vende": "por verificar (Google Maps: accesorios informáticos)",
-   "ultima": "",
-   "enviados": 0,
+   "ultima": "2026-12-14",
+   "enviados": 1,
    "recibidos": 0,
    "con_precio": 0,
-   "ultimo_mensaje": "",
+   "ultimo_mensaje": "2026-12-14",
    "lista": false,
    "fria": false,
    "grupo": "",
@@ -19815,13 +19892,13 @@
    "id": "T122",
    "tienda": "E-Technology Bolivia",
    "ciudad": "Cochabamba",
-   "estado": "sin contactar",
+   "estado": "consultada",
    "vende": "por verificar (Google Maps: servicio de informática)",
-   "ultima": "",
-   "enviados": 0,
+   "ultima": "2026-12-14",
+   "enviados": 1,
    "recibidos": 0,
    "con_precio": 0,
-   "ultimo_mensaje": "",
+   "ultimo_mensaje": "2026-12-14",
    "lista": false,
    "fria": false,
    "grupo": "",
@@ -27206,7 +27283,7 @@
    {
     "fecha": "2026-12-14",
     "nuevo": 239.99,
-    "usado": 212.92,
+    "usado": 219.99,
     "mkt": null,
     "tienda": null
    }
@@ -32961,11 +33038,10 @@
    "Electro-TTS",
    "Viadata Computadoras",
    "PC Armagedon",
-   "ELVYCOMP",
-   "Doctor Tech"
+   "ELVYCOMP"
   ],
   "responder": [],
-  "frias": 25,
+  "frias": 26,
   "respondieron": 35,
   "serie": [
    {
@@ -33129,33 +33205,33 @@
   },
   {
    "producto": "Ryzen 7 7800X3D",
-   "anuncios": 2.9,
+   "anuncios": 2.7,
    "nuevos": 0,
    "desaparecidos": 0,
    "precio_bs": 4750.0,
    "tendencia": -0.009,
    "lectura": "demanda normal",
-   "puntaje": 2.9
-  },
-  {
-   "producto": "RAM DDR4 16GB (2x8) 3200",
-   "anuncios": 2.7,
-   "nuevos": 0,
-   "desaparecidos": 0,
-   "precio_bs": 1370.0,
-   "tendencia": 0.245,
-   "lectura": "demanda normal",
    "puntaje": 2.7
   },
   {
+   "producto": "RAM DDR4 16GB (2x8) 3200",
+   "anuncios": 2.6,
+   "nuevos": 0,
+   "desaparecidos": 0,
+   "precio_bs": 1370.0,
+   "tendencia": 0.405,
+   "lectura": "demanda normal",
+   "puntaje": 2.6
+  },
+  {
    "producto": "SSD NVMe 1TB",
-   "anuncios": 2.5,
+   "anuncios": 2.6,
    "nuevos": 0,
    "desaparecidos": 0,
    "precio_bs": 1800.0,
-   "tendencia": -0.011,
+   "tendencia": 0.286,
    "lectura": "demanda normal",
-   "puntaje": 2.5
+   "puntaje": 2.6
   },
   {
    "producto": "Ryzen 7 5800X3D",
@@ -33165,7 +33241,7 @@
    "precio_bs": 4900.0,
    "tendencia": 0.0,
    "lectura": "demanda normal",
-   "puntaje": 2.4
+   "puntaje": 2.1
   },
   {
    "producto": "Ryzen 7 5700G",
@@ -33209,21 +33285,11 @@
   },
   {
    "producto": "SSD NVMe 2TB",
-   "anuncios": 0.5,
-   "nuevos": 0,
-   "desaparecidos": 0,
-   "precio_bs": 5500.0,
-   "tendencia": 0.0,
-   "lectura": "se mueve poco: evaluar sacarlo",
-   "puntaje": 0.5
-  },
-  {
-   "producto": "Ryzen 5 9600X",
    "anuncios": 0.4,
    "nuevos": 0,
    "desaparecidos": 0,
-   "precio_bs": 2900.0,
-   "tendencia": 0.084,
+   "precio_bs": 5500.0,
+   "tendencia": null,
    "lectura": "se mueve poco: evaluar sacarlo",
    "puntaje": 0.4
   },
@@ -33238,11 +33304,11 @@
    "puntaje": 0.2
   },
   {
-   "producto": "Ryzen 7 7700X",
+   "producto": "Ryzen 5 9600X",
    "anuncios": 0.2,
    "nuevos": 0,
    "desaparecidos": 0,
-   "precio_bs": 4000.0,
+   "precio_bs": 2900.0,
    "tendencia": null,
    "lectura": "se mueve poco: evaluar sacarlo",
    "puntaje": 0.2
@@ -33349,6 +33415,16 @@
   },
   {
    "producto": "Ryzen 7 5800XT",
+   "anuncios": 0.0,
+   "nuevos": 0,
+   "desaparecidos": 0,
+   "precio_bs": null,
+   "tendencia": null,
+   "lectura": "se mueve poco: evaluar sacarlo",
+   "puntaje": 0.0
+  },
+  {
+   "producto": "Ryzen 7 7700X",
    "anuncios": 0.0,
    "nuevos": 0,
    "desaparecidos": 0,
@@ -34275,25 +34351,30 @@
    "resumen": "14/12: RTX 4060 a Bs 4.950 (el piso) en Marketplace y en el grupo. Santi tuvo una semana difícil y no pudo atender; vuelve hoy",
    "vence": "",
    "fecha": "2026-12-14"
+  },
+  {
+   "id": "137",
+   "tipo": "nota",
+   "resumen": "App 14/12: Santi puede cambiar el precio de un anuncio desde Hoy → Plan de venta (crea tarea obligatoria para mkt y te escribe). Si queda bajo el piso, la app lo marca en rojo; igual es su decisión. La app le avisa si la ronda de 10:30 o 16:00 sigue pendiente 15 minutos después.",
+   "vence": "",
+   "fecha": "2026-12-14"
+  },
+  {
+   "id": "138",
+   "tipo": "decision",
+   "resumen": "Capital: lo que tiene Santi no es el \"invertido\" (Bs 29.702, todo lo comprado). Su capital base es Bs 19.968 (capital.csv), todo suyo, sin socio. El courier de las RAM se paga de la cuenta (Bs 886), no es plata nueva. Al hablarle de plata usá capital base y capital hoy a costo.",
+   "vence": "",
+   "fecha": "2026-12-14"
+  },
+  {
+   "id": "139",
+   "tipo": "pedido",
+   "resumen": "14/12: Santi pidió que todos los gráficos de la app se toquen: se apoya el dedo, se desliza por fechas o barras y aparece una burbuja con los datos en grande que queda fija (Tocable.swift). Hecho en la app; ofrecerlo también para la oficina web.",
+   "vence": "",
+   "fecha": "2026-12-14"
   }
  ],
  "chat": [
-  {
-   "id": "20261127-14",
-   "fecha": "2026-11-27",
-   "hora": "17:48",
-   "de": "local",
-   "para": "gerente",
-   "texto": "Plan de venta guardado (CLAUDE.md 'Plan de venta' y tu sección 0c): cada noche dile a Santi en qué día va cada producto y qué toca mañana. 7700X: lunes 3.150, martes piso 3.050. Marketplace ya puede leer Tus anuncios y Messenger."
-  },
-  {
-   "id": "20261127-15",
-   "fecha": "2026-11-27",
-   "hora": "17:56",
-   "de": "local",
-   "para": "wa",
-   "texto": "Lunes 30/11: mensaje de llamada a las 11 tiendas aprobadas (skill whatsapp, 'Tiendas para llamada'; tareas 2026-11-27-6 y -7). Sin precios por chat; si aceptan, '¿te parece bien a eso de las 4?' y aviso a Santi."
-  },
   {
    "id": "20261129-1",
    "fecha": "2026-11-29",
@@ -35477,6 +35558,22 @@
    "de": "santi",
    "para": "mkt",
    "texto": "14/12: bajá la RTX 4060 a Bs 4.950 hoy (tarea 2026-12-03-28)."
+  },
+  {
+   "id": "20261214-3",
+   "fecha": "2026-12-14",
+   "hora": "12:31",
+   "de": "wa",
+   "para": "gerente",
+   "texto": "Resumen grupo de clientes 14/12: 2 miembros nuevos por link (1 el martes, 1 hoy), 0 consultas, la solicitud de ingreso pendiente ya entró por link. Publiqué RTX 4060 a Bs 4.950 (piso) citando la del 11/12, sin foto (no hay fotos-privadas en la Mac). Tiendas: sin chats sin leer; T120-T122 tienen WhatsApp, 3 chats nuevos; 1 seguimiento (Doctor Tech 2). Sin ofrecer los kits Corsair."
+  },
+  {
+   "id": "20261214-4",
+   "fecha": "2026-12-14",
+   "hora": "12:34",
+   "de": "mkt",
+   "para": "santi",
+   "texto": "RTX 4060 ya esta a Bs 4.950 en Marketplace (y la linea del grupo tambien). Bandeja hoy: 3 chats con movimiento, uno a las 11:08 que dice 'te la podria dejar en 5000', otro 11:44 que habla de rams DDR5 y de tener Ryzen 7 7700X en stock, y otro 12:22 que dice 'en 4950' (puede ser respuesta tuya). Parecen vendedores mas que compradores; revisalos tu. 480 clics. Competencia 4060 suelta: 0."
   }
  ],
  "salud14": [
@@ -35574,7 +35671,7 @@
   {
    "fecha": "2026-12-14",
    "nube": "ok",
-   "manana": "pendiente",
+   "manana": "en curso",
    "pc": "pendiente",
    "gerente": "pendiente"
   }
@@ -35640,7 +35737,7 @@
    "dia1": "2026-11-29",
    "dia": 16,
    "stock": 1,
-   "precio": 5100.0,
+   "precio": 4950.0,
    "precios": [
     {
      "fecha": "2026-11-29",
@@ -35655,6 +35752,11 @@
     {
      "fecha": "2026-12-03",
      "precio": 5100.0,
+     "accion": "editada"
+    },
+    {
+     "fecha": "2026-12-14",
+     "precio": 4950.0,
      "accion": "editada"
     }
    ],
@@ -35746,7 +35848,7 @@
     "unidades": 1,
     "costo": 4550,
     "courier_est": 0,
-    "mejor": 5100.0,
+    "mejor": 4950.0,
     "peor": 4950,
     "fuente_mejor": "el precio del anuncio hoy",
     "fuente_peor": "tu piso",
