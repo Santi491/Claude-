@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14 12:47",
+ "generado": "2026-12-14 12:53",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -2224,6 +2224,22 @@
  ],
  "equipo": [
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 20,
+   "serie": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    5
+   ],
+   "ultima": "Oficina web: todos los gráficos se tocan como en la app (tocable.js): línea que sigue al dedo o al mouse y burbuja con los datos en grande que queda fija; precios, negocio, competencia, oportunidades, stock y tablero del",
+   "cuando": "2026-12-14 13:20"
+  },
+  {
    "agente": "pedidos",
    "nombre": "Pedidos",
    "acciones": 10,
@@ -2238,22 +2254,6 @@
    ],
    "ultima": "Kits Corsair DDR5: Santi pasó la fecha real de compra, 06/12 a las 15:17 (antes estaba 13/12)",
    "cuando": "2026-12-14 13:15"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 19,
-   "serie": [
-    3,
-    3,
-    3,
-    3,
-    2,
-    1,
-    4
-   ],
-   "ultima": "Fin de ronda mañana 14/12 (Mac): aviso a Santi; verificar sin ERROR tras corregir tipos de la libreta 136-138; cambio de la app: todos los gráficos se tocan con burbuja fija (nota 139), pendiente ofrecerlo a la oficina w",
-   "cuando": "2026-12-14 13:05"
   },
   {
    "agente": "mkt",
@@ -15167,7 +15167,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-14 12:41",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-14 12:47"
+  "armado": "2026-12-14 12:53"
  },
  "clientes": [
   {
