@@ -233,6 +233,55 @@ def extras(D, caz):
     }
 
 
+# ---------- Plan de venta (CLAUDE.md, "Plan de venta", Santi 27/11) ----------
+# Piso y arranque que fijó Santi por producto (CLAUDE.md); si cambia, se corrige acá y en CLAUDE.md.
+PISOS = {"RTX 4060 8GB": {"arranque": 5190, "piso": 4950}, "Ryzen 7 7700X": {"piso": 3050}}
+PASOS_VENTA = [
+    (1, "Publicar", "Marketplace, al menos 10 grupos de Facebook de PC, el grupo de WhatsApp y el estado de André, al precio de arranque."),
+    (2, "Revisar", "Pocos clics: más grupos de PC. Muchos clics y ningún mensaje: precio por 2 unidades y frases de confianza (sellado, entrega en mano)."),
+    (3, "Primer escalón", "Bajar el primer escalón de precio (lo aprobás vos) y proponer el anuncio pagado de USD 2 por día durante 3 días."),
+    (4, "Anuncio pagado", "Sigue el anuncio pagado (lo pagás vos; los agentes lo dejan listo)."),
+    (5, "Segundo escalón", "Segundo escalón de precio y oferta al por mayor a las tiendas que ya hablaron con vos."),
+    (6, "Piso y cierre", "Llegar al piso y cerrar: escribir a todos los que preguntaron, oferta con fecha límite, sumar pasta térmica o probarlo."),
+    (7, "Cerrar", "Cerrar con la mejor oferta igual o mayor al piso, o con una tienda."),
+    (8, "Renovar", "Renovar el anuncio (Facebook deja recién a los 7 días); lo que sobre va a una tienda o a consignación."),
+]
+
+
+def plan_venta(pedidos, ventas, publicaciones, hoy):
+    """Un bloque por producto con unidades en Cochabamba sin vender: día del plan, qué toca, precios y su historia."""
+    out = []
+    reales = [p for p in pedidos if not p["prueba"]]
+    for prod in sorted({p["producto"] for p in reales}):
+        ped = [p for p in reales if p["producto"] == prod]
+        en_cbba = sum(p["cantidad"] for p in ped if p["etapa"] >= 5)
+        vendidas = sum(v["cantidad"] for v in ventas if v["producto"] == prod and v["estado"] == "vendida")
+        stock = int(en_cbba - vendidas)
+        if stock <= 0:
+            continue
+        pubs = sorted([x for x in publicaciones if x["producto"].split(" (")[0] == prod.split(" (")[0]], key=lambda x: x["fecha"] + x["hora"])
+        pub1 = next((x["fecha"] for x in pubs if x["accion"] == "publicada"), None)
+        dia1 = pub1 or min((p["actualizado"][:10] for p in ped if p["etapa"] >= 6), default=None)
+        if not dia1:
+            continue
+        dia = (datetime.strptime(hoy, "%Y-%m-%d") - datetime.strptime(dia1, "%Y-%m-%d")).days + 1
+        precios = []
+        for x in pubs:
+            v = num(x.get("precio_bs"))
+            if v and (not precios or precios[-1]["precio"] != v):
+                precios.append({"fecha": x["fecha"], "precio": v, "accion": x["accion"]})
+        costo = [costo_pedido(p["id"]) for p in ped if costo_pedido(p["id"])]
+        pisos = PISOS.get(prod, {})
+        out.append({
+            "producto": prod, "dia1": dia1, "dia": dia, "stock": stock,
+            "precio": precios[-1]["precio"] if precios else None, "precios": precios,
+            "piso": pisos.get("piso"), "arranque": pisos.get("arranque") or (precios[0]["precio"] if precios else None),
+            "costo": round(sum(costo) / len(costo)) if costo else None,
+            "pasos": [{"dia": n, "titulo": t, "texto": x} for n, t, x in PASOS_VENTA],
+        })
+    return out
+
+
 _PED = None
 
 
@@ -339,10 +388,11 @@ def main():
         "alertas": alertas or [],
     }
     out.update(extras(D, caz))
+    out["plan_venta"] = plan_venta(pedidos, out.get("ventas") or [], out.get("publicaciones") or [], hoy.strftime("%Y-%m-%d"))
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     json.dump(out, open(SALIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # los mismos datos de los gráficos para la oficina web (oficina/graficos.js, Santi 20/11); ya pasaron el filtro de la app
-    claves = ("etapa", "pedidos", "finanzas_productos", "ventas", "publicaciones", "productos", "demanda", "demanda_serie",
+    claves = ("etapa", "pedidos", "finanzas_productos", "ventas", "publicaciones", "plan_venta", "productos", "demanda", "demanda_serie",
               "locales", "tiendas", "generado")
     graf = {k: out.get(k) for k in claves}
     graf["catalogos"] = [{"tienda": c["tienda"]} for c in out.get("catalogos", [])]

@@ -15084,7 +15084,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-14 10:38",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-14 10:38"
+  "armado": "2026-12-14 11:03"
  },
  "clientes": [
   {
@@ -35633,5 +35633,76 @@
   "caja_g": 300,
   "a_usd": 10,
   "a_tax": 0.07
- }
+ },
+ "plan_venta": [
+  {
+   "producto": "RTX 4060 8GB",
+   "dia1": "2026-11-29",
+   "dia": 16,
+   "stock": 1,
+   "precio": 5100.0,
+   "precios": [
+    {
+     "fecha": "2026-11-29",
+     "precio": 5190.0,
+     "accion": "publicada"
+    },
+    {
+     "fecha": "2026-12-02",
+     "precio": 5150.0,
+     "accion": "editada"
+    },
+    {
+     "fecha": "2026-12-03",
+     "precio": 5100.0,
+     "accion": "editada"
+    }
+   ],
+   "piso": 4950,
+   "arranque": 5190,
+   "costo": 4550,
+   "pasos": [
+    {
+     "dia": 1,
+     "titulo": "Publicar",
+     "texto": "Marketplace, al menos 10 grupos de Facebook de PC, el grupo de WhatsApp y el estado de André, al precio de arranque."
+    },
+    {
+     "dia": 2,
+     "titulo": "Revisar",
+     "texto": "Pocos clics: más grupos de PC. Muchos clics y ningún mensaje: precio por 2 unidades y frases de confianza (sellado, entrega en mano)."
+    },
+    {
+     "dia": 3,
+     "titulo": "Primer escalón",
+     "texto": "Bajar el primer escalón de precio (lo aprobás vos) y proponer el anuncio pagado de USD 2 por día durante 3 días."
+    },
+    {
+     "dia": 4,
+     "titulo": "Anuncio pagado",
+     "texto": "Sigue el anuncio pagado (lo pagás vos; los agentes lo dejan listo)."
+    },
+    {
+     "dia": 5,
+     "titulo": "Segundo escalón",
+     "texto": "Segundo escalón de precio y oferta al por mayor a las tiendas que ya hablaron con vos."
+    },
+    {
+     "dia": 6,
+     "titulo": "Piso y cierre",
+     "texto": "Llegar al piso y cerrar: escribir a todos los que preguntaron, oferta con fecha límite, sumar pasta térmica o probarlo."
+    },
+    {
+     "dia": 7,
+     "titulo": "Cerrar",
+     "texto": "Cerrar con la mejor oferta igual o mayor al piso, o con una tienda."
+    },
+    {
+     "dia": 8,
+     "titulo": "Renovar",
+     "texto": "Renovar el anuncio (Facebook deja recién a los 7 días); lo que sobre va a una tienda o a consignación."
+    }
+   ]
+  }
+ ]
 }
