@@ -5,7 +5,7 @@
   "desde": "12:28",
   "fecha": "2026-12-14"
  },
- "actualizado": "2026-12-14 12:40",
+ "actualizado": "2026-12-14 12:41",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -36,6 +36,11 @@
    "estado": "terminó",
    "texto": "oficina publicada",
    "hora": "12:40"
+  },
+  "gerente": {
+   "estado": "trabajando",
+   "texto": "control y mensaje a Santi",
+   "hora": "12:41"
   }
  }
 }
