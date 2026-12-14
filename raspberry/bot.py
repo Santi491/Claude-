@@ -537,6 +537,17 @@ falta Chrome o escribir a alguien, y avísale cuándo llega el resultado: unos 1
 abre Claude y lo hace enseguida) o hasta 2 horas si ya estaba prendida (revisa los pedidos cada 2 horas, Santi 10/11).
 ACCION: memoria <tipo> [vence AAAA-MM-DD]: <resumen>   (anotas en tu libreta; tipo: compromiso | pedido | preferencia | dato)
 ACCION: cumplida 3            (cierras la nota 3 de tu libreta porque ya se cumplió)
+ACCION: ocupado hasta AAAA-MM-DD: <nota corta de negocio>   (Santi está ocupado hasta ese día incluido; Santi 14/12)
+ACCION: libre                 (Santi vuelve a estar disponible)
+ACCION: agendar AAAA-MM-DD HH:MM [minutos]: <título>   (evento en el Google Calendar de Santi; lo crea la PC)
+ACCION: proponer evento AAAA-MM-DD HH:MM [minutos]: <título>   (lo propones tú; Santi decide)
+ACCION: evento aprobar <id> | ACCION: evento rechazar <id>
+Calendario (Santi 14/12): si Santi dice que está ocupado, con poco tiempo o en una semana difícil, anótalo con ocupado hasta
+(si no da fecha, pregúntale hasta cuándo; si no sabe, 3 días). Mientras esté ocupado, contesta corto y solo lo urgente
+(ventas, compradores, plata, algo que se pierde hoy); lo demás júntalo para cuando vuelva. Los eventos van SIEMPRE con hora
+(Santi quiere hora para que le avise el calendario): si no la dio, propón una concreta y pregúntale. agendar solo si Santi lo
+pidió o aceptó; si es idea tuya, proponer evento. Títulos de negocio, sin nombres, teléfonos, direcciones, guías ni pedidos.
+Los feriados (feriados.csv) te dicen qué días las tiendas cierran: no propongas llamadas ni visitas esos días.
 ACCION: descartar 3           (la nota 3 ya no sirve)
 Tu libreta (memoria-gerente.csv, Fase 2 del 19/10) es tu memoria de largo plazo, la misma que leen el Gerente de fin de
 ronda y el de las 20:00: tu charla de Telegram se borra cada mañana, la libreta no. Al inicio de cada mensaje te paso lo que
@@ -573,6 +584,7 @@ def claude(texto, estado, nueva=False):
     pedidas = "; ".join(f"{i}. {f['necesita']} ({f['agente']})" for i, f in enumerate(abiertas, 1)) or "ninguno"
     mensaje = (INICIO.format(fecha=DIAS[ahora().weekday()] + ahora().strftime(" %d/%m/%Y %H:%M"))
                + f"Tu libreta (memoria-gerente.csv, lo abierto):\n{libreta_breve()}\n"
+               + f"Calendario de Santi (calendario.py):\n{calendario_breve()}\n"
                + f"Pedidos abiertos de los agentes: {pedidas}.\nNecesidades del equipo:\n{informe_necesidades(breve=True)}\n\n"
                + "Mensaje: " + texto)
     permitidos = "Read,Grep,Glob," + ",".join(f"Edit(./{a})" for a in EDITABLES)
@@ -628,6 +640,10 @@ def ejecutar_acciones(salida):
         ch = re.match(r"chat\s+(\w+)\s*:\s*(.+)", orden, re.I)
         mem = re.match(r"memoria\s+(compromiso|pedido|preferencia|dato)\s*(?:vence\s+(\d{4}-\d{2}-\d{2}))?\s*:\s*(.+)", orden, re.I)
         cer = re.match(r"(cumplida|descartar)\s+(\d+)\s*:?\s*(.*)", simple(orden))
+        cal = cmd_calendario(orden)
+        if cal:
+            hechos.append(cal)
+            continue
         if mem:
             hechos.append(cmd_memoria_anotar(mem.group(1).lower(), mem.group(3), mem.group(2) or "", "telegram", aviso=False))
             continue
@@ -650,6 +666,49 @@ def ejecutar_acciones(salida):
             hechos.append(cmd_decision((nums, set(), False, False) if a.group(1) == "aprobar" else (set(), nums, False, False)))
     msg = "\n".join(texto).strip()
     return msg + ("\n\n✔ " + "\n✔ ".join(hechos) if hechos else "")
+
+
+# ---------- Calendario de Santi (14/12): "ocupado" por Telegram, feriados y eventos con hora ----------
+def calendario_breve():
+    try:
+        import calendario
+        return calendario.resumen()
+    except Exception as e:  # nunca trabar la charla por esto
+        return f"(no pude leer el calendario: {e})"
+
+
+def cmd_calendario(orden):
+    """ACCION de calendario. Devuelve el texto de lo hecho, o "" si la orden no es de calendario."""
+    import calendario
+    o = orden.strip()
+    m_oc = re.match(r"ocupado\s+hasta\s+(\d{4}-\d{2}-\d{2})\s*:?\s*(.*)", o, re.I | re.S)
+    m_li = re.fullmatch(r"libre\s*:?\s*(.*)", o, re.I | re.S)
+    m_ev = re.match(r"(agendar|proponer\s+evento)\s+(\d{4}-\d{2}-\d{2})\s+(\d{1,2}:\d{2})\s*(\d+)?\s*:\s*(.+)", o, re.I | re.S)
+    m_de = re.match(r"evento\s+(aprobar|rechazar)\s+([\w-]+)", o, re.I)
+    try:
+        if m_oc:
+            calendario.main(["ocupado", m_oc.group(1), m_oc.group(2).strip(), "--quien", "telegram"])
+            hecho = f"anoté que estás ocupado hasta el {m_oc.group(1)[8:]}/{m_oc.group(1)[5:7]}"
+        elif m_li:
+            calendario.main(["libre", m_li.group(1).strip(), "--quien", "telegram"])
+            hecho = "anoté que ya estás disponible"
+        elif m_ev:
+            hora = m_ev.group(3).zfill(5)
+            ag = m_ev.group(1).lower() == "agendar"
+            id_ = calendario.nuevo_evento(m_ev.group(2), hora, m_ev.group(5).strip(), "", int(m_ev.group(4) or 30),
+                                          "santi" if ag else "gerente", "aprobado" if ag else "propuesto")
+            hecho = (f"evento {id_} para tu calendario ({m_ev.group(2)[8:]}/{m_ev.group(2)[5:7]} {hora}); "
+                     + ("lo crea la PC en la próxima ronda" if ag else "propuesto, esperando tu OK"))
+        elif m_de:
+            est = "aprobado" if m_de.group(1).lower() == "aprobar" else "rechazado"
+            hecho = f"evento {m_de.group(2)} {est}" if calendario.cambiar(m_de.group(2), est, f"{est} por Telegram") else f"no encontré el evento {m_de.group(2)}"
+        else:
+            return ""
+    except (ValueError, IndexError) as e:
+        return f"no pude anotarlo en el calendario ({e})"
+    anotar_actividad(f"Telegram (Raspberry): calendario: {hecho}")
+    subir("Calendario de Santi por Telegram", ("disponibilidad.csv", "calendario.csv"))
+    return hecho[0].upper() + hecho[1:]
 
 
 # ---------- Libreta del Gerente (Fase 2, 19/10): memoria compartida con el fin de ronda y las 20:00 ----------
