@@ -254,6 +254,14 @@ extension Store {
                 return csv.agregar(["id": pref + String(k + 1), "fecha": hoy, "hora": hora, "de": "santi", "para": "gerente",
                                     "texto": texto, "ref": "", "estado": "nuevo", "respuesta_a": ""])
             }
+        case .capital(let tipo, let monto, let nota, let costo, let cobrado):
+            try await GitHub.modificar("capital.csv", mensaje: "App: capital (\(tipo))") { t in
+                try CSV(t).agregar(["fecha": hoy, "hora": hora, "tipo": tipo, "monto_bs": Accion.n(monto),
+                                    "costo_pedidos_bs": tipo == "saldo_cuenta" ? Accion.n(costo) : "",
+                                    "cobrado_bs": tipo == "saldo_cuenta" ? Accion.n(cobrado) : "", "nota": nota])
+            }
+            let que = tipo == "aporte" ? "puse Bs \(Accion.n(monto)) al negocio" : tipo == "retiro" ? "saqué Bs \(Accion.n(monto)) del negocio" : "la cuenta tiene Bs \(Accion.n(monto))"
+            try await actividad("capital: \(que)\(nota.isEmpty ? "" : " (\(nota))")", hoy, hora)
         case .libreta(let t0, let tipo, let vence):
             try await GitHub.modificar("memoria-gerente.csv", mensaje: "App: Santi anota en la libreta del Gerente") { t in
                 let csv = try CSV(t)

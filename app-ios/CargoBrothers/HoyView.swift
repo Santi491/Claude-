@@ -180,10 +180,11 @@ struct HoyView: View {
 
     func tarjetaPlata(_ d: Datos) -> some View {
         Tarjeta(titulo: "Plata", icono: "banknote") {
-            Text(ocultarInvertido ? "Bs ••••••" : F.bs(d.finanzas.invertido_bs))
+            Text(ocultarInvertido ? "Bs ••••••" : F.bs(d.capital?.base ?? d.finanzas.invertido_bs))
                 .font(.system(size: 24, weight: .semibold, design: .rounded)).minimumScaleFactor(0.6).lineLimit(1)
                 .contentTransition(.opacity)
-            Text("invertido").font(.caption).foregroundStyle(Tema.gris)
+            Text(d.capital == nil ? "invertido" : "capital base").font(.caption).foregroundStyle(Tema.gris)
+            if let c = d.capital, !ocultarInvertido { Text("invertido acumulado \(F.bs(c.invertido_acumulado))").font(.caption2).foregroundStyle(Tema.gris).lineLimit(1).minimumScaleFactor(0.7) }
             VStack(alignment: .leading, spacing: 2) {
                 Text("\(d.finanzas.unidades_en_camino ?? 0) en camino · \(d.finanzas.unidades_en_stock ?? 0) en stock")
                 Text("\(d.finanzas.unidades_vendidas ?? 0) vendidas")

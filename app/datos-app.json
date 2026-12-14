@@ -15084,7 +15084,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-14 10:38",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-14 11:03"
+  "armado": "2026-12-14 11:33"
  },
  "clientes": [
   {
@@ -35633,6 +35633,46 @@
   "caja_g": 300,
   "a_usd": 10,
   "a_tax": 0.07
+ },
+ "capital": {
+  "base": 19968,
+  "cuenta": 886,
+  "cuenta_desde": "2026-12-14 11:30",
+  "en_camino": [
+   {
+    "pedido": "real-4",
+    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+    "unidades": 3,
+    "bs": 14532
+   }
+  ],
+  "en_stock": [
+   {
+    "pedido": "real-3",
+    "producto": "RTX 4060 8GB",
+    "unidades": 1,
+    "bs": 4550
+   }
+  ],
+  "hoy": 19968,
+  "invertido_acumulado": 29702,
+  "cobrado_acumulado": 12000,
+  "movimientos": [
+   {
+    "fecha": "2026-12-14",
+    "hora": "11:30",
+    "tipo": "aporte",
+    "bs": 19968.0,
+    "nota": "Capital base al 14/12 (Santi): RAM pagadas Bs 11.129 + USD 281 a 12,11 (Bs 3.403), RTX 4060 a costo Bs 4.550 y Bs 886 en la cuenta. Todo de Santi"
+   },
+   {
+    "fecha": "2026-12-14",
+    "hora": "11:30",
+    "tipo": "saldo_cuenta",
+    "bs": 886.0,
+    "nota": "Saldo de la cuenta boliviana (Santi 14/12)"
+   }
+  ]
  },
  "plan_venta": [
   {

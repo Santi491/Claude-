@@ -290,21 +290,16 @@ extension Datos {
     }
 }
 
-/// una porción de la plata: en camino, en stock o recuperada
-struct Porcion: Identifiable { var n: String; var bs: Double; var c: Color; var compras: [(Lote, Double)]; var id: String { n } }
+/// una porción del capital: en camino, en stock o en la cuenta (a costo)
+struct Porcion: Identifiable { var n: String; var bs: Double; var c: Color; var items: [CapitalItem]; var id: String { n } }
 
 func porciones(_ d: Datos) -> [Porcion] {
-    var camino: [(Lote, Double)] = [], stock: [(Lote, Double)] = [], cobrado: [(Lote, Double)] = []
-    for c in d.compras {
-        let unit = c.invertido / Double(max(c.unidades, 1))
-        let quedan = Double(max(c.unidades - c.nVendidas, 0)) * unit
-        if quedan > 0 { if c.enCamino { camino.append((c, quedan)) } else { stock.append((c, quedan)) } }
-        if c.cobrado > 0 { cobrado.append((c, c.cobrado)) }
-    }
-    func t(_ l: [(Lote, Double)]) -> Double { l.reduce(0) { $0 + $1.1 } }
-    return [Porcion(n: "En camino", bs: t(camino), c: Tema.ambar, compras: camino),
-            Porcion(n: "En stock", bs: t(stock), c: Tema.bronce, compras: stock),
-            Porcion(n: "Ya cobrado", bs: t(cobrado), c: Tema.verde, compras: cobrado)].filter { $0.bs > 0 }
+    guard let c = d.capital else { return [] }
+    func t(_ l: [CapitalItem]) -> Double { l.reduce(0) { $0 + $1.bs } }
+    let cuenta = [CapitalItem(pedido: "", producto: "Cuenta boliviana", unidades: 0, bs: max(c.cuenta ?? 0, 0))]
+    return [Porcion(n: "En camino", bs: t(c.en_camino), c: Tema.ambar, items: c.en_camino),
+            Porcion(n: "En stock", bs: t(c.en_stock), c: Tema.bronce, items: c.en_stock),
+            Porcion(n: "En la cuenta", bs: t(cuenta), c: Tema.verde, items: cuenta)].filter { $0.bs > 0 }
 }
 
 struct NegocioView: View {
@@ -313,6 +308,7 @@ struct NegocioView: View {
     @State private var anguloSel: Double?
     @State private var fechaSel: Date?
     @State private var barraSel: String?
+    @State private var hoja: HojaCapital?
 
     var body: some View {
         ScrollView {
@@ -325,29 +321,45 @@ struct NegocioView: View {
                     NavigationLink { FinanzasView() } label: {
                         Tarjeta { HStack { Label("Ventas, stock y movimientos (Finanzas)", systemImage: "list.bullet.rectangle").font(.subheadline.weight(.semibold)); Spacer(); Image(systemName: "chevron.right").foregroundStyle(Tema.gris) } }
                     }.buttonStyle(.plain)
-                    Text("Todo sale de pedidos.csv y ventas.csv: lo que registres en la app aparece apenas se sube. Los costos de un pedido en camino todavía no incluyen el courier si no está cargado.")
+                    Text("El capital sale de capital.csv (lo que anotás acá); lo demás de pedidos.csv y ventas.csv: lo que registres en la app aparece apenas se sube. Los costos de un pedido en camino todavía no incluyen el courier si no está cargado.")
                         .font(.caption).foregroundStyle(Tema.gris)
                 }.padding(16)
             }
         }
         .background(Tema.fondo).navigationTitle("La plata").navigationBarTitleDisplayMode(.inline)
+        .sheet(item: $hoja) { h in AnotarCapital(tipo: h).presentationDetents([.medium]) }
     }
 
-    func resumen(_ d: Datos) -> some View {
-        let cs = d.compras
-        let gan = cs.compactMap(\.ganancia).reduce(0, +)
-        let inv = cs.reduce(0) { $0 + $1.invertido }
-        let primera = cs.map(\.fecha).min() ?? G.hoy
-        let meses = max(Double(G.dias(primera, G.hoy)) / 30.0, 1)
-        // capital promedio puesto: lo invertido por los días que estuvo puesto, sobre el período
-        let capDias = cs.reduce(0.0) { $0 + $1.invertido * Double($1.dias) }
-        let capProm = capDias / max(Double(G.dias(primera, G.hoy)), 1)
-        let rinde = capProm > 0 ? gan / capProm / meses * 100 : nil
-        return Tarjeta(titulo: "En una mirada", icono: "banknote") {
-            HStack { cifra(F.bs(inv), "invertido en total"); cifra(F.bs(gan), "ganancia real", gan >= 0 ? Tema.verde : Tema.rojo) }
-            HStack { cifra(F.bs(capProm), "capital trabajando (promedio)"); cifra(rinde.map { F.pct($0) } ?? "—", "rinde por mes", Tema.verde) }
-            Text("Desde la primera compra (\(F.dia(primera))). \"Rinde por mes\" = la ganancia sobre la plata que estuvo puesta, repartida en los meses.")
-                .font(.caption).foregroundStyle(Tema.gris)
+    // el capital de Santi (14/12): la base que puso, y dónde está hoy a costo (sin ganancias)
+    @ViewBuilder func resumen(_ d: Datos) -> some View {
+        if let c = d.capital {
+            let dif = c.hoy - c.base
+            Tarjeta(titulo: "Tu capital", icono: "building.columns") {
+                HStack(alignment: .firstTextBaseline) {
+                    Text(F.bs(c.base)).font(.system(size: 30, weight: .semibold, design: .rounded).monospacedDigit())
+                    Text("capital base").font(.caption).foregroundStyle(Tema.gris)
+                }
+                Text("Lo que pusiste en el negocio. Hoy, contando todo a lo que costó, tenés \(F.bs(c.hoy))\(abs(dif) < 1 ? " (lo mismo)" : dif > 0 ? " (\(F.bs(dif)) más: ganancia ya cobrada)" : " (\(F.bs(-dif)) menos)").")
+                    .font(.caption).foregroundStyle(Tema.gris).fixedSize(horizontal: false, vertical: true)
+                HStack {
+                    Button { hoja = .saldo } label: { Label("Cuenta", systemImage: "creditcard").frame(maxWidth: .infinity) }.buttonStyle(.bordered).tint(Tema.bronce)
+                    Menu {
+                        Button { hoja = .aporte } label: { Label("Puse plata", systemImage: "plus.circle") }
+                        Button { hoja = .retiro } label: { Label("Saqué plata", systemImage: "minus.circle") }
+                    } label: { Label("Poner / sacar", systemImage: "arrow.left.arrow.right").frame(maxWidth: .infinity) }.buttonStyle(.bordered).tint(Tema.bronce)
+                }
+            }
+            NavigationLink { InvertidoDetalle() } label: {
+                Tarjeta {
+                    HStack {
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(F.bs(c.invertido_acumulado)).font(.headline.monospacedDigit())
+                            Text("invertido acumulado: todo lo que se compró, se va sumando").font(.caption).foregroundStyle(Tema.gris)
+                        }
+                        Spacer(); Image(systemName: "chevron.right").foregroundStyle(Tema.gris)
+                    }
+                }
+            }.buttonStyle(.plain)
         }
     }
 
@@ -356,7 +368,7 @@ struct NegocioView: View {
         let ps = porciones(d)
         let total = ps.reduce(0) { $0 + $1.bs }
         let elegida = ps.first { $0.n == porcion }
-        return Tarjeta(titulo: "Dónde está la plata · tocá una porción", icono: "chart.pie") {
+        return Tarjeta(titulo: "Dónde está tu capital · tocá una porción", icono: "chart.pie") {
             Chart(ps) { x in
                 SectorMark(angle: .value("Bs", x.bs), innerRadius: .ratio(0.62), angularInset: 2)
                     .cornerRadius(5).foregroundStyle(x.c).opacity(porcion == nil || porcion == x.n ? 1 : 0.3)
@@ -370,7 +382,7 @@ struct NegocioView: View {
             .chartBackground { _ in
                 VStack(spacing: 0) {
                     Text(F.bs(elegida?.bs ?? total)).font(.headline.monospacedDigit())
-                    Text(elegida?.n.lowercased() ?? "tu plata hoy").font(.caption2).foregroundStyle(Tema.gris)
+                    Text(elegida?.n.lowercased() ?? "tu capital hoy").font(.caption2).foregroundStyle(Tema.gris)
                 }
             }
             .frame(height: 200)
@@ -383,23 +395,32 @@ struct NegocioView: View {
                     }.buttonStyle(.plain)
                 }
             }
-            if elegida == nil { Text("Tocá el círculo o un color para ver qué hay adentro.").font(.caption).foregroundStyle(Tema.gris) }
+            if elegida == nil { Text("Tocá el círculo o un color para ver qué hay adentro. Todo a lo que costó, sin ganancias.").font(.caption).foregroundStyle(Tema.gris) }
             if let e = elegida {
-                ForEach(e.compras, id: \.0.id) { c, bs in
-                    NavigationLink { CompraDetalle(c: c) } label: {
-                        HStack {
-                            VStack(alignment: .leading, spacing: 1) {
-                                Text(c.producto).font(.subheadline.weight(.semibold))
-                                Text("comprado \(F.dia(c.fecha)) · \(c.estado)").font(.caption).foregroundStyle(Tema.gris)
-                            }
-                            Spacer()
-                            Text(F.bs(bs)).font(.subheadline.monospacedDigit())
-                            Image(systemName: "chevron.right").font(.caption).foregroundStyle(Tema.gris)
-                        }.contentShape(Rectangle())
-                    }.buttonStyle(.plain)
+                ForEach(e.items, id: \.self) { x in
+                    if let l = d.compras.first(where: { $0.pedidos.contains { $0.id == x.pedido } }) {
+                        NavigationLink { CompraDetalle(c: l) } label: { filaItem(x) }.buttonStyle(.plain)
+                    } else { filaItem(x) }
+                }
+                if e.n == "En la cuenta", let c = d.capital {
+                    Text("Último saldo que anotaste: \(F.dia(String(c.cuenta_desde.prefix(10)))) \(c.cuenta_desde.dropFirst(11)). Desde ahí suma sola lo que se cobra y resta lo que se compra (incluido el courier cuando se cargue).")
+                        .font(.caption).foregroundStyle(Tema.gris).fixedSize(horizontal: false, vertical: true)
+                    Button { hoja = .saldo } label: { Label("Corregir el saldo", systemImage: "pencil") }.font(.footnote)
                 }
             }
         }
+    }
+
+    func filaItem(_ x: CapitalItem) -> some View {
+        HStack {
+            VStack(alignment: .leading, spacing: 1) {
+                Text(x.producto).font(.subheadline.weight(.semibold)).lineLimit(1)
+                Text(x.pedido.isEmpty ? "plata disponible" : "\(Int(x.unidades)) \(x.unidades == 1 ? "unidad" : "unidades") · \(x.pedido)").font(.caption).foregroundStyle(Tema.gris)
+            }
+            Spacer()
+            Text(F.bs(x.bs)).font(.subheadline.monospacedDigit())
+            if !x.pedido.isEmpty { Image(systemName: "chevron.right").font(.caption).foregroundStyle(Tema.gris) }
+        }.contentShape(Rectangle())
     }
 
     // capital en el tiempo: lo que salió y lo que volvió
@@ -677,5 +698,103 @@ extension Store {
         var comp = URLComponents(string: "https://t.me/\(botUsuario)")!
         comp.queryItems = [URLQueryItem(name: "text", value: "prender pc")]
         if !botUsuario.isEmpty, let url = comp.url { await UIApplication.shared.open(url) }
+    }
+}
+
+// =====================================================================
+// Anotar el capital: saldo de la cuenta, puse plata, saqué plata
+// =====================================================================
+enum HojaCapital: String, Identifiable { case saldo, aporte, retiro; var id: String { rawValue } }
+
+struct AnotarCapital: View {
+    var tipo: HojaCapital
+    @EnvironmentObject var store: Store
+    @Environment(\.dismiss) var cerrar
+    @State private var monto = ""
+    @State private var nota = ""
+    var titulo: String { tipo == .saldo ? "Saldo de la cuenta" : tipo == .aporte ? "Puse plata" : "Saqué plata" }
+    var ayuda: String {
+        switch tipo {
+        case .saldo: return "Cuánto hay hoy en la cuenta del negocio. Desde acá la app suma lo que se cobre y resta lo que se compre."
+        case .aporte: return "Plata nueva tuya que entra al negocio: sube el capital base y la cuenta."
+        case .retiro: return "Plata que sacás del negocio para vos: baja el capital base y la cuenta."
+        }
+    }
+    var body: some View {
+        NavigationStack {
+            Form {
+                Section { TextField("Bs", text: $monto).keyboardType(.decimalPad).font(.title2.monospacedDigit()) } footer: { Text(ayuda) }
+                Section { TextField(tipo == .saldo ? "Nota (opcional)" : "¿Para qué? (opcional)", text: $nota) }
+            }
+            .navigationTitle(titulo).navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) { Button("Cancelar") { cerrar() } }
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Guardar") {
+                        guard let m = Accion.num(monto), m >= 0, let c = store.datos?.capital else { return }
+                        let t = tipo == .saldo ? "saldo_cuenta" : tipo == .aporte ? "aporte" : "retiro"
+                        if store.guardar(titulo + ": Bs " + Accion.n(m), .capital(tipo: t, monto: m, nota: nota, costo: c.invertido_acumulado, cobrado: c.cobrado_acumulado)) { cerrar() }
+                    }.disabled(Accion.num(monto) == nil)
+                }
+            }
+        }
+    }
+}
+
+/// el invertido acumulado: cada compra, cómo se fue sumando
+struct InvertidoDetalle: View {
+    @EnvironmentObject var store: Store
+    @State private var sel: Date?
+    var body: some View {
+        ScrollView {
+            if let d = store.datos {
+                let cs = d.compras
+                let pts: [(Date, Double, Lote)] = { var s = 0.0; return cs.compactMap { c in s += c.invertido; return G.d(c.fecha).map { ($0, s, c) } } }()
+                let e = sel.flatMap { x in pts.last { $0.0 <= x } }
+                VStack(alignment: .leading, spacing: 14) {
+                    Tarjeta(titulo: "Invertido acumulado · mové el dedo", icono: "chart.line.uptrend.xyaxis") {
+                        if let e { Text("\(F.dia(G.s(e.0))): \(F.bs(e.1)) · \(e.2.unidades) × \(G.corto(e.2.producto))").font(.subheadline.weight(.semibold).monospacedDigit()) }
+                        else { Text("Todo lo que se compró, sumado. No es lo que tenés: la plata vuelve con cada venta y se reinvierte.").font(.caption).foregroundStyle(Tema.gris) }
+                        Chart {
+                            ForEach(pts, id: \.0) { x in
+                                LineMark(x: .value("día", x.0, unit: .day), y: .value("Bs", x.1)).interpolationMethod(.stepEnd).foregroundStyle(Tema.ambar)
+                                PointMark(x: .value("día", x.0, unit: .day), y: .value("Bs", x.1)).foregroundStyle(Tema.ambar)
+                            }
+                            if let c = d.capital { RuleMark(y: .value("base", c.base)).foregroundStyle(Tema.verde).lineStyle(StrokeStyle(lineWidth: 1, dash: [4, 3]))
+                                .annotation(position: .top, alignment: .leading) { Text("tu capital base").font(.caption2).foregroundStyle(Tema.verde) } }
+                            if let s = sel { RuleMark(x: .value("sel", s, unit: .day)).foregroundStyle(Tema.gris.opacity(0.5)) }
+                        }
+                        .chartXSelection(value: $sel).frame(height: 200)
+                    }
+                    Tarjeta(titulo: "Cada compra", icono: "cart") {
+                        ForEach(cs.reversed()) { c in
+                            NavigationLink { CompraDetalle(c: c) } label: {
+                                HStack {
+                                    VStack(alignment: .leading, spacing: 1) {
+                                        Text("\(c.unidades) × \(c.producto)").font(.subheadline.weight(.semibold)).lineLimit(1)
+                                        Text("\(F.dia(c.fecha)) · \(c.estado)").font(.caption).foregroundStyle(Tema.gris)
+                                    }
+                                    Spacer(); Text(F.bs(c.invertido)).font(.subheadline.monospacedDigit())
+                                    Image(systemName: "chevron.right").font(.caption).foregroundStyle(Tema.gris)
+                                }.contentShape(Rectangle())
+                            }.buttonStyle(.plain)
+                        }
+                    }
+                    if let c = d.capital, !c.movimientos.isEmpty {
+                        Tarjeta(titulo: "Lo que anotaste del capital", icono: "list.bullet") {
+                            ForEach(c.movimientos.reversed(), id: \.self) { m in
+                                HStack(alignment: .top) {
+                                    VStack(alignment: .leading, spacing: 1) {
+                                        Text(m.nota.hasPrefix("Capital base") ? "Capital base" : m.tipo == "aporte" ? "Puse plata" : m.tipo == "retiro" ? "Saqué plata" : "Saldo de la cuenta").font(.subheadline.weight(.semibold))
+                                        Text("\(F.dia(m.fecha)) \(m.hora)\(m.nota.isEmpty ? "" : " · " + m.nota)").font(.caption).foregroundStyle(Tema.gris)
+                                    }
+                                    Spacer(); Text(F.bs(m.bs)).font(.subheadline.monospacedDigit()).foregroundStyle(m.tipo == "retiro" ? Tema.rojo : Tema.texto)
+                                }
+                            }
+                        }
+                    }
+                }.padding(16)
+            }
+        }.background(Tema.fondo).navigationTitle("Invertido").navigationBarTitleDisplayMode(.inline)
     }
 }

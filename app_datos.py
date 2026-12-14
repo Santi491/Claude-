@@ -295,6 +295,44 @@ def costo_pedido(pid):
     return round((u + e) * tc, 2) if u and tc else None
 
 
+def capital(pedidos, ventas):
+    """Capital de Santi (14/12): la base = lo que puso (aportes - retiros); hoy = cuenta + unidades sin vender a costo.
+    La cuenta parte del último saldo anotado y se mueve sola: + lo cobrado después, - lo que se compró (o el courier que se
+    sumó) después. capital.csv guarda en cada saldo el costo de los pedidos y lo cobrado en ese momento."""
+    reales = [p for p in pedidos if not p["prueba"]]
+    costo_now = sum((p["costo_unit_bs"] or 0) * p["cantidad"] for p in reales)
+    vend = [v for v in ventas if v["estado"] == "vendida"]
+    cobrado_now = sum((v["cobrado_bs"] if v["cobrado_bs"] is not None else (v["precio_bs"] or 0) * v["cantidad"]) - (v["comision_bs"] or 0) for v in vend)
+    filas = leer_csv("capital.csv")
+    if not filas:
+        return None
+    base = sum((num(f.get("monto_bs")) or 0) * (1 if f["tipo"] == "aporte" else -1) for f in filas if f.get("tipo") in ("aporte", "retiro"))
+    idx = max([i for i, f in enumerate(filas) if f.get("tipo") == "saldo_cuenta"], default=None)
+    cuenta = None
+    if idx is not None:
+        f = filas[idx]
+        cuenta = (num(f.get("monto_bs")) or 0) + (cobrado_now - (num(f.get("cobrado_bs")) or 0)) - (costo_now - (num(f.get("costo_pedidos_bs")) or 0))
+        for g in filas[idx + 1:]:
+            if g.get("tipo") in ("aporte", "retiro"):
+                cuenta += (num(g.get("monto_bs")) or 0) * (1 if g["tipo"] == "aporte" else -1)
+    vendidas = {}
+    for v in vend:
+        vendidas[v["pedido_id"]] = vendidas.get(v["pedido_id"], 0) + v["cantidad"]
+    camino, stock = [], []
+    for p in reales:
+        q = p["cantidad"] - vendidas.get(p["id"], 0)
+        if q <= 0 or not p["costo_unit_bs"]:
+            continue
+        x = {"pedido": p["id"], "producto": p["producto"], "unidades": q, "bs": round(q * p["costo_unit_bs"])}
+        (camino if p["etapa"] < 5 else stock).append(x)
+    hoy_bs = (cuenta or 0) + sum(x["bs"] for x in camino + stock)
+    return {"base": round(base), "cuenta": round(cuenta) if cuenta is not None else None,
+            "cuenta_desde": f"{filas[idx]['fecha']} {filas[idx].get('hora', '')}" if idx is not None else "",
+            "en_camino": camino, "en_stock": stock, "hoy": round(hoy_bs),
+            "invertido_acumulado": round(costo_now), "cobrado_acumulado": round(cobrado_now),
+            "movimientos": [{"fecha": f["fecha"], "hora": f.get("hora", ""), "tipo": f["tipo"], "bs": num(f.get("monto_bs")), "nota": f.get("nota", "")} for f in filas]}
+
+
 def main():
     D = leer_oficina()
     hoy = datetime.now(ZoneInfo("America/La_Paz"))
@@ -388,11 +426,12 @@ def main():
         "alertas": alertas or [],
     }
     out.update(extras(D, caz))
+    out["capital"] = capital(pedidos, out.get("ventas") or [])
     out["plan_venta"] = plan_venta(pedidos, out.get("ventas") or [], out.get("publicaciones") or [], hoy.strftime("%Y-%m-%d"))
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     json.dump(out, open(SALIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # los mismos datos de los gráficos para la oficina web (oficina/graficos.js, Santi 20/11); ya pasaron el filtro de la app
-    claves = ("etapa", "pedidos", "finanzas_productos", "ventas", "publicaciones", "plan_venta", "productos", "demanda", "demanda_serie",
+    claves = ("etapa", "pedidos", "finanzas_productos", "ventas", "publicaciones", "plan_venta", "capital", "productos", "demanda", "demanda_serie",
               "locales", "tiendas", "generado")
     graf = {k: out.get(k) for k in claves}
     graf["catalogos"] = [{"tienda": c["tienda"]} for c in out.get("catalogos", [])]

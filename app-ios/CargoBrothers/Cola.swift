@@ -14,6 +14,8 @@ enum Op: Codable, Hashable {
     case libreta(texto: String, tipo: String, vence: String)
     /// etapa del negocio fijada a mano: "1", "2", "3" o "auto"
     case etapaNegocio(String)
+    /// capital.csv (14/12): aporte, retiro o saldo_cuenta, con lo invertido y cobrado del momento
+    case capital(tipo: String, monto: Double, nota: String, costo: Double, cobrado: Double)
 }
 
 struct Pendiente: Codable, Identifiable, Hashable {
