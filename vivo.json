@@ -1,11 +1,16 @@
 {
  "ronda": {
-  "activa": false,
-  "quien": "PC de la casa",
-  "desde": "16:09",
-  "fecha": "2026-12-12",
-  "hasta": "16:15"
+  "activa": true,
+  "quien": "Mac (Santi)",
+  "desde": "12:28",
+  "fecha": "2026-12-14"
  },
- "actualizado": "2026-12-12 16:15",
- "agentes": {}
+ "actualizado": "2026-12-14 12:28",
+ "agentes": {
+  "wa": {
+   "estado": "trabajando",
+   "texto": "respuestas, seguimientos y grupo",
+   "hora": "12:28"
+  }
+ }
 }
