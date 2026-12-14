@@ -93,6 +93,9 @@ La oficina escucha la colección `vivo` de la base de datos del artefacto (herra
 - Al terminar: `vivo/_ronda` con `activa: false`. Mientras `activa` es false, la oficina muestra el estado de `actividad.csv`. La nube no tiene esa herramienta: no escribe en vivo.
 
 ## Publicar
-- Se publica en la misma URL con `file_path` = `oficina/index.html` y `files` con `datos.js`, `graficos-datos.js` (siempre), más los .js que cambiaron (`oficina3d.js`, `equipo.js`, `gerente.js`, `pantallas.js`, `archivo.js`, `mapa.js`, `graficos.js`), las capturas nuevas, los catálogos nuevos (`"catalogos/<archivo>": "oficina/catalogos/<archivo>"`), los mapas nuevos de `oficina/mapa/calles/` y las fotos de producto.
+- Se publica en la misma URL con `file_path` = `oficina/index.html` y `files` con `datos.js`, `graficos-datos.js` (siempre), más los .js que cambiaron (`tocable.js`, `oficina3d.js`, `equipo.js`, `gerente.js`, `pantallas.js`, `archivo.js`, `mapa.js`, `graficos.js`), las capturas nuevas, los catálogos nuevos (`"catalogos/<archivo>": "oficina/catalogos/<archivo>"`), los mapas nuevos de `oficina/mapa/calles/` y las fotos de producto.
 - Capacidades: `db` con la regla `{path: "", read: "view", write: "owner"}` y `user`. Ya quedan guardadas; en los republish normales no se pasan.
 - Las personas de Mixamo no se mandan ni se borran en las publicaciones de la ronda.
+
+
+**Gráficos tocables (Santi, 14/12):** `tocable.js` (se carga antes que los demás) hace que todo gráfico SVG se toque o se recorra con el mouse: línea que sigue al dedo y burbuja con los datos en grande que queda fija al soltar, igual que en la app. Un gráfico nuevo se registra con `TC.reg("x" | "xy" | "ang", puntos, extra)` y pone lo que devuelve dentro de su `<svg>`.

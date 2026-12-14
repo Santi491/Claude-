@@ -65,29 +65,20 @@
     if (o.area && d) g += `<path d="${d}L${X(pts.length - 1)},${Y(Math.max(lo, 0))}L${X(0)},${Y(Math.max(lo, 0))}Z" fill="${o.colLinea}" opacity=".14"/>`;
     g += `<path d="${d}" fill="none" stroke="${o.colLinea || C.verde}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
     if (o.bandera != null) g += `<text x="${X(o.bandera)}" y="${Y(pts[o.bandera].linea) - 8}" text-anchor="middle" font-size="16">🏁</text>`;
-    g += `<line class="gx" x1="0" x2="0" y1="${T}" y2="${H - B}" stroke="${C.gris}" stroke-dasharray="3 3" visibility="hidden"/><rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent"/>`;
-    TIPS[id] = { pts, X, W, L, R, txt: o.tip };
-    return `<div class="gn-chart"><svg viewBox="0 0 ${W} ${H}" data-gtip="${id}" role="img" aria-label="${e(o.aria || "gráfico por día")}">${g}</svg><div class="gr-tip"></div></div>`;
+    g += `<rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent"/>`;
+    const tc = TC.reg("x", pts.map((p, i) => Object.assign({ x: X(i) }, o.tip ? o.tip(p) : { t: dm(p.fecha) })), { y0: T, y1: H - B });
+    return `<div class="gn-chart"><svg viewBox="0 0 ${W} ${H}"${tc} role="img" aria-label="${e(o.aria || "gráfico por día")}">${g}</svg></div>`;
   }
-  document.addEventListener("pointermove", ev => {
-    const svg = ev.target.closest && ev.target.closest("svg[data-gtip]"); const all = document.querySelectorAll(".gn-host .gr-tip");
-    if (!svg) { all.forEach(t => t.style.display = "none"); document.querySelectorAll(".gn-host .gx").forEach(x => x.setAttribute("visibility", "hidden")); return; }
-    const t = TIPS[svg.dataset.gtip], r = svg.getBoundingClientRect(), sx = (ev.clientX - r.left) / r.width * t.W;
-    const i = t.pts.length === 1 ? 0 : Math.max(0, Math.min(t.pts.length - 1, Math.round((sx - t.L) / ((t.W - t.L - t.R) / (t.pts.length - 1)))));
-    const ln = svg.querySelector(".gx"); ln.setAttribute("x1", t.X(i)); ln.setAttribute("x2", t.X(i)); ln.setAttribute("visibility", "visible");
-    const tip = svg.parentElement.querySelector(".gr-tip"); tip.innerHTML = t.txt(t.pts[i]); tip.style.display = "block";
-    const box = svg.parentElement.getBoundingClientRect(); let left = ev.clientX - box.left + 14; if (left + 210 > box.width) left = ev.clientX - box.left - 220;
-    tip.style.left = left + "px"; tip.style.top = (ev.clientY - box.top + 12) + "px";
-  });
   function dona(partes, centro, sub) {
-    const tot = partes.reduce((s, p) => s + p.v, 0) || 1, R = 52, r = 36; let a = -Math.PI / 2, g = "";
+    const tot = partes.reduce((s, p) => s + p.v, 0) || 1, R = 52, r = 36; let a = -Math.PI / 2, g = ""; const tp = [];
     partes.filter(p => p.v > 0).forEach(p => {
+      tp.push({ a0: a, a1: a + p.v / tot * Math.PI * 2, t: String(p.n ?? "").replace(/<[^>]+>/g, ""), f: [["unidades", String(p.v), p.c], ["del total", Math.round(p.v / tot * 100) + " %", p.c]] });
       const b = a + p.v / tot * Math.PI * 2 - 0.04, big = b - a > Math.PI ? 1 : 0, P = (rad, an) => `${60 + rad * Math.cos(an)},${60 + rad * Math.sin(an)}`;
       g += partes.filter(x => x.v > 0).length === 1 ? `<circle cx="60" cy="60" r="${(R + r) / 2}" fill="none" stroke="${p.c}" stroke-width="${R - r}"/>`
         : `<path d="M${P(R, a)}A${R},${R} 0 ${big} 1 ${P(R, b)}L${P(r, b)}A${r},${r} 0 ${big} 0 ${P(r, a)}Z" fill="${p.c}"/>`;
       a = b + 0.04;
     });
-    return `<svg viewBox="0 0 120 120" class="gn-dona" aria-hidden="true">${g}<text x="60" y="62" text-anchor="middle" fill="${C.ink}" font-size="26" font-weight="700">${centro}</text><text x="60" y="80" text-anchor="middle" fill="${C.gris}" font-size="10">${sub}</text></svg>`;
+    return `<svg viewBox="0 0 120 120" class="gn-dona" aria-hidden="true"${TC.reg("ang", tp, { cx: 60, cy: 60 })}>${g}<text x="60" y="62" text-anchor="middle" fill="${C.ink}" font-size="26" font-weight="700">${centro}</text><text x="60" y="80" text-anchor="middle" fill="${C.gris}" font-size="10">${sub}</text></svg>`;
   }
   const barraApilada = (piezas, alto = 26) => { const t = piezas.reduce((s, p) => s + p.v, 0) || 1; return `<div class="gn-apil" style="height:${alto}px">${piezas.filter(p => p.v > 0).map(p => `<span style="flex:${p.v / t};background:${p.c}${p.op ? `;opacity:${p.op}` : ""}">${p.et && p.v / t > 0.07 ? p.et : ""}</span>`).join("")}</div>`; };
   const ley = items => `<div class="gn-ley">${items.map(([t, c]) => `<span><i style="background:${c}"></i>${e(t)}</span>`).join("")}</div>`;
@@ -102,7 +93,7 @@
     for (let i = 0; i <= n; i++) { const d = sumar(ini, i), cob = vs.filter(v => v.fecha === d).reduce((s, v) => s + (v.cobrado_bs ?? (v.precio_bs || 0) * v.cantidad) - (v.comision_bs || 0), 0); acum += cob; out.push({ fecha: d, barra: cob, linea: acum }); }
     return out;
   }
-  const grafVentas = (p, alto) => { const s = serieVentas(p), b = s.findIndex(x => x.linea >= 0); return svgDias(s, { alto, cero: "recuperado lo invertido", colLinea: C.verde, bandera: b >= 0 ? b : null, aria: "Ventas y ganancia acumulada por día", tip: x => `<b>${dm(x.fecha)}</b><br>cobrado ${bs(x.barra)}<br>acumulado <span style="color:${x.linea >= 0 ? C.verde : C.rojo}">${bs(x.linea)}</span>` }); };
+  const grafVentas = (p, alto) => { const s = serieVentas(p), b = s.findIndex(x => x.linea >= 0); return svgDias(s, { alto, cero: "recuperado lo invertido", colLinea: C.verde, bandera: b >= 0 ? b : null, aria: "Ventas y ganancia acumulada por día", tip: x => ({ t: dm(x.fecha), f: [["cobrado ese día", bs(x.barra), C.br], ["acumulado", bs(x.linea), x.linea >= 0 ? C.verde : C.rojo]] }) }); };
   function resumenVentas(p) {
     const c = costoUnit(p), vs = ventasDe(p).filter(v => v.estado === "vendida"), gan = vs.reduce((s, v) => s + (ganancia(v, c) || 0), 0);
     return { c, vs, gan, cob: vs.reduce((s, v) => s + (v.cobrado_bs ?? (v.precio_bs || 0) * v.cantidad), 0), com: vs.reduce((s, v) => s + (v.comision_bs || 0), 0), u: vs.reduce((s, v) => s + v.cantidad, 0) };
@@ -163,7 +154,7 @@
   function grafAnuncio(a, alto) {
     const s = serieAnuncio(a); if (s.length < 2) return `<p class="eq-note">El gráfico aparece cuando Marketplace anote los clics de un segundo día.</p>`;
     const mc = Math.max(1, ...s.map(x => x.linea)), mm = Math.max(1, ...s.map(x => x.m)); s.forEach(x => x.barra = x.m / mm * mc * 0.6);
-    return svgDias(s, { alto, minHi: 5, area: true, colLinea: C.br, colBarra: C.verde, aria: "Clics y mensajes del anuncio por día", tip: x => `<b>${dm(x.fecha)}</b><br>${f0(x.linea)} clics acumulados<br>${f0(x.m)} mensajes nuevos` }) + ley([["clics acumulados", C.br], ["mensajes nuevos", C.verde]]);
+    return svgDias(s, { alto, minHi: 5, area: true, colLinea: C.br, colBarra: C.verde, aria: "Clics y mensajes del anuncio por día", tip: x => ({ t: dm(x.fecha), f: [["clics acumulados", f0(x.linea), C.br], ["mensajes nuevos", f0(x.m), C.verde]] }) }) + ley([["clics acumulados", C.br], ["mensajes nuevos", C.verde]]);
   }
   function rivales(p, d = 30) {
     const desde = sumar(HOY, -d), t = ((G.locales || {})[p] || []).filter(l => l.bs != null && l.fecha >= desde && !/otra ciudad/.test(l.estado) && (l.src === "mkt" || l.cuenta))
@@ -180,7 +171,8 @@
     if (c != null) g += `<line x1="${L}" x2="${W - R}" y1="${Y(c)}" y2="${Y(c)}" stroke="${C.rojo}" stroke-dasharray="4 4"/><text x="${L + 4}" y="${Y(c) + 15}" fill="${C.rojo}" font-size="11">nuestro costo ${bs(c)}</text>`;
     r.forEach(x => g += `<circle cx="${X(x.fecha)}" cy="${Y(x.bs)}" r="6" fill="${x.tipo === "Marketplace" ? C.gris : C.ambar}" opacity=".85"><title>${e(x.quien)} · ${dm(x.fecha)} · ${bs(x.bs)}</title></circle>`);
     if (n) g += `<line x1="${L}" x2="${W - R}" y1="${Y(n[0])}" y2="${Y(n[0])}" stroke="${C.br}" stroke-width="3"/><text x="${W - R - 4}" y="${Y(n[0]) - 7}" text-anchor="end" fill="${C.br}" font-size="12" font-weight="700">${n[1]} ${bs(n[0])}</text>`;
-    return `<div class="gn-chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Nuestro precio contra la competencia">${g}</svg></div>` + ley([["Marketplace", C.gris], ["Tiendas", C.ambar], ["nuestro precio", C.br], ["nuestro costo", C.rojo]]);
+    const tc = TC.reg("xy", r.map(x => ({ x: X(x.fecha), y: Y(x.bs), r: 6, t: x.quien, f: [["precio", bs(x.bs), x.tipo === "Marketplace" ? C.gris : C.ambar], ["visto el", dm(x.fecha), C.gris], ...(n ? [["nuestro precio", bs(n[0]), C.br]] : []), ...(c != null ? [["diferencia con el nuestro", n ? (x.bs - n[0] >= 0 ? "+" : "−") + bs(Math.abs(x.bs - n[0])) : "—", x.bs < (n ? n[0] : 0) ? C.rojo : C.verde]] : [])] })));
+    return `<div class="gn-chart"><svg viewBox="0 0 ${W} ${H}"${tc} role="img" aria-label="Nuestro precio contra la competencia">${g}</svg></div>` + ley([["Marketplace", C.gris], ["Tiendas", C.ambar], ["nuestro precio", C.br], ["nuestro costo", C.rojo]]);
   }
   function tarjetaCompetencia(p, det) {
     const r = rivales(p, det ? 45 : 30).sort((a, b) => a.bs - b.bs), n = precioNuestro(p);
@@ -251,7 +243,8 @@
     g += `<text x="${W - R}" y="${H - 8}" text-anchor="end" fill="${C.gris}" font-size="11">se vende más rápido →</text>`;
     l.forEach(o => { const r = Math.sqrt(Math.min(Math.max(o.t, 1), 14)) * 5; g += `<circle cx="${X(o.x)}" cy="${Y(o.p.margen)}" r="${r}" fill="${colRec(o.p.recomendacion)}" opacity=".7"><title>${e(o.p.producto)} · margen ${pct(o.p.margen)} · ${o.t} precios en Cbba · ${e(o.p.recomendacion)}</title></circle>`;
       if (!nombres || nombres.has(o.p.producto)) g += `<text x="${X(o.x) + r + 3}" y="${Y(o.p.margen) + 4}" fill="${C.ink}" font-size="11" font-weight="600">${e(corto(o.p.producto))}</text>`; });
-    return `<div class="gn-chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Mapa de oportunidades: margen contra rapidez de venta">${g}</svg></div>`;
+    const tc = TC.reg("xy", l.map(o => ({ x: X(o.x), y: Y(o.p.margen), r: Math.sqrt(Math.min(Math.max(o.t, 1), 14)) * 5, t: o.p.producto, f: [["margen", pct(o.p.margen), colRec(o.p.recomendacion)], ["se vende", String(Math.round(o.x * 10) / 10), C.br], ["precios en Cbba", String(o.t), C.gris], ["recomendación", o.p.recomendacion || "—", colRec(o.p.recomendacion)]] })));
+    return `<div class="gn-chart"><svg viewBox="0 0 ${W} ${H}"${tc} role="img" aria-label="Mapa de oportunidades: margen contra rapidez de venta">${g}</svg></div>`;
   }
   function tabOport(det) {
     const todas = oport(); if (!todas.length) return vacio("Falta la demanda de Marketplace para dibujarlo.");

@@ -36,7 +36,7 @@
 
   /* ---------- Gráficos SVG ---------- */
   const niceMax = v => { if (v <= 0) return 1; const p = Math.pow(10, Math.floor(Math.log10(v))), k = v / p; return (k <= 1 ? 1 : k <= 2 ? 2 : k <= 5 ? 5 : 10) * p; };
-  function svgWrap(W, H, body, label) { return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label || "")}" preserveAspectRatio="xMidYMid meet">${body}</svg>`; }
+  function svgWrap(W, H, body, label, tc) { return `<svg viewBox="0 0 ${W} ${H}"${tc || ""} role="img" aria-label="${esc(label || "")}" preserveAspectRatio="xMidYMid meet">${body}</svg>`; }
   function axes(W, H, L, T, R, B, max, fmtY) {
     let s = "";
     for (let i = 0; i <= 4; i++) {
@@ -64,7 +64,9 @@
       s += `<text x="${L + i * gw + gw / 2}" y="${H - 12}" text-anchor="middle" class="ax">${dm(lab)}</text>`;
     });
     if (o.limit) { const y = H - B - (H - T - B) * o.limit / max; s += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="${C.red}" stroke-dasharray="6 5" stroke-width="1.5"/><text x="${W - R}" y="${y - 5}" text-anchor="end" class="ax" fill="${C.red}">límite ${o.limit}/día</text>`; }
-    return svgWrap(W, H, s, o.label);
+    s += `<rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent"/>`;
+    const tc = TC.reg("x", labels.map((lab, i) => ({ x: L + i * gw + gw / 2, t: dm(lab), f: series.map(se => [se.name, se.values[i] == null ? "sin registro" : String(se.values[i]), se.color]) })), { y0: T, y1: H - B });
+    return svgWrap(W, H, s, o.label, tc);
   }
   function lines(labels, series, o) {
     o = o || {}; const W = o.w || 640, H = o.h || 220, L = 52, R = 14, T = 14, B = 30;
@@ -83,20 +85,24 @@
       s += `<path d="${d}" fill="none" stroke="${se.color}" stroke-width="2.5" stroke-linejoin="round"${se.dash ? ' stroke-dasharray="6 5"' : ""}/>`;
       pts.forEach((p, i) => { if (p) s += `<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="${se.color}"><title>${esc(se.name)} · ${dm(labels[i])}: ${se.values[i]}</title></circle>`; });
     });
-    return svgWrap(W, H, s, o.label);
+    s += `<rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent"/>`;
+    const fy = o.fmtY || (x => x.toFixed(2));
+    const tc = TC.reg("x", labels.map((lab, i) => ({ x: X(i), t: dm(lab), f: series.map(se => [se.name, se.values[i] == null ? "—" : fy(se.values[i]), se.color]) })), { y0: T, y1: H - B });
+    return svgWrap(W, H, s, o.label, tc);
   }
   function donut(parts, center, sub) {
     const tot = parts.reduce((a, p) => a + p.value, 0) || 1, R = 70, r = 46, cx = 90, cy = 90;
-    let a0 = -Math.PI / 2, s = "";
+    let a0 = -Math.PI / 2, s = ""; const tp = [];
     parts.forEach(p => {
       const a1 = a0 + 2 * Math.PI * p.value / tot, big = a1 - a0 > Math.PI ? 1 : 0;
       const P = (a, rr) => `${(cx + rr * Math.cos(a)).toFixed(2)} ${(cy + rr * Math.sin(a)).toFixed(2)}`;
       if (p.value === tot) s += `<circle cx="${cx}" cy="${cy}" r="${(R + r) / 2}" fill="none" stroke="${p.color}" stroke-width="${R - r}"><title>${esc(p.label)}: ${p.value}</title></circle>`;
       else s += `<path d="M${P(a0, R)}A${R} ${R} 0 ${big} 1 ${P(a1, R)}L${P(a1, r)}A${r} ${r} 0 ${big} 0 ${P(a0, r)}Z" fill="${p.color}"><title>${esc(p.label)}: ${p.value}</title></path>`;
+      if (p.value > 0) tp.push({ a0, a1, t: p.label, f: [["cantidad", String(p.value), p.color], ["del total", Math.round(p.value / tot * 100) + " %", p.color]] });
       a0 = a1;
     });
     s += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" class="big">${esc(center)}</text><text x="${cx}" y="${cy + 24}" text-anchor="middle" class="ax">${esc(sub || "")}</text>`;
-    return `<div class="gp-donut">${svgWrap(180, 180, s, sub)}<ul>${parts.map(p => `<li><i style="background:${p.color}"></i>${esc(p.label)}<b>${p.value}</b></li>`).join("")}</ul></div>`;
+    return `<div class="gp-donut">${svgWrap(180, 180, s, sub, TC.reg("ang", tp, { cx, cy }))}<ul>${parts.map(p => `<li><i style="background:${p.color}"></i>${esc(p.label)}<b>${p.value}</b></li>`).join("")}</ul></div>`;
   }
   function funnel(steps) {
     const max = Math.max(1, ...steps.map(s => s.value));

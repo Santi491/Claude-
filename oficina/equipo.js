@@ -364,10 +364,9 @@
       const li = x.v.map((v, i) => v != null ? i : -1).filter(i => i >= 0).pop();
       if (li != null) g += `<text x="${Math.min(X(li) + 8, W - R - 4)}" y="${Y(x.v[li]) - 8}" text-anchor="${X(li) + 60 > W ? "end" : "start"}" fill="${C.ink}" font-size="11" font-family="IBM Plex Mono">${fmt(x.v[li])}</text>`;
     });
-    g += `<line class="gr-x" x1="0" x2="0" y1="${T}" y2="${H - B}" stroke="${C.muted}" stroke-width="1" stroke-dasharray="3 3" visibility="hidden"/>`;
     g += `<rect class="gr-hit" x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent"/>`;
     return `<div class="gr-legend">${s.map(x => `<span><i style="background:${x.col}"></i>${x.lbl}</span>`).join("")}</div>
-      <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Precios por día de ${esc(p.name)} en bolivianos" data-gr="${esc(p.name)}">${g}</svg><div class="gr-tip"></div>
+      <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Precios por día de ${esc(p.name)} en bolivianos" ${TC.reg("x", ds.map((d, i) => ({ x: X(i), t: fechaCorta(d), f: s.map(x => [x.k === "local" ? "Cochabamba (último visto)" : "Puesto · eBay " + x.k, x.v[i] == null ? "—" : "Bs " + fmt(x.v[i]), x.col]) })), { y0: T, y1: H - B })}>${g}</svg>
       <p class="eq-note">En bolivianos por unidad. El costo puesto suma eBay (con envío en EE.UU.), el courier más barato para ${S.qty} unidades y el dólar de cada día. El precio local es el más bajo visto que cuenta (se mantiene hasta el siguiente dato).</p>
       <table class="gr-table"><thead><tr><th>Día</th>${s.map(x => `<th>${x.k === "local" ? "Local" : "eBay " + x.k}</th>`).join("")}</tr></thead><tbody>${ds.map((d, i) => `<tr><td>${fechaCorta(d)}</td>${s.map(x => `<td>${fmt(x.v[i])}</td>`).join("")}</tr>`).reverse().join("")}</tbody></table>`;
   }
@@ -390,20 +389,6 @@
   window.abrirGraficos = function (prod) { if (prod) grSel = prod; abrir(renderGraf()); };
   document.addEventListener("click", e => { const b = e.target.closest("#pGraf [data-grsel]"); if (b) { grSel = b.dataset.grsel; renderGraf(); el2top(); } });
   const el2top = () => { const b = document.querySelector("#pGraf .eq-body"); if (b) b.scrollTop = 0; };
-  // hover: línea vertical y valores del día más cercano
-  document.addEventListener("pointermove", e => {
-    const svg = e.target.closest && e.target.closest("#pGraf svg[data-gr]"); const tip = document.querySelector("#pGraf .gr-tip"); if (!tip) return;
-    if (!svg) { tip.style.display = "none"; const x = document.querySelector("#pGraf .gr-x"); if (x) x.setAttribute("visibility", "hidden"); return; }
-    const p = P.find(x => x.name === svg.dataset.gr), { ds, s } = series(p); s[2].v = arrastrar(s[2].v);
-    const r = svg.getBoundingClientRect(), W = 760, L = 62, R = 16, sx = (e.clientX - r.left) / r.width * W;
-    const i = ds.length === 1 ? 0 : Math.max(0, Math.min(ds.length - 1, Math.round((sx - L) / ((W - L - R) / (ds.length - 1)))));
-    const xi = L + (ds.length === 1 ? (W - L - R) / 2 : i * (W - L - R) / (ds.length - 1));
-    const ln = svg.querySelector(".gr-x"); ln.setAttribute("x1", xi); ln.setAttribute("x2", xi); ln.setAttribute("visibility", "visible");
-    tip.innerHTML = `<b>${fechaCorta(ds[i])}</b><br>` + s.map(x => `<span style="color:${x.col}">●</span> ${x.k === "local" ? "Local" : "eBay " + x.k}: ${x.v[i] == null ? "—" : "Bs " + fmt(x.v[i])}`).join("<br>");
-    const box = svg.parentElement.getBoundingClientRect(); tip.style.display = "block";
-    let left = e.clientX - box.left + 14; if (left + 200 > box.width) left = e.clientX - box.left - 210; tip.style.left = left + "px"; tip.style.top = (e.clientY - box.top + 12) + "px";
-  });
-
   /* ---------- pantallas de los agentes nuevos ---------- */
   const F = D.finanzas || {}, DM = D.demanda || {};
   const bs = v => v == null ? "—" : `Bs ${fmt(v)}`;

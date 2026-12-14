@@ -105,7 +105,7 @@
       const li = s.v.map((v, i) => v != null ? i : -1).filter(i => i >= 0).pop();
       if (li != null && !s.dash) g += `<text x="${Math.min(X(li) + 8, W - R - 2)}" y="${Y(s.v[li]) - 9}" text-anchor="${X(li) > W - 90 ? "end" : "start"}" fill="${C.ink}" font-size="12" font-family="IBM Plex Mono">${unidad}${fmt(s.v[li], dec)}</text>`;
     });
-    return `<div class="ps-legend">${series.map(s => `<span><i style="background:${s.col}${s.dash ? ";height:2px;vertical-align:3px" : ""}"></i>${esc(s.lbl)}</span>`).join("")}</div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico de precios por día">${g}</svg>`;
+    return `<div class="ps-legend">${series.map(s => `<span><i style="background:${s.col}${s.dash ? ";height:2px;vertical-align:3px" : ""}"></i>${esc(s.lbl)}</span>`).join("")}</div><svg viewBox="0 0 ${W} ${H}"${TC.reg("x", dias.map((d, i) => ({ x: X(i), t: fechaCorta(d), f: series.map(s => [s.lbl, s.v[i] == null ? "—" : unidad + fmt(s.v[i], dec), s.col]) })), { y0: T, y1: H - B })} role="img" aria-label="Gráfico de precios por día">${g}<rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent"/></svg>`;
   }
   const avg = a => { const v = a.filter(x => x != null); return v.length ? v.reduce((s, x) => s + x, 0) / v.length : null; };
 
