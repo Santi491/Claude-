@@ -35733,8 +35733,8 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Confirma la guía y el courier de los 3 kits Corsair: FedEx muestra una entrega del 10/12 que no coincide",
-   "por_que": "Sin eso Pedidos no puede seguirlos y Finanzas no cierra el costo del pedido",
+   "texto": "Avisa cuando la señora despache los 3 kits Corsair a Bolivia",
+   "por_que": "Están en su casilla de Doral desde el 10/12 (comprados el 06/12); con tu aviso Pedidos los pasa a en camino",
    "accion": "pedido"
   },
   {
@@ -35748,7 +35748,7 @@
    "accion": "venta"
   }
  ],
- "recomendaciones_cuando": "2026-12-14 13:00",
+ "recomendaciones_cuando": "2026-12-14 13:25",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
