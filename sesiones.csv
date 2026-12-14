@@ -354,3 +354,4 @@ fecha,quien,tipo,inicio,fin,estado,nota
 2026-12-12,pc,ronda ligera,16:08,16:15,alerta,"Oficina regenerada pero NO publicada (publish_files sin permiso de lectura de la carpeta); falta publicar desde la Mac o con /add-dir. Resto ok: WA, Messenger, pedidos, analista, finanzas, gerente"
 2026-12-12,raspberry,vigilante,16:30,16:30,alerta,la ronda de las 16:00 terminó a medias
 2026-12-12,gerente,informe,20:15,20:16,ok,Informe 20:00 del 12/12 subido a Drive; 4 tareas de rutina; RTX 4060 sin vender
+2026-12-13,gerente,informe,20:15,20:16,ok,Resumen semanal 07-13/12 subido a Drive; RTX 4060 sin vender; 4 tareas nuevas
