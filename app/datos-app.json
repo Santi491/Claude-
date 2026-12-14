@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14 12:45",
+ "generado": "2026-12-14 12:47",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -477,7 +477,7 @@
     "en Cochabamba",
     "entregado"
    ],
-   "fecha_compra": "2026-12-13",
+   "fecha_compra": "2026-12-06",
    "actualizado": "2026-12-14 13:05",
    "tienda": "eBay",
    "courier": "A",
@@ -2224,6 +2224,22 @@
  ],
  "equipo": [
   {
+   "agente": "pedidos",
+   "nombre": "Pedidos",
+   "acciones": 10,
+   "serie": [
+    1,
+    1,
+    2,
+    2,
+    1,
+    0,
+    3
+   ],
+   "ultima": "Kits Corsair DDR5: Santi pasó la fecha real de compra, 06/12 a las 15:17 (antes estaba 13/12)",
+   "cuando": "2026-12-14 13:15"
+  },
+  {
    "agente": "gerente",
    "nombre": "Gerente",
    "acciones": 19,
@@ -2302,22 +2318,6 @@
    ],
    "ultima": "Lunes 14/12 (Mac, ronda mañana): sin venta ni reserva de la RTX 4060 (Santi no avisó). Stock: 1 u RTX a costo Bs 4.550; 3 kits Corsair en camino (costo Bs 14.532, sin courier). Cobrado Bs 12.000, invertido Bs 29.702 (inc",
    "cuando": "2026-12-14 12:38"
-  },
-  {
-   "agente": "pedidos",
-   "nombre": "Pedidos",
-   "acciones": 8,
-   "serie": [
-    1,
-    1,
-    2,
-    2,
-    1,
-    0,
-    1
-   ],
-   "ultima": "Ronda mañana (Mac): real-4 (3 kits DDR5, comprado 13/12) rastreado: FedEx muestra entrega 10/12 en Doral con fecha anterior a la compra, no coincide; 17track sin resultado. Estado sin cambio (comprado), anotado para Sant",
-   "cuando": "2026-12-14 12:36"
   },
   {
    "agente": "wa",
@@ -10860,6 +10860,16 @@
    "vence": "2026-12-15",
    "estado": "abierta",
    "cerrado": ""
+  },
+  {
+   "id": "141",
+   "fecha": "2026-12-14",
+   "tipo": "dato",
+   "fuente": "santi",
+   "resumen": "14/12 13:00: los 3 kits Corsair DDR5 (real-4) son de la guía FedEx cargada; llegaron el 10/12 a la casilla del courier A (Doral, Miami). Courier A, USD 10 c/u. Falta solo la fecha exacta de compra (anterior al 10/12). Avisar a Santi a los 7 días si no dijo que salió a Bolivia.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
@@ -15157,7 +15167,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-14 12:41",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-14 12:45"
+  "armado": "2026-12-14 12:47"
  },
  "clientes": [
   {
@@ -34387,6 +34397,13 @@
    "tipo": "compromiso",
    "resumen": "Recordar a Santi decisiones pendientes: objetivos 14-20/12 (13-4), Ofertas de la semana (12-07-6) y confirmar guia/courier de los kits (real-4)",
    "vence": "2026-12-15",
+   "fecha": "2026-12-14"
+  },
+  {
+   "id": "141",
+   "tipo": "dato",
+   "resumen": "14/12 13:00: los 3 kits Corsair DDR5 (real-4) son de la guía FedEx cargada; llegaron el 10/12 a la casilla del courier A (Doral, Miami). Courier A, USD 10 c/u. Falta solo la fecha exacta de compra (anterior al 10/12). Avisar a Santi a los 7 días si no dijo que salió a Bolivia.",
+   "vence": "",
    "fecha": "2026-12-14"
   }
  ],
