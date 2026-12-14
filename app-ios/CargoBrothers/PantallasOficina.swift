@@ -277,6 +277,7 @@ struct AppPanel: View {
                         }
                         .chartYScale(domain: .automatic(includesZero: false))
                         .chartXAxis { AxisMarks(values: .automatic(desiredCount: 5)) }
+                        .tocable(categoria: { k in s.last(where: { F.dia($0.fecha) == k }).map { p in Lectura(k, [("USDT", F.num(p.valor), Tema.bronce), ("Oficial", F.num(p.oficial), Tema.gris)]) } })
                         .frame(height: 170)
                     }
                 } else { Esqueleto() }

@@ -36,6 +36,17 @@ struct GraficoPrecio: View {
                     }
                     .chartYScale(domain: .automatic(includesZero: false))
                     .chartXAxis { AxisMarks(values: .automatic(desiredCount: 4)) { _ in AxisGridLine(); AxisValueLabel(format: .dateTime.day().month(.defaultDigits)) } }
+                    .tocable(fechas: tramo.map { fecha($0.fecha) }) { f in
+                        guard let x = tramo.first(where: { fecha($0.fecha) == f }) else { return nil }
+                        func t(_ v: Double?) -> String { guard let v = bs(v) else { return "—" }; return verBs ? F.bs(v) : F.usd(v) }
+                        var filas = [("eBay nuevo", t(x.nuevo), Tema.bronce), ("eBay usado", t(x.usado), Tema.bronce.opacity(0.45))]
+                        if verBs {
+                            let previo = tramo.filter { $0.fecha <= x.fecha }.last(where: { local($0) != nil })
+                            let txt = previo.flatMap { q in local(q).map { F.bs($0) + (q.fecha == x.fecha ? "" : " (\(F.dia(q.fecha)))") } } ?? "—"
+                            filas.append(("Cochabamba", txt, Tema.verde))
+                        }
+                        return Lectura(F.dia(x.fecha), filas)
+                    }
                     .frame(height: 200)
                     HStack(spacing: 12) {
                         Label("eBay nuevo", systemImage: "circle.fill").foregroundStyle(Tema.bronce)

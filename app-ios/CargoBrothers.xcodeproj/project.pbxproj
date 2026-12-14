@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		024D314FECBD41121D26B449 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C6273E57DB7F514097317CA /* App.swift */; };
+		02F77E61D618CA09CA539B82 /* Tocable.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2119375EA1812EAD54E5C13 /* Tocable.swift */; };
 		050F0AED04949A6C445E6F64 /* Widgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBF8BDB7D79BE27222FE55F7 /* Widgets.swift */; };
 		0A7B89741B6B675668827CE1 /* Apariencia.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC9477CD72D4D139BF79BD62 /* Apariencia.swift */; };
 		16BFA7EA601E083AA56AFB6C /* Modelo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1229FF333DB2EDEE5619D0DE /* Modelo.swift */; };
@@ -127,6 +128,7 @@
 		BB04B8EF0EE76840DB01B130 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
 		BEF81893D5F19E454303E8E1 /* Comportamiento.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Comportamiento.swift; sourceTree = "<group>"; };
 		C1E7BC6E4A520F297C8E5938 /* cb-decision.caf */ = {isa = PBXFileReference; path = "cb-decision.caf"; sourceTree = "<group>"; };
+		C2119375EA1812EAD54E5C13 /* Tocable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tocable.swift; sourceTree = "<group>"; };
 		C6AEA9DBDF1CBE0B8A546027 /* Bienvenida.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bienvenida.swift; sourceTree = "<group>"; };
 		CFDD41044CA17447A60A6FED /* cb-ronda.caf */ = {isa = PBXFileReference; path = "cb-ronda.caf"; sourceTree = "<group>"; };
 		D7BD44D0FC4004978F31E952 /* CargoBrothers.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CargoBrothers.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -222,6 +224,7 @@
 				0B6D9B5CE241FCCBB0486B75 /* PantallasOficina.swift */,
 				6B85EC49E114571E35BAB5B5 /* PedidosView.swift */,
 				AB966AC3E3A469EA59DF573A /* PreciosView.swift */,
+				C2119375EA1812EAD54E5C13 /* Tocable.swift */,
 				2C2A15194E2CC3B99416EB40 /* VentasView.swift */,
 				E055386B3C14F3F8100EA3BB /* VentaView.swift */,
 				2039539F66FCD6E92726F1C7 /* Sonidos */,
@@ -414,6 +417,7 @@
 				B8644EEA6FED254B50CA4E3A /* Personas3D.swift in Sources */,
 				314806A88F36DBF1740EE171 /* PreciosView.swift in Sources */,
 				C3F96E9156DDB072B5DC4DFE /* Relojes3D.swift in Sources */,
+				02F77E61D618CA09CA539B82 /* Tocable.swift in Sources */,
 				22BAB56C8D0DB99F575D74B8 /* VentaView.swift in Sources */,
 				EB0B203E00434695642F5CFF /* VentasView.swift in Sources */,
 			);

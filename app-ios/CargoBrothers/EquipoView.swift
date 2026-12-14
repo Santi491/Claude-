@@ -197,7 +197,9 @@ struct AgenteView: View {
                         BarMark(x: .value("día", F.dia(x.fecha)), y: .value("n", x.respuestas)).foregroundStyle(Tema.bronce.opacity(0.5))
                         BarMark(x: .value("día", F.dia(x.fecha)), y: .value("n", x.con_precio)).foregroundStyle(Tema.verde)
                     }
-                    .chartXAxis(.hidden).frame(height: 110)
+                    .chartXAxis(.hidden)
+                    .tocable(categoria: { k in s.last(where: { F.dia($0.fecha) == k }).map { x in Lectura(k, [("respuestas", "\(Int(x.respuestas))", Tema.bronce), ("con precio", "\(Int(x.con_precio))", Tema.verde)]) } })
+                    .frame(height: 110)
                     Text("Últimos \(s.count) días: del \(F.dia(s.first?.fecha ?? "")) al \(F.dia(s.last?.fecha ?? ""))").font(.caption2).foregroundStyle(Tema.gris)
                     HStack(spacing: 12) { Label("respuestas", systemImage: "square.fill").foregroundStyle(Tema.bronce.opacity(0.6)); Label("con precio", systemImage: "square.fill").foregroundStyle(Tema.verde) }.font(.caption2)
                 }

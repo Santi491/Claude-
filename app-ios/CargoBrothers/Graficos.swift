@@ -383,6 +383,11 @@ struct GraficoAnuncio: View {
         }
         .chartYAxis(.hidden)
         .chartXAxis { AxisMarks(values: .stride(by: .day, count: max(s.count / 4, 1))) { v in AxisGridLine(); AxisValueLabel { if let f = v.as(Date.self) { Text(F.dia(G.s(f))) } } } }
+        .si(alto > 160) { $0.tocable(fechas: s.map(\.fecha)) { f in
+            guard let k = s.firstIndex(where: { $0.fecha == f }) else { return nil }
+            let x = s[k], antes = k > 0 ? s[k - 1].clics : 0
+            return Lectura(F.dia(G.s(f)), [("clics en total", "\(Int(x.clics))", Tema.bronce), ("clics ese día", "\(Int(x.clics - antes))", Tema.bronce.opacity(0.6)), ("mensajes nuevos", "\(Int(x.nuevos))", Tema.verde)])
+        } }
         .frame(height: alto)
     }
 }
@@ -419,6 +424,8 @@ struct ResumenAnuncios: View {
             }
             .chartForegroundStyleScale(["clics": Tema.bronce, "mensajes": Tema.verde])
             .chartLegend(position: .bottom)
+            .tocable(fila: { k in lista.first(where: { "\($0.n) · \(G.corto($0.producto))" == k }).map { a in
+                Lectura("Anuncio \(a.n) · \(a.producto)", [("clics", "\(a.clics)", Tema.bronce), ("mensajes", "\(a.mensajes)", Tema.verde), ("preguntan", a.clics > 0 ? F.pct(Double(a.mensajes) / Double(a.clics) * 100) : "—", Tema.verde), ("días en línea", "\(a.diasEnLinea)", Tema.gris)]) } })
             .frame(height: CGFloat(max(lista.count, 2)) * 52 + 30)
             Text("\(lista.filter(\.activo).count) en línea · \(lista.reduce(0) { $0 + $1.clics }) clics y \(lista.reduce(0) { $0 + $1.mensajes }) mensajes en total").font(.caption).foregroundStyle(Tema.gris)
         }
@@ -447,7 +454,13 @@ struct AnuncioDetalle: View {
                         Chart(precios, id: \.0) { x in
                             LineMark(x: .value("día", x.0, unit: .day), y: .value("Bs", x.1)).interpolationMethod(.stepEnd).foregroundStyle(Tema.bronce)
                             PointMark(x: .value("día", x.0, unit: .day), y: .value("Bs", x.1)).foregroundStyle(Tema.bronce)
-                        }.frame(height: 150)
+                        }
+                        .tocable(fechas: precios.map(\.0)) { f in
+                            guard let k = precios.firstIndex(where: { $0.0 == f }) else { return nil }
+                            let antes = k > 0 ? precios[k - 1].1 : nil
+                            return Lectura(F.dia(G.s(f)), [("precio", F.bs(precios[k].1), Tema.bronce)] + (antes.map { a in [("cambio", (precios[k].1 - a >= 0 ? "+" : "−") + F.bs(abs(precios[k].1 - a)), precios[k].1 < a ? Tema.rojo : Tema.verde)] } ?? []))
+                        }
+                        .frame(height: 150)
                     }
                 }
                 if let d = store.datos { TarjetaCompetencia(d: d, producto: a.producto) }
@@ -511,6 +524,13 @@ struct GraficoCompetencia: View {
         .chartYScale(domain: lo...max(hi, lo + 1))
         .chartYAxis { AxisMarks { v in AxisGridLine(); AxisValueLabel { if let n = v.as(Double.self) { Text(G.miles(n)) } } } }
         .chartLegend(position: .bottom)
+        .si(alto > 200) { $0.tocable(fechas: Array(Set(r.map { Calendar.current.startOfDay(for: $0.fecha) })).sorted()) { f in
+            let del = r.filter { Calendar.current.isDate($0.fecha, inSameDayAs: f) }.sorted { $0.bs < $1.bs }
+            guard !del.isEmpty else { return nil }
+            var filas = del.prefix(5).map { ($0.quien.isEmpty ? $0.tipo : $0.quien, F.bs($0.bs), $0.tipo == "Tiendas" ? Tema.ambar : Tema.gris) }
+            if let n = nuestro { filas.append(("nosotros", F.bs(n.0), Tema.bronce)) }
+            return Lectura("\(F.dia(G.s(f))) · \(del.count) precio\(del.count == 1 ? "" : "s")", filas)
+        } }
         .frame(height: alto)
     }
 }
@@ -599,6 +619,9 @@ struct GraficoOportunidades: View {
         .chartXScale(domain: 0...maxX).chartYScale(domain: lo...hi)
         .chartXAxis { AxisMarks { AxisGridLine() } }
         .chartXAxisLabel("se vende más rápido →").chartYAxisLabel("margen %")
+        .si(alto > 300) { $0.modifier(TocablePunto(puntos: lista, xy: { ($0.rapidez, max($0.p.margen ?? 0, lo + 1)) }, lectura: { x in
+            Lectura(x.p.producto, [("margen", F.pct(x.p.margen), Tema.color(recomendacion: x.p.recomendacion)), ("se vende", F.num(x.rapidez, 1), Tema.bronce), ("tiendas con precio", "\(Int(x.tiendas))", Tema.gris), ("ganancia c/u", F.bs(x.p.ganancia_bs), Tema.verde)])
+        })) }
         .frame(height: alto)
     }
 }
@@ -979,7 +1002,10 @@ struct EnvioDetalle: View {
                         Tarjeta(titulo: "Otros envíos", icono: "chart.bar") {
                             Chart(otros + [pedido]) { p in
                                 BarMark(x: .value("días", tramos(p).reduce(0) { $0 + $1.dias }), y: .value("pedido", "\(G.corto(p.producto)) \(F.dia(p.fecha_compra))")).foregroundStyle(p.id == pedido.id ? Tema.bronce : Tema.gris)
-                            }.frame(height: CGFloat(otros.count + 1) * 34 + 20)
+                            }
+                            .tocable(fila: { k in (otros + [pedido]).first(where: { "\(G.corto($0.producto)) \(F.dia($0.fecha_compra))" == k }).map { p in
+                                Lectura("\(p.cantidad) × \(p.producto)", [("días hasta Cochabamba", "\(tramos(p).reduce(0) { $0 + $1.dias })", p.id == pedido.id ? Tema.bronce : Tema.gris), ("comprado", F.dia(p.fecha_compra), Tema.gris), ("courier", p.courier ?? "—", Tema.gris)]) } })
+                            .frame(height: CGFloat(otros.count + 1) * 34 + 20)
                         }
                     }
                 }.padding(16)

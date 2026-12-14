@@ -479,7 +479,8 @@ struct NegocioView: View {
                         .foregroundStyle(c.color.opacity(barraSel == nil || barraSel == G.corto(c.producto) ? 1 : 0.35)).cornerRadius(5)
                         .annotation(position: .top) { Text(F.pct(c.pct)).font(.caption2.monospacedDigit()) }
                 }
-                .chartXSelection(value: $barraSel)
+                .tocable(categoria: { k in conG.first(where: { G.corto($0.producto) == k }).map { c in
+                    Lectura("\(c.unidades) × \(c.producto)", [("ganancia", F.bs(c.ganancia), Tema.verde), ("sobre lo invertido", F.pct(c.pct), Tema.verde), ("invertido", F.bs(c.invertido), Tema.gris), ("días", "\(c.dias)", Tema.gris)]) } })
                 .frame(height: 150)
             }
             ForEach(cs) { c in

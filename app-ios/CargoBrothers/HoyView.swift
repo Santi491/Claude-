@@ -273,6 +273,10 @@ struct DolarView: View {
                             }
                             .chartYScale(domain: .automatic(includesZero: false))
                             .chartXAxis { AxisMarks(values: .automatic(desiredCount: 4)) { _ in AxisGridLine(); AxisValueLabel(format: .dateTime.day().month(.defaultDigits)) } }
+                            .tocable(fechas: tramo.map { fecha($0.fecha) }) { f in
+                                guard let p = tramo.first(where: { fecha($0.fecha) == f }) else { return nil }
+                                return Lectura(F.dia(p.fecha), [("USDT", F.num(p.valor), Tema.bronce), ("Paralelo", F.num(p.paralelo), Tema.texto.opacity(0.6)), ("Oficial", F.num(p.oficial), Tema.gris)])
+                            }
                             .frame(height: 220)
                             HStack(spacing: 14) {
                                 Label("USDT", systemImage: "circle.fill").foregroundStyle(Tema.bronce)
