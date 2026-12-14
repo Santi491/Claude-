@@ -364,3 +364,4 @@ fecha,quien,tipo,inicio,fin,estado,nota
 2026-12-14,pc,encargo,17:30,17:30,en curso,empezó
 2026-12-14,pc,encargo,17:30,18:05,alerta,"Prueba de foto en el grupo: no se publicó (sin herramienta JS; ver necesidades.csv)"
 2026-12-14,pc,encargo,17:36,17:36,en curso,empezó
+2026-12-14,pc,encargo,17:36,17:41,ok,"Prueba 2 de foto en el grupo: la foto subió con pie de texto (la sesión programada ahora tiene javascript_tool)"
