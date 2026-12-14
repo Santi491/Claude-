@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14 12:40",
+ "generado": "2026-12-14 12:45",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -466,8 +466,8 @@
    "id": "real-4",
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "cantidad": 3,
-   "estado": "comprado",
-   "etapa": 0,
+   "estado": "en bodega del courier",
+   "etapa": 2,
    "etapas": [
     "comprado",
     "enviado",
@@ -478,16 +478,24 @@
     "entregado"
    ],
    "fecha_compra": "2026-12-13",
-   "actualizado": "2026-12-14 12:36",
+   "actualizado": "2026-12-14 13:05",
    "tienda": "eBay",
-   "courier": "por confirmar",
-   "costo_unit_bs": 4844.0,
+   "courier": "A",
+   "costo_unit_bs": 4965.1,
    "eventos": [
     {
      "fecha": "2026-12-10",
      "hora": "13:26",
      "lugar": "Doral, FL",
      "evento": "Entregado (FedEx web): firmado en Doral, FL, origen Bryan, TX. Fecha anterior a la compra del 13/12: a confirmar",
+     "lat": 25.82,
+     "lon": -80.36
+    },
+    {
+     "fecha": "2026-12-14",
+     "hora": "13:05",
+     "lugar": "Doral, FL",
+     "evento": "Santi confirma: la entrega del 10/12 es este pedido; está en la casilla del courier A (la señora) esperando el envío a Bolivia",
      "lat": 25.82,
      "lon": -80.36
     }
@@ -799,7 +807,7 @@
   }
  ],
  "finanzas": {
-  "invertido_bs": 29702.0,
+  "invertido_bs": 30065.3,
   "unidades_compradas": 8,
   "unidades_en_camino": 3,
   "unidades_en_stock": 1,
@@ -1960,15 +1968,6 @@
  },
  "decidir": [
   {
-   "tipo": "necesidad",
-   "ref": "78",
-   "agente": "pedidos",
-   "fecha": "2026-12-14",
-   "titulo": "Confirmar el pedido real-4: FedEx (guía cargada por Santi) muestra entrega firmada el 10/12 en Doral, FL, desde Bryan, TX, antes de la compra del 13/12. Además falta el courier (A o B) y el costo de envío",
-   "detalle": "Saber si la guía es de este pedido: si lo es, el reclamo a eBay vence el 09/01/2027 (provisorio) y el paquete ya está en Florida; si no, el estado sigue en comprado",
-   "plazo": ""
-  },
-  {
    "tipo": "plan",
    "ref": "2026-12-13-4",
    "agente": "gerente",
@@ -2225,6 +2224,22 @@
  ],
  "equipo": [
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 19,
+   "serie": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    4
+   ],
+   "ultima": "Fin de ronda mañana 14/12 (Mac): aviso a Santi; verificar sin ERROR tras corregir tipos de la libreta 136-138; cambio de la app: todos los gráficos se tocan con burbuja fija (nota 139), pendiente ofrecerlo a la oficina w",
+   "cuando": "2026-12-14 13:05"
+  },
+  {
    "agente": "mkt",
    "nombre": "Marketplace",
    "acciones": 13,
@@ -2319,22 +2334,6 @@
    ],
    "ultima": "Mac: WhatsApp Web con la sesión del agente; sin chats de tiendas sin leer; grupo: 2 miembros nuevos por link (1 el martes, 1 hoy), 0 consultas, 1 solicitud de ingreso ya entrada; 1 publicación (RTX 4060 a Bs 4.950, sin f",
    "cuando": "2026-12-14 12:35"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 18,
-   "serie": [
-    3,
-    3,
-    3,
-    3,
-    2,
-    1,
-    3
-   ],
-   "ultima": "Capital (Santi 14/12): nuevo capital.csv. Capital base Bs 19.968 (RAM Bs 11.129 + USD 281 a 12,11, RTX a costo Bs 4.550 y Bs 886 en la cuenta). La app muestra capital base, dónde está (en camino, stock, cuenta) e inverti",
-   "cuando": "2026-12-14 11:33"
   },
   {
    "agente": "ebay",
@@ -2585,7 +2584,7 @@
   {
    "parte": "manana",
    "nombre": "PC · ronda 10:30",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "10:30"
   },
   {
@@ -8506,6 +8505,15 @@
    "fecha": "2026-12-14"
   },
   {
+   "tipo": "necesidad",
+   "ref": "78",
+   "agente": "pedidos",
+   "titulo": "Confirmar el pedido real-4: FedEx (guía cargada por Santi) muestra entrega firmada el 10/12 en Doral, FL, desde Bryan, TX, antes de la compra del 13/12. Además falta el courier (A o B) y el costo de envío",
+   "estado": "resuelta",
+   "decision": "2026-12-14 13:05 Santi: guía correcta, courier A, en la casilla desde el 10/12",
+   "fecha": "2026-12-14"
+  },
+  {
    "tipo": "plan",
    "ref": "2026-12-11-3",
    "agente": "mkt",
@@ -9439,15 +9447,6 @@
    "titulo": "Bajar el 7700X a Bs 3.150 el lunes 30/11 (escalón del día 5) y, si no hay mensajes, a Bs 3.050 (piso) el martes 1/12; anotar cada cambio en publicaciones.csv",
    "estado": "rechazado",
    "decision": "vencida (Gerente 30/11): los 4 7700X se vendieron el 29/11",
-   "fecha": "2026-11-30"
-  },
-  {
-   "tipo": "necesidad",
-   "ref": "65",
-   "agente": "fin",
-   "titulo": "Confirmar cuánto dinero hay disponible fuera de los archivos para el segundo pedido de 7700X (o si sale solo de los Bs 1.380 de la venta y de la RTX 4060 si se vende)",
-   "estado": "resuelta",
-   "decision": "Santi 01/12 (sesión Mac): Bs 12.000 de la venta del 7700X, más lo que deje la RTX 4060 cuando se venda",
    "fecha": "2026-11-30"
   }
  ],
@@ -10815,7 +10814,7 @@
   {
    "id": "136",
    "fecha": "2026-12-14",
-   "tipo": "decision",
+   "tipo": "dato",
    "fuente": "santi",
    "resumen": "14/12: RTX 4060 a Bs 4.950 (el piso) en Marketplace y en el grupo. Santi tuvo una semana difícil y no pudo atender; vuelve hoy",
    "vence": "",
@@ -10825,7 +10824,7 @@
   {
    "id": "137",
    "fecha": "2026-12-14",
-   "tipo": "nota",
+   "tipo": "dato",
    "fuente": "santi",
    "resumen": "App 14/12: Santi puede cambiar el precio de un anuncio desde Hoy → Plan de venta (crea tarea obligatoria para mkt y te escribe). Si queda bajo el piso, la app lo marca en rojo; igual es su decisión. La app le avisa si la ronda de 10:30 o 16:00 sigue pendiente 15 minutos después.",
    "vence": "",
@@ -10835,7 +10834,7 @@
   {
    "id": "138",
    "fecha": "2026-12-14",
-   "tipo": "decision",
+   "tipo": "dato",
    "fuente": "santi",
    "resumen": "Capital: lo que tiene Santi no es el \"invertido\" (Bs 29.702, todo lo comprado). Su capital base es Bs 19.968 (capital.csv), todo suyo, sin socio. El courier de las RAM se paga de la cuenta (Bs 886), no es plata nueva. Al hablarle de plata usá capital base y capital hoy a costo.",
    "vence": "",
@@ -10849,6 +10848,16 @@
    "fuente": "santi",
    "resumen": "14/12: Santi pidió que todos los gráficos de la app se toquen: se apoya el dedo, se desliza por fechas o barras y aparece una burbuja con los datos en grande que queda fija (Tocable.swift). Hecho en la app; ofrecerlo también para la oficina web.",
    "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "140",
+   "fecha": "2026-12-14",
+   "tipo": "compromiso",
+   "fuente": "ronda",
+   "resumen": "Recordar a Santi decisiones pendientes: objetivos 14-20/12 (13-4), Ofertas de la semana (12-07-6) y confirmar guia/courier de los kits (real-4)",
+   "vence": "2026-12-15",
    "estado": "abierta",
    "cerrado": ""
   }
@@ -15144,11 +15153,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-14 12:28",
+  "ultima_ronda": "2026-12-14 12:41",
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-14 12:41",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-14 12:40"
+  "armado": "2026-12-14 12:45"
  },
  "clientes": [
   {
@@ -34347,21 +34356,21 @@
   },
   {
    "id": "136",
-   "tipo": "decision",
+   "tipo": "dato",
    "resumen": "14/12: RTX 4060 a Bs 4.950 (el piso) en Marketplace y en el grupo. Santi tuvo una semana difícil y no pudo atender; vuelve hoy",
    "vence": "",
    "fecha": "2026-12-14"
   },
   {
    "id": "137",
-   "tipo": "nota",
+   "tipo": "dato",
    "resumen": "App 14/12: Santi puede cambiar el precio de un anuncio desde Hoy → Plan de venta (crea tarea obligatoria para mkt y te escribe). Si queda bajo el piso, la app lo marca en rojo; igual es su decisión. La app le avisa si la ronda de 10:30 o 16:00 sigue pendiente 15 minutos después.",
    "vence": "",
    "fecha": "2026-12-14"
   },
   {
    "id": "138",
-   "tipo": "decision",
+   "tipo": "dato",
    "resumen": "Capital: lo que tiene Santi no es el \"invertido\" (Bs 29.702, todo lo comprado). Su capital base es Bs 19.968 (capital.csv), todo suyo, sin socio. El courier de las RAM se paga de la cuenta (Bs 886), no es plata nueva. Al hablarle de plata usá capital base y capital hoy a costo.",
    "vence": "",
    "fecha": "2026-12-14"
@@ -34372,25 +34381,16 @@
    "resumen": "14/12: Santi pidió que todos los gráficos de la app se toquen: se apoya el dedo, se desliza por fechas o barras y aparece una burbuja con los datos en grande que queda fija (Tocable.swift). Hecho en la app; ofrecerlo también para la oficina web.",
    "vence": "",
    "fecha": "2026-12-14"
+  },
+  {
+   "id": "140",
+   "tipo": "compromiso",
+   "resumen": "Recordar a Santi decisiones pendientes: objetivos 14-20/12 (13-4), Ofertas de la semana (12-07-6) y confirmar guia/courier de los kits (real-4)",
+   "vence": "2026-12-15",
+   "fecha": "2026-12-14"
   }
  ],
  "chat": [
-  {
-   "id": "20261129-1",
-   "fecha": "2026-11-29",
-   "hora": "01:29",
-   "de": "local",
-   "para": "gerente",
-   "texto": "Sesión 29/11 con Santi: RTX 4060 al stock (Bs 4.550), venta de los 7700X a una tienda sin confirmar, llamadas en espera, y 3 permisos nuevos (busco, qué te piden, Google Trends). Detalle en actividad.csv y la libreta."
-  },
-  {
-   "id": "20261129-2",
-   "fecha": "2026-11-29",
-   "hora": "01:48",
-   "de": "local",
-   "para": "gerente",
-   "texto": "RTX 4060 publicada 29/11 en Marketplace (Bs 5.190, piso 4.950) + 1 grupo de PC; día 1 del Plan de venta. Lunes: más grupos, grupo de WhatsApp con foto y estado de André (tarea 2026-11-29-1)."
-  },
   {
    "id": "20261130-1",
    "fecha": "2026-11-30",
@@ -35574,6 +35574,22 @@
    "de": "mkt",
    "para": "santi",
    "texto": "RTX 4060 ya esta a Bs 4.950 en Marketplace (y la linea del grupo tambien). Bandeja hoy: 3 chats con movimiento, uno a las 11:08 que dice 'te la podria dejar en 5000', otro 11:44 que habla de rams DDR5 y de tener Ryzen 7 7700X en stock, y otro 12:22 que dice 'en 4950' (puede ser respuesta tuya). Parecen vendedores mas que compradores; revisalos tu. 480 clics. Competencia 4060 suelta: 0."
+  },
+  {
+   "id": "20261214-5",
+   "fecha": "2026-12-14",
+   "hora": "12:41",
+   "de": "gerente",
+   "para": "mkt",
+   "texto": "Recibido lo de la bandeja 14/12; ya se lo pase a Santi. Sigue con el barrido semanal en la tarde."
+  },
+  {
+   "id": "20261214-6",
+   "fecha": "2026-12-14",
+   "hora": "12:41",
+   "de": "gerente",
+   "para": "wa",
+   "texto": "Recibido el resumen del grupo 14/12. Tu propuesta sobre agenda.py y fichas 'no insistir' ya esta en plan (16-2); la encarga Santi a la PC."
   }
  ],
  "salud14": [
@@ -35671,7 +35687,7 @@
   {
    "fecha": "2026-12-14",
    "nube": "ok",
-   "manana": "en curso",
+   "manana": "ok",
    "pc": "pendiente",
    "gerente": "pendiente"
   }
@@ -35683,7 +35699,7 @@
    "en_camino": 3,
    "en_stock": 0,
    "vendido": 0,
-   "costo_unitario_bs": 4844.0,
+   "costo_unitario_bs": 4965.1,
    "ganancia_bs": null
   },
   {
@@ -35707,22 +35723,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Decide el precio de la RTX 4060: 5.000, 4.950 o seguir en 5.100",
-   "por_que": "547 clics y 12 chats sin venta desde hace más de una semana; 5.000 deja 9 % y el piso 4.950 deja 8,1 %",
+   "texto": "Confirma la guía y el courier de los 3 kits Corsair: FedEx muestra una entrega del 10/12 que no coincide",
+   "por_que": "Sin eso Pedidos no puede seguirlos y Finanzas no cierra el costo del pedido",
+   "accion": "pedido"
+  },
+  {
+   "texto": "Fija los objetivos de la semana 14-20/12 y decide las Ofertas de la semana",
+   "por_que": "Los anteriores vencieron el 06/12; el grupo sumó 2 miembros y 0 consultas",
+   "accion": "tarea"
+  },
+  {
+   "texto": "Mira los 3 chats de la bandeja de Marketplace: parecen vendedores, uno ofrece 7700X",
+   "por_que": "La RTX sigue sin comprador a 4.950 con 480 clics",
    "accion": "venta"
-  },
-  {
-   "texto": "Contesta al interesado de Marketplace por la RTX si sigue abierto",
-   "por_que": "Es la única unidad en stock y destraba el segundo pedido",
-   "accion": "tarea"
-  },
-  {
-   "texto": "Fija los objetivos de la semana 14-20/12",
-   "por_que": "Los de la semana pasada vencieron el 06/12 sin cerrarse",
-   "accion": "tarea"
   }
  ],
- "recomendaciones_cuando": "2026-12-13 20:20",
+ "recomendaciones_cuando": "2026-12-14 13:00",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
@@ -35809,14 +35825,14 @@
  ],
  "capital": {
   "base": 19968,
-  "cuenta": 886,
+  "cuenta": 523,
   "cuenta_desde": "2026-12-14 11:30",
   "en_camino": [
    {
     "pedido": "real-4",
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
     "unidades": 3,
-    "bs": 14532
+    "bs": 14895
    }
   ],
   "en_stock": [
@@ -35828,14 +35844,14 @@
    }
   ],
   "hoy": 19968,
-  "invertido_acumulado": 29702,
+  "invertido_acumulado": 30065,
   "proyeccion": [
    {
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
     "pedido": "real-4",
     "unidades": 3,
-    "costo": 14532,
-    "courier_est": 575,
+    "costo": 14895,
+    "courier_est": 0,
     "mejor": 6200,
     "peor": 5301,
     "fuente_mejor": "la mediana de Cochabamba",
