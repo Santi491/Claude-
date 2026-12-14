@@ -5,7 +5,7 @@
   "desde": "12:28",
   "fecha": "2026-12-14"
  },
- "actualizado": "2026-12-14 12:35",
+ "actualizado": "2026-12-14 12:37",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -18,9 +18,9 @@
    "hora": "12:34"
   },
   "pedidos": {
-   "estado": "trabajando",
-   "texto": "rastreo de las RAM",
-   "hora": "12:35"
+   "estado": "terminó",
+   "texto": "RAM: la guía no coincide, se pregunta a Santi",
+   "hora": "12:37"
   }
  }
 }
