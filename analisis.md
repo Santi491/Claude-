@@ -84,24 +84,3 @@ Solo nuevos, sin el 7700X (ya comprado), ordenados por margen en el peor caso. L
 | 3 | Ryzen 7 7800X3D | 3.802 | 7.604 / 637 | 5.120 | 1.318 | 25.7 % | 14.0 % | traer |
 
 Plata = costo por unidad × 2 (pedido por defecto; con 4 u el courier B baja el costo por unidad). Ojo con el SSD NVMe 2TB: compara siempre la misma gama (el más barato de eBay puede ser Gen3 o sin marca y los locales Gen4 de marca); mira qué anuncio y qué precios locales usa la tabla de hoy y no lo des por firme sin decidir cuál se compara.
-
-## Ofertas por pedido para el grupo de clientes (tarea 2026-12-14-7, 15/12 11:xx)
-
-Regla: costo de **1 unidad** puesta en Cochabamba (courier más barato, dólar USDT 11,93, aduana 0 %), ganancia mínima 15 % sobre el precio de venta, siempre bajo la mediana local (precios de Cochabamba, Quillacollo y Sacaba sin atípicos ni mayoristas), válido solo ese día, pago 100 % por adelantado, tiempo real "4 a 5 semanas". Foto: captura solo del producto o foto oficial del fabricante (la oficial de AMD/Intel sirve para los tres). Nada se compra ni se ofrece sin Santi.
-
-| # | Producto | Anuncio eBay (nuevo, visto 15/12) | Costo 1 u | Precio mínimo (15 %) | Precio sugerido (5 % bajo la mediana) | Mediana local (n) | Margen al sugerido |
-|---|---|---|---|---|---|---|---|
-| 1 | Ryzen 5 9600X (AMD, sellado) | https://www.ebay.com/itm/407431448186 · USD 150,00 + envío 0 | Bs 2.034 (courier A) | Bs 2.400 | **Bs 2.670** | Bs 2.818 (24) | 23,8 % |
-| 2 | Ryzen 7 7800X3D (AMD, 8 núcleos, AM5) | https://www.ebay.com/itm/880206668073 · USD 295,00 + envío 7,67 | Bs 3.977 (courier A) | Bs 4.680 | **Bs 5.120** | Bs 5.390 (27) | 22,3 % |
-| 3 | Intel Core Ultra 7 265K | https://www.ebay.com/itm/940161386777 · USD 239,99 + envío 0 | Bs 3.183 (courier A) | Bs 3.750 | **Bs 3.990** | Bs 4.210 (11) | 20,2 % |
-
-Reserva (no la recomiendo hoy): **SSD NVMe 2TB**, mediana local Bs 4.169, precio sugerido Bs 3.960, costo Bs 2.991, margen 24,5 %. Problema: el anuncio más barato de eBay (https://www.ebay.com/itm/801041316483, Netac Gen3, USD 225) es Gen3 y la mayoría de los precios locales son Gen4 de marca; ofrecerlo como "SSD 2TB" sin decir Gen3 sería engañar. Solo si el título dice "Gen3" y Santi confirma el precio; si no, Gen4 de marca en eBay hay que buscarlo antes.
-**RTX 4060 Ti 16GB**: no hay oferta. eBay no devuelve anuncios nuevos que pasen los filtros (15/12) y en Cochabamba solo hay precios de la 4060 Ti 8GB (Bs 5.490 a 5.800 en Marketplace, 6.400 en Santa Cruz); no hay precio local de la 16GB para comparar, así que no se calcula margen. Si el cliente la pide, se responde "lo consulto" y se pide a eBay una búsqueda puntual.
-Límites: precios del día en dólar 11,93 (si el USDT se mueve ≥ 1 %, WhatsApp revisa antes de publicar); ofertas válidas solo hoy y la tarde se revisa que sigan en eBay al mismo precio. El 9950X3D salió de la lista (agotado el 14/12 y quedan 7 precios locales).
-
-## RTX 4060 8GB: anuncio pagado vs bajar a Bs 4.900 (tarea 2026-12-14-4)
-
-Datos (`publicaciones.csv`, `analisis.md`): costo real Bs 4.550 por unidad (real-3). Precio hoy Bs 4.950 (el piso desde el 14/12): ganancia Bs 400, margen 8,1 %. Clics 412 el 08/12 a 547 el 12/12 (unos 34 por día); mensajes acumulados 10 a 12 entre el 08 y el 11/12 y **ninguno nuevo** relevante desde entonces (14/12: 480 y 490 clics, 15/12: 474; 1 interesado nuevo el 14/12 que Santi contestó). Competencia en Marketplace (`mercado.csv`): RTX 5050 8GB nueva a Bs 4.900 (Sacaba, 10/12), RTX 3070 usada Bs 3.800, RTX 5060 Ti 8GB a Bs 6.600.
-
-Lectura: hay vista (casi 500 clics) pero no cierra; el problema no es el alcance sino el precio frente a una 5050 nueva a 4.900 y a usadas más baratas. Un anuncio pagado (USD 2 por día × 3 = USD 6 ≈ Bs 72) trae más clics del mismo tipo, no cambia el precio; 12 mensajes por 547 clics son 2,2 % y con 300 a 600 clics extra esperables serían unos 6 a 13 chats, pero con este precio los últimos chats no cerraron. Bajar a Bs 4.900 cuesta Bs 50 por la única unidad (ganancia Bs 350, margen 7,1 %), menos que el anuncio (Bs 72), pero **queda bajo el piso de Bs 4.950: solo lo decide Santi**.
-Recomendación: (1) bajar a 4.900 si Santi acepta (nivela con la 5050 nueva; ganancia sigue positiva, Bs 350); (2) dejar el anuncio pagado para después, solo si con 4.900 los clics siguen sin chats en 2 días (el plan de venta lo contempla en el día 3 a 4); (3) no hacer las dos cosas a la vez, para saber cuál movió. Santi decide y paga; los agentes nunca pagan. Es una estimación sin ventas reales de esta tarjeta que la respalden: sin datos no puedo dar una probabilidad exacta.
