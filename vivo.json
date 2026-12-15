@@ -16,6 +16,11 @@
    "estado": "terminó",
    "texto": "anuncio RTX en 2 grupos, demanda contada",
    "hora": "16:12"
+  },
+  "pedidos": {
+   "estado": "trabajando",
+   "texto": "rastreo de pedidos",
+   "hora": "16:12"
   }
  }
 }
