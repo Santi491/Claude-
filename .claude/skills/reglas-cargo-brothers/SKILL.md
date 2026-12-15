@@ -49,7 +49,8 @@ Pueden estar **solo** en los CSV que ya los guardan para trabajar (`pedidos.csv`
 - Un dato sin fuente no se anota. Un dato estimado se marca `estimado`; nunca se inventan cifras.
 - **Dólar = USDT** (Santi, 28/10): todo lo que está en dólares se pasa a bolivianos con el USDT para comprar (`usado` de `tipo-cambio.csv`, lo trae `dolar.py`); el oficial y el paralelo solo se comparan.
 - Un dato viejo no se presenta como de hoy: si usas el último conocido, dilo con su fecha ("precio del 15/10").
-- Hora: en la PC, `python -c "from datetime import datetime as d; print(d.now().strftime('%Y-%m-%d %H:%M'))"` (Git Bash da UTC: no uses `date`). En la nube, `TZ=America/La_Paz date`.
+- **La hora se mira, no se calcula (Santi, 15/12):** justo antes de anotar una fila corre `python horas.py` y copia lo que sale; nunca pongas la hora a la que crees que vas a terminar. `verificar.py` da ERROR si hay una hora que todavía no pasó; se arregla con `python horas.py --corregir` antes del commit.
+- Hora, otra forma: en la PC, `python -c "from datetime import datetime as d; print(d.now().strftime('%Y-%m-%d %H:%M'))"` (Git Bash da UTC: no uses `date`). En la nube, `TZ=America/La_Paz date`.
 
 ## 6. Errores
 

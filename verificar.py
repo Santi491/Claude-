@@ -203,6 +203,14 @@ def integridad(R):
                                  + (" — encerrar el texto entre comillas" if malas else ""))
 
 
+def horas_(R):
+    """Nadie anota una hora que todavía no pasó (Santi, 15/12)."""
+    import horas
+    malas = horas.adelantadas()
+    (R.error if malas else R.ok)("filas con una hora que todavía no pasó: " + (
+        "; ".join(f"{n} línea {i} ({h})" for n, i, _, h in malas[:6]) + " — correr horas.py --corregir" if malas else "ninguna"))
+
+
 def de_hoy(filas, col="fecha"):
     return [f for f in filas if (f.get(col) or "")[:10] == HOY.isoformat()]
 
@@ -540,6 +548,8 @@ def main():
             sys.exit(2)
         R = Res(n)
         CHEQUEOS[n](R, ronda)
+        if n == nombres[0]:   # una vez por corrida, sea cual sea el agente (Santi 15/12)
+            horas_(R)
         resultados.append(R)
     if como_json:
         print(json.dumps([{"agente": R.agente, "errores": R.errores, "lineas": [{"nivel": a, "texto": b} for a, b in R.lineas]}

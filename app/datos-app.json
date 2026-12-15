@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15 10:48",
+ "generado": "2026-12-15 11:11",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -466,8 +466,8 @@
    "id": "real-4",
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "cantidad": 3,
-   "estado": "en bodega del courier",
-   "etapa": 2,
+   "estado": "en camino a Santa Cruz",
+   "etapa": 3,
    "etapas": [
     "comprado",
     "enviado",
@@ -478,7 +478,7 @@
     "entregado"
    ],
    "fecha_compra": "2026-12-06",
-   "actualizado": "2026-12-14 13:05",
+   "actualizado": "2026-12-15 11:11",
    "tienda": "eBay",
    "courier": "A",
    "costo_unit_bs": 4965.1,
@@ -493,9 +493,17 @@
     },
     {
      "fecha": "2026-12-14",
-     "hora": "13:05",
+     "hora": "12:57",
      "lugar": "Doral, FL",
      "evento": "En bodega del courier A (la señora) esperando el envío a Bolivia; Santi confirmó que la entrega del 10/12 es este pedido",
+     "lat": 25.82,
+     "lon": -80.36
+    },
+    {
+     "fecha": "2026-12-15",
+     "hora": "11:11",
+     "lugar": "Doral, FL",
+     "evento": "Sale hacia Bolivia con el courier A (aviso de Santi); en camino hacia Santa Cruz",
      "lat": 25.82,
      "lon": -80.36
     }
@@ -952,7 +960,7 @@
    "margen": 33.1,
    "peor": 21.2,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/960295216898",
    "courier_usd": 16.0,
    "tc": 11.93,
@@ -970,7 +978,7 @@
    "margen": 27.8,
    "peor": 14.1,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/840203209262",
    "courier_usd": 14.9,
    "tc": 11.93,
@@ -1456,7 +1464,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1492,7 +1500,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1528,7 +1536,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -2169,7 +2177,7 @@
    "fecha": "2026-11-18",
    "titulo": "Que analista.py limite la mediana local a 30 días como cazador.py (hoy analista.py no la limita)",
    "detalle": "Analista 18/11: dos criterios distintos dan medianas distintas para el mismo producto (7700X: 3.574 en analista)",
-   "plazo": "2026-12-14",
+   "plazo": "2026-12-22",
    "fecha_para": "2026-11-19"
   },
   {
@@ -2179,7 +2187,7 @@
    "fecha": "2026-11-16",
    "titulo": "Que agenda.py excluya de 'Pedir lista completa' a las tiendas que ya dijeron que no venden componentes (hoy WhatsApp las salta a mano). Ampliar: también las que su ficha marca como \"no vende\" o \"no volver a escribir\" (18/11: INAV, KANG MIN, COMPUMUNDO, Smash Games, BitCate, Accesorios Technology salen en agenda.py y WhatsApp no les escribió)",
    "detalle": "WhatsApp 16/11: saltó las que ya dijeron que no venden (Quillacollo solo laptops, i2C) al pedir la lista completa; es cambio de código",
-   "plazo": "2026-12-14",
+   "plazo": "2026-12-22",
    "fecha_para": "2026-11-17"
   },
   {
@@ -2189,7 +2197,7 @@
    "fecha": "2026-11-14",
    "titulo": "Arreglar la coordinación de la PC: cuando la Ronda de la tarde arranca y hay pedido-pc.json del vigilante, que la ronda tome el pedido y lo borre (hoy se cedieron el trabajo una a la otra); y revisar por qué la tarea de las 16:00 arrancó a las 18:06 con la PC prendida desde las 14:43",
    "detalle": "actividad.csv 14/11 18:07: Ronda de la tarde y Pedidos del Gerente no trabajaron; la ronda ligera salió recién a las 18:22 (vigilante la relanzó a las 18:00)",
-   "plazo": "2026-12-14",
+   "plazo": "2026-12-22",
    "fecha_para": "2026-11-16"
   },
   {
@@ -2199,42 +2207,42 @@
    "fecha": "2026-11-10",
    "titulo": "Santi: decidir si se reescribe el historial de git para sacar del repo público la captura de WhatsApp y las personas Mixamo subidas el 06/11",
    "detalle": "Ya no están en el árbol pero siguen en el historial; el repo es público (necesidad del 06/11)",
-   "plazo": "2026-12-14",
+   "plazo": "2026-12-22",
    "fecha_para": "2026-11-16"
   }
  ],
  "equipo": [
   {
-   "agente": "dem",
-   "nombre": "Analista de demanda",
-   "acciones": 8,
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 24,
    "serie": [
+    3,
+    3,
+    3,
+    2,
     1,
-    2,
-    2,
-    0,
-    0,
-    2,
-    1
+    10,
+    2
    ],
-   "ultima": "Demanda: RTX 4060 suelta 0 (7 días; 3080 a 5.500 y 3080ti a 6.000 compiten por presupuesto); DDR5 32GB 2x16 suelta 0; busco en grupos: 0",
-   "cuando": "2026-12-15 11:26"
+   "ultima": "Cambios pedidos por Santi (sesión en la Mac): (1) nadie anota una hora que todavía no pasó: horas.py da la hora real y verificar.py da ERROR; corregidas 56 filas del 14 y 15/12. (2) 5 tiendas sin seguimiento (Cyrex Store",
+   "cuando": "2026-12-15 11:11"
   },
   {
-   "agente": "mkt",
-   "nombre": "Marketplace",
+   "agente": "pedidos",
+   "nombre": "Pedidos",
    "acciones": 12,
    "serie": [
+    1,
     2,
-    3,
-    3,
+    2,
     1,
     0,
-    2,
-    1
+    4,
+    2
    ],
-   "ultima": "Ronda mañana: 8 chats de la RTX 4060 contestados uno a uno con el link del grupo y Bs 4.900 (ninguno quiere cerrar aún); 474 clics, anuncio en 4.950; 4 grupos de PC nuevos unidos (36 antes, 4 solicitudes pendientes); rec",
-   "cuando": "2026-12-15 11:25"
+   "ultima": "Los 3 kits Corsair DDR5 salieron hoy hacia Santa Cruz con el courier A (aviso de Santi): etapa 'en camino a Santa Cruz'. Ese tramo no tiene rastreo; si a los 7 días no hay aviso, se le pregunta una vez",
+   "cuando": "2026-12-15 11:11"
   },
   {
    "agente": "wa",
@@ -2250,7 +2258,7 @@
     2
    ],
    "ultima": "Grupo: ofertas por pedido (9600X, 7800X3D) NO publicadas: sin herramienta JavaScript la foto solo sube como editor sin pie de texto (necesidad abierta del 14/12). Fotos oficiales AMD guardadas en fotos-privadas/grupo/202",
-   "cuando": "2026-12-15 10:58"
+   "cuando": "2026-12-15 10:48"
   },
   {
    "agente": "ana",
@@ -2269,22 +2277,6 @@
    "cuando": "2026-12-15 10:46"
   },
   {
-   "agente": "pedidos",
-   "nombre": "Pedidos",
-   "acciones": 11,
-   "serie": [
-    1,
-    2,
-    2,
-    1,
-    0,
-    4,
-    1
-   ],
-   "ultima": "Ronda mañana: sin guías de EE.UU. activas (real-4 en bodega del courier A desde el 10/12, sin rastreo del tramo a Bolivia); pedidos_etapas sin cambio (cuenta desde el 14/12); 7 días desde la llegada, el 17/12",
-   "cuando": "2026-12-15 10:45"
-  },
-  {
    "agente": "fin",
    "nombre": "Finanzas",
    "acciones": 10,
@@ -2301,6 +2293,38 @@
    "cuando": "2026-12-15 10:45"
   },
   {
+   "agente": "mkt",
+   "nombre": "Marketplace",
+   "acciones": 12,
+   "serie": [
+    2,
+    3,
+    3,
+    1,
+    0,
+    2,
+    1
+   ],
+   "ultima": "Ronda mañana: 8 chats de la RTX 4060 contestados uno a uno con el link del grupo y Bs 4.900 (ninguno quiere cerrar aún); 474 clics, anuncio en 4.950; 4 grupos de PC nuevos unidos (36 antes, 4 solicitudes pendientes); rec",
+   "cuando": "2026-12-15 10:43"
+  },
+  {
+   "agente": "dem",
+   "nombre": "Analista de demanda",
+   "acciones": 8,
+   "serie": [
+    1,
+    2,
+    2,
+    0,
+    0,
+    2,
+    1
+   ],
+   "ultima": "Demanda: RTX 4060 suelta 0 (7 días; 3080 a 5.500 y 3080ti a 6.000 compiten por presupuesto); DDR5 32GB 2x16 suelta 0; busco en grupos: 0",
+   "cuando": "2026-12-15 10:43"
+  },
+  {
    "agente": "ebay",
    "nombre": "Rastreador eBay",
    "acciones": 8,
@@ -2314,7 +2338,7 @@
     1
    ],
    "ultima": "API: 25 precios nuevos y 24 usados; 1 fila corregida por variante (DDR5 5600 nuevo era Dominator Platinum, borrada); revisar: 49 siguen a la venta",
-   "cuando": "2026-12-15 07:58"
+   "cuando": "2026-12-15 07:55"
   },
   {
    "agente": "nube",
@@ -2330,23 +2354,7 @@
     1
    ],
    "ultima": "Revisión diaria hecha: dólar USDT 11,95, eBay, comparación, análisis, Excel y PDF, informe 15/12",
-   "cuando": "2026-12-15 07:58"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 22,
-   "serie": [
-    3,
-    3,
-    3,
-    2,
-    1,
-    10,
-    0
-   ],
-   "ultima": "Informe diario 14/12 (nube 20:00): 0 errores de verificar; metas cumplidas; 6 tareas propuestas por rutina (14-7 a 14-12) y 0 esperan OK; 14-3/14-4 con prioridad y plazo; 14-1 cerrada; chat: 2 mensajes escritos; libreta:",
-   "cuando": "2026-12-14 20:21"
+   "cuando": "2026-12-15 07:55"
   }
  ],
  "objetivos": [
@@ -2553,7 +2561,7 @@
   {
    "parte": "manana",
    "nombre": "PC · ronda 10:30",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "10:30"
   },
   {
@@ -8455,7 +8463,7 @@
    "agente": "pedidos",
    "titulo": "Rastrear los 3 kits Corsair en el courier y avisar si pasan 7 días sin que Santi diga que salieron a Bolivia (llegaron a Doral el 10/12; ese día es el 17/12)",
    "estado": "hecho",
-   "decision": "15/12 10:45 pedidos: real-4 (3 kits) en bodega del courier A en Doral desde el 10/12 (5 días); no hay rastreo del tramo a Bolivia (sin guía del courier). Sin cambio de etapa. Aviso de 7 días: el 17/12 (la ronda de ese día lo chequea con Santi)",
+   "decision": "15/12 10:45 pedidos: real-4 (3 kits) en bodega del courier A en Doral desde el 10/12 (5 días); no hay rastreo del tramo a Bolivia (sin guía del courier). Sin cambio de etapa. Aviso de 7 días: el 17/12 (la ronda de ese día lo chequea con Santi) · 15/12: Santi avisó que salieron hoy a Santa Cruz",
    "fecha": "2026-12-15"
   },
   {
@@ -10933,6 +10941,36 @@
    "tipo": "preferencia",
    "fuente": "santi",
    "resumen": "Santi 14/12: calendario nuevo. Por Telegram avisa 'estoy ocupado hasta...' y el Gerente pasa a solo lo urgente, juntando lo demás para cuando vuelva. Feriados de Bolivia en feriados.csv (sin llamadas ni visitas esos días). Las fechas clave del negocio se le proponen como eventos CON HORA para su Google Calendar; se crean solo con su OK (python calendario.py).",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "146",
+   "fecha": "2026-12-15",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "15/12 Santi: los 3 kits Corsair DDR5 salieron hoy hacia Santa Cruz con el courier A. No volver a preguntarle si ya salieron; el evento del 17/12 para revisar el despacho ya no hace falta.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "147",
+   "fecha": "2026-12-15",
+   "tipo": "preferencia",
+   "fuente": "ronda",
+   "resumen": "15/12 Santi: Cyrex Store, Electro-TTS, Viadata, PC Armagedon y ELVYCOMP quedan anotadas pero sin seguimiento (agenda.py las separa). Si escriben ellas, se les responde.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "148",
+   "fecha": "2026-12-15",
+   "tipo": "preferencia",
+   "fuente": "ronda",
+   "resumen": "15/12 Santi: la hora que se anota es siempre la real (python horas.py), nunca una calculada; controlarlo con verificar.py en cada ronda.",
    "vence": "",
    "estado": "abierta",
    "cerrado": ""
@@ -15229,11 +15267,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-15 10:35",
+  "ultima_ronda": "2026-12-15 10:50",
   "ultima_ronda_quien": "pc",
-  "oficina_publicada": "2026-12-14 16:18",
+  "oficina_publicada": "2026-12-15 10:48",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-15 10:48"
+  "armado": "2026-12-15 11:11"
  },
  "clientes": [
   {
@@ -16975,7 +17013,7 @@
   },
   {
    "fecha": "2026-12-14",
-   "hora": "12:45",
+   "hora": "12:34",
    "producto": "RTX 4060 8GB",
    "pedido_id": "real-3",
    "accion": "editada",
@@ -16988,7 +17026,7 @@
   },
   {
    "fecha": "2026-12-14",
-   "hora": "17:05",
+   "hora": "16:19",
    "producto": "RTX 4060 8GB",
    "pedido_id": "real-3",
    "accion": "editada",
@@ -17001,7 +17039,7 @@
   },
   {
    "fecha": "2026-12-15",
-   "hora": "11:20",
+   "hora": "10:43",
    "producto": "RTX 4060 8GB",
    "pedido_id": "real-3",
    "accion": "editada",
@@ -17315,7 +17353,7 @@
    "id": "T008",
    "tienda": "Cyrex Store",
    "ciudad": "Cochabamba",
-   "estado": "respondió",
+   "estado": "respondió · sin seguimiento (Santi 15/12)",
    "vende": "sí (web: hardware y componentes gamer)",
    "ultima": "2026-12-03",
    "enviados": 14,
@@ -17592,7 +17630,7 @@
    "id": "T015",
    "tienda": "Electro-TTS",
    "ciudad": "Cochabamba",
-   "estado": "respondió (dudoso)",
+   "estado": "respondió (dudoso) · sin seguimiento (Santi 15/12)",
    "vende": "por verificar (Google Maps: componentes electrónicos)",
    "ultima": "2026-12-03",
    "enviados": 3,
@@ -17710,7 +17748,7 @@
    "id": "T020",
    "tienda": "Viadata Computadoras",
    "ciudad": "Cochabamba",
-   "estado": "respondió",
+   "estado": "respondió · sin seguimiento (Santi 15/12)",
    "vende": "sí (procesadores sueltos OEM y en caja)",
    "ultima": "2026-12-03",
    "enviados": 7,
@@ -18351,7 +18389,7 @@
    "id": "T042",
    "tienda": "PC Armagedon",
    "ciudad": "Cochabamba",
-   "estado": "respondió",
+   "estado": "respondió · sin seguimiento (Santi 15/12)",
    "vende": "sí (Google Maps: tienda de informática, arma PCs)",
    "ultima": "2026-12-03",
    "enviados": 9,
@@ -19395,7 +19433,7 @@
    "id": "T095",
    "tienda": "ELVYCOMP",
    "ciudad": "Quillacollo",
-   "estado": "respondió",
+   "estado": "respondió · sin seguimiento (Santi 15/12)",
    "vende": "por verificar (Google Maps: tienda de informática)",
    "ultima": "2026-12-03",
    "enviados": 10,
@@ -33214,13 +33252,7 @@
   "tasa_7d": 0.5,
   "lista_pedida": 76,
   "lista_faltan": 3,
-  "seguimiento": [
-   "Cyrex Store",
-   "Electro-TTS",
-   "Viadata Computadoras",
-   "PC Armagedon",
-   "ELVYCOMP"
-  ],
+  "seguimiento": [],
   "responder": [],
   "frias": 26,
   "respondieron": 35,
@@ -34567,33 +34599,30 @@
    "resumen": "Santi 14/12: calendario nuevo. Por Telegram avisa 'estoy ocupado hasta...' y el Gerente pasa a solo lo urgente, juntando lo demás para cuando vuelva. Feriados de Bolivia en feriados.csv (sin llamadas ni visitas esos días). Las fechas clave del negocio se le proponen como eventos CON HORA para su Google Calendar; se crean solo con su OK (python calendario.py).",
    "vence": "",
    "fecha": "2026-12-14"
+  },
+  {
+   "id": "146",
+   "tipo": "dato",
+   "resumen": "15/12 Santi: los 3 kits Corsair DDR5 salieron hoy hacia Santa Cruz con el courier A. No volver a preguntarle si ya salieron; el evento del 17/12 para revisar el despacho ya no hace falta.",
+   "vence": "",
+   "fecha": "2026-12-15"
+  },
+  {
+   "id": "147",
+   "tipo": "preferencia",
+   "resumen": "15/12 Santi: Cyrex Store, Electro-TTS, Viadata, PC Armagedon y ELVYCOMP quedan anotadas pero sin seguimiento (agenda.py las separa). Si escriben ellas, se les responde.",
+   "vence": "",
+   "fecha": "2026-12-15"
+  },
+  {
+   "id": "148",
+   "tipo": "preferencia",
+   "resumen": "15/12 Santi: la hora que se anota es siempre la real (python horas.py), nunca una calculada; controlarlo con verificar.py en cada ronda.",
+   "vence": "",
+   "fecha": "2026-12-15"
   }
  ],
  "chat": [
-  {
-   "id": "20261201-2",
-   "fecha": "2026-12-01",
-   "hora": "11:00",
-   "de": "mkt",
-   "para": "santi",
-   "texto": "RTX 4060 (01/12 ~11:00): 175 clics (+26 desde ayer), 3 guardados, 5 chats y 0 sin contestar: en los 5 el último mensaje es tuyo, nadie respondió después (miré solo la lista del anuncio, no abrí chats). La MSI usada a 4.800 sigue y volvió a salir como recién publicada. No vi nadie buscando una 4060. Precio sin cambio (5.190): el escalón de hoy (día 3) lo decides tú; el Analista recomienda 4.990."
-  },
-  {
-   "id": "20261201-3",
-   "fecha": "2026-12-01",
-   "hora": "11:00",
-   "de": "mkt",
-   "para": "santi",
-   "texto": "Grupos de PC con la RTX: publicada en 2 (PC GAMER y PARTES), CBBA Computadoras sigue pendiente desde el 29/11. Probé el otro COMPUTADORAS Y ACCESORIOS (con texto y link del grupo) y la borró al instante, igual que el primero: no vuelvo a compartir ahí."
-  },
-  {
-   "id": "20261201-4",
-   "fecha": "2026-12-01",
-   "hora": "11:08",
-   "de": "mkt",
-   "para": "wa",
-   "texto": "Catálogos 01/12: Punto Tecnológico publica en su web el i5-12400F a Bs 2.260 y el SSD Kingston NV3 2TB a Bs 3.860. Cuando le escribas como tienda, confirma si hay stock y si ese precio vale por 1 unidad (el 20/11 pidió mínimo 3 en componentes internos)."
-  },
   {
    "id": "20261201-5",
    "fecha": "2026-12-01",
@@ -35769,6 +35798,30 @@
    "de": "ana",
    "para": "gerente",
    "texto": "Tareas 14-7 y 14-4 hechas en analisis.md. Recomendacion RTX 4060: bajar a 4.900 (solo Santi, bajo el piso) antes que anuncio pagado; el problema es precio vs 5050 nueva a 4.900, no alcance."
+  },
+  {
+   "id": "20261215-7",
+   "fecha": "2026-12-15",
+   "hora": "10:49",
+   "de": "gerente",
+   "para": "wa",
+   "texto": "15/12: las fotos ya funcionan (javascript_tool agregado el 14/12). Tarea 14-8: publica la oferta por pedido con foto en la tarde (9600X 2.670, 7800X3D 5.120, 265K 3.990 del Analista) o explica por que no."
+  },
+  {
+   "id": "20261215-8",
+   "fecha": "2026-12-15",
+   "hora": "10:49",
+   "de": "gerente",
+   "para": "mkt",
+   "texto": "15/12: bien los 8 chats y los 4 grupos. En la tarde: posts con el link del grupo en grupos de PC (tarea 14-9). RTX a 4.900 solo la decide Santi."
+  },
+  {
+   "id": "20261215-9",
+   "fecha": "2026-12-15",
+   "hora": "10:49",
+   "de": "gerente",
+   "para": "santi",
+   "texto": "15/12: pendientes tuyos: sacar al numero +234 del grupo o activar aprobar miembros; decidir si la RTX baja a 4.900 (bajo el piso) o anuncio pagado; confirmar pago courier USD 30 de los kits."
   }
  ],
  "salud14": [
@@ -35866,7 +35919,7 @@
   {
    "fecha": "2026-12-15",
    "nube": "ok",
-   "manana": "en curso",
+   "manana": "ok",
    "pc": "pendiente",
    "gerente": "pendiente"
   }
@@ -35902,17 +35955,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Decide si hacemos el anuncio pagado de la RTX 4060 (USD 2 por día × 3 días)",
-   "por_que": "490 clics a Bs 4.950 y ninguna compra; el Analista lo evalúa mañana (tarea 14-4)",
+   "texto": "Saca del grupo al número extranjero de spam o activa 'aprobar miembros nuevos'",
+   "por_que": "Entró por link y mandó cripto; puede espantar a los clientes reales",
    "accion": "tarea"
   },
   {
-   "texto": "Avísame cuando los kits Corsair salgan del courier hacia Bolivia",
-   "por_que": "Llegaron a Doral el 10/12; el 17/12 a las 10:00 tienes el recordatorio en tu calendario",
-   "accion": "pedido"
+   "texto": "Decide si la RTX 4060 baja a Bs 4.900 o va a anuncio pagado",
+   "por_que": "Analista: el problema es precio contra la 5050 nueva a 4.900; 474 clics sin compra",
+   "accion": "venta"
+  },
+  {
+   "texto": "Confirma el cobro del courier de los kits Corsair (USD 30)",
+   "por_que": "Finanzas calcula el costo real en Bs 4.965 por kit y falta ese dato",
+   "accion": "compra"
   }
  ],
- "recomendaciones_cuando": "2026-12-14 20:20",
+ "recomendaciones_cuando": "2026-12-15 10:49",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,

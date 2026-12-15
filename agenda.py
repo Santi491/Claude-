@@ -36,6 +36,9 @@ DIAS_SEGUIMIENTO, MAX_SEGUIMIENTOS = 2, 2
 LISTA_DESDE = "2026-11-12"
 NUNCA_LISTA = re.compile(r"no vende|no contactar|sin whatsapp|no sueltos|n[uú]mero equivocado|sin whatsapp|otra ciudad", re.I)
 LISTA_POR_RONDA = 10
+# Santi 15/12: tiendas que quedan anotadas con todo su historial pero a las que no se les hace seguimiento. Se marca en
+# estado_contacto ("respondió · sin seguimiento"). Si escriben ellas, sí se les responde.
+SIN_SEGUIMIENTO = re.compile(r"sin seguimiento", re.I)
 
 
 def leer(nombre):
@@ -57,7 +60,7 @@ def calcular(hoy=None):
     hoy = hoy or datetime.now(ZoneInfo("America/La_Paz")).date()  # hora de Bolivia: el Gerente de las 20:00 corre en la nube en UTC, donde ya es mañana (revisión 17/11)
     msgs = [m for m in leer("mensajes.csv") if m.get("canal") == "whatsapp"]
     out = {"hoy": hoy.isoformat(), "responder": [], "seguimiento": [], "esperar": [], "frias": [], "respondieron": [],
-           "lista_completa": [], "lista_pedida": 0}
+           "lista_completa": [], "lista_pedida": 0, "sin_seguimiento": []}
     tiendas = leer("tiendas-cochabamba.csv")
     for t in tiendas:
         nombre, estado = t.get("tienda", ""), t.get("estado_contacto", "")
@@ -97,6 +100,9 @@ def calcular(hoy=None):
         if not ult_env or (ult_rec and ult_rec >= ult_env):
             out["respondieron"].append(fila)
             continue
+        if SIN_SEGUIMIENTO.search(estado):
+            out["sin_seguimiento"].append({**fila, "motivo": "Santi pidió no seguirla"})
+            continue
         segs = [m for m in mios if m["direccion"] == "enviado" and m["tipo"] == "seguimiento"
                 and (not ult_rec or fecha(m["fecha"]) > ult_rec)]
         dias = (hoy - ult_env).days
@@ -123,7 +129,7 @@ def calcular(hoy=None):
     respondio = {m["tienda"] for m in msgs if m["direccion"] == "recibido" and m.get("tipo") != "automatica"}
     for t in tiendas:
         n, est = t.get("tienda", ""), t.get("estado_contacto", "")
-        if not n or n in pedida or n in esperar or not (t.get("whatsapp") or "").strip() or NUNCA_LISTA.search(est):
+        if not n or n in pedida or n in esperar or not (t.get("whatsapp") or "").strip() or NUNCA_LISTA.search(est) or SIN_SEGUIMIENTO.search(est):
             continue
         if n in frias:
             orden, por = 4, "fría: un solo mensaje, sin seguimiento después (si en el chat ya había respondido, va arriba)"
@@ -150,7 +156,8 @@ def texto(a):
          f"\nRevisar en el chat antes de escribir (puede haber una respuesta sin anotar): {len(a.get('revisar_chat', []))}",
          "  " + ", ".join(a.get("revisar_chat", []))]
     sec = [("responder", "Responder (escribieron y falta contestar)"), ("seguimiento", "Seguimiento hoy (uno corto por tienda)"),
-           ("esperar", "Esperar (todavía no toca)"), ("frias", "Frías (no escribir sin que Santi lo pida)")]
+           ("esperar", "Esperar (todavía no toca)"), ("frias", "Frías (no escribir sin que Santi lo pida)"),
+           ("sin_seguimiento", "Sin seguimiento (Santi: no escribirles; si escriben ellas, responder)")]
     for k, t in sec:
         L.append(f"\n{t}: {len(a[k])}")
         for f in a[k]:
