@@ -5,12 +5,12 @@
   "desde": "10:35",
   "fecha": "2026-12-15"
  },
- "actualizado": "2026-12-15 10:45",
+ "actualizado": "2026-12-15 10:48",
  "agentes": {
   "wa": {
    "estado": "terminó",
-   "texto": "Grupo: resumen del día; 0 chats nuevos",
-   "hora": "10:37"
+   "texto": "Fotos listas; oferta por pedido sin publicar (falta subir con texto)",
+   "hora": "10:48"
   },
   "mkt": {
    "estado": "terminó",
@@ -23,9 +23,19 @@
    "hora": "10:44"
   },
   "ana": {
+   "estado": "terminó",
+   "texto": "3 ofertas por pedido; recomienda bajar RTX a 4.900",
+   "hora": "10:46"
+  },
+  "fin": {
+   "estado": "terminó",
+   "texto": "Costo real kits Corsair cerrado",
+   "hora": "10:46"
+  },
+  "oficina": {
    "estado": "trabajando",
-   "texto": "Ofertas por pedido y costo",
-   "hora": "10:45"
+   "texto": "Regenerar y publicar oficina",
+   "hora": "10:48"
   }
  }
 }
