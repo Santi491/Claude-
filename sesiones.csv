@@ -370,3 +370,4 @@ fecha,quien,tipo,inicio,fin,estado,nota
 2026-12-15,pc,ronda,10:35,10:50,alerta,"mañana 15/12: todo corrió y la oficina se publicó; WhatsApp no pudo publicar ofertas por pedido con foto (falta javascript_tool en la sesión programada), queda para la tarde"
 2026-12-15,raspberry,vigilante,11:00,11:00,alerta,la ronda de las 10:30 terminó a medias
 2026-12-15,pc,ronda,16:08,16:08,en curso,empezó
+2026-12-15,pc,ronda,16:09,16:18,alerta,"tarde 15/12: respuestas, Marketplace, pedidos, analista, finanzas, oficina y Gerente corrieron; WhatsApp NO pudo publicar la oferta por pedido con foto (la sesion programada no tiene javascript_tool); falta subir la foto a mano o arreglar el permiso"
