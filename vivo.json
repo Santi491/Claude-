@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-15"
  },
- "actualizado": "2026-12-15 10:45",
+ "actualizado": "2026-12-15 10:46",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -26,6 +26,11 @@
    "estado": "trabajando",
    "texto": "Ofertas por pedido y costo",
    "hora": "10:45"
+  },
+  "fin": {
+   "estado": "terminó",
+   "texto": "Costo real kits Corsair cerrado",
+   "hora": "10:46"
   }
  }
 }
