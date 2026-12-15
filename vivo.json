@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-15"
  },
- "actualizado": "2026-12-15 10:44",
+ "actualizado": "2026-12-15 10:45",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -21,6 +21,11 @@
    "estado": "terminó",
    "texto": "real-4 en bodega, sin cambios",
    "hora": "10:44"
+  },
+  "ana": {
+   "estado": "trabajando",
+   "texto": "Ofertas por pedido y costo",
+   "hora": "10:45"
   }
  }
 }
