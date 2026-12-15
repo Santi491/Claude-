@@ -201,12 +201,21 @@
   "conviene|Ryzen 7 7800X3D|nuevo|2026-12-13": "2026-12-13 07:54",
   "conviene|Ryzen 7 5700G|usado|2026-12-13": "2026-12-13 07:54",
   "baja|Ryzen 9 9950X|nuevo|2026-12-14": "2026-12-14 07:54",
-  "conviene|Ryzen 5 9600X|nuevo|2026-12-14": "2026-12-14 07:54"
+  "conviene|Ryzen 5 9600X|nuevo|2026-12-14": "2026-12-14 07:54",
+  "baja|Ryzen 5 5600|usado|2026-12-15": "2026-12-15 07:54",
+  "baja|Intel Core i5-14400F|usado|2026-12-15": "2026-12-15 07:54",
+  "conviene|Ryzen 7 5800X3D|nuevo|2026-12-15": "2026-12-15 07:54",
+  "conviene|Ryzen 7 5800XT|nuevo|2026-12-15": "2026-12-15 07:54",
+  "baja|Ryzen 7 5700X|usado|2026-12-15": "2026-12-15 07:54",
+  "conviene|Ryzen 5 5600X|usado|2026-12-15": "2026-12-15 07:54",
+  "baja|Ryzen 5 5600G|usado|2026-12-15": "2026-12-15 07:54",
+  "baja|Ryzen 7 5700G|usado|2026-12-15": "2026-12-15 07:54",
+  "conviene|Ryzen 7 5700G|usado|2026-12-15": "2026-12-15 07:54"
  },
  "conviene": {
   "Ryzen 5 7600|nuevo": false,
   "Ryzen 5 7600|usado": true,
-  "Ryzen 7 7800X3D|nuevo": true,
+  "Ryzen 7 7800X3D|nuevo": false,
   "Ryzen 7 7800X3D|usado": true,
   "Ryzen 9 9950X|nuevo": false,
   "Ryzen 9 9950X|usado": false,
@@ -236,24 +245,31 @@
   "Ryzen 5 7600X|usado": true,
   "Ryzen 9 9950X3D|nuevo": true,
   "Ryzen 9 9950X3D|usado": true,
-  "Ryzen 7 5800X3D|nuevo": false,
+  "Ryzen 7 5800X3D|nuevo": true,
   "Ryzen 7 5800X3D|usado": true,
-  "Ryzen 7 5800XT|nuevo": false,
+  "Ryzen 7 5800XT|nuevo": true,
   "Ryzen 7 5800XT|usado": true,
   "Ryzen 7 5700X|nuevo": false,
   "Ryzen 7 5700X|usado": false,
   "Ryzen 5 5600X|nuevo": false,
-  "Ryzen 5 5600X|usado": false,
+  "Ryzen 5 5600X|usado": true,
   "Ryzen 5 5600G|nuevo": false,
   "Ryzen 5 5600G|usado": false,
   "Ryzen 7 5700G|nuevo": false,
-  "Ryzen 7 5700G|usado": false,
+  "Ryzen 7 5700G|usado": true,
   "RAM DDR4 32GB (2x16) 3200|nuevo": false,
   "RAM DDR4 32GB (2x16) 3200|usado": false
  },
  "ultimas": [
-  "⬇ Ryzen 9 9950X (nuevo) bajó 15% en eBay: USD 489.99 → 417.08",
-  "✅ Ahora conviene Ryzen 5 9600X (nuevo): +16% · costo puesto Bs 2.047 vs Bs 2.450 en Cochabamba"
+  "⬇ Ryzen 5 5600 (usado) bajó 11% en eBay: USD 134.99 → 119.99",
+  "⬇ Intel Core i5-14400F (usado) bajó 11% en eBay: USD 130.00 → 115.98",
+  "✅ Ahora conviene Ryzen 7 5800X3D (nuevo): +16% · costo puesto Bs 4.128 vs Bs 4.900 en Cochabamba",
+  "✅ Ahora conviene Ryzen 7 5800XT (nuevo): +21% · costo puesto Bs 2.664 vs Bs 3.392 en Cochabamba",
+  "⬇ Ryzen 7 5700X (usado) bajó 10% en eBay: USD 186.94 → 168.00",
+  "✅ Ahora conviene Ryzen 5 5600X (usado): +17% · costo puesto Bs 1.730 vs Bs 2.090 en Cochabamba",
+  "⬇ Ryzen 5 5600G (usado) bajó 10% en eBay: USD 149.99 → 134.99",
+  "⬇ Ryzen 7 5700G (usado) bajó 25% en eBay: USD 160.00 → 120.00",
+  "✅ Ahora conviene Ryzen 7 5700G (usado): +32% · costo puesto Bs 1.654 vs Bs 2.440 en Cochabamba"
  ],
- "revisado": "2026-12-14 12:38"
+ "revisado": "2026-12-15 07:54"
 }
