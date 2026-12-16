@@ -222,7 +222,7 @@
   "Ryzen 7 7800X3D|usado": true,
   "Ryzen 9 9950X|nuevo": false,
   "Ryzen 9 9950X|usado": false,
-  "Intel Core i5-12400F|nuevo": true,
+  "Intel Core i5-12400F|nuevo": false,
   "Intel Core i5-12400F|usado": true,
   "Intel Core i5-13400|usado": true,
   "Intel Core i5-14400F|nuevo": false,
@@ -250,7 +250,7 @@
   "Ryzen 9 9950X3D|usado": true,
   "Ryzen 7 5800X3D|nuevo": true,
   "Ryzen 7 5800X3D|usado": true,
-  "Ryzen 7 5800XT|nuevo": true,
+  "Ryzen 7 5800XT|nuevo": false,
   "Ryzen 7 5800XT|usado": true,
   "Ryzen 7 5700X|nuevo": false,
   "Ryzen 7 5700X|usado": false,
@@ -268,5 +268,5 @@
   "⬇ Ryzen 5 7600X (usado) bajó 20% en eBay: USD 120.00 → 96.35",
   "⬇ Ryzen 7 5700G (nuevo) bajó 39% en eBay: USD 336.59 → 204.93"
  ],
- "revisado": "2026-12-16 07:54"
+ "revisado": "2026-12-16 10:55"
 }
