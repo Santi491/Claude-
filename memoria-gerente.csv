@@ -148,3 +148,4 @@ id,fecha,hora,fuente,tipo,resumen,vence,estado,cerrado
 146,2026-12-15,11:11,ronda,dato,15/12 Santi: los 3 kits Corsair DDR5 salieron hoy hacia Santa Cruz con el courier A. No volver a preguntarle si ya salieron; el evento del 17/12 para revisar el despacho ya no hace falta.,,abierta,
 147,2026-12-15,11:11,ronda,preferencia,"15/12 Santi: Cyrex Store, Electro-TTS, Viadata, PC Armagedon y ELVYCOMP quedan anotadas pero sin seguimiento (agenda.py las separa). Si escriben ellas, se les responde.",,abierta,
 148,2026-12-15,11:11,ronda,preferencia,"15/12 Santi: la hora que se anota es siempre la real (python horas.py), nunca una calculada; controlarlo con verificar.py en cada ronda.",,abierta,
+149,2026-12-15,20:16,2000,compromiso,"Avisar a Santi cuando venza el plazo del 20/12 de la RTX 4060 y proponerle el cierre (4.900 público, anuncio pagado o tienda)",2026-12-19,abierta,

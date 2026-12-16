@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15 16:17",
+ "generado": "2026-12-15 20:16",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -960,7 +960,7 @@
    "margen": 33.1,
    "peor": 21.2,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/960295216898",
    "courier_usd": 16.0,
    "tc": 11.93,
@@ -978,7 +978,7 @@
    "margen": 27.8,
    "peor": 14.1,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/840203209262",
    "courier_usd": 14.9,
    "tc": 11.93,
@@ -1464,7 +1464,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1500,7 +1500,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1536,7 +1536,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1976,6 +1976,36 @@
  },
  "decidir": [
   {
+   "tipo": "plan",
+   "ref": "2026-12-15-4",
+   "agente": "mkt",
+   "fecha": "2026-12-15",
+   "titulo": "Dejar listo, sin pagar, el anuncio pagado de la RTX 4060 (objetivo mensajes, Cochabamba +25 km, 18-40 años, intereses PC gamer/hardware/AMD/NVIDIA/Steam, USD 2 por día x 3 días, Marketplace + Feed) para que Santi lo pague si lo aprueba",
+   "detalle": "Plan de venta días 3-4: la RTX lleva varios días con 496 clics sin compra; el Analista dice que el problema es el precio frente a la 5050 nueva, no el alcance",
+   "plazo": "2026-12-18",
+   "fecha_para": "2026-12-16"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-15-5",
+   "agente": "gerente",
+   "fecha": "2026-12-15",
+   "titulo": "Santi: dejar la RTX 4060 en Bs 4.900 también en el anuncio y en el grupo (hoy 4.900 solo por privado; el piso es 4.950)",
+   "detalle": "Analista: bajar a 4.900 antes que pagar anuncio; con costo Bs 4.550 la ganancia pasa de Bs 400 a Bs 350 y es la 5050 nueva a 4.900 la que compite",
+   "plazo": "2026-12-18",
+   "fecha_para": "2026-12-16"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-15-6",
+   "agente": "fin",
+   "fecha": "2026-12-15",
+   "titulo": "Después de que Santi confirme si pagó el courier de los 3 kits Corsair (USD 30 = Bs 363) de la cuenta o de su bolsillo, anotarlo en capital.csv y recalcular capital y cuenta",
+   "detalle": "Necesidad abierta de Finanzas: la cuenta y el capital quedan Bs 363 distintos según la respuesta",
+   "plazo": "2026-12-18",
+   "fecha_para": "2026-12-16"
+  },
+  {
    "tipo": "necesidad",
    "ref": "81",
    "agente": "fin",
@@ -2070,15 +2100,6 @@
   },
   {
    "tipo": "necesidad",
-   "ref": "76",
-   "agente": "mkt",
-   "fecha": "2026-12-07",
-   "titulo": "Decidir las 'Ofertas de la semana por pedido': ningún grupo de PC dice permitir tiendas o importadores. ¿Publicamos en los que no lo dicen ni exigen precio (Zona Gamer, Comunidad Ryzen, PC GAMER COMPRA Y VENTA, entre otros) o se deja?",
-   "detalle": "Hacer la publicación semanal que hace crecer el grupo de clientes (tarea 2026-12-03-23)",
-   "plazo": ""
-  },
-  {
-   "tipo": "necesidad",
    "ref": "74",
    "agente": "fin",
    "fecha": "2026-12-04",
@@ -2093,15 +2114,6 @@
    "fecha": "2026-12-04",
    "titulo": "Que cazador.py muestre la ayuda con --help y no busque ni avise si recibe una opción que no conoce",
    "detalle": "04/12 un --help ejecutó la búsqueda real y mandó 3 avisos por Telegram",
-   "plazo": ""
-  },
-  {
-   "tipo": "necesidad",
-   "ref": "70",
-   "agente": "wa",
-   "fecha": "2026-12-03",
-   "titulo": "que la sesión de la ronda pueda leer fotos-privadas (agregar la carpeta a la sesión con /add-dir o al lanzarla): el permiso de settings.local.json del repo no aplica a las sesiones que arrancan en otra carpeta",
-   "detalle": "publicar con foto en el grupo (stock y ofertas por pedido, gru-2 va 0/3)",
    "plazo": ""
   },
   {
@@ -2231,6 +2243,22 @@
  ],
  "equipo": [
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 26,
+   "serie": [
+    3,
+    3,
+    3,
+    2,
+    1,
+    10,
+    4
+   ],
+   "ultima": "Informe diario 15/12: 0 errores tras corregir una coma en actividad.csv; 5 tareas propuestas (2 rutinarias aprobadas por rutina... 3 esperan a Santi), 3 aprobadas auto (2 rutina), 0 mensajes del chat por contestar, 2 nec",
+   "cuando": "2026-12-15 20:16"
+  },
+  {
    "agente": "wa",
    "nombre": "WhatsApp",
    "acciones": 15,
@@ -2325,22 +2353,6 @@
    ],
    "ultima": "Demanda tarde: 4060 suelta 0 en Cochabamba (7 dias); busco de RAM DDR5 32GB / graficas 0 en 2 grupos",
    "cuando": "2026-12-15 16:12"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 24,
-   "serie": [
-    3,
-    3,
-    3,
-    2,
-    1,
-    10,
-    2
-   ],
-   "ultima": "Cambios pedidos por Santi (sesión en la Mac): (1) nadie anota una hora que todavía no pasó: horas.py da la hora real y verificar.py da ERROR; corregidas 56 filas del 14 y 15/12. (2) 5 tiendas sin seguimiento (Cyrex Store",
-   "cuando": "2026-12-15 11:11"
   },
   {
    "agente": "ebay",
@@ -2585,13 +2597,13 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "16:00"
   },
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -8431,6 +8443,33 @@
  "decididas": [
   {
    "tipo": "plan",
+   "ref": "2026-12-15-1",
+   "agente": "wa",
+   "titulo": "Publicar en el grupo la oferta por pedido (9600X o 7800X3D que deje el Analista con precio y link vigente) con foto de fotos-privadas/grupo/; si falta javascript_tool, avisar a Santi para que suba la foto a mano",
+   "estado": "aprobado",
+   "decision": "auto (rutina) · Gerente 15/12",
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-15-2",
+   "agente": "wa",
+   "titulo": "Miércoles: resumen de la mañana en el grupo y un contenido útil con foto o texto (¿Qué PC armo con Bs X?, con precios de Cochabamba de analisis.md); contestar dudas sin dar datos de pago ni regatear",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-15-3",
+   "agente": "ana",
+   "titulo": "RTX 4060: calcular margen y ganancia a Bs 4.950 y a 4.900 (público y por privado) y cuánto costaría el anuncio pagado (USD 2 x 3 días) contra esa ganancia; dejarlo en analisis.md para que Santi decida",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-14-1",
    "agente": "gerente",
    "titulo": "Santi: confirmar cuánto cobra el courier por los 3 kits Corsair (USD 10 en total o por unidad) y la fecha en que el courier los despacha a Bolivia",
@@ -8452,8 +8491,8 @@
    "ref": "2026-12-14-8",
    "agente": "wa",
    "titulo": "Después de la 7: publicar en el grupo la primera oferta por pedido con foto (captura solo del producto en fotos-privadas/grupo/2026-12-15/), con tiempo real y pago 100 % adelantado; mañana: resumen del día y contestar al miembro que preguntó por \"16gb\" con el precio por pedido si el Analista ya lo tiene",
-   "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 14/12 20:00",
+   "estado": "rechazado",
+   "decision": "no cumplida 15/12 (Gerente): WhatsApp sin javascript_tool no pudo subir foto con texto; la oferta 9600X Bs 2.600 y 7800X3D Bs 4.900 vencia hoy. Se reprograma",
    "fecha": "2026-12-15"
   },
   {
@@ -9078,6 +9117,15 @@
    "fecha": "2026-12-07"
   },
   {
+   "tipo": "necesidad",
+   "ref": "76",
+   "agente": "mkt",
+   "titulo": "Decidir las 'Ofertas de la semana por pedido': ningún grupo de PC dice permitir tiendas o importadores. ¿Publicamos en los que no lo dicen ni exigen precio (Zona Gamer, Comunidad Ryzen, PC GAMER COMPRA Y VENTA, entre otros) o se deja?",
+   "estado": "resuelta",
+   "decision": "2026-12-15",
+   "fecha": "2026-12-07"
+  },
+  {
    "tipo": "plan",
    "ref": "2026-12-04-3",
    "agente": "wa",
@@ -9367,6 +9415,15 @@
   },
   {
    "tipo": "necesidad",
+   "ref": "70",
+   "agente": "wa",
+   "titulo": "que la sesión de la ronda pueda leer fotos-privadas (agregar la carpeta a la sesión con /add-dir o al lanzarla): el permiso de settings.local.json del repo no aplica a las sesiones que arrancan en otra carpeta",
+   "estado": "resuelta",
+   "decision": "2026-12-15",
+   "fecha": "2026-12-03"
+  },
+  {
+   "tipo": "necesidad",
    "ref": "73",
    "agente": "gerente",
    "titulo": "En la app de Claude, editar las tareas programadas de las rondas y ponerles la carpeta del proyecto (agente-importacion); completa la necesidad de las fotos del 03/12 10:47",
@@ -9462,51 +9519,6 @@
    "titulo": "Revisar el anuncio de la RTX 4060 (Bs 5.190, piso 4.950): clics, guardados y mensajes en Messenger; compartirla en los grupos de PC que faltan (PC GAMER, COMPUTADORAS Y ACCESORIOS, PARTES DE COMPUTADORAS) si ya salió de revisión; pasarle a Santi cada interesado el mismo día",
    "estado": "hecho",
    "decision": "auto (rutina) · 30/11 18:25 mkt: 149 clics, 3 guardados, 5 chats (1 sin contestar de las 14:03, 1 propone cambio por 3070); compartida en PC GAMER y PARTES (publicadas); COMPUTADORAS Y ACCESORIOS la eliminó al instante; CBBA sigue pendiente; avisado a Santi por el chat; precio sin cambio",
-   "fecha": "2026-12-01"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-30-2",
-   "agente": "dem",
-   "titulo": "Seguir la RTX 4060 8GB en Cochabamba en la ronda del 1/12: anuncios de la zona (nuevas y usadas), desaparecidos y su precio",
-   "estado": "hecho",
-   "decision": "auto (rutina) · hecho 01/12 (mkt PC): 1 competidora usada (MSI a 4.800, mismo anuncio de ayer), 0 nuevas de escritorio con precio, 0 busco recientes; la nuestra 175 clics, 3 guardados, 5 chats; fila en demanda.csv",
-   "fecha": "2026-12-01"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-30-3",
-   "agente": "ana",
-   "titulo": "Calcular el escalón del día 3 de la RTX 4060 (entre 5.190 y el piso 4.950) frente a la competencia vista y dejar la cuenta lista para Santi",
-   "estado": "hecho",
-   "decision": "auto (rutina) · Hecho (ana 30/11 PC): costo 4.550; 5.190 margen 12,3% (gana 640), 5.090 10,6% (540), 4.990 8,8% (440), piso 4.950 8,1% (400). Competencia vista: 1 MSI usada a 4.800. Recomendado 4.990 el 1/12 y piso para el cierre; cuenta en el chat a Santi. Precio sin cambio: lo aprueba Santi",
-   "fecha": "2026-12-01"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-30-4",
-   "agente": "mkt",
-   "titulo": "Bajar la RTX 4060 al escalón que calcule el Analista (nunca bajo Bs 4.950) el martes 1/12 y anotarlo en publicaciones.csv",
-   "estado": "rechazado",
-   "decision": "reemplazada por 2026-12-01-3 (Santi aprobó 5.150 el 01/12 12:20); siguiente escalón 4.990 el 04/12 solo con OK de Santi (Gerente 01/12)",
-   "fecha": "2026-12-01"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-30-5",
-   "agente": "mkt",
-   "titulo": "Dejar listo (sin pagar) el anuncio pagado de la RTX 4060: objetivo mensajes, Cochabamba +25 km, 18-40 años, intereses PC gamer / hardware / NVIDIA / Steam, USD 2 por día x 3 días, Marketplace + Feed; lo paga Santi",
-   "estado": "rechazado",
-   "decision": "vencida/sin aprobar (Gerente 01/12): Santi 29/11 dijo anuncio pagado por ahora no",
-   "fecha": "2026-12-01"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-30-6",
-   "agente": "fin",
-   "titulo": "Dejar la caja al día tras la venta de los 4 7700X (Bs 12.000 cobrados, ganancia real Bs 1.380) y decir cuánta plata hay disponible para el segundo pedido",
-   "estado": "hecho",
-   "decision": "hecho 30/11 18:26 (Finanzas, ronda PC): ventas.csv con las 4 unidades del 7700X vendidas el 29/11 a Bs 3.000 c/u (3 u real-1 y 1 u real-2; Bs 12.000 cobrados por QR, sin comisión; precio al por mayor confirmado por Santi). Costo de lo vendido Bs 10.620 (3 u a Bs 2.700 y 1 u a Bs 2.520, tc 11,88, envío incluido). Ganancia real Bs 1.380 (11,5 % de las ventas). Caja neta: cobrado Bs 12.000 menos invertido Bs 15.170 = Bs -3.170; la diferencia es la RTX 4060 (costo Bs 4.550), sin vender. Para el segundo pedido: lo que dejó el 7700X son Bs 1.380, menos de 1 unidad a Bs 2.870 (estimado del Analista, no compra). No hay otra plata registrada en los archivos. Dólar usado Bs 12,04 (USDT 30/11 18:02).",
    "fecha": "2026-12-01"
   }
  ],
@@ -10998,6 +11010,16 @@
    "fuente": "ronda",
    "resumen": "15/12 Santi: la hora que se anota es siempre la real (python horas.py), nunca una calculada; controlarlo con verificar.py en cada ronda.",
    "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "149",
+   "fecha": "2026-12-15",
+   "tipo": "compromiso",
+   "fuente": "2000",
+   "resumen": "Avisar a Santi cuando venza el plazo del 20/12 de la RTX 4060 y proponerle el cierre (4.900 público, anuncio pagado o tienda)",
+   "vence": "2026-12-19",
    "estado": "abierta",
    "cerrado": ""
   }
@@ -15293,11 +15315,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-15 16:08",
+  "ultima_ronda": "2026-12-15 16:18",
   "ultima_ronda_quien": "pc",
-  "oficina_publicada": "2026-12-15 10:48",
+  "oficina_publicada": "2026-12-15 16:17",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-15 16:17"
+  "armado": "2026-12-15 20:16"
  },
  "clientes": [
   {
@@ -33690,16 +33712,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-16",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-12-15",
+   "fecha": "2026-12-16",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2026-12-16",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-15",
@@ -33714,13 +33743,6 @@
    "fecha": "2026-12-15",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-15.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
-   "fecha": "2026-12-15",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
-   "carpeta": "Informes"
   },
   {
    "titulo": "Informe diario 2026-12-15",
@@ -33970,6 +33992,11 @@
  ],
  "informes": [
   {
+   "fecha": "2026-12-15",
+   "tipo": "diario",
+   "url": "https://docs.google.com/document/d/1VDacshiteVa1OIYFsY4o2XxDFD-ZouJrwfAMM2aj32w/edit"
+  },
+  {
    "fecha": "2026-12-14",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1cRKPXtSRC_JGtD4Qud-dm5-0Cm60snuP-1AcQHJREwc/edit"
@@ -34113,11 +34140,6 @@
    "fecha": "2026-11-15",
    "tipo": "semanal",
    "url": "https://docs.google.com/document/d/12RAtvbGyZmufbKtNgLvk1xFeLG02NzOD3-j1cC97gg0/edit"
-  },
-  {
-   "fecha": "2026-11-14",
-   "tipo": "diario",
-   "url": "https://docs.google.com/document/d/13g_z30C8kyOYCqeH7O8xOw3NxNAsbyDpII4Hn-_7_Ls/edit"
   }
  ],
  "memoria": [
@@ -34658,6 +34680,13 @@
    "tipo": "preferencia",
    "resumen": "15/12 Santi: la hora que se anota es siempre la real (python horas.py), nunca una calculada; controlarlo con verificar.py en cada ronda.",
    "vence": "",
+   "fecha": "2026-12-15"
+  },
+  {
+   "id": "149",
+   "tipo": "compromiso",
+   "resumen": "Avisar a Santi cuando venza el plazo del 20/12 de la RTX 4060 y proponerle el cierre (4.900 público, anuncio pagado o tienda)",
+   "vence": "2026-12-19",
    "fecha": "2026-12-15"
   }
  ],
@@ -35959,8 +35988,8 @@
    "fecha": "2026-12-15",
    "nube": "ok",
    "manana": "ok",
-   "pc": "en curso",
-   "gerente": "pendiente"
+   "pc": "ok",
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -35994,22 +36023,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Saca del grupo al número extranjero de spam o activa 'aprobar miembros nuevos'",
-   "por_que": "Entró por link y mandó cripto; puede espantar a los clientes reales",
+   "texto": "Saca del grupo al número +234 que mandó spam de cripto",
+   "por_que": "Puede espantar a los clientes reales; solo tú eres administrador desde el celular",
    "accion": "tarea"
   },
   {
-   "texto": "Decide si la RTX 4060 baja a Bs 4.900 o va a anuncio pagado",
-   "por_que": "Analista: el problema es precio contra la 5050 nueva a 4.900; 474 clics sin compra",
+   "texto": "Decide la RTX 4060: Bs 4.900 público o anuncio pagado",
+   "por_que": "496 clics sin compra; el objetivo vence el 20/12 y el Analista sugiere bajar antes de pagar",
    "accion": "venta"
   },
   {
-   "texto": "Confirma el cobro del courier de los kits Corsair (USD 30)",
-   "por_que": "Finanzas calcula el costo real en Bs 4.965 por kit y falta ese dato",
+   "texto": "Confirma si el courier de los kits (Bs 363) salió de la cuenta o de tu bolsillo",
+   "por_que": "Con eso Finanzas cierra capital y cuenta",
    "accion": "compra"
   }
  ],
- "recomendaciones_cuando": "2026-12-15 10:49",
+ "recomendaciones_cuando": "2026-12-15 20:16",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
