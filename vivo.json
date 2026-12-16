@@ -1,52 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "10:35",
-  "fecha": "2026-12-16",
-  "hasta": "10:59"
+  "desde": "16:08",
+  "fecha": "2026-12-16"
  },
- "actualizado": "2026-12-16 10:59",
- "agentes": {
-  "wa": {
-   "estado": "terminó",
-   "texto": "2 seguimientos, resumen y contenido en el grupo",
-   "hora": "10:41"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "Precios, demanda y oferta semanal en 3 grupos",
-   "hora": "10:49"
-  },
-  "cat": {
-   "estado": "terminó",
-   "texto": "4 webs, 38 precios locales",
-   "hora": "10:52"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "Kits en camino a Santa Cruz, sin incidencias",
-   "hora": "10:53"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "9600X por pedido a Bs 2.540; RTX 4060 calculada",
-   "hora": "10:56"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "1 en stock, 3 kits en camino",
-   "hora": "10:56"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "Oficina publicada",
-   "hora": "10:57"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "Control sin errores y mensaje enviado",
-   "hora": "10:59"
-  }
- }
+ "actualizado": "2026-12-16 16:08",
+ "agentes": {}
 }
