@@ -1,47 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "16:08",
-  "fecha": "2026-12-15",
-  "hasta": "16:18"
+  "desde": "10:35",
+  "fecha": "2026-12-16"
  },
- "actualizado": "2026-12-15 16:18",
- "agentes": {
-  "wa": {
-   "estado": "terminó",
-   "texto": "sin publicar: falta subir foto",
-   "hora": "16:17"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "anuncio RTX en 2 grupos, demanda contada",
-   "hora": "16:12"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "sin cambios",
-   "hora": "16:13"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "ofertas por pedido listas: 9600X y 7800X3D",
-   "hora": "16:15"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "costo real de los kits cerrado",
-   "hora": "16:15"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "oficina publicada",
-   "hora": "16:18"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "aviso de fin de ronda enviado",
-   "hora": "16:18"
-  }
- }
+ "actualizado": "2026-12-16 10:35",
+ "agentes": {}
 }
