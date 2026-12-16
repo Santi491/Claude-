@@ -13,9 +13,9 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 7 5800X3D | [329.40](https://www.ebay.com/itm/960314665999) | 4.110 (B 1 kg) | 4.110 (B 2 kg) | 4.900 | 790 (16%) | 790 (16%) | conviene |
 | Ryzen 5 9600X | [159.80](https://www.ebay.com/itm/257897157926) | 2.092 (B 1 kg) | 2.092 (B 2 kg) | 2.450 | 358 (15%) | 358 (15%) | justo |
 | Ryzen 7 5800XT | [219.00](https://www.ebay.com/itm/205115899627) | 2.908 (A) | 2.908 (A) | 3.392 | 484 (14%) | 484 (14%) | justo |
-| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [406.44](https://www.ebay.com/itm/307336780554) | 5.027 (B 1 kg) | 4.932 (B 1 kg) | 5.800 | 773 (13%) | 868 (15%) | justo |
 | Ryzen 7 7800X3D | [306.21](https://www.ebay.com/itm/880210344980) | 3.834 (B 1 kg) | 3.834 (B 2 kg) | 4.350 | 516 (12%) | 516 (12%) | justo |
 | Intel Core i5-14400F | [149.99](https://www.ebay.com/itm/126275456933) | 1.975 (B 1 kg) | 1.928 (B 1.5 kg) | 2.237 | 262 (12%) | 310 (14%) | justo |
+| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [424.99](https://www.ebay.com/itm/880207103156) | 5.248 (B 1 kg) | 5.153 (B 1 kg) | 5.800 | 552 (10%) | 647 (11%) | justo |
 | Intel Core i5-12400F | [124.99](https://www.ebay.com/itm/880193339816) | 1.678 (B 1 kg) | 1.630 (B 1.5 kg) | 1.809 | 131 (7%) | 179 (10%) | justo |
 | Ryzen 7 7700X | [223.93](https://www.ebay.com/itm/298329666244) | 2.855 (B 1 kg) | 2.855 (B 2 kg) | 3.000 | 145 (5%) | 145 (5%) | no conviene |
 | SSD NVMe 2TB | [234.59](https://www.ebay.com/itm/900158333458) | 2.982 (B 1 kg) | 2.887 (B 1 kg) | 3.100 | 118 (4%) | 213 (7%) | no conviene |
@@ -36,19 +36,19 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 |---|---|---|---|---|---|---|---|
 | Ryzen 5 7600 | [117.99](https://www.ebay.com/itm/800986265623) | 1.594 (B 1 kg) | 1.594 (B 2 kg) | 2.800 | 1.206 (43%) | 1.206 (43%) | conviene |
 | Ryzen 5 7600X | [120.00](https://www.ebay.com/itm/960270497446) | 1.618 (B 1 kg) | 1.618 (B 2 kg) | 2.550 | 932 (37%) | 932 (37%) | conviene |
-| Intel Core Ultra 7 265K | [201.44](https://www.ebay.com/itm/128253873168) | 2.588 (B 1 kg) | 2.540 (B 1.5 kg) | 3.950 | 1.362 (34%) | 1.410 (36%) | conviene |
 | Intel Core i5-14400F | [115.98](https://www.ebay.com/itm/168896401440) | 1.571 (B 1 kg) | 1.523 (B 1.5 kg) | 2.237 | 667 (30%) | 714 (32%) | conviene |
 | Ryzen 7 5800XT | [178.99](https://www.ebay.com/itm/237175294768) | 2.398 (A) | 2.398 (A) | 3.392 | 993 (29%) | 993 (29%) | conviene |
 | Intel Core i5-13400 | [122.99](https://www.ebay.com/itm/920228981714) | 1.654 (B 1 kg) | 1.606 (B 1.5 kg) | 2.300 | 646 (28%) | 694 (30%) | conviene |
 | Ryzen 7 7700X | [166.13](https://www.ebay.com/itm/307334013657) | 2.167 (B 1 kg) | 2.167 (B 2 kg) | 3.000 | 833 (28%) | 833 (28%) | conviene |
+| Intel Core Ultra 7 265K | [225.46](https://www.ebay.com/itm/860231840076) | 2.873 (B 1 kg) | 2.826 (B 1.5 kg) | 3.950 | 1.077 (27%) | 1.124 (28%) | conviene |
 | Ryzen 9 9950X3D | [529.99](https://www.ebay.com/itm/820418351592) | 6.497 (B 1 kg) | 6.497 (B 2 kg) | 8.700 | 2.203 (25%) | 2.203 (25%) | conviene |
 | SSD NVMe 2TB | [180.00](https://www.ebay.com/itm/327500090155) | 2.332 (B 1 kg) | 2.237 (B 1 kg) | 3.100 | 768 (25%) | 863 (28%) | conviene |
 | Ryzen 5 7500F | [99.19](https://www.ebay.com/itm/128246186475) | 1.371 (B 1 kg) | 1.371 (B 2 kg) | 1.749 | 379 (22%) | 379 (22%) | conviene |
 | Ryzen 7 5800X3D | [309.99](https://www.ebay.com/itm/801046647867) | 3.879 (B 1 kg) | 3.879 (B 2 kg) | 4.900 | 1.021 (21%) | 1.021 (21%) | conviene |
 | Ryzen 7 7800X3D | [274.99](https://www.ebay.com/itm/147730802871) | 3.463 (B 1 kg) | 3.463 (B 2 kg) | 4.350 | 887 (20%) | 887 (20%) | conviene |
 | Intel Core i5-12400F | [109.00](https://www.ebay.com/itm/960295216898) | 1.488 (B 1 kg) | 1.440 (B 1.5 kg) | 1.809 | 321 (18%) | 369 (20%) | conviene |
-| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [399.95](https://www.ebay.com/itm/960317762573) | 4.950 (B 1 kg) | 4.855 (B 1 kg) | 5.800 | 850 (15%) | 945 (16%) | justo |
 | Ryzen 7 5700G | [156.58](https://www.ebay.com/itm/327510178933) | 2.107 (A) | 2.101 (B 2.5 kg) | 2.440 | 333 (14%) | 339 (14%) | justo |
+| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [420.00](https://www.ebay.com/itm/198846409772) | 5.188 (B 1 kg) | 5.093 (B 1 kg) | 5.800 | 612 (11%) | 707 (12%) | justo |
 | Ryzen 9 9950X | [404.23](https://www.ebay.com/itm/227662027071) | 5.001 (B 1 kg) | 5.001 (B 2 kg) | 5.580 | 579 (10%) | 579 (10%) | justo |
 | RAM DDR4 32GB (2x16) 3200 | [150.00](https://www.ebay.com/itm/377735211939) | 1.975 (B 1 kg) | 1.880 (B 1 kg) | 2.200 | 225 (10%) | 320 (15%) | justo |
 | Ryzen 5 9600X | [169.98](https://www.ebay.com/itm/127803717729) | 2.213 (B 1 kg) | 2.213 (B 2 kg) | 2.450 | 237 (10%) | 237 (10%) | justo |
@@ -224,19 +224,19 @@ eBay nuevo: USD 258.29 con envío en EE.UU. (eBay API; vendedor ricky23233 100.0
 | OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo | 4.390 | 1.126 (26%) | 2026-12-08 |
 
 ### Corsair Vengeance RGB DDR5 32GB (2x16) 6000
-eBay nuevo: USD 406.44 con envío en EE.UU. (eBay API; vendedor avau49 100.0%; Corsair Vengeance RGB DDR5 32GB (2x16GB) 6000MHz DIMM Deskto, 2026-12-16). Costo puesto: **Bs 5.027**/u en pedido de 2, **Bs 4.932**/u en pedido de 4.
+eBay nuevo: USD 424.99 con envío en EE.UU. (eBay API; vendedor valuetech-depot 100.0%; Corsair Vengeance RGB RS 32GB 2x16GB DDR5 6000 CL36 EXPO XMP, 2026-12-16). Costo puesto: **Bs 5.248**/u en pedido de 2, **Bs 5.153**/u en pedido de 4.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1625374825929437/) | Corsair Vengeance RGB 2x16 6000 MHz (estado sin dato) | 5.800 | 773 (13%) | 2026-10-19 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=corsair%20vengeance%20ddr5%2032gb) | usado/no indica | 5.800 | 773 (13%) | 2026-11-12 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1625374825929437/) | nuevo | 5.800 | 773 (13%) | 2026-11-16 |
-| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/1414394683871926/) | no indicado (modelo RS) | 6.200 | 1.173 (19%) | 2026-10-11 |
-| Marketplace Cochabamba (particular) | Corsair Vengeance RGB RS 2x16 6000 MHz ("última unidad"; estado sin dato) | 6.200 | 1.173 (19%) | 2026-10-21 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=DDR5%2032GB%20Corsair%20Vengeance) | sin dato (dice 'última unidad'; Vengeance RGB RS 32GB 2x16 DDR5 6000) | 6.200 | 1.173 (19%) | 2026-10-30 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 7.460 | 2.433 (33%) | 2026-12-01 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 7.460 | 2.433 (33%) | 2026-12-08 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 7.460 | 2.433 (33%) | 2026-12-16 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1625374825929437/) | Corsair Vengeance RGB 2x16 6000 MHz (estado sin dato) | 5.800 | 552 (10%) | 2026-10-19 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=corsair%20vengeance%20ddr5%2032gb) | usado/no indica | 5.800 | 552 (10%) | 2026-11-12 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1625374825929437/) | nuevo | 5.800 | 552 (10%) | 2026-11-16 |
+| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/1414394683871926/) | no indicado (modelo RS) | 6.200 | 952 (15%) | 2026-10-11 |
+| Marketplace Cochabamba (particular) | Corsair Vengeance RGB RS 2x16 6000 MHz ("última unidad"; estado sin dato) | 6.200 | 952 (15%) | 2026-10-21 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=DDR5%2032GB%20Corsair%20Vengeance) | sin dato (dice 'última unidad'; Vengeance RGB RS 32GB 2x16 DDR5 6000) | 6.200 | 952 (15%) | 2026-10-30 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 7.460 | 2.212 (30%) | 2026-12-01 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 7.460 | 2.212 (30%) | 2026-12-08 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 7.460 | 2.212 (30%) | 2026-12-16 |
 
 ### RAM DDR4 16GB (2x8) 3200
 eBay nuevo: USD 97.08 con envío en EE.UU. (eBay API; vendedor pamoir_llc 100.0%; G.SKILL Ripjaws V 16GB (2x8GB) DDR4-3200 CL16 F4-3200C16D-16, 2026-12-16). Costo puesto: **Bs 1.346**/u en pedido de 2, **Bs 1.250**/u en pedido de 4.
