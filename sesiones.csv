@@ -381,3 +381,4 @@ fecha,quien,tipo,inicio,fin,estado,nota
 2026-12-16,gerente,informe,20:06,20:06,ok,Informe diario 16/12: 0 errores; 4 tareas rutina; Doc subido
 2026-12-17,pc,ronda,10:35,10:35,en curso,empezó
 2026-12-17,pc,ronda,10:35,10:44,alerta,"mañana 17/12: WhatsApp, Pedidos, Analista, Finanzas, Oficina (publicada) y Gerente corrieron; Marketplace sin precios/demanda y sin publicar en grupos (bloqueado por el clasificador, 0 de 3); oferta por pedido con foto no publicada (falta javascript_tool, tarea 15-1)"
+2026-12-17,raspberry,vigilante,11:00,11:00,alerta,la ronda de las 10:30 terminó a medias
