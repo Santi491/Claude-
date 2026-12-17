@@ -383,3 +383,4 @@ fecha,quien,tipo,inicio,fin,estado,nota
 2026-12-17,pc,ronda,10:35,10:44,alerta,"mañana 17/12: WhatsApp, Pedidos, Analista, Finanzas, Oficina (publicada) y Gerente corrieron; Marketplace sin precios/demanda y sin publicar en grupos (bloqueado por el clasificador, 0 de 3); oferta por pedido con foto no publicada (falta javascript_tool, tarea 15-1)"
 2026-12-17,raspberry,vigilante,11:00,11:00,alerta,la ronda de las 10:30 terminó a medias
 2026-12-17,pc,ronda,16:08,16:08,en curso,empezó
+2026-12-17,pc,ronda,16:10,16:20,alerta,"tarde 17/12: WhatsApp (0 chats nuevos, cotizacion Corsair pedida a 2 tiendas), Marketplace (precios y demanda), pedidos, analista, finanzas, oficina y Gerente corrieron; faltó la oferta por pedido con foto (sin javascript_tool en WhatsApp, 15-1/16-1) y publicar en grupos de PC (bloqueado por el clasificador)"
