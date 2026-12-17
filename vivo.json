@@ -1,11 +1,12 @@
 {
  "ronda": {
-  "activa": true,
+  "activa": false,
   "quien": "PC de la casa",
   "desde": "16:08",
-  "fecha": "2026-12-17"
+  "fecha": "2026-12-17",
+  "hasta": "16:20"
  },
- "actualizado": "2026-12-17 16:19",
+ "actualizado": "2026-12-17 16:20",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -33,9 +34,14 @@
    "hora": "16:19"
   },
   "oficina": {
-   "estado": "trabajando",
-   "texto": "regenerar y publicar oficina",
-   "hora": "16:19"
+   "estado": "terminó",
+   "texto": "oficina publicada",
+   "hora": "16:20"
+  },
+  "gerente": {
+   "estado": "terminó",
+   "texto": "mensaje de fin de ronda enviado",
+   "hora": "16:20"
   }
  }
 }
