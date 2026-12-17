@@ -1431,3 +1431,6 @@ fecha,hora,agente,texto
 2026-12-16,16:18,gerente,"Fin de ronda tarde 16/12: controlada sin errores; tarea 15-1 de wa pasa al 17/12 (oferta por pedido con foto, espera la 16-1); 3 recomendaciones; a Santi: RTX en 4.950 hasta el sábado, no traer más kits DDR5 y pensar el precio de venta de los 3 que vienen"
 2026-12-16,16:18,local,"Fin de ronda de la tarde. Apagado: La PC queda prendida (arranque 10:00, prendida para la ronda: True, nadie la uso: False)"
 2026-12-16,20:06,gerente,"Informe 20:00 del 16/12: 4 tareas nuevas por rutina (mkt RTX, ana x2, fin), 0 propuestas nuevas, 0 mensajes del chat contestados, 1 nota de libreta anotada; 0 errores de verificar.py"
+2026-12-17,07:54,ebay,"API: 25 precios nuevos y 24 usados. 1 fila corregida: DDR5 5600 nuevo traía una Dominator Platinum (otra variante, USD 599,99); borrada, queda sin oferta hoy"
+2026-12-17,07:54,ana,"Traer (nuevo): 9950X3D 29 % (peor caso 18 %), 7800X3D 25 % (13 %), 7700X 24,5 % (12,6 %), SSD 2TB 24 % (12 %), Core Ultra 7 265K 23 % (11 %), 9600X 19 % (6 %). Esperar: 7600X, SSD 1TB, i5-14400F, 5800XT, DDR4 nuevo. No traer: DDR4 32GB, 5700X, 9950X, 5600X, 5600G, 5700G, 7600 (eBay nuevo subió a USD 361)."
+2026-12-17,07:54,nube,"Revisión diaria hecha: dólar USDT 11,89, eBay, comparación, analisis, Excel y PDF, informe y alertas (3 enviadas)"
