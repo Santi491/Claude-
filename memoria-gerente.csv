@@ -150,3 +150,4 @@ id,fecha,hora,fuente,tipo,resumen,vence,estado,cerrado
 148,2026-12-15,11:11,ronda,preferencia,"15/12 Santi: la hora que se anota es siempre la real (python horas.py), nunca una calculada; controlarlo con verificar.py en cada ronda.",,abierta,
 149,2026-12-15,20:16,2000,compromiso,"Avisar a Santi cuando venza el plazo del 20/12 de la RTX 4060 y proponerle el cierre (4.900 público, anuncio pagado o tienda)",2026-12-19,abierta,
 150,2026-12-16,16:18,ronda,dato,"16/12 tarde: RTX 4060 a 4.950, 509 clics sin interesado nuevo; kit DDR5 6000 nuevo subió a USD 419 en eBay (traer más deja 10,9 %, no traer más); oferta por pedido con foto sigue sin publicarse (16-1 espera a Santi)",,abierta,
+151,2026-12-16,20:06,ronda,dato,"16/12 noche: RTX 4060 sigue en 4.950 (509 clics, sin compra), vence el objetivo el 20/12; kits Corsair en camino a Santa Cruz; ofertas por pedido con foto frenadas por falta de javascript_tool en WhatsApp (tarea 16-1 espera OK)",,abierta,
