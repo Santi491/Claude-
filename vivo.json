@@ -1,47 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "16:08",
-  "fecha": "2026-12-17",
-  "hasta": "16:20"
+  "desde": "10:35",
+  "fecha": "2026-12-18"
  },
- "actualizado": "2026-12-17 16:20",
- "agentes": {
-  "wa": {
-   "estado": "terminó",
-   "texto": "pidió cotización Corsair a 2 tiendas",
-   "hora": "16:12"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "precios y demanda hechos",
-   "hora": "16:14"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "kits en camino, sin cambios",
-   "hora": "16:16"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "7800X3D sigue en traer",
-   "hora": "16:19"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "stock y ganancia al dia",
-   "hora": "16:19"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "oficina publicada",
-   "hora": "16:20"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "mensaje de fin de ronda enviado",
-   "hora": "16:20"
-  }
- }
+ "actualizado": "2026-12-18 10:35",
+ "agentes": {}
 }
