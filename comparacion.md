@@ -7,14 +7,14 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 
 | Producto | eBay USD | Costo puesto 2 u (Bs/u) | Costo puesto 4 u (Bs/u) | Mejor local Bs | Ganancia 2 u | Ganancia 4 u | Estado |
 |---|---|---|---|---|---|---|---|
-| Ryzen 9 9950X3D | [504.99](https://www.ebay.com/itm/900175438614) | 6.184 (B 1 kg) | 6.184 (B 2 kg) | 8.700 | 2.516 (29%) | 2.516 (29%) | conviene |
 | Intel Core Ultra 7 265K | [241.00](https://www.ebay.com/itm/377740241605) | 3.051 (B 1 kg) | 3.003 (B 1.5 kg) | 3.950 | 899 (23%) | 947 (24%) | conviene |
+| Ryzen 9 9950X3D | [579.00](https://www.ebay.com/itm/307282888401) | 7.063 (B 1 kg) | 7.063 (B 2 kg) | 8.700 | 1.637 (19%) | 1.637 (19%) | conviene |
 | Ryzen 5 7600X | [159.90](https://www.ebay.com/itm/820481280153) | 2.088 (B 1 kg) | 2.088 (B 2 kg) | 2.550 | 462 (18%) | 462 (18%) | conviene |
 | Ryzen 7 5800XT | [219.00](https://www.ebay.com/itm/205115899627) | 2.900 (A) | 2.900 (A) | 3.392 | 491 (14%) | 491 (14%) | justo |
 | Ryzen 7 7700X | [204.95](https://www.ebay.com/itm/237253011727) | 2.623 (B 1 kg) | 2.623 (B 2 kg) | 3.000 | 377 (13%) | 377 (13%) | justo |
-| Ryzen 7 7800X3D | [304.99](https://www.ebay.com/itm/237254791034) | 3.810 (B 1 kg) | 3.810 (B 2 kg) | 4.350 | 540 (12%) | 540 (12%) | justo |
 | Ryzen 5 9600X | [164.99](https://www.ebay.com/itm/900159649698) | 2.148 (B 1 kg) | 2.148 (B 2 kg) | 2.450 | 302 (12%) | 302 (12%) | justo |
-| Ryzen 7 5800X3D | [349.99](https://www.ebay.com/itm/206386603485) | 4.344 (B 1 kg) | 4.344 (B 2 kg) | 4.900 | 556 (11%) | 556 (11%) | justo |
+| Ryzen 7 7800X3D | [306.21](https://www.ebay.com/itm/880210344980) | 3.825 (B 1 kg) | 3.825 (B 2 kg) | 4.350 | 525 (12%) | 525 (12%) | justo |
+| Ryzen 7 5800X3D | [349.99](https://www.ebay.com/itm/237194007540) | 4.344 (B 1 kg) | 4.344 (B 2 kg) | 4.900 | 556 (11%) | 556 (11%) | justo |
 | Intel Core i5-14400F | [156.10](https://www.ebay.com/itm/801053163559) | 2.043 (B 1 kg) | 1.995 (B 1.5 kg) | 2.237 | 194 (9%) | 242 (11%) | justo |
 | Intel Core i5-12400F | [124.99](https://www.ebay.com/itm/880193339816) | 1.674 (B 1 kg) | 1.626 (B 1.5 kg) | 1.809 | 135 (7%) | 183 (10%) | justo |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [449.95](https://www.ebay.com/itm/237253848032) | 5.531 (B 1 kg) | 5.436 (B 1 kg) | 5.800 | 269 (5%) | 364 (6%) | no conviene |
@@ -34,7 +34,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 
 | Producto | eBay USD | Costo puesto 2 u (Bs/u) | Costo puesto 4 u (Bs/u) | Mejor local Bs | Ganancia 2 u | Ganancia 4 u | Estado |
 |---|---|---|---|---|---|---|---|
-| Ryzen 5 7600 | [113.99](https://www.ebay.com/itm/227657872139) | 1.543 (B 1 kg) | 1.543 (B 2 kg) | 2.800 | 1.257 (45%) | 1.257 (45%) | conviene |
+| Ryzen 5 7600 | [118.00](https://www.ebay.com/itm/298467923186) | 1.591 (B 1 kg) | 1.591 (B 2 kg) | 2.800 | 1.209 (43%) | 1.209 (43%) | conviene |
 | Ryzen 5 7600X | [120.00](https://www.ebay.com/itm/960270497446) | 1.614 (B 1 kg) | 1.614 (B 2 kg) | 2.550 | 936 (37%) | 936 (37%) | conviene |
 | Ryzen 9 9950X3D | [499.99](https://www.ebay.com/itm/407440500929) | 6.125 (B 1 kg) | 6.125 (B 2 kg) | 8.700 | 2.575 (30%) | 2.575 (30%) | conviene |
 | Ryzen 7 5800XT | [178.99](https://www.ebay.com/itm/237175294768) | 2.392 (A) | 2.392 (A) | 3.392 | 999 (29%) | 999 (29%) | conviene |
@@ -42,18 +42,18 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 7 7700X | [166.13](https://www.ebay.com/itm/307334013657) | 2.162 (B 1 kg) | 2.162 (B 2 kg) | 3.000 | 838 (28%) | 838 (28%) | conviene |
 | Intel Core Ultra 7 265K | [225.46](https://www.ebay.com/itm/860231840076) | 2.866 (B 1 kg) | 2.819 (B 1.5 kg) | 3.950 | 1.084 (27%) | 1.131 (29%) | conviene |
 | Intel Core i5-14400F | [128.99](https://www.ebay.com/itm/860206126467) | 1.721 (B 1 kg) | 1.674 (B 1.5 kg) | 2.237 | 516 (23%) | 564 (25%) | conviene |
-| Ryzen 7 7800X3D | [269.99](https://www.ebay.com/itm/198875427124) | 3.395 (B 1 kg) | 3.395 (B 2 kg) | 4.350 | 955 (22%) | 955 (22%) | conviene |
+| Ryzen 7 7800X3D | [274.99](https://www.ebay.com/itm/147730802871) | 3.454 (B 1 kg) | 3.454 (B 2 kg) | 4.350 | 896 (21%) | 896 (21%) | conviene |
 | Ryzen 7 5800X3D | [319.99](https://www.ebay.com/itm/206679913287) | 3.988 (B 1 kg) | 3.988 (B 2 kg) | 4.900 | 912 (19%) | 912 (19%) | conviene |
 | Intel Core i5-12400F | [109.95](https://www.ebay.com/itm/880212226894) | 1.495 (B 1 kg) | 1.448 (B 1.5 kg) | 1.809 | 314 (17%) | 361 (20%) | conviene |
-| Ryzen 7 5700G | [156.58](https://www.ebay.com/itm/327510178933) | 2.102 (A) | 2.096 (B 2.5 kg) | 2.440 | 338 (14%) | 344 (14%) | justo |
+| Ryzen 7 5700G | [160.00](https://www.ebay.com/itm/206761645914) | 2.151 (A) | 2.137 (B 2.5 kg) | 2.440 | 289 (12%) | 303 (12%) | justo |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [415.00](https://www.ebay.com/itm/257901343262) | 5.116 (B 1 kg) | 5.021 (B 1 kg) | 5.800 | 684 (12%) | 779 (13%) | justo |
 | Ryzen 5 7500F | [116.13](https://www.ebay.com/itm/960251164091) | 1.568 (B 1 kg) | 1.568 (B 2 kg) | 1.749 | 181 (10%) | 181 (10%) | justo |
 | Ryzen 5 9600X | [169.98](https://www.ebay.com/itm/127803717729) | 2.208 (B 1 kg) | 2.208 (B 2 kg) | 2.450 | 242 (10%) | 242 (10%) | justo |
 | Ryzen 9 9950X | [409.99](https://www.ebay.com/itm/327042367860) | 5.057 (B 1 kg) | 5.057 (B 2 kg) | 5.580 | 523 (9%) | 523 (9%) | justo |
 | SSD NVMe 2TB | [180.00](https://www.ebay.com/itm/327500090155) | 2.327 (B 1 kg) | 2.232 (B 1 kg) | 2.500 | 173 (7%) | 268 (11%) | justo |
-| Ryzen 5 5600X | [126.34](https://www.ebay.com/itm/820495169838) | 1.718 (A) | 1.718 (A) | 1.699 | -19 (-1%) | -19 (-1%) | no conviene |
 | Ryzen 7 5700X | [186.94](https://www.ebay.com/itm/137725395437) | 2.409 (B 1 kg) | 2.409 (B 2 kg) | 2.350 | -59 (-3%) | -59 (-3%) | no conviene |
 | RAM DDR4 32GB (2x16) 3200 | [174.99](https://www.ebay.com/itm/366889312735) | 2.267 (B 1 kg) | 2.172 (B 1 kg) | 2.200 | -67 (-3%) | 28 (1%) | no conviene |
+| Ryzen 5 5600X | [131.23](https://www.ebay.com/itm/377719058330) | 1.780 (A) | 1.780 (A) | 1.699 | -81 (-5%) | -81 (-5%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [394.90](https://www.ebay.com/itm/880127792085) | 4.877 (B 1 kg) | 4.782 (B 1 kg) | 4.500 | -377 (-8%) | -282 (-6%) | no conviene |
 | SSD NVMe 1TB | [89.99](https://www.ebay.com/itm/940178286434) | 1.258 (B 1 kg) | 1.163 (B 1 kg) | 1.100 | -158 (-14%) | -63 (-6%) | no conviene |
 | Ryzen 5 5600G | [134.99](https://www.ebay.com/itm/227666488739) | 1.833 (A) | 1.833 (A) | 1.520 | -313 (-21%) | -313 (-21%) | no conviene |
@@ -80,54 +80,55 @@ eBay nuevo: USD 261.69 con envío en EE.UU. (eBay API; vendedor nothingbutsaving
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 2.860 | -436 (-15%) | 2026-12-16 |
 
 ### Ryzen 7 7800X3D
-eBay nuevo: USD 304.99 con envío en EE.UU. (eBay API; vendedor hovrashok 99.8%; AMD Ryzen 7 7800X3D 8-Cores 4.2GHz Socket Gaming CPU Process, 2026-12-18). Costo puesto: **Bs 3.810**/u en pedido de 2, **Bs 3.810**/u en pedido de 4.
+eBay nuevo: USD 306.21 con envío en EE.UU. (eBay API; vendedor hern-jese-1 100.0%; AMD Ryzen 7 7800X3D 8-Core, 16-Thread Desktop Processor, 2026-12-18). Costo puesto: **Bs 3.825**/u en pedido de 2, **Bs 3.825**/u en pedido de 4.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | nuevo | 4.350 | 540 (12%) | 2026-11-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=7800x3d) | nuevo | 4.350 | 540 (12%) | 2026-11-17 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2245117562717694/) | nuevo/sin dato | 4.350 | 540 (12%) | 2026-11-30 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | estado sin dato; Cochabamba | 4.400 | 590 (13%) | 2026-11-10 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | usado/no indica | 4.400 | 590 (13%) | 2026-11-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/29029553683371087/) | usado (como nuevo) | 4.400 | 590 (13%) | 2026-11-16 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/29029553683371087/) | nuevo/sin dato | 4.400 | 590 (13%) | 2026-11-30 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sin dato; Cochabamba | 4.500 | 690 (15%) | 2026-11-06 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 4.700 | 890 (19%) | 2026-12-10 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 4.700 | 890 (19%) | 2026-12-18 |
-| Tienda Supermall (WhatsApp) · [ver](https://www.facebook.com/marketplace/item/1292124363069503/) | no indicado (la tienda lo ofrece como "7700x3d"; foto de caja 7800X3D; stock bajo; garantía 6 meses; confirmar modelo) | 4.760 | 950 (20%) | 2026-10-12 |
-| Marketplace Cochabamba (particular/vendedor) · [ver](https://www.facebook.com/marketplace/item/2555034215012611/) | nuevo sellado (según anuncio) | 4.800 | 990 (21%) | 2026-10-11 |
-| Marketplace Cochabamba (particular/vendedor; Messenger) · [ver](https://www.facebook.com/marketplace/item/2555034215012611/) | nuevo sellado de fábrica, confirmado por el vendedor (último en stock; precio ya rebajado) | 4.800 | 990 (21%) | 2026-10-13 |
-| Marketplace Cochabamba (particular) | nuevo sellado (anuncio "AMD Ryzen 7 7800X3D (Sellado)"; el vendedor dijo el 13/10 que acepta ofertas, no se oferta) | 4.800 | 990 (21%) | 2026-10-26 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sellado; Cochabamba (mismo vendedor del 13/10 probablemente) | 4.800 | 990 (21%) | 2026-11-03 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sellado; Cochabamba | 4.800 | 990 (21%) | 2026-11-09 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sellado | 4.800 | 990 (21%) | 2026-11-12 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1120454734084428/) | sellado | 4.800 | 990 (21%) | 2026-12-10 |
-| Marketplace Cochabamba (tienda sin confirmar) | nuevo (anuncio multi-modelo "9800X3D, 7800X3D, 8700G"; precio desde) | 4.860 | 1.050 (22%) | 2026-10-21 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 5.000 | 1.190 (24%) | 2026-12-07 |
-| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2669179450145313/) | no indicado | 5.190 | 1.380 (27%) | 2026-10-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=Ryzen%207%207800X3D) | nuevo/sin dato | 5.190 | 1.380 (27%) | 2026-10-30 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | nuevo/no indica | 5.190 | 1.380 (27%) | 2026-11-12 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2669179450145014/) | nuevo/sin dato | 5.190 | 1.380 (27%) | 2026-12-01 |
-| OverCity (WhatsApp) | nuevo en caja sellada (box; el OEM está a Bs 5.500; el i5-14400F Bs 2.460 es su precio mínimo) | 5.350 | 1.540 (29%) | 2026-10-13 |
-| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/1361869715871206/) | no indicado | 5.390 | 1.580 (29%) | 2026-10-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1361869715871206/) | nuevo (anuncio 'El mejor para Gaming'; disponible) | 5.390 | 1.580 (29%) | 2026-10-20 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | nuevo/sin dato; Cochabamba | 5.390 | 1.580 (29%) | 2026-11-03 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sin dato; Cochabamba (Socket AM5) | 5.390 | 1.580 (29%) | 2026-11-06 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | nuevo/no indica | 5.390 | 1.580 (29%) | 2026-11-12 |
-| Marketplace Cochabamba (tienda) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=7800x3d) | no indica | 5.390 | 1.580 (29%) | 2026-11-17 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1361869715871206/) | nuevo/sin dato | 5.390 | 1.580 (29%) | 2026-11-30 |
-| Viadata Computadoras (WhatsApp) · [ver](https://www.facebook.com/computadorascochabamba/) | nuevo OEM (solo el chip) | 5.500 | 1.690 (31%) | 2026-10-12 |
-| OverCity (WhatsApp) | nuevo OEM (solo el chip) | 5.500 | 1.690 (31%) | 2026-10-13 |
-| Cyrex Store (WhatsApp) · [ver](https://cyrexstore.com/) | BOX (según foto de su web; USD 480) | 5.664 | 1.854 (33%) | 2026-10-12 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo BOX (web: USD 480 a 11,80) | 5.664 | 1.854 (33%) | 2026-10-16 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 5.731 | 1.921 (34%) | 2026-11-12 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 5.779 | 1.969 (34%) | 2026-11-25 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 5.822 | 2.012 (35%) | 2026-12-07 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 5.831 | 2.021 (35%) | 2026-12-16 |
-| SMART CUBE (WhatsApp) | nuevo sellado, facturado; llevando 2 rebajan Bs 50 c/u (Bs 5.840) | 5.890 | 2.080 (35%) | 2026-10-15 |
-| ADN Gamer Store (WhatsApp) | nuevo en caja (box); garantía sin dato (se preguntó) | 6.162 | 2.352 (38%) | 2026-10-22 |
-| ADN Gamer Store (WhatsApp) | nuevo (estado y garantía sin confirmar; se preguntó) | 6.193 | 2.383 (38%) | 2026-10-21 |
-| ADN Gamer Store (WhatsApp) | nuevo | 6.426 | 2.616 (41%) | 2026-12-01 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | nuevo | 4.350 | 525 (12%) | 2026-11-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=7800x3d) | nuevo | 4.350 | 525 (12%) | 2026-11-17 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2245117562717694/) | nuevo/sin dato | 4.350 | 525 (12%) | 2026-11-30 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | estado sin dato; Cochabamba | 4.400 | 575 (13%) | 2026-11-10 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | usado/no indica | 4.400 | 575 (13%) | 2026-11-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/29029553683371087/) | usado (como nuevo) | 4.400 | 575 (13%) | 2026-11-16 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/29029553683371087/) | nuevo/sin dato | 4.400 | 575 (13%) | 2026-11-30 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sin dato; Cochabamba | 4.500 | 675 (15%) | 2026-11-06 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 4.700 | 875 (19%) | 2026-12-10 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 4.700 | 875 (19%) | 2026-12-18 |
+| Tienda Supermall (WhatsApp) · [ver](https://www.facebook.com/marketplace/item/1292124363069503/) | no indicado (la tienda lo ofrece como "7700x3d"; foto de caja 7800X3D; stock bajo; garantía 6 meses; confirmar modelo) | 4.760 | 935 (20%) | 2026-10-12 |
+| Marketplace Cochabamba (particular/vendedor) · [ver](https://www.facebook.com/marketplace/item/2555034215012611/) | nuevo sellado (según anuncio) | 4.800 | 975 (20%) | 2026-10-11 |
+| Marketplace Cochabamba (particular/vendedor; Messenger) · [ver](https://www.facebook.com/marketplace/item/2555034215012611/) | nuevo sellado de fábrica, confirmado por el vendedor (último en stock; precio ya rebajado) | 4.800 | 975 (20%) | 2026-10-13 |
+| Marketplace Cochabamba (particular) | nuevo sellado (anuncio "AMD Ryzen 7 7800X3D (Sellado)"; el vendedor dijo el 13/10 que acepta ofertas, no se oferta) | 4.800 | 975 (20%) | 2026-10-26 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sellado; Cochabamba (mismo vendedor del 13/10 probablemente) | 4.800 | 975 (20%) | 2026-11-03 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sellado; Cochabamba | 4.800 | 975 (20%) | 2026-11-09 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sellado | 4.800 | 975 (20%) | 2026-11-12 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1120454734084428/) | sellado | 4.800 | 975 (20%) | 2026-12-10 |
+| Marketplace Cochabamba (tienda sin confirmar) | nuevo (anuncio multi-modelo "9800X3D, 7800X3D, 8700G"; precio desde) | 4.860 | 1.035 (21%) | 2026-10-21 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 5.000 | 1.175 (24%) | 2026-12-07 |
+| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2669179450145313/) | no indicado | 5.190 | 1.365 (26%) | 2026-10-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=Ryzen%207%207800X3D) | nuevo/sin dato | 5.190 | 1.365 (26%) | 2026-10-30 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | nuevo/no indica | 5.190 | 1.365 (26%) | 2026-11-12 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2669179450145014/) | nuevo/sin dato | 5.190 | 1.365 (26%) | 2026-12-01 |
+| OverCity (WhatsApp) | nuevo en caja sellada (box; el OEM está a Bs 5.500; el i5-14400F Bs 2.460 es su precio mínimo) | 5.350 | 1.525 (29%) | 2026-10-13 |
+| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/1361869715871206/) | no indicado | 5.390 | 1.565 (29%) | 2026-10-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1361869715871206/) | nuevo (anuncio 'El mejor para Gaming'; disponible) | 5.390 | 1.565 (29%) | 2026-10-20 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | nuevo/sin dato; Cochabamba | 5.390 | 1.565 (29%) | 2026-11-03 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sin dato; Cochabamba (Socket AM5) | 5.390 | 1.565 (29%) | 2026-11-06 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | nuevo/no indica | 5.390 | 1.565 (29%) | 2026-11-12 |
+| Marketplace Cochabamba (tienda) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=7800x3d) | no indica | 5.390 | 1.565 (29%) | 2026-11-17 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1361869715871206/) | nuevo/sin dato | 5.390 | 1.565 (29%) | 2026-11-30 |
+| Viadata Computadoras (WhatsApp) · [ver](https://www.facebook.com/computadorascochabamba/) | nuevo OEM (solo el chip) | 5.500 | 1.675 (30%) | 2026-10-12 |
+| OverCity (WhatsApp) | nuevo OEM (solo el chip) | 5.500 | 1.675 (30%) | 2026-10-13 |
+| Cyrex Store (WhatsApp) · [ver](https://cyrexstore.com/) | BOX (según foto de su web; USD 480) | 5.664 | 1.839 (32%) | 2026-10-12 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo BOX (web: USD 480 a 11,80) | 5.664 | 1.839 (32%) | 2026-10-16 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 5.731 | 1.907 (33%) | 2026-11-12 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 5.779 | 1.955 (34%) | 2026-11-25 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 5.822 | 1.998 (34%) | 2026-12-07 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 5.831 | 2.006 (34%) | 2026-12-16 |
+| SMART CUBE (WhatsApp) | nuevo sellado, facturado; llevando 2 rebajan Bs 50 c/u (Bs 5.840) | 5.890 | 2.065 (35%) | 2026-10-15 |
+| ADN Gamer Store (WhatsApp) | nuevo en caja (box); garantía sin dato (se preguntó) | 6.162 | 2.337 (38%) | 2026-10-22 |
+| ADN Gamer Store (WhatsApp) | nuevo (estado y garantía sin confirmar; se preguntó) | 6.193 | 2.368 (38%) | 2026-10-21 |
+| ADN Gamer Store (WhatsApp) | nuevo | 6.426 | 2.601 (40%) | 2026-12-01 |
+| Infobest (WhatsApp) | nuevo | 7.200 | 3.375 (47%) | 2026-12-18 |
 
 ### Ryzen 9 9950X
 eBay nuevo: USD 447.21 con envío en EE.UU. (eBay API; vendedor ironpointrepair 100.0%; AMD Ryzen 9 9950x CPU AM5 16 Core, 32 Thread, 2026-12-18). Costo puesto: **Bs 5.498**/u en pedido de 2, **Bs 5.498**/u en pedido de 4.
@@ -236,6 +237,7 @@ eBay nuevo: USD 449.95 con envío en EE.UU. (eBay API; vendedor cellsnothertech4
 | Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/1414394683871926/) | no indicado (modelo RS) | 6.200 | 669 (11%) | 2026-10-11 |
 | Marketplace Cochabamba (particular) | Corsair Vengeance RGB RS 2x16 6000 MHz ("última unidad"; estado sin dato) | 6.200 | 669 (11%) | 2026-10-21 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=DDR5%2032GB%20Corsair%20Vengeance) | sin dato (dice 'última unidad'; Vengeance RGB RS 32GB 2x16 DDR5 6000) | 6.200 | 669 (11%) | 2026-10-30 |
+| Punto Tecnológico (WhatsApp) · [ver](https://puntotecnologic.com/products/16-gb-6000-ddr5) | nuevo | 7.160 | 1.629 (23%) | 2026-12-18 |
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 7.460 | 1.929 (26%) | 2026-12-01 |
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 7.460 | 1.929 (26%) | 2026-12-08 |
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 7.460 | 1.929 (26%) | 2026-12-16 |
@@ -426,6 +428,7 @@ eBay nuevo: USD 234.59 con envío en EE.UU. (eBay API; vendedor nimodeals 99.5%;
 | Punto Tecnológico / Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | nuevo | 5.860 | 2.885 (49%) | 2026-11-12 |
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 5.860 | 2.885 (49%) | 2026-11-18 |
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 5.860 | 2.885 (49%) | 2026-11-24 |
+| Infobest (WhatsApp) | nuevo | 6.700 | 3.725 (56%) | 2026-12-18 |
 
 ### Ryzen 7 7700X
 eBay nuevo: USD 204.95 con envío en EE.UU. (eBay API; vendedor cellsnothertech4u 100.0%; New Sealed AMD Ryzen 7 7700x Processor (5.4 GHz, 8 Cores, LG, 2026-12-18). Costo puesto: **Bs 2.623**/u en pedido de 2, **Bs 2.623**/u en pedido de 4.
@@ -533,26 +536,26 @@ eBay nuevo: USD 159.90 con envío en EE.UU. (eBay API; vendedor perezfamily_3 99
 | Viadata Computadoras (WhatsApp) | nuevo | 3.300 | 1.212 (37%) | 2026-10-20 |
 
 ### Ryzen 9 9950X3D
-eBay nuevo: USD 504.99 con envío en EE.UU. (eBay API; vendedor snafu_tech 100.0%; New AMD Ryzen 9 9950X3D AM5 CPU Processor, 16-Core 32-Thread, 2026-12-18). Costo puesto: **Bs 6.184**/u en pedido de 2, **Bs 6.184**/u en pedido de 4.
+eBay nuevo: USD 579.00 con envío en EE.UU. (eBay API; vendedor completecomputersolutionsofma 100.0%; NEW Sealed Box AMD Ryzen 9 9950X3D 16-Core Socket AM5 CPU 10, 2026-12-18). Costo puesto: **Bs 7.063**/u en pedido de 2, **Bs 7.063**/u en pedido de 4.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/4440196342960554/) | nuevo/sin dato | 8.700 | 2.516 (29%) | 2026-11-27 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=9950x) | nuevo/sin dato | 9.000 | 2.816 (31%) | 2026-11-26 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%209%209950x3d) | nuevo/sin dato | 9.100 | 2.916 (32%) | 2026-11-24 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%209%209950x) | nuevo/sin dato | 9.200 | 3.016 (33%) | 2026-11-20 |
-| Punto Tecnológico / Supermall (web) · [ver](https://www.puntotecnologic.com/categories/procesadores) | nuevo | 9.560 | 3.376 (35%) | 2026-11-12 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 9.560 | 3.376 (35%) | 2026-11-24 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 9.560 | 3.376 (35%) | 2026-12-01 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 9.560 | 3.376 (35%) | 2026-12-08 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 9.560 | 3.376 (35%) | 2026-12-16 |
-| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo/no indica | 9.570 | 3.386 (35%) | 2026-11-12 |
-| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo | 9.570 | 3.386 (35%) | 2026-12-01 |
-| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo | 9.570 | 3.386 (35%) | 2026-12-08 |
-| ELVYCOMP (WhatsApp) | nuevo sellado | 11.200 | 5.016 (45%) | 2026-11-26 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/4440196342960554/) | nuevo/sin dato | 8.700 | 1.637 (19%) | 2026-11-27 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=9950x) | nuevo/sin dato | 9.000 | 1.937 (22%) | 2026-11-26 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%209%209950x3d) | nuevo/sin dato | 9.100 | 2.037 (22%) | 2026-11-24 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%209%209950x) | nuevo/sin dato | 9.200 | 2.137 (23%) | 2026-11-20 |
+| Punto Tecnológico / Supermall (web) · [ver](https://www.puntotecnologic.com/categories/procesadores) | nuevo | 9.560 | 2.497 (26%) | 2026-11-12 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 9.560 | 2.497 (26%) | 2026-11-24 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 9.560 | 2.497 (26%) | 2026-12-01 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 9.560 | 2.497 (26%) | 2026-12-08 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 9.560 | 2.497 (26%) | 2026-12-16 |
+| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo/no indica | 9.570 | 2.507 (26%) | 2026-11-12 |
+| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo | 9.570 | 2.507 (26%) | 2026-12-01 |
+| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo | 9.570 | 2.507 (26%) | 2026-12-08 |
+| ELVYCOMP (WhatsApp) | nuevo sellado | 11.200 | 4.137 (37%) | 2026-11-26 |
 
 ### Ryzen 7 5800X3D
-eBay nuevo: USD 349.99 con envío en EE.UU. (eBay API; vendedor best_buy 99.3%; AMD - Ryzen 7 5800X3D 8-Core - 16-Thread 3.4 GHz (4.5 GHz Ma, 2026-12-18). Costo puesto: **Bs 4.344**/u en pedido de 2, **Bs 4.344**/u en pedido de 4.
+eBay nuevo: USD 349.99 con envío en EE.UU. (eBay API; vendedor osiaspartuk 99.1%; AMD Ryzen 7 5800X3D 8-Core 16-Thread Gaming CPU AM4 3D V-Cac, 2026-12-18). Costo puesto: **Bs 4.344**/u en pedido de 2, **Bs 4.344**/u en pedido de 4.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
