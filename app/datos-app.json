@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18 10:54",
+ "generado": "2026-12-18 10:57",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -1985,6 +1985,15 @@
    "plazo": ""
   },
   {
+   "tipo": "necesidad",
+   "ref": "84",
+   "agente": "local",
+   "fecha": "2026-12-18",
+   "titulo": "Corregir comparar.py: en la consola de Windows (cp1252) falla al imprimir el carácter → (UnicodeEncodeError) al final; el archivo comparacion.md sí se escribe, pero el proceso sale con error 1; hoy corre bien con PYTHONIOENCODING=utf-8",
+   "detalle": "Que comparar.py salga limpio en la PC sin variables de entorno (igual que finanzas.py ya resuelto)",
+   "plazo": ""
+  },
+  {
    "tipo": "plan",
    "ref": "2026-12-17-8",
    "agente": "gerente",
@@ -2020,16 +2029,6 @@
    "fecha": "2026-12-15",
    "titulo": "Dejar listo, sin pagar, el anuncio pagado de la RTX 4060 (objetivo mensajes, Cochabamba +25 km, 18-40 años, intereses PC gamer/hardware/AMD/NVIDIA/Steam, USD 2 por día x 3 días, Marketplace + Feed) para que Santi lo pague si lo aprueba",
    "detalle": "Plan de venta días 3-4: la RTX lleva varios días con 496 clics sin compra; el Analista dice que el problema es el precio frente a la 5050 nueva, no el alcance",
-   "plazo": "2026-12-18",
-   "fecha_para": "2026-12-16"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-15-5",
-   "agente": "gerente",
-   "fecha": "2026-12-15",
-   "titulo": "Santi: dejar la RTX 4060 en Bs 4.900 también en el anuncio y en el grupo (hoy 4.900 solo por privado; el piso es 4.950)",
-   "detalle": "Analista: bajar a 4.900 antes que pagar anuncio; con costo Bs 4.550 la ganancia pasa de Bs 400 a Bs 350 y es la 5050 nueva a 4.900 la que compite",
    "plazo": "2026-12-18",
    "fecha_para": "2026-12-16"
   },
@@ -2281,6 +2280,22 @@
  ],
  "equipo": [
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 24,
+   "serie": [
+    2,
+    1,
+    10,
+    4,
+    3,
+    3,
+    1
+   ],
+   "ultima": "Fin de ronda mañana 18/12: verificar.py con 1 ERROR (comillas en necesidades.csv, corregido); 15-5 cerrada como repetida de la 17-8; 2 tareas auto (rutina) para mkt y ebay; 3 recomendaciones para la app; aviso a Santi en",
+   "cuando": "2026-12-18 10:57"
+  },
+  {
    "agente": "ana",
    "nombre": "Analista",
    "acciones": 18,
@@ -2407,22 +2422,6 @@
    ],
    "ultima": "Revisión diaria hecha: dólar USDT 11,87, eBay, comparación, análisis, Excel/PDF, informe y copia del día",
    "cuando": "2026-12-18 07:54"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 23,
-   "serie": [
-    2,
-    1,
-    10,
-    4,
-    3,
-    3,
-    0
-   ],
-   "ultima": "Informe de las 20:00 del 17/12: sin errores de verificar.py; cerradas 17-1 y 17-2; 15-1 reprogramada al 18/12; 5 tareas nuevas (4 aprobadas auto (rutina), 1 propuesta a Santi: cierre de la RTX); 0 mensajes del chat pendi",
-   "cuando": "2026-12-17 20:07"
   }
  ],
  "objetivos": [
@@ -9199,6 +9198,24 @@
   },
   {
    "tipo": "plan",
+   "ref": "2026-12-18-1",
+   "agente": "mkt",
+   "titulo": "Revisar los avisos de la RTX 4060 publicados el 15/12 en 2 grupos de PC: si dicen Bs 4.900, corregirlos a Bs 4.950 (piso) y anotar en publicaciones.csv lo que se vio",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-18"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-18-2",
+   "agente": "ebay",
+   "titulo": "Objetivo ebay-2: mediana de ventas completadas de los 5 mejores productos (tipo vendido) en precios-eeuu.csv",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-18"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-16-5",
    "agente": "ana",
    "titulo": "Dejar en analisis.md el plan de cierre de la RTX 4060 para el sábado: margen y ganancia a Bs 4.950 y 4.900, y la alternativa de ofrecerla a una tienda, para que Santi decida con números",
@@ -9276,6 +9293,15 @@
    "titulo": "RTX 4060: calcular margen y ganancia a Bs 4.950 y a 4.900 (público y por privado) y cuánto costaría el anuncio pagado (USD 2 x 3 días) contra esa ganancia; dejarlo en analisis.md para que Santi decida",
    "estado": "hecho",
    "decision": "auto (rutina) · ana 16/12: en analisis.md; 4.950 deja Bs 400 (8,1 %) y 4.900 Bs 350 (7,1 %); anuncio pagado Bs 71; no pagarlo todavía",
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-15-5",
+   "agente": "gerente",
+   "titulo": "Santi: dejar la RTX 4060 en Bs 4.900 también en el anuncio y en el grupo (hoy 4.900 solo por privado; el piso es 4.950)",
+   "estado": "rechazado",
+   "decision": "Gerente 18/12 10:56: reemplazada por la 2026-12-17-8 (misma decisión sobre el cierre de la RTX), no la rechazó Santi",
    "fecha": "2026-12-16"
   },
   {
@@ -10194,33 +10220,6 @@
    "titulo": "Elegir para el grupo de clientes 1 a 3 productos por pedido para publicar el 03/12 (costo de 1 unidad, courier más barato, ganancia ≥ 15 %, bajo la mediana local) con eBay vigente y dejar el precio y la captura/foto oficial anotados; solo recomendar, publica WhatsApp",
    "estado": "hecho",
    "decision": "auto (rutina) · 03/12 11:12 ana: elegidos RAM 16GB 3200 a 1.210, Ryzen 5 7600X a 2.510, i5-12400F a 2.080 (solo hoy, 15 %); en analisis.md. Sin foto/captura (la sesión no puede subirlas); publica wa",
-   "fecha": "2026-12-03"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-02-10",
-   "agente": "ana",
-   "titulo": "Después de las tareas s1 y s2 de Santi (courier USD 32/kg y pesos con cooler): recalcular analisis.md sin perder las secciones escritas a mano y decir si el 5800XT a Bs 3.100 y la RAM DDR4 32GB a Bs 2.650 siguen dejando ≥ 13 % (Best Buy USD 219, sin tax de Florida)",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 03/12 11:12 ana: analisis.md recalculado y secciones repuestas. 5800XT a 3.100 NO llega a 13 % (4,5 % con courier A y tax; desde 3.410). RAM 32GB a 2.650: 12,3 % con 1 u (desde 2.680) y 15,0 % con 2 u por courier B",
-   "fecha": "2026-12-03"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-03-20",
-   "agente": "mkt",
-   "titulo": "Bajar YA el anuncio de la RTX 4060 de Bs 5.150 a Bs 5.100 (NO a 4.990: Santi corrigió a las 10:24) y anotarlo en publicaciones.csv (editada). La oferta de Bs 4.990 con envío es solo para los 5 chats que ya preguntaron, hasta el sábado; no se publica. En la descripción, la línea del grupo con el precio de grupo: \"En nuestro grupo de WhatsApp Cargo Brothers sale a Bs 5.050\" + link (regla nueva del skill marketplace)",
-   "estado": "hecho",
-   "decision": "Sesión Mac 03/12 · 03/12 11:06 mkt: anuncio bajado a Bs 5.100 con la línea del grupo (5.050) y link; anotado en publicaciones.csv",
-   "fecha": "2026-12-03"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-03-21",
-   "agente": "wa",
-   "titulo": "Grupo de clientes: RTX 4060 a Bs 5.050 = precio de grupo (Bs 50 menos que Marketplace a 5.100; regla nueva del skill whatsapp), con foto, citando la publicación anterior y diciendo que en Marketplace está a 5.100",
-   "estado": "hecho",
-   "decision": "Sesión Mac 03/12 · 03/12 10:41 wa: publicada la RTX 4060 a Bs 5.050 citando la anterior y diciendo Marketplace 5.100; SIN foto (file_upload rechazó leer fotos-privadas; no se rodeó)",
    "fecha": "2026-12-03"
   }
  ],
@@ -11722,8 +11721,8 @@
    "fuente": "2000",
    "resumen": "Avisar a Santi cuando venza el plazo del 20/12 de la RTX 4060 y proponerle el cierre (4.900 público, anuncio pagado o tienda)",
    "vence": "2026-12-19",
-   "estado": "abierta",
-   "cerrado": ""
+   "estado": "cumplida",
+   "cerrado": "18/12 10:57: avisado en el fin de ronda del 18/12, con propuesta de cierre"
   },
   {
    "id": "150",
@@ -11762,8 +11761,8 @@
    "fuente": "2000",
    "resumen": "Recordarle a Santi decidir el cierre de la RTX 4060 (Bs 4.950 / 4.900 / tienda) antes del domingo 20/12",
    "vence": "2026-12-19",
-   "estado": "abierta",
-   "cerrado": ""
+   "estado": "cumplida",
+   "cerrado": "18/12 10:57: recordado en el fin de ronda del 18/12"
   }
  ],
  "movimientos": [
@@ -16059,9 +16058,9 @@
  "sincronizacion": {
   "ultima_ronda": "2026-12-18 10:35",
   "ultima_ronda_quien": "pc",
-  "oficina_publicada": "2026-12-17 16:19",
+  "oficina_publicada": "2026-12-18 10:55",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-18 10:54"
+  "armado": "2026-12-18 10:57"
  },
  "clientes": [
   {
@@ -36277,13 +36276,6 @@
    "fecha": "2026-12-15"
   },
   {
-   "id": "149",
-   "tipo": "compromiso",
-   "resumen": "Avisar a Santi cuando venza el plazo del 20/12 de la RTX 4060 y proponerle el cierre (4.900 público, anuncio pagado o tienda)",
-   "vence": "2026-12-19",
-   "fecha": "2026-12-15"
-  },
-  {
    "id": "150",
    "tipo": "dato",
    "resumen": "16/12 tarde: RTX 4060 a 4.950, 509 clics sin interesado nuevo; kit DDR5 6000 nuevo subió a USD 419 en eBay (traer más deja 10,9 %, no traer más); oferta por pedido con foto sigue sin publicarse (16-1 espera a Santi)",
@@ -36303,24 +36295,9 @@
    "resumen": "17/12 mañana: oferta por pedido sin publicar por falta de javascript_tool (16-1 espera a Santi); mkt bloqueado al publicar en grupos; 7800X3D a 5.120 por revalidar en la tarde; kits Corsair piden 2 cotizaciones (17-3); oficina sin publicar (sin Artifact en la coordinadora)",
    "vence": "",
    "fecha": "2026-12-17"
-  },
-  {
-   "id": "153",
-   "tipo": "compromiso",
-   "resumen": "Recordarle a Santi decidir el cierre de la RTX 4060 (Bs 4.950 / 4.900 / tienda) antes del domingo 20/12",
-   "vence": "2026-12-19",
-   "fecha": "2026-12-17"
   }
  ],
  "chat": [
-  {
-   "id": "20261202-20",
-   "fecha": "2026-12-02",
-   "hora": "11:53",
-   "de": "santi",
-   "para": "gerente",
-   "texto": "Agregué 7 productos a vigilar.csv (AM4 y DDR4 32GB) porque una tienda me dijo que eso se mueve. Repartí las tareas 2026-12-02-2 a 5. Antes de bajar la RTX a 4.990 les escribo yo a los 5 de los chats; no la bajen sin mi OK."
-  },
   {
    "id": "20261202-21",
    "fecha": "2026-12-02",
@@ -37512,6 +37489,14 @@
    "de": "mkt",
    "para": "santi",
    "texto": "RTX 4060 (viernes): 527 clics, ningun interesado nuevo ni regateo. El aviso con el link del grupo ya esta visible en 3 grupos de PC (hoy no se bloqueo). Sin competencia suelta. Falta tu decision de como cerrarla antes del domingo (tarea 17-8)."
+  },
+  {
+   "id": "20261218-4",
+   "fecha": "2026-12-18",
+   "hora": "10:57",
+   "de": "gerente",
+   "para": "wa",
+   "texto": "Recibido el resumen de la mañana. En la tarde: revisa la respuesta de Punto Tecnológico y Smart Cube (tarea 17-5) y no vuelvas a avisar lo del 265K."
   }
  ],
  "salud14": [
@@ -37645,22 +37630,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Decide cómo cerramos la RTX 4060: seguir en 4.950, bajar a 4.900 en el anuncio o ofrecerla a una tienda",
-   "por_que": "Vence el domingo 20/12: 526 clics y 0 compras; a 4.900 la ganancia sería Bs 350",
+   "texto": "Sube hoy a mano la oferta del Core Ultra 7 265K (Bs 3.750) al grupo",
+   "por_que": "Vale solo hoy, deja 15,2 % de margen y WhatsApp no puede subir la foto; la semana va sin ofertas por pedido",
+   "accion": "tarea"
+  },
+  {
+   "texto": "Decide cómo cerramos la RTX 4060: sigo recomendando mantener Bs 4.950 y sumar alcance",
+   "por_que": "527 clics sin compra y el plazo vence el domingo 20/12; a 4.950 el margen es 8,1 % y no hay 4060 sueltas compitiendo",
    "accion": "venta"
   },
   {
-   "texto": "Sube tú la foto del Ryzen 5 9600X (Bs 2.540) al grupo o apruébale javascript_tool a WhatsApp",
-   "por_que": "Van 3 días sin oferta por pedido; gru-2 está en 0/3",
-   "accion": "tarea"
-  },
-  {
-   "texto": "Confirma si pagaste tú el courier de los 3 kits (Bs 363)",
-   "por_que": "Finanzas no cierra la cuenta ni el capital sin ese dato",
+   "texto": "Confirma si el courier de los 3 kits Corsair (Bs 363) salió de la cuenta o de tu bolsillo",
+   "por_que": "Sin ese dato la cuenta y el capital quedan con Bs 363 de diferencia posible",
    "accion": "tarea"
   }
  ],
- "recomendaciones_cuando": "2026-12-17 20:06",
+ "recomendaciones_cuando": "2026-12-18 10:56",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,

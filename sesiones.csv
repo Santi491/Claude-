@@ -387,3 +387,4 @@ fecha,quien,tipo,inicio,fin,estado,nota
 2026-12-17,raspberry,vigilante,16:30,16:30,alerta,la ronda de las 16:00 terminó a medias
 2026-12-17,gerente,informe,20:05,20:07,ok,"Informe 17/12: sin errores; 5 tareas (4 auto, 1 propuesta); Doc subido"
 2026-12-18,pc,ronda,10:35,10:35,en curso,empezó
+2026-12-18,pc,ronda,10:35,10:57,alerta,"mañana: WhatsApp, Marketplace (RTX en 3 grupos), Pedidos, Analista, Finanzas, Oficina y Gerente corrieron; no salió la oferta por pedido del 265K en el grupo (WhatsApp sin javascript_tool; foto y texto listos para subir a mano)"
