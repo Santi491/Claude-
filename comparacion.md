@@ -55,7 +55,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 7 5700X | [186.94](https://www.ebay.com/itm/137725395437) | 2.409 (B 1 kg) | 2.409 (B 2 kg) | 2.350 | -59 (-3%) | -59 (-3%) | no conviene |
 | RAM DDR4 32GB (2x16) 3200 | [174.99](https://www.ebay.com/itm/366889312735) | 2.267 (B 1 kg) | 2.172 (B 1 kg) | 2.200 | -67 (-3%) | 28 (1%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [394.90](https://www.ebay.com/itm/880127792085) | 4.877 (B 1 kg) | 4.782 (B 1 kg) | 4.500 | -377 (-8%) | -282 (-6%) | no conviene |
-| SSD NVMe 1TB | [92.00](https://www.ebay.com/itm/198876054373) | 1.282 (B 1 kg) | 1.187 (B 1 kg) | 1.100 | -182 (-17%) | -87 (-8%) | no conviene |
+| SSD NVMe 1TB | [89.99](https://www.ebay.com/itm/940178286434) | 1.258 (B 1 kg) | 1.163 (B 1 kg) | 1.100 | -158 (-14%) | -63 (-6%) | no conviene |
 | Ryzen 5 5600G | [134.99](https://www.ebay.com/itm/227666488739) | 1.833 (A) | 1.833 (A) | 1.520 | -313 (-21%) | -313 (-21%) | no conviene |
 | RAM DDR4 16GB (2x8) 3200 | [76.44](https://www.ebay.com/itm/840203209262) | 1.084 (A) | 1.002 (B 1 kg) | 540 | -544 (-101%) | -462 (-86%) | no conviene |
 
@@ -93,6 +93,7 @@ eBay nuevo: USD 304.99 con envío en EE.UU. (eBay API; vendedor hovrashok 99.8%;
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/29029553683371087/) | nuevo/sin dato | 4.400 | 590 (13%) | 2026-11-30 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sin dato; Cochabamba | 4.500 | 690 (15%) | 2026-11-06 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 4.700 | 890 (19%) | 2026-12-10 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 4.700 | 890 (19%) | 2026-12-18 |
 | Tienda Supermall (WhatsApp) · [ver](https://www.facebook.com/marketplace/item/1292124363069503/) | no indicado (la tienda lo ofrece como "7700x3d"; foto de caja 7800X3D; stock bajo; garantía 6 meses; confirmar modelo) | 4.760 | 950 (20%) | 2026-10-12 |
 | Marketplace Cochabamba (particular/vendedor) · [ver](https://www.facebook.com/marketplace/item/2555034215012611/) | nuevo sellado (según anuncio) | 4.800 | 990 (21%) | 2026-10-11 |
 | Marketplace Cochabamba (particular/vendedor; Messenger) · [ver](https://www.facebook.com/marketplace/item/2555034215012611/) | nuevo sellado de fábrica, confirmado por el vendedor (último en stock; precio ya rebajado) | 4.800 | 990 (21%) | 2026-10-13 |
@@ -610,6 +611,7 @@ eBay nuevo: USD 182.99 con envío en EE.UU. (eBay API; vendedor newegg 99.6%; AM
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1170649962420870/) | usado | 1.699 | -744 (-44%) | 2026-12-16 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1170649962420870/) | usado | 1.699 | -744 (-44%) | 2026-12-18 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.082 | -360 (-17%) | 2026-12-16 |
 | Cyrex Store | oem | 2.090 | -353 (-17%) | 2026-11-12 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.123 | -320 (-15%) | 2026-12-07 |
@@ -669,6 +671,7 @@ eBay nuevo: USD 174.00 con envío en EE.UU. (eBay API; vendedor mem-store 100.0%
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1190132130366330/) | nuevo/sin dato | 2.600 | 345 (13%) | 2026-12-04 |
 | Geek Store Bolivia (WhatsApp) | nuevo | 2.620 | 365 (14%) | 2026-12-09 |
 | Cyrex Store | no indica | 2.866 | 611 (21%) | 2026-11-12 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1160110827020702/) | usado | 3.200 | 945 (30%) | 2026-12-18 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2048803585989322/) | usado | 3.500 | 1.245 (36%) | 2026-12-02 |
 
 ## Sin comparación todavía (eBay nuevo)
