@@ -1473,3 +1473,4 @@ fecha,hora,agente,texto
 2026-12-18,16:23,local,"Oficina: ronda tarde 18/12: datos regenerados (generar.py). verificar comun con ERROR (actividad.csv lineas 1466-1467 y plan.csv linea 463: comas sin comillas de otros puestos); oficina NO publicada hasta corregir. verificar oficina sin errores."
 2026-12-18,16:24,local,"Oficina: publicada en la misma URL (version 1797625474-d126) con datos.js y graficos-datos.js regenerados a las 16:24; verificar comun y oficina sin ERROR tras la correccion de la coordinadora; comprobado que datos.js publicado tiene generado 2026-12-18 16:24."
 2026-12-18,16:30,gerente,"Fin de ronda tarde 18/12: verificar.py sin errores; 15-1 y 15-4 cerradas por vencidas, plazos de código y de decisiones de Santi al 22/12; 3 recomendaciones para la app; aviso de fin de ronda enviado"
+2026-12-18,16:31,local,"Ronda tarde 18/12: apagado de la PC: PC se apaga en 2 minutos (arranque 15:50, prendida para la ronda: True, nadie la uso: True)"
