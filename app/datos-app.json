@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18 16:24",
+ "generado": "2026-12-18 16:31",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -2019,17 +2019,7 @@
    "fecha": "2026-12-16",
    "titulo": "Agregar mcp__claude-in-chrome__javascript_tool a las herramientas del sub-agente de WhatsApp (.claude/agents/whatsapp.md), en una sesión con Santi",
    "detalle": "El permiso se dio el 14/12 a las tareas programadas, pero la línea tools del sub-agente no lo incluye; el 15 y el 16/12 no salió ninguna oferta por pedido con foto (gru-2)",
-   "plazo": "2026-12-18",
-   "fecha_para": "2026-12-16"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-15-4",
-   "agente": "mkt",
-   "fecha": "2026-12-15",
-   "titulo": "Dejar listo, sin pagar, el anuncio pagado de la RTX 4060 (objetivo mensajes, Cochabamba +25 km, 18-40 años, intereses PC gamer/hardware/AMD/NVIDIA/Steam, USD 2 por día x 3 días, Marketplace + Feed) para que Santi lo pague si lo aprueba",
-   "detalle": "Plan de venta días 3-4: la RTX lleva varios días con 496 clics sin compra; el Analista dice que el problema es el precio frente a la 5050 nueva, no el alcance",
-   "plazo": "2026-12-18",
+   "plazo": "2026-12-22",
    "fecha_para": "2026-12-16"
   },
   {
@@ -2039,7 +2029,7 @@
    "fecha": "2026-12-15",
    "titulo": "Después de que Santi confirme si pagó el courier de los 3 kits Corsair (USD 30 = Bs 363) de la cuenta o de su bolsillo, anotarlo en capital.csv y recalcular capital y cuenta",
    "detalle": "Necesidad abierta de Finanzas: la cuenta y el capital quedan Bs 363 distintos según la respuesta",
-   "plazo": "2026-12-18",
+   "plazo": "2026-12-22",
    "fecha_para": "2026-12-16"
   },
   {
@@ -2280,6 +2270,22 @@
  ],
  "equipo": [
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 25,
+   "serie": [
+    2,
+    1,
+    10,
+    4,
+    3,
+    3,
+    2
+   ],
+   "ultima": "Fin de ronda tarde 18/12: verificar.py sin errores; 15-1 y 15-4 cerradas por vencidas, plazos de código y de decisiones de Santi al 22/12; 3 recomendaciones para la app; aviso de fin de ronda enviado",
+   "cuando": "2026-12-18 16:30"
+  },
+  {
    "agente": "ana",
    "nombre": "Analista",
    "acciones": 19,
@@ -2374,22 +2380,6 @@
    ],
    "ultima": "Objetivo ebay-2 con Chrome: 5 productos anotados como vendido del 18/12 (nuevo; medianas 7800X3D 290, 9950X3D 524.98, 265K 239.99, 12400F 136.50, SSD 2TB 257.40; mediana de las 5 = USD 257.40; muestras cortas marcadas); ",
    "cuando": "2026-12-18 16:11"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 24,
-   "serie": [
-    2,
-    1,
-    10,
-    4,
-    3,
-    3,
-    1
-   ],
-   "ultima": "Fin de ronda mañana 18/12: verificar.py con 1 ERROR (comillas en necesidades.csv, corregido); 15-5 cerrada como repetida de la 17-8; 2 tareas auto (rutina) para mkt y ebay; 3 recomendaciones para la app; aviso a Santi en",
-   "cuando": "2026-12-18 10:57"
   },
   {
    "agente": "dem",
@@ -9147,8 +9137,8 @@
    "ref": "2026-12-15-1",
    "agente": "wa",
    "titulo": "Publicar en el grupo la oferta por pedido (9600X o 7800X3D que deje el Analista con precio y link vigente) con foto de fotos-privadas/grupo/; si falta javascript_tool, avisar a Santi para que suba la foto a mano",
-   "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 15/12 · 16/12 10:41 wa: no publicada, la sesión no tiene javascript_tool (no se intentó otra vía). Anuncios 9600X y 7800X3D vigentes en eBay; avisado a Santi por chat con foto, texto y precio por regla (2.540 y 4.730) para que las suba a mano · Gerente 16/12 10:58: en la tarde sube solo el 9600X a Bs 2.540 y, si hay foto, el Ultra 7 265K a 4.010; el 7800X3D NO (hay uno local a 4.700 con garantía). Revisar antes si Santi ya la subió a mano, para no duplicar · Gerente 16/12 16:18: no publicada tampoco a la tarde (falta javascript_tool, espera la 16-1); pasa al 17/12, último día · Gerente 17/12 10:50: no publicada en la mañana (sin javascript_tool); tarde: revalidar con Analista y publicar solo si Santi la sube o se destraba la 16-1. Vence hoy; si no sale, se cierra vencida y Santi la sube a mano · 18/12 10:41 wa: no publicada (sesión sin javascript_tool, no se rodeó); avisado a Santi por chat con foto y texto del 265K a 3.750 para que la suba a mano · 18/12 16:13 wa: a la tarde tampoco hay oferta por pedido en el grupo (sin javascript_tool; no se mandó como sticker ni sin foto); Santi no la subió",
+   "estado": "rechazado",
+   "decision": "auto (rutina) · Gerente 15/12 · 16/12 10:41 wa: no publicada, la sesión no tiene javascript_tool (no se intentó otra vía). Anuncios 9600X y 7800X3D vigentes en eBay; avisado a Santi por chat con foto, texto y precio por regla (2.540 y 4.730) para que las suba a mano · Gerente 16/12 10:58: en la tarde sube solo el 9600X a Bs 2.540 y, si hay foto, el Ultra 7 265K a 4.010; el 7800X3D NO (hay uno local a 4.700 con garantía). Revisar antes si Santi ya la subió a mano, para no duplicar · Gerente 16/12 16:18: no publicada tampoco a la tarde (falta javascript_tool, espera la 16-1); pasa al 17/12, último día · Gerente 17/12 10:50: no publicada en la mañana (sin javascript_tool); tarde: revalidar con Analista y publicar solo si Santi la sube o se destraba la 16-1. Vence hoy; si no sale, se cierra vencida y Santi la sube a mano · 18/12 10:41 wa: no publicada (sesión sin javascript_tool, no se rodeó); avisado a Santi por chat con foto y texto del 265K a 3.750 para que la suba a mano · 18/12 16:13 wa: a la tarde tampoco hay oferta por pedido en el grupo (sin javascript_tool; no se mandó como sticker ni sin foto); Santi no la subió · vencida (Gerente 18/12): sin javascript_tool y la oferta valía solo hoy; vuelve cuando se resuelva la 16-1",
    "fecha": "2026-12-18"
   },
   {
@@ -9274,7 +9264,7 @@
    "agente": "local",
    "titulo": "Que analista.py --md conserve las secciones escritas a mano de analisis.md (propuesta del segundo pedido y RTX 4060) al regenerar",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 03/12 tarde: volvió a pasar (analisis.md regenerado 16:32 sin las secciones escritas a mano de hoy); sube a prioridad alta · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 10/12 tarde: volvió a pasar (lo corrió la Oficina; secciones repuestas) · Gerente 16/12 10:58: volvió a perderse contenido en la revisión de la nube del 16/12; ya es prioridad alta, es el primero de los arreglos de código. Mientras tanto nadie corre analista.py --md",
+   "decision": "auto (rutina) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 03/12 tarde: volvió a pasar (analisis.md regenerado 16:32 sin las secciones escritas a mano de hoy); sube a prioridad alta · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 10/12 tarde: volvió a pasar (lo corrió la Oficina; secciones repuestas) · Gerente 16/12 10:58: volvió a perderse contenido en la revisión de la nube del 16/12; ya es prioridad alta, es el primero de los arreglos de código. Mientras tanto nadie corre analista.py --md · Gerente 18/12: código, no entra en las rondas; plazo 22/12",
    "fecha": "2026-12-16"
   },
   {
@@ -9293,6 +9283,15 @@
    "titulo": "RTX 4060: calcular margen y ganancia a Bs 4.950 y a 4.900 (público y por privado) y cuánto costaría el anuncio pagado (USD 2 x 3 días) contra esa ganancia; dejarlo en analisis.md para que Santi decida",
    "estado": "hecho",
    "decision": "auto (rutina) · ana 16/12: en analisis.md; 4.950 deja Bs 400 (8,1 %) y 4.900 Bs 350 (7,1 %); anuncio pagado Bs 71; no pagarlo todavía",
+   "fecha": "2026-12-16"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-15-4",
+   "agente": "mkt",
+   "titulo": "Dejar listo, sin pagar, el anuncio pagado de la RTX 4060 (objetivo mensajes, Cochabamba +25 km, 18-40 años, intereses PC gamer/hardware/AMD/NVIDIA/Steam, USD 2 por día x 3 días, Marketplace + Feed) para que Santi lo pague si lo aprueba",
+   "estado": "rechazado",
+   "decision": "Gerente 16/12 10:58: el Analista recomienda no pagarlo todavía (Bs 71 = 18-20 % de la ganancia) · vencida (Gerente 18/12): sin OK de Santi; el Analista no recomienda pagarlo",
    "fecha": "2026-12-16"
   },
   {
@@ -9391,7 +9390,7 @@
    "agente": "local",
    "titulo": "Que ebay.py descarte RAM de laptop (SO-DIMM) y kits mezclados al buscar RAM de escritorio, y los anuncios cuyo número de parte no es del modelo (12400 sin F)",
    "estado": "aprobado",
-   "decision": "auto (rutina) · reprogramada Gerente 02/12 al 03/12 (código de local, no hecha en la ronda) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1",
+   "decision": "auto (rutina) · reprogramada Gerente 02/12 al 03/12 (código de local, no hecha en la ronda) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 18/12: código, no entra en las rondas; plazo 22/12",
    "fecha": "2026-12-14"
   },
   {
@@ -9409,7 +9408,7 @@
    "agente": "local",
    "titulo": "Que analista.py cuente una sola vez por tienda aunque cambie la fuente (web / WhatsApp)",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1",
+   "decision": "auto (rutina) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 18/12: se repite con Punto Tecnológico (WhatsApp) y Punto Tecnológico / Supermall (web), que cuentan como 2 tiendas; plazo 22/12",
    "fecha": "2026-12-14"
   },
   {
@@ -9436,7 +9435,7 @@
    "agente": "local",
    "titulo": "Que cazador.py muestre la ayuda con --help y no busque ni avise si recibe una opción que no conoce",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1",
+   "decision": "auto (rutina) · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 18/12: código, no entra en las rondas; plazo 22/12",
    "fecha": "2026-12-14"
   },
   {
@@ -9445,7 +9444,7 @@
    "agente": "local",
    "titulo": "Que agenda.py respete la fecha de la ficha (\"no escribir hasta DD/MM\") antes de marcar un seguimiento; y que tampoco marque seguimiento si nuestro último mensaje solo agradece o cierra la charla",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 05/12: no hecha (código de local); reprogramada al 07/12 y sumada la idea de wa del 05/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 11/12 tarde: agenda.py marca seguimiento a 5 tiendas (Cyrex, Electro-TTS, Viadata, PC Armagedon, ELVYCOMP) que WhatsApp dice que ya respondieron: sigue siendo el bug de esta tarea, sin tocar el script en ronda",
+   "decision": "auto (rutina) · Gerente 05/12: no hecha (código de local); reprogramada al 07/12 y sumada la idea de wa del 05/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 11/12 tarde: agenda.py marca seguimiento a 5 tiendas (Cyrex, Electro-TTS, Viadata, PC Armagedon, ELVYCOMP) que WhatsApp dice que ya respondieron: sigue siendo el bug de esta tarea, sin tocar el script en ronda · Gerente 18/12: código, no entra en las rondas; plazo 22/12",
    "fecha": "2026-12-14"
   },
   {
@@ -10211,15 +10210,6 @@
    "titulo": "Responder hoy a las 10 tiendas que escribieron y esperan (SMART CUBE, Cyrex, Electro-TTS, T&T, Viadata, Soft Computers, PC Armagedon, i-Trendy, ELVYCOMP, Pixel & Core), mirando antes la ficha de cada una (memoria_wa.py); sin ofrecer ni dar precios nuestros",
    "estado": "hecho",
    "decision": "auto (rutina) · 03/12 10:38-10:40 wa: contestadas las 10",
-   "fecha": "2026-12-03"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-02-9",
-   "agente": "ana",
-   "titulo": "Elegir para el grupo de clientes 1 a 3 productos por pedido para publicar el 03/12 (costo de 1 unidad, courier más barato, ganancia ≥ 15 %, bajo la mediana local) con eBay vigente y dejar el precio y la captura/foto oficial anotados; solo recomendar, publica WhatsApp",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 03/12 11:12 ana: elegidos RAM 16GB 3200 a 1.210, Ryzen 5 7600X a 2.510, i5-12400F a 2.080 (solo hoy, 15 %); en analisis.md. Sin foto/captura (la sesión no puede subirlas); publica wa",
    "fecha": "2026-12-03"
   }
  ],
@@ -16058,9 +16048,9 @@
  "sincronizacion": {
   "ultima_ronda": "2026-12-18 16:08",
   "ultima_ronda_quien": "pc",
-  "oficina_publicada": "2026-12-18 16:23",
+  "oficina_publicada": "2026-12-18 16:24",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-18 16:24"
+  "armado": "2026-12-18 16:31"
  },
  "clientes": [
   {
@@ -22756,10 +22746,10 @@
    },
    {
     "fecha": "2026-12-18",
-    "nuevo": 234.59,
+    "nuevo": 257.4,
     "usado": 180.0,
     "mkt": null,
-    "tienda": null
+    "tienda": 6700.0
    }
   ],
   "SSD NVMe 1TB": [
@@ -23074,7 +23064,7 @@
    {
     "fecha": "2026-12-18",
     "nuevo": 109.0,
-    "usado": 92.0,
+    "usado": 89.99,
     "mkt": null,
     "tienda": null
    }
@@ -23348,7 +23338,7 @@
    },
    {
     "fecha": "2026-12-18",
-    "nuevo": 504.99,
+    "nuevo": 579.0,
     "usado": 499.99,
     "mkt": null,
     "tienda": null
@@ -23982,10 +23972,10 @@
    },
    {
     "fecha": "2026-12-18",
-    "nuevo": 304.99,
-    "usado": 269.99,
-    "mkt": null,
-    "tienda": null
+    "nuevo": 306.21,
+    "usado": 274.99,
+    "mkt": 4700.0,
+    "tienda": 7200.0
    }
   ],
   "Ryzen 7 7700X": [
@@ -25227,7 +25217,7 @@
    {
     "fecha": "2026-12-18",
     "nuevo": 223.98,
-    "usado": 156.58,
+    "usado": 160.0,
     "mkt": null,
     "tienda": null
    }
@@ -26115,7 +26105,7 @@
    {
     "fecha": "2026-12-18",
     "nuevo": 261.69,
-    "usado": 113.99,
+    "usado": 118.0,
     "mkt": null,
     "tienda": null
    }
@@ -26567,8 +26557,8 @@
    {
     "fecha": "2026-12-18",
     "nuevo": 182.99,
-    "usado": 126.34,
-    "mkt": null,
+    "usado": 131.23,
+    "mkt": 1699.0,
     "tienda": null
    }
   ],
@@ -27019,7 +27009,7 @@
    {
     "fecha": "2026-12-18",
     "nuevo": 136.98,
-    "usado": 129.99,
+    "usado": 134.99,
     "mkt": null,
     "tienda": null
    }
@@ -27148,7 +27138,7 @@
     "fecha": "2026-12-18",
     "nuevo": 174.0,
     "usado": 174.99,
-    "mkt": null,
+    "mkt": 3200.0,
     "tienda": null
    }
   ],
@@ -28414,7 +28404,7 @@
    },
    {
     "fecha": "2026-12-18",
-    "nuevo": 124.99,
+    "nuevo": 136.5,
     "usado": 109.95,
     "mkt": null,
     "tienda": null
@@ -28731,7 +28721,7 @@
    },
    {
     "fecha": "2026-12-18",
-    "nuevo": 241.0,
+    "nuevo": 239.99,
     "usado": 225.46,
     "mkt": null,
     "tienda": null
@@ -29051,7 +29041,7 @@
     "nuevo": 449.95,
     "usado": 415.0,
     "mkt": null,
-    "tienda": null
+    "tienda": 7160.0
    }
   ],
   "Corsair Vengeance RGB DDR5 32GB (2x16) 5600": [
@@ -36361,14 +36351,6 @@
  ],
  "chat": [
   {
-   "id": "20261202-24",
-   "fecha": "2026-12-02",
-   "hora": "16:40",
-   "de": "ana",
-   "para": "ebay",
-   "texto": "Confirmar si el 5800XT de USD 178 (item 920090431643, el título dice 'test WORKING') es nuevo sellado con caja; si no, anotar el nuevo sellado más barato. En RAM DDR4 32GB confirmar que el KingBank sea de escritorio (DIMM)."
-  },
-  {
    "id": "20261202-25",
    "fecha": "2026-12-02",
    "hora": "16:43",
@@ -37559,6 +37541,14 @@
    "de": "ana",
    "para": "gerente",
    "texto": "Bug para local: analista.py cuenta 'Punto Tecnológico (WhatsApp)' y 'Punto Tecnológico / Supermall (web)' como 2 tiendas; la regla de 2 tiendas para 'traer' puede pasar con una sola. analisis.md: secciones a mano conservadas."
+  },
+  {
+   "id": "20261218-8",
+   "fecha": "2026-12-18",
+   "hora": "16:30",
+   "de": "gerente",
+   "para": "ana",
+   "texto": "Recibido lo de Punto Tecnológico contado dos veces: queda en la tarea 12-03-26 (código, sesión de la PC). Mientras tanto, si un 'traer' depende solo de esas dos fuentes, dilo como una sola tienda."
   }
  ],
  "salud14": [
@@ -37692,22 +37682,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Sube hoy a mano la oferta del Core Ultra 7 265K (Bs 3.750) al grupo",
-   "por_que": "Vale solo hoy, deja 15,2 % de margen y WhatsApp no puede subir la foto; la semana va sin ofertas por pedido",
-   "accion": "tarea"
-  },
-  {
-   "texto": "Decide cómo cerramos la RTX 4060: sigo recomendando mantener Bs 4.950 y sumar alcance",
-   "por_que": "527 clics sin compra y el plazo vence el domingo 20/12; a 4.950 el margen es 8,1 % y no hay 4060 sueltas compitiendo",
+   "texto": "Elige cómo cerramos la RTX 4060 antes del domingo: seguir en Bs 4.950 (mi recomendación), bajar a 4.900 o llevarla a una tienda",
+   "por_que": "538 clics, ningún interesado nuevo y ninguna 4060 suelta compitiendo; el plazo vence el 20/12",
    "accion": "venta"
   },
   {
+   "texto": "Aprueba la herramienta que le falta a WhatsApp para subir fotos al grupo (tarea 16-1) en una sesión en la PC",
+   "por_que": "Sin ella no salen las ofertas por pedido y la meta de 3 de la semana está en 0",
+   "accion": "tarea"
+  },
+  {
    "texto": "Confirma si el courier de los 3 kits Corsair (Bs 363) salió de la cuenta o de tu bolsillo",
-   "por_que": "Sin ese dato la cuenta y el capital quedan con Bs 363 de diferencia posible",
+   "por_que": "Sin ese dato la cuenta y el capital pueden estar corridos en Bs 363",
    "accion": "tarea"
   }
  ],
- "recomendaciones_cuando": "2026-12-18 10:56",
+ "recomendaciones_cuando": "2026-12-18 16:30",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
