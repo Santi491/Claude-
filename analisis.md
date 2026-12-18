@@ -84,3 +84,12 @@ Solo nuevos, sin el 7700X (ya comprado), ordenados por margen en el peor caso. L
 | 3 | SSD NVMe 2TB | 2.975 | 5.950 / 501 | 3.940 | 965 | 24.5 % | 12.6 % | traer |
 
 Plata = costo por unidad × 2 (pedido por defecto; con 4 u el courier B baja el costo por unidad). Ojo con el SSD NVMe 2TB: compara siempre la misma gama (el más barato de eBay puede ser Gen3 o sin marca y los locales Gen4 de marca); mira qué anuncio y qué precios locales usa la tabla de hoy y no lo des por firme sin decidir cuál se compara.
+
+## Oferta por pedido del grupo, viernes 18/12 (tarea 2026-12-17-4)
+
+Una sola: **Intel Core Ultra 7 265K nuevo, precio de grupo Bs 3.750** (solo hoy 18/12). Revisado en eBay por la API a las 10:36.
+
+- Anuncio vigente, 1 en stock: https://www.ebay.com/itm/377740241605 (USD 241, envío gratis a Miami, vendedor 99,4 %). **Acepta devoluciones**: 30 días, reembolso, el envío de vuelta lo paga el comprador.
+- Costo de 1 u por el courier A (USD 10 + 7 % de tax), USDT 11,87: Bs 3.180. Margen **15,2 %** (ganancia Bs 570); con el dólar +3 %, 12,7 %. Por el courier B costaría Bs 3.241.
+- Mediana de Cochabamba Bs 4.210 (11 precios). Recientes: Punto Tecnológico Bs 4.380 (16/12), OverCity Bs 4.390 (08/12); el más barato de los últimos 45 días, Bs 4.010 (13/11). Marketplace: ninguno suelto el 17/12 (último visto Bs 4.200 el 03/12); no hay competencia más barata conocida.
+- Se deja fuera el 9600X: a Bs 2.540 ya no llega al 15 % (el anuncio anterior subió a USD 164,99, costo Bs 2.214; mínimo Bs 2.610), queda muy cerca de las tiendas (Bs 2.700 a 2.760) y su vendedor no acepta devoluciones.
