@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-18"
  },
- "actualizado": "2026-12-18 10:52",
+ "actualizado": "2026-12-18 10:53",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -21,6 +21,11 @@
    "estado": "terminó",
    "texto": "Kits en camino a Santa Cruz, sin movimientos",
    "hora": "10:52"
+  },
+  "ana": {
+   "estado": "trabajando",
+   "texto": "Comparación, análisis y alertas",
+   "hora": "10:53"
   }
  }
 }
