@@ -5,7 +5,7 @@
   "desde": "16:04",
   "fecha": "2026-12-19"
  },
- "actualizado": "2026-12-19 16:10",
+ "actualizado": "2026-12-19 16:11",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -28,9 +28,9 @@
    "hora": "16:10"
   },
   "fin": {
-   "estado": "trabajando",
-   "texto": "Caja, stock y ventas",
-   "hora": "16:10"
+   "estado": "terminó",
+   "texto": "Stock al día; RTX sin venta confirmada",
+   "hora": "16:11"
   }
  }
 }
