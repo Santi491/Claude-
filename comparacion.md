@@ -27,7 +27,6 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | SSD NVMe 2TB | [234.59](https://www.ebay.com/itm/900158333458) | 2.983 (B 1 kg) | 2.888 (B 1 kg) | 2.500 | -483 (-19%) | -388 (-16%) | no conviene |
 | SSD NVMe 1TB | [109.00](https://www.ebay.com/itm/138010517254) | 1.488 (B 1 kg) | 1.393 (B 1 kg) | 1.100 | -388 (-35%) | -293 (-27%) | no conviene |
 | Ryzen 5 5600X | [182.99](https://www.ebay.com/itm/298557022128) | 2.450 (A) | 2.417 (B 2.5 kg) | 1.699 | -751 (-44%) | -718 (-42%) | no conviene |
-| Ryzen 5 5600G | [217.19](https://www.ebay.com/itm/287766382205) | 2.871 (A) | 2.824 (B 2.5 kg) | 1.520 | -1.351 (-89%) | -1.304 (-86%) | no conviene |
 | RAM DDR4 16GB (2x8) 3200 | [85.00](https://www.ebay.com/itm/147733000856) | 1.202 (A) | 1.107 (B 1 kg) | 540 | -662 (-123%) | -567 (-105%) | no conviene |
 
 ## eBay usado (mejor caso: se compara contra precios locales de nuevos)
@@ -45,19 +44,19 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 7 7800X3D | [274.99](https://www.ebay.com/itm/147730802871) | 3.464 (B 1 kg) | 3.464 (B 2 kg) | 4.350 | 886 (20%) | 886 (20%) | conviene |
 | Ryzen 7 5800X3D | [319.99](https://www.ebay.com/itm/206679913287) | 4.000 (B 1 kg) | 4.000 (B 2 kg) | 4.900 | 900 (18%) | 900 (18%) | conviene |
 | Intel Core i5-12400F | [109.95](https://www.ebay.com/itm/880212226894) | 1.499 (B 1 kg) | 1.452 (B 1.5 kg) | 1.809 | 309 (17%) | 357 (20%) | conviene |
-| Ryzen 7 5700G | [160.00](https://www.ebay.com/itm/206761645914) | 2.157 (A) | 2.143 (B 2.5 kg) | 2.440 | 283 (12%) | 297 (12%) | justo |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [415.00](https://www.ebay.com/itm/257901343262) | 5.131 (B 1 kg) | 5.036 (B 1 kg) | 5.800 | 669 (12%) | 764 (13%) | justo |
 | Ryzen 5 7500F | [116.13](https://www.ebay.com/itm/960251164091) | 1.573 (B 1 kg) | 1.573 (B 2 kg) | 1.749 | 176 (10%) | 176 (10%) | justo |
 | Ryzen 5 9600X | [169.98](https://www.ebay.com/itm/127803717729) | 2.214 (B 1 kg) | 2.214 (B 2 kg) | 2.450 | 236 (10%) | 236 (10%) | justo |
 | Ryzen 9 9950X | [409.99](https://www.ebay.com/itm/307330452996) | 5.071 (B 1 kg) | 5.071 (B 2 kg) | 5.580 | 509 (9%) | 509 (9%) | justo |
 | SSD NVMe 2TB | [180.00](https://www.ebay.com/itm/327500090155) | 2.333 (B 1 kg) | 2.238 (B 1 kg) | 2.500 | 167 (7%) | 262 (10%) | justo |
+| Ryzen 7 5700G | [175.00](https://www.ebay.com/itm/128243249883) | 2.348 (A) | 2.321 (B 2.5 kg) | 2.440 | 92 (4%) | 119 (5%) | no conviene |
 | Ryzen 5 5600X | [125.70](https://www.ebay.com/itm/237258817953) | 1.720 (A) | 1.720 (A) | 1.699 | -21 (-1%) | -21 (-1%) | no conviene |
 | Ryzen 7 5700X | [186.94](https://www.ebay.com/itm/137725395437) | 2.416 (B 1 kg) | 2.416 (B 2 kg) | 2.350 | -66 (-3%) | -66 (-3%) | no conviene |
 | RAM DDR4 32GB (2x16) 3200 | [174.99](https://www.ebay.com/itm/366889312735) | 2.274 (B 1 kg) | 2.178 (B 1 kg) | 2.200 | -74 (-3%) | 22 (1%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [394.90](https://www.ebay.com/itm/880127792085) | 4.892 (B 1 kg) | 4.797 (B 1 kg) | 4.500 | -392 (-9%) | -297 (-7%) | no conviene |
-| SSD NVMe 1TB | [90.00](https://www.ebay.com/itm/900181157562) | 1.262 (B 1 kg) | 1.167 (B 1 kg) | 1.100 | -162 (-15%) | -67 (-6%) | no conviene |
+| SSD NVMe 1TB | [89.95](https://www.ebay.com/itm/237260334606) | 1.261 (B 1 kg) | 1.166 (B 1 kg) | 1.100 | -161 (-15%) | -66 (-6%) | no conviene |
 | Ryzen 5 5600G | [131.23](https://www.ebay.com/itm/377746013199) | 1.786 (A) | 1.786 (A) | 1.520 | -266 (-17%) | -266 (-17%) | no conviene |
-| RAM DDR4 16GB (2x8) 3200 | [79.99](https://www.ebay.com/itm/287804070602) | 1.138 (A) | 1.048 (B 1 kg) | 540 | -598 (-111%) | -508 (-94%) | no conviene |
+| RAM DDR4 16GB (2x8) 3200 | [74.99](https://www.ebay.com/itm/920273562929) | 1.074 (A) | 988 (B 1 kg) | 540 | -534 (-99%) | -448 (-83%) | no conviene |
 
 ## Detalle por vendedor (eBay nuevo)
 
@@ -619,25 +618,6 @@ eBay nuevo: USD 182.99 con envío en EE.UU. (eBay API; vendedor newegg 99.6%; AM
 | Cyrex Store | oem | 2.090 | -360 (-17%) | 2026-11-12 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.123 | -327 (-15%) | 2026-12-07 |
 
-### Ryzen 5 5600G
-eBay nuevo: USD 217.19 con envío en EE.UU. (eBay API; vendedor cam4cc 99.9%; AMD Ryzen 5 5600G CPU 3.9 GHz 6 Core 12 Thread Socket AM4, N, 2026-12-19). Costo puesto: **Bs 2.871**/u en pedido de 2, **Bs 2.824**/u en pedido de 4.
-
-| Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
-|---|---|---|---|---|
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1177592105250429/) | usado | 1.520 | -1.351 (-89%) | 2026-12-10 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1177592105250429/) | usado | 1.520 | -1.351 (-89%) | 2026-12-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2674351369732730/) | nuevo/sin dato | 1.600 | -1.271 (-79%) | 2026-12-04 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2674351369732730/) | usado | 1.600 | -1.271 (-79%) | 2026-12-08 |
-| Marketplace Cochabamba (particular) | nuevo/sin dato | 1.670 | -1.201 (-72%) | 2026-11-30 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1355471529918149/) | usado | 1.670 | -1.201 (-72%) | 2026-12-11 |
-| Marketplace Cochabamba (particular) | usado | 1.800 | -1.071 (-60%) | 2026-12-17 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.166 | -706 (-33%) | 2026-12-16 |
-| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 2.202 | -670 (-30%) | 2026-12-16 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.208 | -664 (-30%) | 2026-12-07 |
-| Geek Store Bolivia | no indica | 2.209 | -662 (-30%) | 2026-11-12 |
-| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 2.244 | -627 (-28%) | 2026-12-07 |
-| Cyrex Store | oem | 2.257 | -614 (-27%) | 2026-11-12 |
-
 ### Ryzen 7 5700G
 eBay nuevo: USD 209.94 con envío en EE.UU. (eBay API; vendedor sellyourgadgetssodo 99.1%; AMD Ryzen 7 5700G 100-000000263 8-Core 3.8GHz AM4 Desktop Pr, 2026-12-19). Costo puesto: **Bs 2.785**/u en pedido de 2, **Bs 2.737**/u en pedido de 4.
 
@@ -683,5 +663,6 @@ eBay nuevo: USD 174.00 con envío en EE.UU. (eBay API; vendedor mem-store 100.0%
 - **Ryzen 7 5700X3D**: falta precio de eBay nuevo y Cochabamba
 - **Intel Core i5-13400**: falta precio de eBay nuevo
 - **Corsair Vengeance RGB DDR5 32GB (2x16) 5600**: falta precio de eBay nuevo
+- **Ryzen 5 5600G**: falta precio de eBay nuevo
 
 _Generado con `python3 comparar.py`._
