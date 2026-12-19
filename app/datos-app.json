@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18 16:31",
+ "generado": "2026-12-18 20:06",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -942,7 +942,7 @@
    "margen": 33.0,
    "peor": 21.0,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/880212226894",
    "courier_usd": 16.0,
    "tc": 11.87,
@@ -960,7 +960,7 @@
    "margen": 28.2,
    "peor": 14.6,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/840203209262",
    "courier_usd": 14.9,
    "tc": 11.87,
@@ -978,7 +978,7 @@
    "margen": 21.4,
    "peor": 8.2,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/880193339816",
    "courier_usd": 16.0,
    "tc": 11.87,
@@ -1410,7 +1410,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1446,7 +1446,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1464,7 +1464,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1482,7 +1482,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -2272,7 +2272,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 25,
+   "acciones": 26,
    "serie": [
     2,
     1,
@@ -2280,10 +2280,10 @@
     4,
     3,
     3,
-    2
+    3
    ],
-   "ultima": "Fin de ronda tarde 18/12: verificar.py sin errores; 15-1 y 15-4 cerradas por vencidas, plazos de código y de decisiones de Santi al 22/12; 3 recomendaciones para la app; aviso de fin de ronda enviado",
-   "cuando": "2026-12-18 16:30"
+   "ultima": "Informe 20:00 del 18/12: 4 tareas nuevas por rutina (wa, ana, dem, fin), 0 propuestas nuevas, 0 mensajes del chat contestados, 1 nota de libreta anotada; 0 errores de verificar.py; Doc en Drive",
+   "cuando": "2026-12-18 20:06"
   },
   {
    "agente": "ana",
@@ -2624,13 +2624,13 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "16:00"
   },
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -9134,6 +9134,42 @@
  "decididas": [
   {
    "tipo": "plan",
+   "ref": "2026-12-18-3",
+   "agente": "wa",
+   "titulo": "Sábado 19/12 (ronda ligera): leer y contestar los chats sin leer, hacer solo los seguimientos que marque agenda.py y mandar el resumen al grupo de clientes; pedir por texto el dato de garantía del kit Corsair 6000 a Punto Tecnológico si aún falta; sin ofrecer nuestros kits",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-19"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-18-4",
+   "agente": "ana",
+   "titulo": "Recalcular el precio sugerido de los 3 kits Corsair con la cotización de Bs 7.160 de Punto Tecnológico y dejar en analisis.md qué fuentes cuentan (una por tienda)",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-19"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-18-5",
+   "agente": "dem",
+   "titulo": "Dejar en actividad.csv el ranking semanal de los 5 productos que más se mueven (demanda.py) antes del domingo",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-19"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-18-6",
+   "agente": "fin",
+   "titulo": "Sábado: anotar la venta y el cobro de la RTX 4060 el mismo día si Santi la confirma, y confirmar cuánta plata queda para el segundo pedido",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-19"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-15-1",
    "agente": "wa",
    "titulo": "Publicar en el grupo la oferta por pedido (9600X o 7800X3D que deje el Analista con precio y link vigente) con foto de fotos-privadas/grupo/; si falta javascript_tool, avisar a Santi para que suba la foto a mano",
@@ -10174,42 +10210,6 @@
    "titulo": "Rehacer la propuesta del segundo pedido (ana-6) sumando los AM4 nuevos: en la búsqueda de Santi del 02/12 el 5800X3D (eBay USD 313, Cbba mediana Bs 4.960) daba ~17 % y el 5800XT (USD 178-219, 1 solo precio local de Bs 3.403) 15-30 %; comparar con 2 SSD 2TB + 2 Ultra 7 265K; correr cazador.py --guardar-topes",
    "estado": "hecho",
    "decision": "Sesión Mac 02/12 · 02/12 16:4x ana: propuesta rehecha en analisis.md con AM4; sigo recomendando 2 SSD 2TB + 2 Ultra 7 265K (Bs 11.644, ganancia 4.236); 5800XT en esperar (1 tienda reciente, eBay por confirmar), 5800X3D en esperar (14,8 %); topes guardados (5800XT 241, DDR4 32GB 199). Decide Santi",
-   "fecha": "2026-12-03"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-02-7",
-   "agente": "wa",
-   "titulo": "Contactar a Topgames Cbba (tienda nueva que encontró Marketplace), dentro de los límites de siempre y sin ofrecer nada",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 03/12 10:43 wa: contactada; solo RAM DDR4 16GB (1 pastilla) Bs 1.650, sin procesadores",
-   "fecha": "2026-12-03"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-02-s1",
-   "agente": "local",
-   "titulo": "Courier B: pasar la tarifa de USD 28 a USD 32 por kg en comparar.py (B_USD_KG) y en todo lo que lo use o lo nombre (CLAUDE.md, skills, analista); correr comparar.py y analista.py y avisar qué productos cambian de recomendación.",
-   "estado": "hecho",
-   "decision": "Santi en sesión 02/12 · 03/12 10:48 local: courier B a USD 32/kg en comparar.py, reportes, calculadora, oficina, CLAUDE.md y skill del Analista. Con la tarifa y los pesos nuevos cambia la recomendación del SSD 1TB nuevo (de esperar a no traer); las demás se mantienen con menos margen",
-   "fecha": "2026-12-03"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-02-s2",
-   "agente": "local",
-   "titulo": "vigilar.csv: corregir peso_g_con_caja de los Ryzen que traen cooler en la caja (5800XT con Wraith Prism, 5700G, 5600G, 5600X, 5600: unos 600-700 g en vez de 350); buscar el peso de envío real en la ficha del fabricante o de Best Buy.",
-   "estado": "hecho",
-   "decision": "Santi en sesión 02/12 · 03/12 10:48 local: 5800XT 800 g (fichas de B&H y Galaxus); 5600G y 5700G 450 g (fichas con disipador chico); 5600 y 5600X 450 g estimado por la misma caja",
-   "fecha": "2026-12-03"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-02-8",
-   "agente": "wa",
-   "titulo": "Responder hoy a las 10 tiendas que escribieron y esperan (SMART CUBE, Cyrex, Electro-TTS, T&T, Viadata, Soft Computers, PC Armagedon, i-Trendy, ELVYCOMP, Pixel & Core), mirando antes la ficha de cada una (memoria_wa.py); sin ofrecer ni dar precios nuestros",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 03/12 10:38-10:40 wa: contestadas las 10",
    "fecha": "2026-12-03"
   }
  ],
@@ -11753,6 +11753,16 @@
    "vence": "2026-12-19",
    "estado": "cumplida",
    "cerrado": "18/12 10:57: recordado en el fin de ronda del 18/12"
+  },
+  {
+   "id": "154",
+   "fecha": "2026-12-18",
+   "tipo": "compromiso",
+   "fuente": "ronda",
+   "resumen": "Dejar a Santi la decisión del cierre de la RTX 4060 (plazo v-9 vence el 20/12) y recordarle el courier de los kits (Bs 363)",
+   "vence": "2026-12-20",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
@@ -16046,11 +16056,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-18 16:08",
+  "ultima_ronda": "2026-12-18 16:31",
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-18 16:24",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-18 16:31"
+  "armado": "2026-12-18 20:06"
  },
  "clientes": [
   {
@@ -34954,8 +34964,8 @@
  "whatsapp": {
   "tiendas_total": 123.0,
   "contactadas_7d": 9.0,
-  "respondieron_7d": 5.0,
-  "tasa_7d": 0.556,
+  "respondieron_7d": 6.0,
+  "tasa_7d": 0.667,
   "lista_pedida": 79,
   "lista_faltan": 4,
   "seguimiento": [],
@@ -34963,12 +34973,6 @@
   "frias": 27,
   "respondieron": 37,
   "serie": [
-   {
-    "fecha": "2026-11-25",
-    "nuevos": 4.0,
-    "respuestas": 8.0,
-    "con_precio": 2.0
-   },
    {
     "fecha": "2026-11-26",
     "nuevos": 2.0,
@@ -35088,6 +35092,12 @@
     "nuevos": 1.0,
     "respuestas": 3.0,
     "con_precio": 1.0
+   },
+   {
+    "fecha": "2026-12-18",
+    "nuevos": 1.0,
+    "respuestas": 3.0,
+    "con_precio": 2.0
    }
   ]
  },
@@ -35357,16 +35367,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-12-18",
+   "fecha": "2026-12-19",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-12-18",
+   "fecha": "2026-12-19",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2026-12-19",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-18",
@@ -35381,13 +35398,6 @@
    "fecha": "2026-12-18",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-18.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
-   "fecha": "2026-12-18",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
-   "carpeta": "Informes"
   },
   {
    "titulo": "Informe diario 2026-12-18",
@@ -35637,6 +35647,11 @@
  ],
  "informes": [
   {
+   "fecha": "2026-12-18",
+   "tipo": "diario",
+   "url": "https://docs.google.com/document/d/1yqqtAMiuFgFJvUcM1oaTAsPgnYwyfxrBNieJ5eNszd0/edit"
+  },
+  {
    "fecha": "2026-12-17",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1zA_QfcZ6Wni0prL_pF3MBnW5cdEuQ3GaA_MUi3bWbzQ/edit"
@@ -35780,11 +35795,6 @@
    "fecha": "2026-11-18",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1Or-gdFP1RTXKeFlMCHHXvRTSK39PHG6Yr79yyts4nts/edit"
-  },
-  {
-   "fecha": "2026-11-17",
-   "tipo": "diario",
-   "url": "https://docs.google.com/document/d/16bMBVkWQB4HnIz5MqitmdiNKonfHwks_Wh_A61v0Dnk/edit"
   }
  ],
  "memoria": [
@@ -36347,6 +36357,13 @@
    "resumen": "17/12 mañana: oferta por pedido sin publicar por falta de javascript_tool (16-1 espera a Santi); mkt bloqueado al publicar en grupos; 7800X3D a 5.120 por revalidar en la tarde; kits Corsair piden 2 cotizaciones (17-3); oficina sin publicar (sin Artifact en la coordinadora)",
    "vence": "",
    "fecha": "2026-12-17"
+  },
+  {
+   "id": "154",
+   "tipo": "compromiso",
+   "resumen": "Dejar a Santi la decisión del cierre de la RTX 4060 (plazo v-9 vence el 20/12) y recordarle el courier de los kits (Bs 363)",
+   "vence": "2026-12-20",
+   "fecha": "2026-12-18"
   }
  ],
  "chat": [
@@ -37647,8 +37664,8 @@
    "fecha": "2026-12-18",
    "nube": "ok",
    "manana": "ok",
-   "pc": "en curso",
-   "gerente": "pendiente"
+   "pc": "ok",
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -37682,22 +37699,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Elige cómo cerramos la RTX 4060 antes del domingo: seguir en Bs 4.950 (mi recomendación), bajar a 4.900 o llevarla a una tienda",
-   "por_que": "538 clics, ningún interesado nuevo y ninguna 4060 suelta compitiendo; el plazo vence el 20/12",
-   "accion": "venta"
-  },
-  {
-   "texto": "Aprueba la herramienta que le falta a WhatsApp para subir fotos al grupo (tarea 16-1) en una sesión en la PC",
-   "por_que": "Sin ella no salen las ofertas por pedido y la meta de 3 de la semana está en 0",
+   "texto": "Decide cómo cerramos la RTX 4060 antes del domingo: seguir en Bs 4.950 es mi recomendación",
+   "por_que": "538 clics, sin interesados nuevos y el plazo v-9 vence el 20/12",
    "accion": "tarea"
   },
   {
-   "texto": "Confirma si el courier de los 3 kits Corsair (Bs 363) salió de la cuenta o de tu bolsillo",
-   "por_que": "Sin ese dato la cuenta y el capital pueden estar corridos en Bs 363",
+   "texto": "Dale javascript_tool a WhatsApp en una sesión en la PC",
+   "por_que": "Sin eso no salen las ofertas por pedido con foto y gru-2 sigue en 0/3",
    "accion": "tarea"
+  },
+  {
+   "texto": "Confirma quién pagó el courier de los kits Corsair (Bs 363)",
+   "por_que": "Cuenta y capital pueden estar corridos en Bs 363",
+   "accion": "compra"
   }
  ],
- "recomendaciones_cuando": "2026-12-18 16:30",
+ "recomendaciones_cuando": "2026-12-18 20:06",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,

@@ -84,39 +84,3 @@ Solo nuevos, sin el 7700X (ya comprado), ordenados por margen en el peor caso. L
 | 3 | Intel Core Ultra 7 265K | 3.051 | 6.102 / 514 | 3.990 | 939 | 23.5 % | 11.4 % | traer |
 
 Plata = costo por unidad × 2 (pedido por defecto; con 4 u el courier B baja el costo por unidad). Ojo con el SSD NVMe 2TB: compara siempre la misma gama (el más barato de eBay puede ser Gen3 o sin marca y los locales Gen4 de marca); mira qué anuncio y qué precios locales usa la tabla de hoy y no lo des por firme sin decidir cuál se compara.
-
-## Plan de cierre RTX 4060 y precio de los kits Corsair (tareas 16-5 y 16-6; actualizado 18/12)
-
-Solo recomendación: los precios los fija Santi y nada se ofrece ni se compra sin él.
-
-### RTX 4060 8GB Inno3D (real-3, costo Bs 4.550, 1 u)
-
-| Precio | Margen | Ganancia | Lectura |
-|---|---|---|---|
-| 4.950 (anuncio, piso) | 8,1 % | Bs 400 | Precio de hoy. 538 clics, 0 sueltas de 4060 en Marketplace (7 días). |
-| 4.900 (por privado y grupo) | 7,1 % | Bs 350 | Autorizado por Santi el 14/12, Bs 50 bajo el piso. |
-| 4.800 | 5,2 % | Bs 250 | Solo si Santi baja el piso. |
-| 4.550 | 0 % | Bs 0 | Costo. |
-
-- **Competencia:** nuevas en Punto Tecnológico (16/12): Arc B580 Bs 5.060, RX 7600 Bs 5.360, RTX 5050 Bs 5.660, RTX 5060 Bs 6.810; la nuestra queda por debajo de todas. Usadas de referencia: RTX 3070 Bs 4.800 (Santa Cruz, no cuenta) y 3070 EVGA Bs 4.500 (15-16/12).
-- **Lectura 18/12 tarde:** el precio sigue bien; no bajar del piso. Los clics subieron de 527 a 538 y no hay interesados nuevos desde el jueves: lo que falta es alcance (hoy el aviso salió en 3 grupos y se corrigió en otros 2), no rebaja. El 20/12 (domingo, sin rondas) vence el objetivo v-9; la forma de cierre la decide Santi (tarea 17-8).
-
-### Kits Corsair Vengeance RGB DDR5 32GB (2x16) 6000 (real-4, 3 u, costo Bs 4.965 c/u)
-
-| Precio por kit | Margen | Ganancia por kit | Ganancia 3 kits |
-|---|---|---|---|
-| 5.462 (mínimo, 10 % de recargo) | 9,1 % | Bs 497 | Bs 1.491 |
-| 5.890 (5 % bajo la mediana) | 15,7 % | Bs 925 | Bs 2.775 |
-| 6.200 (mediana local) | 19,9 % | Bs 1.235 | Bs 3.705 |
-
-- **Sugerencia para Santi:** arranque Bs 6.200, primer escalón 5.990, piso 5.890. Decir "nuevo, sellado en blíster".
-- **La mediana es débil:** en los últimos 30 días hay una sola tienda. Punto Tecnológico respondió hoy por WhatsApp Bs 7.160 (stock bajo, sellado por confirmar; el 16/12 su web decía 7.460). El script la cuenta como dos tiendas (web y WhatsApp), por eso la tabla ya no marca que falta la segunda. Smart Cube sin respuesta. El arranque sugerido no cambia: queda Bs 960 por debajo de esa tienda.
-
-## Oferta por pedido del grupo, viernes 18/12 (tarea 2026-12-17-4)
-
-Una sola: **Intel Core Ultra 7 265K nuevo, precio de grupo Bs 3.750** (solo hoy 18/12). Revisado en eBay por la API a las 10:36; en la revisión de las 16:19 no salió agotado (USD 241).
-
-- Anuncio vigente, 1 en stock: https://www.ebay.com/itm/377740241605 (USD 241, envío gratis a Miami, vendedor 99,4 %). **Acepta devoluciones**: 30 días, reembolso, el envío de vuelta lo paga el comprador.
-- Costo de 1 u por el courier A (USD 10 + 7 % de tax), USDT 11,87: Bs 3.180. Margen **15,2 %** (ganancia Bs 570); con el dólar +3 %, 12,7 %. Por el courier B costaría Bs 3.241.
-- Mediana de Cochabamba Bs 4.210 (11 precios). Recientes: Punto Tecnológico Bs 4.380 (16/12), OverCity Bs 4.390 (08/12); el más barato de los últimos 45 días, Bs 4.010 (13/11). Marketplace: ninguno suelto el 17/12 (último visto Bs 4.200 el 03/12); no hay competencia más barata conocida.
-- Se deja fuera el 9600X: a Bs 2.540 ya no llega al 15 % (el anuncio anterior subió a USD 164,99, costo Bs 2.214; mínimo Bs 2.610), queda muy cerca de las tiendas (Bs 2.700 a 2.760) y su vendedor no acepta devoluciones.
