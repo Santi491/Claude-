@@ -5,7 +5,7 @@
   "desde": "16:04",
   "fecha": "2026-12-19"
  },
- "actualizado": "2026-12-19 16:11",
+ "actualizado": "2026-12-19 16:14",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -23,14 +23,24 @@
    "hora": "16:10"
   },
   "ana": {
-   "estado": "trabajando",
-   "texto": "Análisis y precio de los kits",
-   "hora": "16:10"
+   "estado": "terminó",
+   "texto": "Kits: sugerido 6.400; RTX sigue a 4.950",
+   "hora": "16:12"
   },
   "fin": {
    "estado": "terminó",
    "texto": "Stock al día; RTX sin venta confirmada",
    "hora": "16:11"
+  },
+  "oficina": {
+   "estado": "terminó",
+   "texto": "Oficina publicada",
+   "hora": "16:13"
+  },
+  "gerente": {
+   "estado": "terminó",
+   "texto": "Aviso enviado a Santi",
+   "hora": "16:14"
   }
  }
 }
