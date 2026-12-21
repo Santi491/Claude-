@@ -5,12 +5,17 @@
   "desde": "10:35",
   "fecha": "2026-12-21"
  },
- "actualizado": "2026-12-21 10:35",
+ "actualizado": "2026-12-21 10:38",
  "agentes": {
   "wa": {
+   "estado": "terminó",
+   "texto": "Respuestas, resumen del grupo",
+   "hora": "10:38"
+  },
+  "mkt": {
    "estado": "trabajando",
-   "texto": "Respuestas y seguimientos",
-   "hora": "10:35"
+   "texto": "Barrido semanal y bandeja",
+   "hora": "10:38"
   }
  }
 }
