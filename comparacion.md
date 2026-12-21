@@ -24,9 +24,9 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 9 9950X | [475.00](https://www.ebay.com/itm/820407786580) | 5.848 (B 1 kg) | 5.848 (B 2 kg) | 5.580 | -268 (-5%) | -268 (-5%) | no conviene |
 | Ryzen 5 5600X | [135.72](https://www.ebay.com/itm/336454829124) | 1.849 (A) | 1.849 (A) | 1.699 | -150 (-9%) | -150 (-9%) | no conviene |
 | SSD NVMe 2TB | [219.99](https://www.ebay.com/itm/297623728815) | 2.811 (B 1 kg) | 2.715 (B 1 kg) | 2.500 | -311 (-12%) | -215 (-9%) | no conviene |
-| Ryzen 7 5700G | [209.94](https://www.ebay.com/itm/138016235101) | 2.786 (A) | 2.739 (B 2.5 kg) | 2.440 | -346 (-14%) | -299 (-12%) | no conviene |
+| Ryzen 7 5700G | [209.94](https://www.ebay.com/itm/138016235101) | 2.786 (A) | 2.739 (B 2.5 kg) | 2.400 | -386 (-16%) | -339 (-14%) | no conviene |
 | Ryzen 5 7600 | [286.59](https://www.ebay.com/itm/336479862752) | 3.604 (B 1 kg) | 3.604 (B 2 kg) | 2.800 | -804 (-29%) | -804 (-29%) | no conviene |
-| SSD NVMe 1TB | [107.05](https://www.ebay.com/itm/307345944667) | 1.466 (B 1 kg) | 1.370 (B 1 kg) | 1.100 | -366 (-33%) | -270 (-25%) | no conviene |
+| SSD NVMe 1TB | [110.49](https://www.ebay.com/itm/314675451357) | 1.506 (B 1 kg) | 1.411 (B 1 kg) | 1.100 | -406 (-37%) | -311 (-28%) | no conviene |
 | RAM DDR4 16GB (2x8) 3200 | [85.00](https://www.ebay.com/itm/147733000856) | 1.202 (A) | 1.108 (B 1 kg) | 540 | -662 (-123%) | -568 (-105%) | no conviene |
 
 ## eBay usado (mejor caso: se compara contra precios locales de nuevos)
@@ -42,7 +42,6 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Intel Core i5-13400 | [122.99](https://www.ebay.com/itm/920228981714) | 1.655 (B 1 kg) | 1.608 (B 1.5 kg) | 2.300 | 645 (28%) | 692 (30%) | conviene |
 | Ryzen 7 5800XT | [184.99](https://www.ebay.com/itm/147730859762) | 2.477 (A) | 2.477 (A) | 3.392 | 915 (27%) | 915 (27%) | conviene |
 | Ryzen 7 7800X3D | [265.98](https://www.ebay.com/itm/920278087364) | 3.358 (B 1 kg) | 3.358 (B 2 kg) | 4.350 | 992 (23%) | 992 (23%) | conviene |
-| RAM DDR4 32GB (2x16) 3200 | [131.12](https://www.ebay.com/itm/237264172266) | 1.752 (B 1 kg) | 1.657 (B 1 kg) | 2.200 | 448 (20%) | 543 (25%) | conviene |
 | Ryzen 7 5800X3D | [319.99](https://www.ebay.com/itm/206679913287) | 4.002 (B 1 kg) | 4.002 (B 2 kg) | 4.900 | 898 (18%) | 898 (18%) | conviene |
 | Intel Core i5-12400F | [109.50](https://www.ebay.com/itm/960335220480) | 1.495 (B 1 kg) | 1.447 (B 1.5 kg) | 1.809 | 314 (17%) | 362 (20%) | conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [420.00](https://www.ebay.com/itm/147733597223) | 5.193 (B 1 kg) | 5.097 (B 1 kg) | 5.800 | 607 (10%) | 703 (12%) | justo |
@@ -50,7 +49,8 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 7 5700X | [164.99](https://www.ebay.com/itm/237262566935) | 2.156 (B 1 kg) | 2.156 (B 2 kg) | 2.350 | 194 (8%) | 194 (8%) | justo |
 | SSD NVMe 2TB | [180.00](https://www.ebay.com/itm/327500090155) | 2.334 (B 1 kg) | 2.239 (B 1 kg) | 2.500 | 166 (7%) | 261 (10%) | justo |
 | Ryzen 5 7500F | [121.98](https://www.ebay.com/itm/267235860204) | 1.643 (B 1 kg) | 1.643 (B 2 kg) | 1.749 | 106 (6%) | 106 (6%) | justo |
-| Ryzen 7 5700G | [175.00](https://www.ebay.com/itm/128243249883) | 2.349 (A) | 2.322 (B 2.5 kg) | 2.440 | 91 (4%) | 118 (5%) | no conviene |
+| RAM DDR4 32GB (2x16) 3200 | [162.00](https://www.ebay.com/itm/960335380334) | 2.120 (B 1 kg) | 2.025 (B 1 kg) | 2.200 | 80 (4%) | 175 (8%) | no conviene |
+| Ryzen 7 5700G | [175.00](https://www.ebay.com/itm/128243249883) | 2.349 (A) | 2.322 (B 2.5 kg) | 2.400 | 51 (2%) | 78 (3%) | no conviene |
 | Ryzen 9 9950X | [468.35](https://www.ebay.com/itm/198782691027) | 5.769 (B 1 kg) | 5.769 (B 2 kg) | 5.580 | -189 (-3%) | -189 (-3%) | no conviene |
 | Ryzen 5 5600G | [114.00](https://www.ebay.com/itm/801067025734) | 1.572 (A) | 1.572 (A) | 1.520 | -52 (-3%) | -52 (-3%) | no conviene |
 | Ryzen 5 5600X | [131.23](https://www.ebay.com/itm/377719058330) | 1.786 (A) | 1.786 (A) | 1.699 | -87 (-5%) | -87 (-5%) | no conviene |
@@ -93,6 +93,7 @@ eBay nuevo: USD 306.21 con envío en EE.UU. (eBay API; vendedor hern-jese-1 100.
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207800x3d) | sin dato; Cochabamba | 4.500 | 662 (15%) | 2026-11-06 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 4.700 | 862 (18%) | 2026-12-10 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1526983925947701/) | nuevo/sin dato | 4.700 | 862 (18%) | 2026-12-18 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=procesador%20ryzen&daysSinceListed=30) | nuevo/sin dato | 4.700 | 862 (18%) | 2026-12-21 |
 | Tienda Supermall (WhatsApp) · [ver](https://www.facebook.com/marketplace/item/1292124363069503/) | no indicado (la tienda lo ofrece como "7700x3d"; foto de caja 7800X3D; stock bajo; garantía 6 meses; confirmar modelo) | 4.760 | 922 (19%) | 2026-10-12 |
 | Marketplace Cochabamba (particular/vendedor) · [ver](https://www.facebook.com/marketplace/item/2555034215012611/) | nuevo sellado (según anuncio) | 4.800 | 962 (20%) | 2026-10-11 |
 | Marketplace Cochabamba (particular/vendedor; Messenger) · [ver](https://www.facebook.com/marketplace/item/2555034215012611/) | nuevo sellado de fábrica, confirmado por el vendedor (último en stock; precio ya rebajado) | 4.800 | 962 (20%) | 2026-10-13 |
@@ -233,6 +234,7 @@ eBay nuevo: USD 388.99 con envío en EE.UU. (eBay API; vendedor himes2569 99.6%;
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1625374825929437/) | Corsair Vengeance RGB 2x16 6000 MHz (estado sin dato) | 5.800 | 977 (17%) | 2026-10-19 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=corsair%20vengeance%20ddr5%2032gb) | usado/no indica | 5.800 | 977 (17%) | 2026-11-12 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1625374825929437/) | nuevo | 5.800 | 977 (17%) | 2026-11-16 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=memoria%20ram%20ddr5%2032gb&daysSinceListed=30) | nuevo/sin dato | 5.800 | 977 (17%) | 2026-12-21 |
 | Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/1414394683871926/) | no indicado (modelo RS) | 6.200 | 1.377 (22%) | 2026-10-11 |
 | Marketplace Cochabamba (particular) | Corsair Vengeance RGB RS 2x16 6000 MHz ("última unidad"; estado sin dato) | 6.200 | 1.377 (22%) | 2026-10-21 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=DDR5%2032GB%20Corsair%20Vengeance) | sin dato (dice 'última unidad'; Vengeance RGB RS 32GB 2x16 DDR5 6000) | 6.200 | 1.377 (22%) | 2026-10-30 |
@@ -286,115 +288,116 @@ eBay nuevo: USD 85.00 con envío en EE.UU. (eBay API; vendedor ultramicrofiber 1
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1077680014841773/) | nuevo/sin dato | 2.190 | 988 (45%) | 2026-11-25 |
 
 ### SSD NVMe 1TB
-eBay nuevo: USD 107.05 con envío en EE.UU. (eBay API; vendedor aintyoufendi 100.0%; PNY CS2243 1TB M.2 NVMe PCIe Gen4 x4 Internal SSD 4700/4200M, 2026-12-21). Costo puesto: **Bs 1.466**/u en pedido de 2, **Bs 1.370**/u en pedido de 4.
+eBay nuevo: USD 110.49 con envío en EE.UU. (eBay API; vendedor netac-official-store 99.9%; Netac M.2 2280 1TB PCIe3.0 NVMe 1.4 3D NAND Internal Solid S, 2026-12-21). Costo puesto: **Bs 1.506**/u en pedido de 2, **Bs 1.411**/u en pedido de 4.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
-| Marketplace Cochabamba (particular) | "Disco duro m2 NVMe 1 tb" marca y estado sin dato; Cochabamba | 1.100 | -366 (-33%) | 2026-10-28 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1412645017712543/) | nuevo (antes Bs 1.730; marca sin dato) | 1.230 | -236 (-19%) | 2026-10-17 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | estado sin dato; Cochabamba (3520 MB/s) | 1.250 | -216 (-17%) | 2026-11-09 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=nvme%201tb) | nuevo/sin dato | 1.250 | -216 (-17%) | 2026-11-20 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Crucial P3 1TB (estado sin dato); Cochabamba | 1.300 | -166 (-13%) | 2026-11-09 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.300 | -166 (-13%) | 2026-11-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston M.2 1TB (estado sin dato); Cochabamba | 1.350 | -116 (-9%) | 2026-11-10 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | estado sin dato; Cochabamba | 1.400 | -66 (-5%) | 2026-11-09 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.400 | -66 (-5%) | 2026-11-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1182503687549741/) | nuevo/sin dato | 1.400 | -66 (-5%) | 2026-12-01 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston M.2 1TB (estado sin dato); Cochabamba | 1.450 | -16 (-1%) | 2026-11-09 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 1.450 | -16 (-1%) | 2026-11-26 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1098289102810322/) | sin dato de estado ni marca (recién publicado) | 1.500 | 34 (2%) | 2026-10-17 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | WD 1TB (estado sin dato); Cochabamba | 1.500 | 34 (2%) | 2026-11-10 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1690861589352927/) | nuevo/sin dato | 1.500 | 34 (2%) | 2026-12-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1609544227861585/) | nuevo/sin dato | 1.500 | 34 (2%) | 2026-12-11 |
-| Marketplace Cochabamba (particular) | nuevo | 1.500 | 34 (2%) | 2026-12-17 |
-| Orange Computer (WhatsApp) | sellado | 1.550 | 84 (5%) | 2026-11-04 |
-| Orange Computer (WhatsApp) | sellado | 1.550 | 84 (5%) | 2026-11-04 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston NV3 1TB (estado sin dato; rebajado de 1.759); Cochabamba | 1.610 | 144 (9%) | 2026-11-05 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 1.610 | 144 (9%) | 2026-11-20 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1774228600228604/) | nuevo/sin dato | 1.610 | 144 (9%) | 2026-11-27 |
-| Marketplace Cochabamba (particular) | Kingston NV2 NVMe 1TB (estado sin dato; "SSD NV2 de 1TB"); Cochabamba | 1.675 | 209 (13%) | 2026-10-28 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=SSD%20NVMe%201TB) | Kingston NV2 1TB; posible el mismo anuncio de 1.700 | 1.675 | 209 (13%) | 2026-10-30 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | NV2 1TB (estado sin dato); Cochabamba | 1.675 | 209 (13%) | 2026-11-05 |
-| Marketplace Cochabamba (particular) | Kingston NV2 NVMe 1TB (estado sin dato; recién publicado) | 1.700 | 234 (14%) | 2026-10-21 |
-| Marketplace Cochabamba (particular) | Kingston NV2 NVMe PCIe 4.0 1TB (estado sin dato); Cochabamba | 1.700 | 234 (14%) | 2026-10-28 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=SSD%20NVMe%201TB) | Kingston NV2 1TB; estado sin dato | 1.700 | 234 (14%) | 2026-10-30 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1164634189878105/) | nuevo/sin dato | 1.700 | 234 (14%) | 2026-12-04 |
-| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/1412645017712543/) | nuevo (M.2 1TB, marca no indicada; publicado hace 2 días) | 1.730 | 264 (15%) | 2026-10-16 |
-| Shopping PC (catálogo PDF) | nuevo (Kingston NV3 1TB; lista mayorista USD 148 del 12/10, sin factura; 146 en stock) | 1.754 | 288 (16%) | 2026-10-15 |
-| Shopping PC (WhatsApp) | nuevo | 1.772 | 306 (17%) | 2026-11-13 |
-| NPC Technology (WhatsApp) | nuevo | 1.780 | 314 (18%) | 2026-11-20 |
-| NPC Technology (WhatsApp) | nuevo | 1.780 | 314 (18%) | 2026-11-20 |
-| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2078197563584097/) | no indicado (M.2 1TB; marca no indicada) | 1.800 | 334 (19%) | 2026-10-11 |
-| PC Armagedon (WhatsApp) | nuevo | 1.800 | 334 (19%) | 2026-11-13 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1045273818438184/) | nuevo/sin dato | 1.800 | 334 (19%) | 2026-11-25 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1884789899368216/) | nuevo/sin dato | 1.800 | 334 (19%) | 2026-12-11 |
-| Marketplace Cochabamba (particular) | nuevo | 1.800 | 334 (19%) | 2026-12-17 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston NV3 1TB (estado sin dato); Cochabamba | 1.810 | 344 (19%) | 2026-11-05 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.810 | 344 (19%) | 2026-11-12 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 1.810 | 344 (19%) | 2026-11-26 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=nvme%201tb) | nuevo/sin dato | 1.830 | 364 (20%) | 2026-11-30 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.844 | 379 (21%) | 2026-12-16 |
-| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/1448988227128820/) | no indicado (Kingston NV3 1TB) | 1.850 | 384 (21%) | 2026-10-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1448988227128820/) | Kingston NV3 1TB (estado sin dato) | 1.850 | 384 (21%) | 2026-10-17 |
-| Marketplace Cochabamba (particular) | Kingston NV3 NVMe 1TB 6000MB/s (estado sin dato) | 1.850 | 384 (21%) | 2026-10-26 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=SSD%20NVMe%201TB) | Kingston NV3 1TB; estado sin dato | 1.850 | 384 (21%) | 2026-10-30 |
-| Importadora ITA (WhatsApp) | sellado | 1.850 | 384 (21%) | 2026-11-19 |
-| EQUIPAMIENTO MODERNO S.R.L. (WhatsApp) | nuevo/sin dato | 1.850 | 384 (21%) | 2026-11-20 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1677634583931203/) | nuevo/sin dato | 1.850 | 384 (21%) | 2026-11-27 |
-| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | stock bajo (web; Hiksemi Wave M.2 1TB) | 1.860 | 394 (21%) | 2026-10-12 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 1.860 | 394 (21%) | 2026-12-01 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 1.860 | 394 (21%) | 2026-12-08 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 1.860 | 394 (21%) | 2026-12-16 |
-| Marketplace Cochabamba (particular) | nuevo | 1.860 | 394 (21%) | 2026-12-17 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.880 | 414 (22%) | 2026-11-12 |
-| INTEGRAL TU-PC (WhatsApp) | nuevo/sin dato | 1.880 | 414 (22%) | 2026-11-25 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.880 | 415 (22%) | 2026-12-07 |
-| Cyrex Store (WhatsApp) | nuevo | 1.884 | 419 (22%) | 2026-11-13 |
-| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.892 | 427 (23%) | 2026-12-16 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.898 | 433 (23%) | 2026-11-12 |
-| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.898 | 433 (23%) | 2026-11-12 |
-| Compubol (WhatsApp) | nuevo/sin dato | 1.900 | 434 (23%) | 2026-11-26 |
-| HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.906 | 440 (23%) | 2026-12-10 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.914 | 449 (23%) | 2026-11-25 |
-| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.914 | 449 (23%) | 2026-11-25 |
-| La Baticueva-Tec (WhatsApp) | sellado | 1.920 | 454 (24%) | 2026-11-28 |
-| HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.925 | 459 (24%) | 2026-12-03 |
-| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.929 | 463 (24%) | 2026-12-07 |
-| La Baticueva-Tec (WhatsApp) | nuevo/no indica | 1.933 | 467 (24%) | 2026-11-27 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2232311467400636/) | nuevo/sin dato | 1.940 | 474 (24%) | 2026-12-11 |
-| Soft Computers (WhatsApp) | sin dato | 1.950 | 484 (25%) | 2026-11-04 |
-| E-Technology Bolivia (WhatsApp) | nuevo | 1.950 | 484 (25%) | 2026-12-17 |
-| HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.954 | 488 (25%) | 2026-12-10 |
-| Tienda Supermall (Marketplace) (WhatsApp) | nuevo | 1.960 | 494 (25%) | 2026-11-20 |
-| HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.974 | 508 (26%) | 2026-12-03 |
-| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2817371738643128/) | no indicado (Crucial P310 1TB) | 2.000 | 534 (27%) | 2026-10-11 |
-| Punto Tecnológico (WhatsApp) | nuevo, NVMe (modelo SN3000), garantía 6 meses (confirmado 28/10) | 2.000 | 534 (27%) | 2026-10-26 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 2.000 | 534 (27%) | 2026-11-11 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/29388075170824982/) | nuevo | 2.000 | 534 (27%) | 2026-11-25 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/29388075170824982/) | nuevo/sin dato | 2.000 | 534 (27%) | 2026-12-03 |
-| E-Technology Bolivia (WhatsApp) | nuevo | 2.000 | 534 (27%) | 2026-12-17 |
-| ADN Gamer Store (WhatsApp) | nuevo | 2.047 | 581 (28%) | 2026-12-01 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/3707244856102112/) | WD Green SN3000 1TB (estado sin dato) | 2.050 | 584 (29%) | 2026-10-19 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/3707244856102112/) | estado sin dato (WD Green SN3000 1TB) | 2.050 | 584 (29%) | 2026-10-22 |
-| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | disponible (web; WD SN3000 M.2 1TB) | 2.060 | 594 (29%) | 2026-10-12 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/27971414262519546/) | estado sin dato (WD Green SN3000 1TB) | 2.060 | 594 (29%) | 2026-10-22 |
-| Punto Tecnológico / Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | nuevo | 2.060 | 594 (29%) | 2026-11-12 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 2.060 | 594 (29%) | 2026-11-18 |
-| Tienda Supermall (Marketplace) (WhatsApp) | nuevo | 2.060 | 594 (29%) | 2026-11-20 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 2.060 | 594 (29%) | 2026-11-24 |
-| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | disponible (web; Kingston NV3 M.2 1TB) | 2.152 | 686 (32%) | 2026-10-12 |
-| La Baticueva-Tec (WhatsApp) | sellado | 2.160 | 694 (32%) | 2026-11-28 |
-| La Baticueva-Tec (WhatsApp) | nuevo/no indica | 2.174 | 709 (33%) | 2026-11-27 |
-| TecnoGamer Bolivia (web) · [ver](https://www.tecnogamer.com.bo/categoria/discos-solidos-m-2/) | Kingston NV3 1TB NVMe; estado sin dato | 2.215 | 749 (34%) | 2026-11-04 |
-| TecnoGamer Bolivia (web) · [ver](https://www.tecnogamer.com.bo/categoria/discos-solidos-m-2/) | nuevo | 2.215 | 749 (34%) | 2026-12-01 |
-| TecnoGamer Bolivia (web) · [ver](https://www.tecnogamer.com.bo/categoria/discos-solidos-m-2/) | nuevo | 2.225 | 759 (34%) | 2026-12-08 |
-| TecnoGamer Bolivia (web) · [ver](https://www.tecnogamer.com.bo/categoria/discos-solidos-m-2/) | nuevo | 2.225 | 759 (34%) | 2026-12-16 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2891757594521096/) | Lexar NM790 1TB con disipador (estado sin dato) | 2.500 | 1.034 (41%) | 2026-10-19 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%202tb%20nvme) | Lexar NM790 1TB con disipador (estado sin dato); Cochabamba | 2.500 | 1.034 (41%) | 2026-11-06 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2239095353600921/) | nuevo/sin dato | 2.500 | 1.034 (41%) | 2026-11-27 |
-| Infobest (WhatsApp) | nuevo | 2.700 | 1.234 (46%) | 2026-12-09 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 3.000 | 1.534 (51%) | 2026-11-23 |
-| Marketplace Cochabamba (particular) | Samsung 9100 PRO 1TB PCIe 5.0 (gama alta; estado sin dato) | 3.050 | 1.584 (52%) | 2026-10-21 |
+| Marketplace Cochabamba (particular) | "Disco duro m2 NVMe 1 tb" marca y estado sin dato; Cochabamba | 1.100 | -406 (-37%) | 2026-10-28 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1412645017712543/) | nuevo (antes Bs 1.730; marca sin dato) | 1.230 | -276 (-22%) | 2026-10-17 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | estado sin dato; Cochabamba (3520 MB/s) | 1.250 | -256 (-21%) | 2026-11-09 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=nvme%201tb) | nuevo/sin dato | 1.250 | -256 (-21%) | 2026-11-20 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Crucial P3 1TB (estado sin dato); Cochabamba | 1.300 | -206 (-16%) | 2026-11-09 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.300 | -206 (-16%) | 2026-11-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston M.2 1TB (estado sin dato); Cochabamba | 1.350 | -156 (-12%) | 2026-11-10 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | estado sin dato; Cochabamba | 1.400 | -106 (-8%) | 2026-11-09 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.400 | -106 (-8%) | 2026-11-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1182503687549741/) | nuevo/sin dato | 1.400 | -106 (-8%) | 2026-12-01 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston M.2 1TB (estado sin dato); Cochabamba | 1.450 | -56 (-4%) | 2026-11-09 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 1.450 | -56 (-4%) | 2026-11-26 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1098289102810322/) | sin dato de estado ni marca (recién publicado) | 1.500 | -6 (-0%) | 2026-10-17 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | WD 1TB (estado sin dato); Cochabamba | 1.500 | -6 (-0%) | 2026-11-10 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1690861589352927/) | nuevo/sin dato | 1.500 | -6 (-0%) | 2026-12-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1609544227861585/) | nuevo/sin dato | 1.500 | -6 (-0%) | 2026-12-11 |
+| Marketplace Cochabamba (particular) | nuevo | 1.500 | -6 (-0%) | 2026-12-17 |
+| Orange Computer (WhatsApp) | sellado | 1.550 | 44 (3%) | 2026-11-04 |
+| Orange Computer (WhatsApp) | sellado | 1.550 | 44 (3%) | 2026-11-04 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston NV3 1TB (estado sin dato; rebajado de 1.759); Cochabamba | 1.610 | 104 (6%) | 2026-11-05 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 1.610 | 104 (6%) | 2026-11-20 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1774228600228604/) | nuevo/sin dato | 1.610 | 104 (6%) | 2026-11-27 |
+| Marketplace Cochabamba (particular) | Kingston NV2 NVMe 1TB (estado sin dato; "SSD NV2 de 1TB"); Cochabamba | 1.675 | 169 (10%) | 2026-10-28 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=SSD%20NVMe%201TB) | Kingston NV2 1TB; posible el mismo anuncio de 1.700 | 1.675 | 169 (10%) | 2026-10-30 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | NV2 1TB (estado sin dato); Cochabamba | 1.675 | 169 (10%) | 2026-11-05 |
+| Marketplace Cochabamba (particular) | Kingston NV2 NVMe 1TB (estado sin dato; recién publicado) | 1.700 | 194 (11%) | 2026-10-21 |
+| Marketplace Cochabamba (particular) | Kingston NV2 NVMe PCIe 4.0 1TB (estado sin dato); Cochabamba | 1.700 | 194 (11%) | 2026-10-28 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=SSD%20NVMe%201TB) | Kingston NV2 1TB; estado sin dato | 1.700 | 194 (11%) | 2026-10-30 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1164634189878105/) | nuevo/sin dato | 1.700 | 194 (11%) | 2026-12-04 |
+| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/1412645017712543/) | nuevo (M.2 1TB, marca no indicada; publicado hace 2 días) | 1.730 | 224 (13%) | 2026-10-16 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 1.750 | 244 (14%) | 2026-12-21 |
+| Shopping PC (catálogo PDF) | nuevo (Kingston NV3 1TB; lista mayorista USD 148 del 12/10, sin factura; 146 en stock) | 1.754 | 248 (14%) | 2026-10-15 |
+| Shopping PC (WhatsApp) | nuevo | 1.772 | 265 (15%) | 2026-11-13 |
+| NPC Technology (WhatsApp) | nuevo | 1.780 | 274 (15%) | 2026-11-20 |
+| NPC Technology (WhatsApp) | nuevo | 1.780 | 274 (15%) | 2026-11-20 |
+| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2078197563584097/) | no indicado (M.2 1TB; marca no indicada) | 1.800 | 294 (16%) | 2026-10-11 |
+| PC Armagedon (WhatsApp) | nuevo | 1.800 | 294 (16%) | 2026-11-13 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1045273818438184/) | nuevo/sin dato | 1.800 | 294 (16%) | 2026-11-25 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1884789899368216/) | nuevo/sin dato | 1.800 | 294 (16%) | 2026-12-11 |
+| Marketplace Cochabamba (particular) | nuevo | 1.800 | 294 (16%) | 2026-12-17 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston NV3 1TB (estado sin dato); Cochabamba | 1.810 | 304 (17%) | 2026-11-05 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.810 | 304 (17%) | 2026-11-12 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 1.810 | 304 (17%) | 2026-11-26 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=nvme%201tb) | nuevo/sin dato | 1.830 | 324 (18%) | 2026-11-30 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.844 | 338 (18%) | 2026-12-16 |
+| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/1448988227128820/) | no indicado (Kingston NV3 1TB) | 1.850 | 344 (19%) | 2026-10-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1448988227128820/) | Kingston NV3 1TB (estado sin dato) | 1.850 | 344 (19%) | 2026-10-17 |
+| Marketplace Cochabamba (particular) | Kingston NV3 NVMe 1TB 6000MB/s (estado sin dato) | 1.850 | 344 (19%) | 2026-10-26 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=SSD%20NVMe%201TB) | Kingston NV3 1TB; estado sin dato | 1.850 | 344 (19%) | 2026-10-30 |
+| Importadora ITA (WhatsApp) | sellado | 1.850 | 344 (19%) | 2026-11-19 |
+| EQUIPAMIENTO MODERNO S.R.L. (WhatsApp) | nuevo/sin dato | 1.850 | 344 (19%) | 2026-11-20 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1677634583931203/) | nuevo/sin dato | 1.850 | 344 (19%) | 2026-11-27 |
+| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | stock bajo (web; Hiksemi Wave M.2 1TB) | 1.860 | 354 (19%) | 2026-10-12 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 1.860 | 354 (19%) | 2026-12-01 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 1.860 | 354 (19%) | 2026-12-08 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 1.860 | 354 (19%) | 2026-12-16 |
+| Marketplace Cochabamba (particular) | nuevo | 1.860 | 354 (19%) | 2026-12-17 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.880 | 374 (20%) | 2026-11-12 |
+| INTEGRAL TU-PC (WhatsApp) | nuevo/sin dato | 1.880 | 374 (20%) | 2026-11-25 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.880 | 374 (20%) | 2026-12-07 |
+| Cyrex Store (WhatsApp) | nuevo | 1.884 | 378 (20%) | 2026-11-13 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.892 | 386 (20%) | 2026-12-16 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.898 | 392 (21%) | 2026-11-12 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.898 | 392 (21%) | 2026-11-12 |
+| Compubol (WhatsApp) | nuevo/sin dato | 1.900 | 394 (21%) | 2026-11-26 |
+| HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.906 | 400 (21%) | 2026-12-10 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.914 | 408 (21%) | 2026-11-25 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.914 | 408 (21%) | 2026-11-25 |
+| La Baticueva-Tec (WhatsApp) | sellado | 1.920 | 414 (22%) | 2026-11-28 |
+| HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.925 | 419 (22%) | 2026-12-03 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.929 | 422 (22%) | 2026-12-07 |
+| La Baticueva-Tec (WhatsApp) | nuevo/no indica | 1.933 | 426 (22%) | 2026-11-27 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2232311467400636/) | nuevo/sin dato | 1.940 | 434 (22%) | 2026-12-11 |
+| Soft Computers (WhatsApp) | sin dato | 1.950 | 444 (23%) | 2026-11-04 |
+| E-Technology Bolivia (WhatsApp) | nuevo | 1.950 | 444 (23%) | 2026-12-17 |
+| HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.954 | 448 (23%) | 2026-12-10 |
+| Tienda Supermall (Marketplace) (WhatsApp) | nuevo | 1.960 | 454 (23%) | 2026-11-20 |
+| HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.974 | 468 (24%) | 2026-12-03 |
+| Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/2817371738643128/) | no indicado (Crucial P310 1TB) | 2.000 | 494 (25%) | 2026-10-11 |
+| Punto Tecnológico (WhatsApp) | nuevo, NVMe (modelo SN3000), garantía 6 meses (confirmado 28/10) | 2.000 | 494 (25%) | 2026-10-26 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 2.000 | 494 (25%) | 2026-11-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/29388075170824982/) | nuevo | 2.000 | 494 (25%) | 2026-11-25 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/29388075170824982/) | nuevo/sin dato | 2.000 | 494 (25%) | 2026-12-03 |
+| E-Technology Bolivia (WhatsApp) | nuevo | 2.000 | 494 (25%) | 2026-12-17 |
+| ADN Gamer Store (WhatsApp) | nuevo | 2.047 | 541 (26%) | 2026-12-01 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/3707244856102112/) | WD Green SN3000 1TB (estado sin dato) | 2.050 | 544 (27%) | 2026-10-19 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/3707244856102112/) | estado sin dato (WD Green SN3000 1TB) | 2.050 | 544 (27%) | 2026-10-22 |
+| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | disponible (web; WD SN3000 M.2 1TB) | 2.060 | 554 (27%) | 2026-10-12 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/27971414262519546/) | estado sin dato (WD Green SN3000 1TB) | 2.060 | 554 (27%) | 2026-10-22 |
+| Punto Tecnológico / Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | nuevo | 2.060 | 554 (27%) | 2026-11-12 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 2.060 | 554 (27%) | 2026-11-18 |
+| Tienda Supermall (Marketplace) (WhatsApp) | nuevo | 2.060 | 554 (27%) | 2026-11-20 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 2.060 | 554 (27%) | 2026-11-24 |
+| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | disponible (web; Kingston NV3 M.2 1TB) | 2.152 | 646 (30%) | 2026-10-12 |
+| La Baticueva-Tec (WhatsApp) | sellado | 2.160 | 654 (30%) | 2026-11-28 |
+| La Baticueva-Tec (WhatsApp) | nuevo/no indica | 2.174 | 668 (31%) | 2026-11-27 |
+| TecnoGamer Bolivia (web) · [ver](https://www.tecnogamer.com.bo/categoria/discos-solidos-m-2/) | Kingston NV3 1TB NVMe; estado sin dato | 2.215 | 709 (32%) | 2026-11-04 |
+| TecnoGamer Bolivia (web) · [ver](https://www.tecnogamer.com.bo/categoria/discos-solidos-m-2/) | nuevo | 2.215 | 709 (32%) | 2026-12-01 |
+| TecnoGamer Bolivia (web) · [ver](https://www.tecnogamer.com.bo/categoria/discos-solidos-m-2/) | nuevo | 2.225 | 719 (32%) | 2026-12-08 |
+| TecnoGamer Bolivia (web) · [ver](https://www.tecnogamer.com.bo/categoria/discos-solidos-m-2/) | nuevo | 2.225 | 719 (32%) | 2026-12-16 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2891757594521096/) | Lexar NM790 1TB con disipador (estado sin dato) | 2.500 | 994 (40%) | 2026-10-19 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%202tb%20nvme) | Lexar NM790 1TB con disipador (estado sin dato); Cochabamba | 2.500 | 994 (40%) | 2026-11-06 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2239095353600921/) | nuevo/sin dato | 2.500 | 994 (40%) | 2026-11-27 |
+| Infobest (WhatsApp) | nuevo | 2.700 | 1.194 (44%) | 2026-12-09 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 3.000 | 1.494 (50%) | 2026-11-23 |
+| Marketplace Cochabamba (particular) | Samsung 9100 PRO 1TB PCIe 5.0 (gama alta; estado sin dato) | 3.050 | 1.544 (51%) | 2026-10-21 |
 
 ### SSD NVMe 2TB
 eBay nuevo: USD 219.99 con envío en EE.UU. (eBay API; vendedor newegg 99.6%; Patriot P400 Lite M.2 PCIe Gen 4 x4 SSD - 2TB Solid State Dr, 2026-12-21). Costo puesto: **Bs 2.811**/u en pedido de 2, **Bs 2.715**/u en pedido de 4.
@@ -402,6 +405,7 @@ eBay nuevo: USD 219.99 con envío en EE.UU. (eBay API; vendedor newegg 99.6%; Pa
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
 | Marketplace Cochabamba (particular) | nuevo | 2.500 | -311 (-12%) | 2026-12-17 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 2.500 | -311 (-12%) | 2026-12-21 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=SSD%20NVMe%202TB) | SanDisk 2TB 'recién llegadas' (interfaz sin confirmar); 3.100 a 3.550 | 3.100 | 289 (9%) | 2026-10-30 |
 | Punto Tecnológico (WhatsApp) | sin dato | 3.800 | 989 (26%) | 2026-11-04 |
 | Punto Tecnológico (WhatsApp) | nuevo | 3.800 | 989 (26%) | 2026-11-04 |
@@ -438,6 +442,7 @@ eBay nuevo: USD 194.95 con envío en EE.UU. (eBay API; vendedor cellsnothertech4
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1080072357820250/) | estado sin dato (antes Bs 3.500 tachado; puede ser el mismo anuncio de Bs 3.000 de ayer con otro precio) | 3.100 | 588 (19%) | 2026-10-22 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207%207700x) | nuevo/sin dato (antes 3.500 tachado); Cochabamba; precio negociable no indicado; competencia mas barata que la nuestra | 3.100 | 588 (19%) | 2026-11-03 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1192516916766040/) | sellado | 3.400 | 888 (26%) | 2026-12-16 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=procesador%20ryzen&daysSinceListed=30) | nuevo/sin dato | 3.400 | 888 (26%) | 2026-12-21 |
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 3.451 | 939 (27%) | 2026-12-16 |
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 3.463 | 950 (27%) | 2026-11-12 |
 | Geek Store Bolivia (WhatsApp) | sin confirmar si es sellado (se preguntó) | 3.480 | 968 (28%) | 2026-10-15 |
@@ -605,6 +610,7 @@ eBay nuevo: USD 173.87 con envío en EE.UU. (eBay API; vendedor memoryc_deals 99
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1817241512661173/) | nuevo/sin dato | 2.560 | 299 (12%) | 2026-12-02 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2080387325959536/) | nuevo/sin dato (oferta) | 2.650 | 389 (15%) | 2026-12-02 |
 | Marketplace Cochabamba (tienda) · [ver](https://www.facebook.com/marketplace/item/2080387325959536/) | nuevo | 2.680 | 419 (16%) | 2026-12-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=procesador%20ryzen&daysSinceListed=30) | nuevo/sin dato | 2.680 | 419 (16%) | 2026-12-21 |
 | Infobest (WhatsApp) | nuevo | 3.600 | 1.339 (37%) | 2026-12-09 |
 
 ### Ryzen 5 5600X
@@ -623,6 +629,7 @@ eBay nuevo: USD 209.94 con envío en EE.UU. (eBay API; vendedor sellyourgadgetss
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=procesador%20ryzen&daysSinceListed=30) | nuevo/sin dato | 2.400 | -386 (-16%) | 2026-12-21 |
 | Cyrex Store | nuevo | 2.440 | -346 (-14%) | 2026-11-27 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.499 | -287 (-11%) | 2026-12-16 |
 | Marketplace Cochabamba (particular) | nuevo (oferta) | 2.600 | -186 (-7%) | 2026-11-16 |
@@ -655,6 +662,7 @@ eBay nuevo: USD 174.00 con envío en EE.UU. (eBay API; vendedor mem-store 100.0%
 | Geek Store Bolivia (WhatsApp) | nuevo | 2.620 | 357 (14%) | 2026-12-09 |
 | Cyrex Store | no indica | 2.866 | 603 (21%) | 2026-11-12 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1160110827020702/) | usado | 3.200 | 937 (29%) | 2026-12-18 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=memoria%20ram%20ddr5%2032gb&daysSinceListed=30) | usado | 3.200 | 937 (29%) | 2026-12-21 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2048803585989322/) | usado | 3.500 | 1.237 (35%) | 2026-12-02 |
 
 ## Sin comparación todavía (eBay nuevo)
