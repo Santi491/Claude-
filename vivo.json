@@ -1,11 +1,12 @@
 {
  "ronda": {
-  "activa": true,
+  "activa": false,
   "quien": "PC de la casa",
   "desde": "16:04",
-  "fecha": "2026-12-21"
+  "fecha": "2026-12-21",
+  "hasta": "16:13"
  },
- "actualizado": "2026-12-21 16:12",
+ "actualizado": "2026-12-21 16:13",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -38,9 +39,9 @@
    "hora": "16:12"
   },
   "gerente": {
-   "estado": "trabajando",
-   "texto": "Control y mensaje de fin de ronda",
-   "hora": "16:12"
+   "estado": "terminó",
+   "texto": "aviso de fin de ronda enviado",
+   "hora": "16:13"
   }
  }
 }
