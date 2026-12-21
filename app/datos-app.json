@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20 07:54",
+ "generado": "2026-12-20 20:06",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -1977,6 +1977,26 @@
  "decidir": [
   {
    "tipo": "plan",
+   "ref": "2026-12-20-1",
+   "agente": "gerente",
+   "fecha": "2026-12-20",
+   "titulo": "Santi: decidir cómo se cierra la RTX 4060 (día 22 en stock, v-9 venció el 20/12 sin venta): (a) renovar a Bs 4.950 otra semana, (b) Bs 4.900 en anuncio y grupo (ganancia Bs 350, 7,7 %), (c) ofrecerla a una tienda o en consignación. Solo Santi baja del piso",
+   "detalle": "538 clics en la semana y 0 compras; costo Bs 4.550, margen potencial 8,1 %; hay 1 interesado sin respuesta",
+   "plazo": "2026-12-23",
+   "fecha_para": "2026-12-21"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-20-4",
+   "agente": "gerente",
+   "fecha": "2026-12-20",
+   "titulo": "Santi: aprobar los objetivos de la semana 21-27/12 (repetir v-9 para los kits Corsair, 3 ofertas por pedido con foto, 10 miembros nuevos) y decidir si WhatsApp recibe javascript_tool para subir fotos",
+   "detalle": "gru-2 cerró en 0/3 por falta de javascript_tool; 25/12 es feriado (sin llamadas ni visitas)",
+   "plazo": "2026-12-22",
+   "fecha_para": "2026-12-21"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-19-6",
    "agente": "gerente",
    "fecha": "2026-12-19",
@@ -2002,16 +2022,6 @@
    "titulo": "Corregir comparar.py: en la consola de Windows (cp1252) falla al imprimir el carácter → (UnicodeEncodeError) al final; el archivo comparacion.md sí se escribe, pero el proceso sale con error 1; hoy corre bien con PYTHONIOENCODING=utf-8",
    "detalle": "Que comparar.py salga limpio en la PC sin variables de entorno (igual que finanzas.py ya resuelto)",
    "plazo": ""
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-17-8",
-   "agente": "gerente",
-   "fecha": "2026-12-17",
-   "titulo": "Santi: decidir cómo se cierra la RTX 4060 antes del domingo: (a) dejar Bs 4.950 y renovar la semana próxima, (b) Bs 4.900 también en el anuncio y el grupo (ganancia Bs 350, 7,7 %), (c) ofrecerla a una tienda o en consignación. Solo Santi puede bajar del piso",
-   "detalle": "526 clics, 0 compras y el plazo v-9 vence el 20/12; costo Bs 4.550 y margen potencial 8,1 %",
-   "plazo": "2026-12-22",
-   "fecha_para": "2026-12-18"
   },
   {
    "tipo": "idea",
@@ -2282,7 +2292,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 25,
+   "acciones": 26,
    "serie": [
     10,
     4,
@@ -2290,15 +2300,31 @@
     3,
     3,
     2,
-    0
+    1
    ],
-   "ultima": "Informe diario 19/12 (rutina 20:00): verificar.py 0 errores; RTX 4060 sin vender (interesado esperando a Santi); 6 tareas propuestas para el lunes (5 aprobadas por rutina, 1 espera a Santi: precio de los kits Corsair); 0",
-   "cuando": "2026-12-19 20:06"
+   "ultima": "Resumen semanal 14-20/12 (rutina 20:00): verificar.py 0 errores; RTX 4060 sin vender (v-9 vencido), gru-2 0/3; 4 tareas propuestas (2 aprobadas por rutina, 2 esperan a Santi); 0 mensajes del chat contestados; libreta: 1 ",
+   "cuando": "2026-12-20 20:06"
+  },
+  {
+   "agente": "ebay",
+   "nombre": "Rastreador eBay",
+   "acciones": 9,
+   "serie": [
+    1,
+    1,
+    1,
+    1,
+    3,
+    1,
+    1
+   ],
+   "ultima": "API: 25 precios nuevos y 24 usados; 1 corregida por variante (Vengeance 5600 era DOMINATOR, queda agotado)",
+   "cuando": "2026-12-20 07:55"
   },
   {
    "agente": "ana",
    "nombre": "Analista",
-   "acciones": 18,
+   "acciones": 19,
    "serie": [
     3,
     3,
@@ -2306,10 +2332,26 @@
     3,
     4,
     2,
-    0
+    1
    ],
-   "ultima": "Ronda ligera 19/12: kits Corsair, solo Punto Tecnológico tiene precio vigente (Bs 7.160, sellado, 6 meses); sugiero arranque Bs 6.400 (margen 22,4 %) y piso 5.890 (15,7 %). RTX 4060 a 4.950 (margen 8,1 %) sigue bien: no ",
-   "cuando": "2026-12-19 16:12"
+   "ultima": "Conviene el 7800X3D nuevo (margen 25,0 %, peor caso 13,1 %), SSD 2TB (24,6 %) y 7700X (24,3 %); 265K, 9600X y 9950X3D aguantan por poco (peor caso 5,8-7,6 %). Esperar i5-12400F (faltan tiendas), 7600X, SSD 1TB; no traer ",
+   "cuando": "2026-12-20 07:55"
+  },
+  {
+   "agente": "nube",
+   "nombre": "Informe diario",
+   "acciones": 7,
+   "serie": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "ultima": "Revision diaria hecha: dolar USDT 11,92, eBay API, comparacion, analisis, Excel y PDF, informe 20/12",
+   "cuando": "2026-12-20 07:55"
   },
   {
    "agente": "fin",
@@ -2374,38 +2416,6 @@
    ],
    "ultima": "Ronda ligera sábado tarde: 2 chats sin leer de tiendas contestados (kit Corsair 6000 sellado con 6 meses; otra tienda sin 7700X), 1 seguimiento (Smart Cube), resumen en el grupo de clientes sin consultas ni compradores; ",
    "cuando": "2026-12-19 16:08"
-  },
-  {
-   "agente": "ebay",
-   "nombre": "Rastreador eBay",
-   "acciones": 8,
-   "serie": [
-    1,
-    1,
-    1,
-    1,
-    3,
-    1,
-    0
-   ],
-   "ultima": "API: 49 precios nuevos y usados (nuevo y usado); 1 fila corregida por variante (Vengeance 5600 nuevo traía un Dominator, queda agotado)",
-   "cuando": "2026-12-19 07:56"
-  },
-  {
-   "agente": "nube",
-   "nombre": "Informe diario",
-   "acciones": 6,
-   "serie": [
-    1,
-    1,
-    1,
-    1,
-    1,
-    1,
-    0
-   ],
-   "ultima": "Revisión diaria 19/12 hecha: dólar USDT 11,905, eBay, comparación, análisis, Excel/PDF e informe",
-   "cuando": "2026-12-19 07:56"
   },
   {
    "agente": "dem",
@@ -2634,7 +2644,7 @@
   {
    "parte": "nube",
    "nombre": "Nube · revisión 7:52",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "07:52"
   },
   {
@@ -2652,7 +2662,7 @@
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -9156,6 +9166,15 @@
  "decididas": [
   {
    "tipo": "plan",
+   "ref": "2026-12-20-3",
+   "agente": "mkt",
+   "titulo": "Semana nueva: sumar miembros al grupo de clientes con el link en los anuncios y en los grupos de PC que lo permitan, y dejar el conteo de entradas (sin números) en actividad.csv",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-22"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-17-3",
    "agente": "wa",
    "titulo": "Conseguir 2 cotizaciones de tiendas para el kit Corsair DDR5 32GB 6000 (2x16) con las tiendas que ya tenemos, sin chats nuevos fuera del tope, sin ofrecer ventas y sin mencionar nuestros kits",
@@ -9213,6 +9232,15 @@
    "ref": "2026-12-19-5",
    "agente": "fin",
    "titulo": "Lunes: registrar la venta de la RTX 4060 si Santi la confirmó el domingo; si no, anotar los días en stock (día 21 del plan) y dejar la caja disponible para el segundo pedido",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-21"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-20-2",
+   "agente": "mkt",
+   "titulo": "Lunes: renovar el anuncio de la RTX 4060 con el link del grupo, revisar la bandeja y pasar a Santi cada interesado el mismo día; anotar clics en publicaciones.csv",
    "estado": "aprobado",
    "decision": "auto (rutina)",
    "fecha": "2026-12-21"
@@ -9296,6 +9324,15 @@
    "titulo": "Rastrear los 3 kits Corsair (real-4) en cada ronda y anotar solo movimientos reales; si Santi avisa que llegaron a Santa Cruz o Cochabamba, pasar la etapa y avisar al Gerente el mismo día",
    "estado": "aprobado",
    "decision": "auto (rutina)",
+   "fecha": "2026-12-18"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-17-8",
+   "agente": "gerente",
+   "titulo": "Santi: decidir cómo se cierra la RTX 4060 antes del domingo: (a) dejar Bs 4.950 y renovar la semana próxima, (b) Bs 4.900 también en el anuncio y el grupo (ganancia Bs 350, 7,7 %), (c) ofrecerla a una tienda o en consignación. Solo Santi puede bajar del piso",
+   "estado": "rechazado",
+   "decision": "vencida (Gerente): el plazo pasó el 20/12 sin decisión; se reprograma como 2026-12-20-1",
    "fecha": "2026-12-18"
   },
   {
@@ -10206,33 +10243,6 @@
    "estado": "aprobada",
    "decision": "auto (rutina) · tarea 2026-12-04-5",
    "fecha": "2026-12-04"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-27-1",
-   "agente": "local",
-   "titulo": "Que analista.py y cazador.py no cuenten precios locales con la columna vigencia vencida",
-   "estado": "hecho",
-   "decision": "auto (rutina) · reprogramada Gerente 30/11 plazo 04/12 · reprogramada Gerente 02/12 al 03/12 (código de local, no hecha en la ronda) · hecho en sesión Mac 02/12",
-   "fecha": "2026-12-03"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-27-3",
-   "agente": "local",
-   "titulo": "Que agenda.py no pida responder a EQUIPAMIENTO MODERNO e Importadora ITA por las filas de cierre del 23/11 que quedaron como recibido/respuesta (sin borrar filas)",
-   "estado": "hecho",
-   "decision": "auto (rutina) · reprogramada Gerente 30/11 plazo 04/12 · Gerente 01/12: sumar la necesidad de wa del 01/12: agenda.py no debe contar ultima_consulta como respuesta (marcó 0 seguimientos habiendo 4) · reprogramada Gerente 02/12 al 03/12 (código de local, no hecha en la ronda) · hecho en sesión Mac 02/12",
-   "fecha": "2026-12-03"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-11-29-1",
-   "agente": "mkt",
-   "titulo": "Publicar la RTX 4060 8GB (usada como nueva) con las fotos de Santi de fotos-privadas\\publicar\\rtx-4060\\: Marketplace + 3 a 5 grupos de PC; en sesión con Santi. Si no se hizo, la ronda del lunes 30/11.",
-   "estado": "hecho",
-   "decision": "Santi en sesión 29/11 · reprogramada Gerente 30/11 plazo 01/12 · 30/11 mkt: Marketplace + grupos de PC publicados en PC GAMER y PARTES (CBBA pendiente); falta solo el post del grupo de WhatsApp y el estado de André · Gerente 01/12 mañana: falta el post con foto en el grupo (mismo bloqueo de fotos) y el estado de André · Gerente 01/12 tarde: grupo de WhatsApp publicado sin foto a 5.150; falta reenviar con foto cuando la sesión tenga permiso; reprogramada a 02/12 plazo 04/12 · 02/12 10:40 wa: no se reenvió con foto (mismo rechazo de file_upload; el post sin foto a 5.150 sigue en el grupo) · 02/12 11:35 mkt: precio 5.150 en Marketplace, 217 clics, 5 chats sin pendientes; grupos de PC: 5 activos (PC GAMER, PARTES, CBBA pendiente, Zona Gamer, COMPRA Y VENTA DE TODO); fotos de fotos-privadas no se intentaron subir (file_upload rechazado antes) · Gerente 02/12 tarde: reprogramada al 03/12; solo falta el post con foto en el grupo · Gerente 03/12: publicada en Marketplace con 2 fotos y visible en 5 grupos (publicaciones.csv 03/12 11:06); llegar a 10 grupos sigue en 12-03-22",
-   "fecha": "2026-12-03"
   }
  ],
  "libreta": [
@@ -11683,8 +11693,8 @@
    "fuente": "santi",
    "resumen": "Santi 14/12 (sesión PC): (1) objetivos de la semana 14-20/12 fijados: vender la RTX 4060 (4.950, o 4.900 por privado a quienes preguntaron), 3 ofertas por pedido con foto en el grupo y 10 miembros nuevos; renovados los de seguimiento. (2) Las Ofertas de la semana se publican en los grupos de PC que no las prohíben. (3) Las llamadas a tiendas siguen en pausa por el momento.",
    "vence": "2026-12-20",
-   "estado": "abierta",
-   "cerrado": ""
+   "estado": "cumplida",
+   "cerrado": "20/12 20:06: Semana 14-20/12 cerrada: RTX sin vender, gru-2 0/3; objetivos nuevos propuestos a Santi (tarea 20-4)"
   },
   {
    "id": "145",
@@ -11793,6 +11803,16 @@
    "fuente": "ronda",
    "resumen": "Lunes 21/12: contar a Santi cómo cerraron los objetivos de la semana y seguir el cierre de la RTX y el precio de los kits",
    "vence": "2026-12-21",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "156",
+   "fecha": "2026-12-20",
+   "tipo": "compromiso",
+   "fuente": "ronda",
+   "resumen": "Pedirle a Santi decidir cómo cerrar la RTX 4060 y los objetivos de la semana 21-27/12 (tareas 2026-12-20-1 y 20-4)",
+   "vence": "2026-12-22",
    "estado": "abierta",
    "cerrado": ""
   }
@@ -16092,7 +16112,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-19 16:13",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-20 07:54"
+  "armado": "2026-12-20 20:06"
  },
  "clientes": [
   {
@@ -21071,6 +21091,10 @@
  ],
  "informes_nube": [
   {
+   "fecha": "2026-12-20",
+   "ruta": "informes/2026-12-20.md"
+  },
+  {
    "fecha": "2026-12-19",
    "ruta": "informes/2026-12-19.md"
   },
@@ -21185,10 +21209,6 @@
   {
    "fecha": "2026-11-19",
    "ruta": "informes/2026-11-19.md"
-  },
-  {
-   "fecha": "2026-11-18",
-   "ruta": "informes/2026-11-18.md"
   }
  ],
  "catalogos": [
@@ -35159,12 +35179,6 @@
   "respondieron": 37,
   "serie": [
    {
-    "fecha": "2026-11-27",
-    "nuevos": 4.0,
-    "respuestas": 7.0,
-    "con_precio": 3.0
-   },
-   {
     "fecha": "2026-11-30",
     "nuevos": 1.0,
     "respuestas": 2.0,
@@ -35282,6 +35296,12 @@
     "fecha": "2026-12-19",
     "nuevos": 1.0,
     "respuestas": 3.0,
+    "con_precio": 0
+   },
+   {
+    "fecha": "2026-12-20",
+    "nuevos": 0,
+    "respuestas": 0,
     "con_precio": 0
    }
   ]
@@ -35552,16 +35572,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-21",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-12-20",
+   "fecha": "2026-12-21",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2026-12-21",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-20",
@@ -35578,10 +35605,10 @@
    "carpeta": "Tabla diaria"
   },
   {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
+   "titulo": "Informe diario 2026-12-20",
+   "tipo": "Informe de la nube",
    "fecha": "2026-12-20",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/informes/2026-12-20.md",
    "carpeta": "Informes"
   },
   {
@@ -35821,16 +35848,14 @@
    "fecha": "2026-12-08",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-08.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Informe diario 2026-12-08",
-   "tipo": "Informe de la nube",
-   "fecha": "2026-12-08",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/informes/2026-12-08.md",
-   "carpeta": "Informes"
   }
  ],
  "informes": [
+  {
+   "fecha": "2026-12-20",
+   "tipo": "semanal",
+   "url": "https://docs.google.com/document/d/11Hl-aN4iRoy36KoxoOCfL3bzYsPbDCA0VYc1c8ImTU4/edit"
+  },
   {
    "fecha": "2026-12-19",
    "tipo": "diario",
@@ -35975,11 +36000,6 @@
    "fecha": "2026-11-20",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1N3yUc-V01J4LiMuv8GtPT0VU0T7U5866cUq1P60Z1bA/edit"
-  },
-  {
-   "fecha": "2026-11-19",
-   "tipo": "diario",
-   "url": "https://docs.google.com/document/d/1XHSf11ppmfdwlGZhJ4BjGOaC6wp2BvGxSZDRKMYQj4Y/edit"
   }
  ],
  "memoria": [
@@ -36488,13 +36508,6 @@
    "fecha": "2026-12-14"
   },
   {
-   "id": "144",
-   "tipo": "preferencia",
-   "resumen": "Santi 14/12 (sesión PC): (1) objetivos de la semana 14-20/12 fijados: vender la RTX 4060 (4.950, o 4.900 por privado a quienes preguntaron), 3 ofertas por pedido con foto en el grupo y 10 miembros nuevos; renovados los de seguimiento. (2) Las Ofertas de la semana se publican en los grupos de PC que no las prohíben. (3) Las llamadas a tiendas siguen en pausa por el momento.",
-   "vence": "2026-12-20",
-   "fecha": "2026-12-14"
-  },
-  {
    "id": "145",
    "tipo": "preferencia",
    "resumen": "Santi 14/12: calendario nuevo. Por Telegram avisa 'estoy ocupado hasta...' y el Gerente pasa a solo lo urgente, juntando lo demás para cuando vuelva. Feriados de Bolivia en feriados.csv (sin llamadas ni visitas esos días). Las fechas clave del negocio se le proponen como eventos CON HORA para su Google Calendar; se crean solo con su OK (python calendario.py).",
@@ -36549,6 +36562,13 @@
    "resumen": "Lunes 21/12: contar a Santi cómo cerraron los objetivos de la semana y seguir el cierre de la RTX y el precio de los kits",
    "vence": "2026-12-21",
    "fecha": "2026-12-19"
+  },
+  {
+   "id": "156",
+   "tipo": "compromiso",
+   "resumen": "Pedirle a Santi decidir cómo cerrar la RTX 4060 y los objetivos de la semana 21-27/12 (tareas 2026-12-20-1 y 20-4)",
+   "vence": "2026-12-22",
+   "fecha": "2026-12-20"
   }
  ],
  "chat": [
@@ -37847,10 +37867,10 @@
   },
   {
    "fecha": "2026-12-20",
-   "nube": "pendiente",
+   "nube": "ok",
    "manana": "no toca",
    "pc": "no toca",
-   "gerente": "pendiente"
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -37884,22 +37904,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Contesta hoy al interesado de la RTX 4060 y sostén Bs 4.950",
-   "por_que": "Escribió hoy temprano preguntando si sigue disponible y el plazo de venta vence mañana 20/12",
+   "texto": "Decide cómo cerramos la RTX 4060: renovar a 4.950, bajar a 4.900 o pasarla a una tienda",
+   "por_que": "Lleva 22 días en stock, 538 clics y 0 compras; el plazo v-9 venció hoy",
    "accion": "venta"
   },
   {
-   "texto": "Define el precio de arranque de los kits Corsair: te recomiendo partir en Bs 6.400, con piso 5.890",
-   "por_que": "El Analista calcula costo Bs 4.965; la referencia vigente es una sola tienda a Bs 7.160",
+   "texto": "Fija el precio de arranque de los 3 kits Corsair: te recomiendo Bs 6.400 con piso 5.890",
+   "por_que": "Costo real Bs 4.965 por kit; solo una tienda tiene precio vigente (Bs 7.160)",
    "accion": "venta"
   },
   {
    "texto": "Confirma si el courier de los kits (Bs 363) salió de la cuenta o de tu bolsillo",
-   "por_que": "Sin ese dato la cuenta y el capital pueden estar corridos en Bs 363",
+   "por_que": "Sin eso la cuenta y el capital pueden estar corridos en Bs 363",
    "accion": "tarea"
   }
  ],
- "recomendaciones_cuando": "2026-12-19 16:14",
+ "recomendaciones_cuando": "2026-12-20 20:06",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
