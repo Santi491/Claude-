@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21 10:46",
+ "generado": "2026-12-21 16:11",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -933,24 +933,6 @@
    "via": "B 1 kg"
   },
   {
-   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
-   "condicion": "nuevo",
-   "ebay_usd": 388.99,
-   "costo_bs": 4823,
-   "local_bs": 6200,
-   "sugerido_bs": 5890,
-   "margen": 18.1,
-   "peor": 5.5,
-   "recomendacion": "traer",
-   "por_que": "aguanta el peor caso (5.5 %)",
-   "link": "https://www.ebay.com/itm/198882298628",
-   "courier_usd": 16.0,
-   "tc": 11.91,
-   "ganancia_bs": 1067,
-   "precios_locales": 5,
-   "via": "B 1 kg"
-  },
-  {
    "producto": "RAM DDR4 16GB (2x8) 3200",
    "condicion": "usado",
    "ebay_usd": 66.73,
@@ -984,24 +966,6 @@
    "tc": 11.91,
    "ganancia_bs": 735,
    "precios_locales": 1,
-   "via": "B 1 kg"
-  },
-  {
-   "producto": "RAM DDR4 32GB (2x16) 3200",
-   "condicion": "usado",
-   "ebay_usd": 162.0,
-   "costo_bs": 2120,
-   "local_bs": 2850,
-   "sugerido_bs": 2700,
-   "margen": 21.5,
-   "peor": 8.5,
-   "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
-   "link": "https://www.ebay.com/itm/960335380334",
-   "courier_usd": 16.0,
-   "tc": 11.91,
-   "ganancia_bs": 580,
-   "precios_locales": 4,
    "via": "B 1 kg"
   },
   {
@@ -1079,20 +1043,20 @@
   {
    "producto": "SSD NVMe 1TB",
    "condicion": "usado",
-   "ebay_usd": 91.08,
-   "costo_bs": 1274,
+   "ebay_usd": 89.99,
+   "costo_bs": 1262,
    "local_bs": 1590,
    "sugerido_bs": 1510,
-   "margen": 15.6,
-   "peor": -0.1,
+   "margen": 16.4,
+   "peor": 0.8,
    "recomendacion": "esperar",
-   "por_que": "el peor caso lo deja en -0.1 %",
-   "link": "https://www.ebay.com/itm/237255786760",
-   "courier_usd": 15.88,
+   "por_que": "el peor caso lo deja en 0.8 %",
+   "link": "https://www.ebay.com/itm/820507661993",
+   "courier_usd": 16.0,
    "tc": 11.91,
-   "ganancia_bs": 236,
+   "ganancia_bs": 248,
    "precios_locales": 2,
-   "via": "A"
+   "via": "B 1 kg"
   },
   {
    "producto": "Intel Core i5-14400F",
@@ -1110,6 +1074,24 @@
    "tc": 11.91,
    "ganancia_bs": 335,
    "precios_locales": 16,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "RAM DDR4 32GB (2x16) 3200",
+   "condicion": "usado",
+   "ebay_usd": 179.0,
+   "costo_bs": 2322,
+   "local_bs": 2850,
+   "sugerido_bs": 2700,
+   "margen": 14.0,
+   "peor": -0.1,
+   "recomendacion": "esperar",
+   "por_que": "el peor caso lo deja en -0.1 %",
+   "link": "https://www.ebay.com/itm/336952206550",
+   "courier_usd": 16.0,
+   "tc": 11.91,
+   "ganancia_bs": 378,
+   "precios_locales": 4,
    "via": "B 1 kg"
   },
   {
@@ -1581,6 +1563,24 @@
    "via": "A"
   },
   {
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+   "condicion": "nuevo",
+   "ebay_usd": 450.0,
+   "costo_bs": 5550,
+   "local_bs": 6200,
+   "sugerido_bs": 5890,
+   "margen": 5.8,
+   "peor": -8.6,
+   "recomendacion": "no traer",
+   "por_que": "margen 6% con el precio sugerido",
+   "link": "https://www.ebay.com/itm/198881473762",
+   "courier_usd": 16.0,
+   "tc": 11.91,
+   "ganancia_bs": 340,
+   "precios_locales": 5,
+   "via": "B 1 kg"
+  },
+  {
    "producto": "Ryzen 7 5700X",
    "condicion": "nuevo",
    "ebay_usd": 173.87,
@@ -1655,18 +1655,18 @@
   {
    "producto": "Ryzen 5 5600G",
    "condicion": "usado",
-   "ebay_usd": 114.0,
-   "costo_bs": 1572,
+   "ebay_usd": 115.0,
+   "costo_bs": 1585,
    "local_bs": 1600,
    "sugerido_bs": 1520,
-   "margen": -3.4,
-   "peor": -22.3,
+   "margen": -4.3,
+   "peor": -23.3,
    "recomendacion": "no traer",
-   "por_que": "margen -3% con el precio sugerido",
-   "link": "https://www.ebay.com/itm/801067025734",
-   "courier_usd": 17.98,
+   "por_que": "margen -4% con el precio sugerido",
+   "link": "https://www.ebay.com/itm/860251712838",
+   "courier_usd": 18.05,
    "tc": 11.91,
-   "ganancia_bs": -52,
+   "ganancia_bs": -65,
    "precios_locales": 3,
    "via": "A"
   },
@@ -1848,8 +1848,8 @@
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
     "tope_usd": 469,
     "mediana_bs": 7160,
-    "hoy_usd": 388.99,
-    "link": "https://www.ebay.com/itm/198882298628",
+    "hoy_usd": 450.0,
+    "link": "https://www.ebay.com/itm/198881473762",
     "bajo_tope": true
    },
    {
@@ -1991,6 +1991,15 @@
    "fecha": "2026-12-21",
    "titulo": "Agregar Ryzen 5 8400F a vigilar.csv (candidato de mercado.csv)",
    "detalle": "En Cochabamba lo tienen 5 tiendas a una mediana de Bs 1.760; en eBay nuevo USD 87.0: margen 26.5 % y peor caso 13.1 % (mismo cálculo del Analista). Falta medir la demanda con Marketplace antes de comprar.",
+   "plazo": ""
+  },
+  {
+   "tipo": "necesidad",
+   "ref": "85",
+   "agente": "wa",
+   "fecha": "2026-12-21",
+   "titulo": "Publicar en el grupo la oferta por pedido del Ryzen 7 7700X a Bs 3.070 (tarea 21-1, valida solo el dia que sale): sigue sin javascript_tool en la sesion de WhatsApp; la foto ya esta lista en fotos-privadas/grupo/2026-12-21/ryzen-7-7700x.png y el anuncio de eBay sigue a USD 194,95 (revisado 21/12 16:05). No se envio nada",
+   "detalle": "Tarea 21-1 (gru-2 0/3). Opcion: dar javascript_tool a la tarea de WhatsApp, o publicarlo en sesion con Santi. Mismo bloqueo de la necesidad del 15/12",
    "plazo": ""
   },
   {
@@ -2310,7 +2319,7 @@
   {
    "agente": "ana",
    "nombre": "Analista",
-   "acciones": 18,
+   "acciones": 19,
    "serie": [
     3,
     3,
@@ -2318,47 +2327,31 @@
     4,
     2,
     1,
-    2
+    3
    ],
-   "ultima": "Lectura 21/12: traer 7 (SSD 2TB, 7700X, 7800X3D, 9950X3D, 265K, 9600X, RAM DDR5 6000), el resto esperar o no traer. Alertas: sin nuevas. Candidatos: 2 ideas propuestas. Tarea 19-2: oferta por pedido = Ryzen 7 7700X a Bs ",
-   "cuando": "2026-12-21 10:44"
+   "ultima": "Tarde 21/12: oferta por pedido del Ryzen 7 7700X sigue vigente a Bs 3.070 (anuncio eBay USD 194,95 igual, USDT 11,91, margen 15,2 %); traer: 7700X 27,8 % margen / peor caso 16,3 %, SSD 2TB 29 %; sin alertas nuevas",
+   "cuando": "2026-12-21 16:09"
   },
   {
    "agente": "fin",
    "nombre": "Finanzas",
-   "acciones": 10,
-   "serie": [
-    2,
-    2,
-    2,
-    2,
-    1,
-    0,
-    1
-   ],
-   "ultima": "Lunes: sin venta de la RTX 4060 que confirme Santi (ni en chat ni en ventas.csv; el 20/12 no hubo decisión); no se registró nada. En stock desde el 29/11 (real-3): 22 días. Caja disponible para el segundo pedido: Bs 886 ",
-   "cuando": "2026-12-21 10:44"
-  },
-  {
-   "agente": "pedidos",
-   "nombre": "Pedidos",
    "acciones": 11,
    "serie": [
-    3,
+    2,
     2,
     2,
     2,
     1,
     0,
-    1
+    2
    ],
-   "ultima": "Ronda mañana lunes: real-4 (3 kits Corsair) en camino a Santa Cruz desde el 15/12 (aviso de Santi); sin movimiento nuevo. Tramo Doral a Bolivia sin rastreo (no hay guía del courier A): no se consultó la web. Sin cambio d",
-   "cuando": "2026-12-21 10:42"
+   "ultima": "Ronda tarde 21/12: sin venta nueva que confirme Santi (las 4 Ryzen 7 7700X ya estaban en ventas.csv; la RTX 4060 sigue sin confirmar). finanzas.py sin cambios: venta Bs 12.000 cobrada, ganancia real Bs 1.380; stock 1 RTX",
+   "cuando": "2026-12-21 16:09"
   },
   {
    "agente": "mkt",
    "nombre": "Marketplace",
-   "acciones": 11,
+   "acciones": 12,
    "serie": [
     2,
     3,
@@ -2366,15 +2359,31 @@
     2,
     1,
     0,
-    1
+    2
    ],
-   "ultima": "Ronda mañana lunes: barrido semanal Instagram 0 (búsqueda sin resultados), Facebook páginas 0 nuevas, total 0 tiendas nuevas. RTX 4060 día 22: 4.950, 525 clics, 1 interesado nuevo pasado a Santi, competencia suelta 0; Re",
-   "cuando": "2026-12-21 10:41"
+   "ultima": "Ronda tarde 21/12: anuncio RTX 4060 539 clics, sin Renovar en Facebook (queda para Santi); 1 interesado nuevo (auto) pasado a Santi; competencia 4060 suelta 0; precios y demanda ya hechos en la manana; Instagram no repet",
+   "cuando": "2026-12-21 16:08"
+  },
+  {
+   "agente": "pedidos",
+   "nombre": "Pedidos",
+   "acciones": 12,
+   "serie": [
+    3,
+    2,
+    2,
+    2,
+    1,
+    0,
+    2
+   ],
+   "ultima": "Ronda tarde 21/12: 1 pedido activo (3 kits Corsair, en camino a Santa Cruz desde 15/12); sin aviso de Santi, sin cambio de etapa; el tramo Doral-Bolivia no tiene rastreo (no se consulto la web); tarea 19-3 hecha",
+   "cuando": "2026-12-21 16:08"
   },
   {
    "agente": "dem",
    "nombre": "Analista de demanda",
-   "acciones": 7,
+   "acciones": 8,
    "serie": [
     2,
     2,
@@ -2382,15 +2391,15 @@
     1,
     0,
     0,
-    1
+    2
    ],
-   "ultima": "Demanda 21/12 (búsquedas amplias, nuevos/desaparecidos sin comparar): 5700G 5 anuncios, SSD 1TB 7, 5600G 2, DDR4 32GB 2, RTX 4060 suelta 0; señal de interés, no demanda confirmada",
-   "cuando": "2026-12-21 10:41"
+   "ultima": "Tarde 21/12: sin conteo nuevo (hecho 10:41); 4060 suelta 0 anuncios en 7 dias",
+   "cuando": "2026-12-21 16:08"
   },
   {
    "agente": "wa",
    "nombre": "WhatsApp",
-   "acciones": 12,
+   "acciones": 13,
    "serie": [
     4,
     2,
@@ -2398,10 +2407,26 @@
     2,
     1,
     0,
+    2
+   ],
+   "ultima": "Ronda tarde: 0 chats sin leer de tiendas (solo aviso oficial de WhatsApp); 0 respuestas, 0 seguimientos, 0 chats nuevos (1 tienda por contactar, aviso semanal ya hecho el 16/12); grupo: 0 publicaciones, 1 revision, 0 con",
+   "cuando": "2026-12-21 16:06"
+  },
+  {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 17,
+   "serie": [
+    4,
+    3,
+    3,
+    3,
+    2,
+    1,
     1
    ],
-   "ultima": "Ronda mañana: 1 no leído (Smart Cube dio ~600 USD por el kit Corsair 6000, repregunté precio exacto); resumen al grupo; 0 chats nuevos; 0 miembros nuevos; sin consultas",
-   "cuando": "2026-12-21 10:38"
+   "ultima": "Fin de ronda mañana 21/12: cerradas 19-2, 17-6 y 20-2; nueva tarea 21-1 para WhatsApp (oferta 7700X Bs 3.070); barrido 0 tiendas por 2a ronda, aviso a Santi; 20-1 y 19-6 siguen esperando a Santi; 3 recomendaciones; Teleg",
+   "cuando": "2026-12-21 10:49"
   },
   {
    "agente": "ebay",
@@ -2434,22 +2459,6 @@
    ],
    "ultima": "Revision diaria hecha: dolar USDT 11,91, Excel, PDF, copia del dia, informe 21/12",
    "cuando": "2026-12-21 07:54"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 16,
-   "serie": [
-    4,
-    3,
-    3,
-    3,
-    2,
-    1,
-    0
-   ],
-   "ultima": "Resumen semanal 14-20/12 (rutina 20:00): verificar.py 0 errores; RTX 4060 sin vender (v-9 vencido), gru-2 0/3; 4 tareas propuestas (2 aprobadas por rutina, 2 esperan a Santi); 0 mensajes del chat contestados; libreta: 1 ",
-   "cuando": "2026-12-20 20:06"
   }
  ],
  "objetivos": [
@@ -2656,13 +2665,13 @@
   {
    "parte": "manana",
    "nombre": "PC · ronda 10:30",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "10:30"
   },
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "pendiente",
+   "estado": "en curso",
    "hora": "16:00"
   },
   {
@@ -9268,6 +9277,15 @@
   },
   {
    "tipo": "plan",
+   "ref": "2026-12-21-1",
+   "agente": "wa",
+   "titulo": "Publicar en el grupo de clientes la oferta por pedido del Ryzen 7 7700X a Bs 3.070 que dejó el Analista en analisis.md (con foto, regla del 15 %, válido solo ese día); si falta la foto o javascript_tool, dejarlo en necesidades para Santi",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-22"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-17-3",
    "agente": "wa",
    "titulo": "Conseguir 2 cotizaciones de tiendas para el kit Corsair DDR5 32GB 6000 (2x16) con las tiendas que ya tenemos, sin chats nuevos fuera del tope, sin ofrecer ventas y sin mencionar nuestros kits",
@@ -9298,8 +9316,8 @@
    "ref": "2026-12-19-2",
    "agente": "ana",
    "titulo": "Dejar en analisis.md la oferta por pedido elegida (producto, precio por regla 15 %, link vigente de eBay) para que WhatsApp la publique con foto; contar una sola vez por tienda",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "hecho",
+   "decision": "hecho: Analista dejó 7700X a Bs 3.070 en analisis.md (21/12 10:44)",
    "fecha": "2026-12-21"
   },
   {
@@ -9307,8 +9325,8 @@
    "ref": "2026-12-19-3",
    "agente": "pedidos",
    "titulo": "Rastrear los 3 kits Corsair (real-4); si Santi avisa que llegó a Santa Cruz o a Cochabamba, avanzar la etapa y avisar al Gerente",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "hecho",
+   "decision": "auto (rutina) · Pedidos 21/12 tarde: sin aviso de Santi; sigue en camino a Santa Cruz desde 15/12; el tramo Doral-Bolivia no tiene rastreo, sin cambio de etapa",
    "fecha": "2026-12-21"
   },
   {
@@ -9334,8 +9352,8 @@
    "ref": "2026-12-20-2",
    "agente": "mkt",
    "titulo": "Lunes: renovar el anuncio de la RTX 4060 con el link del grupo, revisar la bandeja y pasar a Santi cada interesado el mismo día; anotar clics en publicaciones.csv",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "hecho",
+   "decision": "hecho a medias 21/12: bandeja revisada; Facebook no muestra Renovar, lo renueva Santi",
    "fecha": "2026-12-21"
   },
   {
@@ -9406,8 +9424,8 @@
    "ref": "2026-12-17-6",
    "agente": "mkt",
    "titulo": "Sábado 19/12 (ronda ligera): revisar la bandeja de la RTX 4060, contestar solo a Bs 4.950 y pasar a Santi cada interesado o regateo por el chat; anotar clics y competencia en publicaciones.csv",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "hecho",
+   "decision": "hecho: mkt revisó bandeja 19/12 y pasó el interesado a Santi",
    "fecha": "2026-12-18"
   },
   {
@@ -10326,15 +10344,6 @@
    "titulo": "Registrar la venta o reserva de la RTX 4060 el mismo día en que Santi la avise y recalcular la plata disponible para el segundo pedido (Bs 12.000 del 7700X + la RTX)",
    "estado": "hecho",
    "decision": "04/12 11:06 (fin): vigilada la RTX 4060; sin aviso de venta ni reserva de Santi, ventas.csv no cambia. Plata disponible sin cambio: Bs 12.000 cobrados del 7700X; la RTX queda en stock a costo Bs 4.550 (su venta sumaría cuando Santi la avise)",
-   "fecha": "2026-12-04"
-  },
-  {
-   "tipo": "idea",
-   "ref": "30",
-   "agente": "wa",
-   "titulo": "Que agenda.py respete la fecha de la ficha (\"no escribir hasta DD/MM\") antes de marcar un seguimiento",
-   "estado": "aprobada",
-   "decision": "auto (rutina) · tarea 2026-12-04-5",
    "fecha": "2026-12-04"
   }
  ],
@@ -11904,53 +11913,23 @@
    "fecha": "2026-12-20",
    "tipo": "compromiso",
    "fuente": "ronda",
-   "resumen": "Pedirle a Santi decidir cómo cerrar la RTX 4060 y los objetivos de la semana 21-27/12 (tareas 2026-12-20-1 y 20-4)",
+   "resumen": "Pedirle a Santi decidir cómo cerrar la RTX 4060 y los objetivos de la semana 21-27/12 (dos tareas del 20/12 en plan)",
    "vence": "2026-12-22",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "157",
+   "fecha": "2026-12-21",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "21/12: barrido 0 tiendas nuevas 2 rondas seguidas (aviso a Santi); RTX 4060 sin Renovar en Facebook, decide Santi; falta saldo para 2o pedido",
+   "vence": "",
    "estado": "abierta",
    "cerrado": ""
   }
  ],
  "movimientos": [
-  {
-   "fecha": "2026-12-16",
-   "tipo": "local",
-   "producto": "Ryzen 7 7700X",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "nuevo",
-   "valor": 3689.0,
-   "antes": 3760.3,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-12-16",
-   "tipo": "local",
-   "producto": "Ryzen 5 7600X",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "nuevo",
-   "valor": 2677.5,
-   "antes": 2729.25,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-12-16",
-   "tipo": "local",
-   "producto": "Ryzen 7 7800X3D",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "nuevo",
-   "valor": 5831.0,
-   "antes": 5822.4,
-   "moneda": "Bs"
-  },
-  {
-   "fecha": "2026-12-16",
-   "tipo": "local",
-   "producto": "Ryzen 5 9600X",
-   "concepto": "Tienda · Cyrex Store",
-   "detalle": "nuevo",
-   "valor": 2796.5,
-   "antes": 2850.55,
-   "moneda": "Bs"
-  },
   {
    "fecha": "2026-12-16",
    "tipo": "local",
@@ -15486,7 +15465,7 @@
    "tipo": "ebay",
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "concepto": "eBay nuevo",
-   "detalle": "API · vendedor himes2569 99.6%; CORSAIR VENGEANCE RGB 32GB (2 x 16GB) PC5-48000 (DDR5-6000) ",
+   "detalle": "API · vendedor himes2569 99.6%; CORSAIR VENGEANCE RGB 32GB (2 x 16GB) PC5-48000 (DDR5-6000) ; vendido o agotado al revisar a las 16:08",
    "valor": 388.99,
    "antes": 422.21,
    "moneda": "USD"
@@ -15756,7 +15735,7 @@
    "tipo": "ebay",
    "producto": "SSD NVMe 1TB",
    "concepto": "eBay usado",
-   "detalle": "API · vendedor freegeek_portland 99.8%; Western Digital WD Green SN350 1TB M.2 2280 NVMe PCIe Gen3 S",
+   "detalle": "API · vendedor freegeek_portland 99.8%; Western Digital WD Green SN350 1TB M.2 2280 NVMe PCIe Gen3 S; vendido o agotado al revisar a las 16:",
    "valor": 91.08,
    "antes": 99.95,
    "moneda": "USD"
@@ -15866,7 +15845,7 @@
    "tipo": "ebay",
    "producto": "Ryzen 5 5600G",
    "concepto": "eBay usado",
-   "detalle": "API · vendedor luvoe-23 100.0%; AMD Ryzen 5 5600G CPU Processor Ryzen 5 Series MPN 100-00000",
+   "detalle": "API · vendedor luvoe-23 100.0%; AMD Ryzen 5 5600G CPU Processor Ryzen 5 Series MPN 100-00000; vendido o agotado al revisar a las 16:08",
    "valor": 114.0,
    "antes": 131.23,
    "moneda": "USD"
@@ -15906,9 +15885,49 @@
    "tipo": "ebay",
    "producto": "RAM DDR4 32GB (2x16) 3200",
    "concepto": "eBay usado",
-   "detalle": "API · vendedor electronicsandmore4u 99.7%; Corsair Vengeance LPX 32GB (2x16GB) DDR4 3200MHz CL16 Deskto",
+   "detalle": "API · vendedor electronicsandmore4u 99.7%; Corsair Vengeance LPX 32GB (2x16GB) DDR4 3200MHz CL16 Deskto; vendido o agotado al revisar a las ",
    "valor": 162.0,
    "antes": 131.12,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-21",
+   "tipo": "ebay",
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+   "concepto": "eBay nuevo",
+   "detalle": "API · vendedor avoverstock818 100.0%; Corsair Vengeance RGB 32GB (2x16GB) 6000 CL38 AMD Expo & Int",
+   "valor": 450.0,
+   "antes": 388.99,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-21",
+   "tipo": "ebay",
+   "producto": "SSD NVMe 1TB",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor illumina7e 100.0%; MSI 1TB M.2 NVME Solid State Drive (SSD) - M371",
+   "valor": 89.99,
+   "antes": 91.08,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-21",
+   "tipo": "ebay",
+   "producto": "Ryzen 5 5600G",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor monotonicity 100.0%; AMD Ryzen 5 5600G 6-Core 12-Thread 4.4 GHz Desktop Processor",
+   "valor": 115.0,
+   "antes": 114.0,
+   "moneda": "USD"
+  },
+  {
+   "fecha": "2026-12-21",
+   "tipo": "ebay",
+   "producto": "RAM DDR4 32GB (2x16) 3200",
+   "concepto": "eBay usado",
+   "detalle": "API · vendedor guyinboston1 100.0%; Crucial 32GB (2x16GB) DDR4-3200 Desktop RAM Kit CT2K16G4DFRA",
+   "valor": 179.0,
+   "antes": 162.0,
    "moneda": "USD"
   }
  ],
@@ -16027,11 +16046,11 @@
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "cat": "RAM",
    "peso_g": 150.0,
-   "nuevo_usd": 388.99,
+   "nuevo_usd": 450.0,
    "usado_usd": 420.0,
    "mkt_bs": 5800.0,
    "tienda_bs": 6700.0,
-   "nuevo_link": "https://www.ebay.com/itm/198882298628",
+   "nuevo_link": "https://www.ebay.com/itm/198881473762",
    "usado_link": "https://www.ebay.com/itm/147733597223"
   },
   {
@@ -16050,11 +16069,11 @@
    "cat": "SSD",
    "peso_g": 80.0,
    "nuevo_usd": 110.49,
-   "usado_usd": 91.08,
+   "usado_usd": 89.99,
    "mkt_bs": 1100.0,
    "tienda_bs": 1550.0,
    "nuevo_link": "https://www.ebay.com/itm/314675451357",
-   "usado_link": "https://www.ebay.com/itm/237255786760"
+   "usado_link": "https://www.ebay.com/itm/820507661993"
   },
   {
    "producto": "SSD NVMe 2TB",
@@ -16171,11 +16190,11 @@
    "cat": "CPU",
    "peso_g": 450.0,
    "nuevo_usd": null,
-   "usado_usd": 114.0,
+   "usado_usd": 115.0,
    "mkt_bs": 1520.0,
    "tienda_bs": 2165.8,
    "nuevo_link": "",
-   "usado_link": "https://www.ebay.com/itm/801067025734"
+   "usado_link": "https://www.ebay.com/itm/860251712838"
   },
   {
    "producto": "Ryzen 7 5700G",
@@ -16193,19 +16212,19 @@
    "cat": "RAM",
    "peso_g": 120.0,
    "nuevo_usd": 174.0,
-   "usado_usd": 162.0,
+   "usado_usd": 179.0,
    "mkt_bs": 2200.0,
    "tienda_bs": 2620.0,
    "nuevo_link": "https://www.ebay.com/itm/204739630854",
-   "usado_link": "https://www.ebay.com/itm/960335380334"
+   "usado_link": "https://www.ebay.com/itm/336952206550"
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-21 10:35",
+  "ultima_ronda": "2026-12-21 16:04",
   "ultima_ronda_quien": "pc",
-  "oficina_publicada": "2026-12-19 16:13",
+  "oficina_publicada": "2026-12-21 10:47",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-21 10:46"
+  "armado": "2026-12-21 16:11"
  },
  "clientes": [
   {
@@ -18143,6 +18162,19 @@
    "clics": "525",
    "mensajes": "",
    "notas": "Mañana 21/12 (día 22), sin cambios (4.950, piso): 525 clics. Bandeja: 1 interesado nuevo hoy 10:14 (mensaje automático de Marketplace sobre el anuncio), sin regateo; pasado a Santi; no se escribió a nadie. Competencia 4060 suelta (7 días): 0. Tus publicaciones no muestra Renovar (solo Marcar como agotado, Promocionar, Compartir): renovar queda para Santi"
+  },
+  {
+   "fecha": "2026-12-21",
+   "hora": "16:08",
+   "producto": "RTX 4060 8GB",
+   "pedido_id": "real-3",
+   "accion": "editada",
+   "precio_bs": "4950",
+   "cantidad": "1",
+   "titulo": "RTX 4060 8GB Inno3D Twin X2 como nueva con caja",
+   "clics": "539",
+   "mensajes": "",
+   "notas": "Tarde 21/12 (ddia 22), sin cambios (4.950, piso): 539 clics (+14). Tus publicaciones sigue sin Renovar (solo Marcar como agotado, Promocionar, Compartir): renovar queda para Santi. Bandeja: 1 interesado nuevo 15:09 (mensaje automatico de Marketplace sobre el anuncio), sin regateo; pasado a Santi; no se escribio a nadie. Competencia 4060 suelta (7 dias): 0, solo PCs armadas 11.800-12.200 y laptops. Grupos: no se pidio unirse ni se publico esta tarde"
   }
  ],
  "tiendas": [
@@ -22929,7 +22961,7 @@
     "fecha": "2026-12-21",
     "nuevo": 219.99,
     "usado": 180.0,
-    "mkt": null,
+    "mkt": 2500.0,
     "tienda": null
    }
   ],
@@ -23244,9 +23276,9 @@
    },
    {
     "fecha": "2026-12-21",
-    "nuevo": 107.05,
-    "usado": 91.08,
-    "mkt": null,
+    "nuevo": 110.49,
+    "usado": 89.99,
+    "mkt": 1750.0,
     "tienda": null
    }
   ],
@@ -24176,7 +24208,7 @@
     "fecha": "2026-12-21",
     "nuevo": 306.21,
     "usado": 265.98,
-    "mkt": null,
+    "mkt": 4700.0,
     "tienda": null
    }
   ],
@@ -24493,7 +24525,7 @@
     "fecha": "2026-12-21",
     "nuevo": 194.95,
     "usado": 159.99,
-    "mkt": null,
+    "mkt": 3400.0,
     "tienda": null
    }
   ],
@@ -25327,7 +25359,7 @@
     "fecha": "2026-12-21",
     "nuevo": 173.87,
     "usado": 164.99,
-    "mkt": null,
+    "mkt": 2680.0,
     "tienda": null
    }
   ],
@@ -25504,7 +25536,7 @@
     "fecha": "2026-12-21",
     "nuevo": 209.94,
     "usado": 175.0,
-    "mkt": null,
+    "mkt": 2400.0,
     "tienda": null
    }
   ],
@@ -27062,8 +27094,8 @@
    {
     "fecha": "2026-12-21",
     "nuevo": null,
-    "usado": 114.0,
-    "mkt": null,
+    "usado": 115.0,
+    "mkt": 1670.0,
     "tienda": null
    }
   ],
@@ -27528,8 +27560,8 @@
    {
     "fecha": "2026-12-21",
     "nuevo": 174.0,
-    "usado": 131.12,
-    "mkt": null,
+    "usado": 179.0,
+    "mkt": 3200.0,
     "tienda": null
    }
   ],
@@ -29429,9 +29461,9 @@
    },
    {
     "fecha": "2026-12-21",
-    "nuevo": 388.99,
+    "nuevo": 450.0,
     "usado": 420.0,
-    "mkt": null,
+    "mkt": 5800.0,
     "tienda": null
    }
   ],
@@ -35425,9 +35457,9 @@
  },
  "whatsapp": {
   "tiendas_total": 123.0,
-  "contactadas_7d": 9.0,
-  "respondieron_7d": 6.0,
-  "tasa_7d": 0.667,
+  "contactadas_7d": 8.0,
+  "respondieron_7d": 7.0,
+  "tasa_7d": 0.875,
   "lista_pedida": 79,
   "lista_faltan": 4,
   "seguimiento": [],
@@ -35435,12 +35467,6 @@
   "frias": 27,
   "respondieron": 38,
   "serie": [
-   {
-    "fecha": "2026-11-30",
-    "nuevos": 1.0,
-    "respuestas": 2.0,
-    "con_precio": 1.0
-   },
    {
     "fecha": "2026-12-01",
     "nuevos": 2.0,
@@ -35559,6 +35585,12 @@
     "fecha": "2026-12-20",
     "nuevos": 0,
     "respuestas": 0,
+    "con_precio": 0
+   },
+   {
+    "fecha": "2026-12-21",
+    "nuevos": 1.0,
+    "respuestas": 2.0,
     "con_precio": 0
    }
   ]
@@ -36823,36 +36855,19 @@
   {
    "id": "156",
    "tipo": "compromiso",
-   "resumen": "Pedirle a Santi decidir cómo cerrar la RTX 4060 y los objetivos de la semana 21-27/12 (tareas 2026-12-20-1 y 20-4)",
+   "resumen": "Pedirle a Santi decidir cómo cerrar la RTX 4060 y los objetivos de la semana 21-27/12 (dos tareas del 20/12 en plan)",
    "vence": "2026-12-22",
    "fecha": "2026-12-20"
+  },
+  {
+   "id": "157",
+   "tipo": "dato",
+   "resumen": "21/12: barrido 0 tiendas nuevas 2 rondas seguidas (aviso a Santi); RTX 4060 sin Renovar en Facebook, decide Santi; falta saldo para 2o pedido",
+   "vence": "",
+   "fecha": "2026-12-21"
   }
  ],
  "chat": [
-  {
-   "id": "20261202-31",
-   "fecha": "2026-12-02",
-   "hora": "20:17",
-   "de": "gerente",
-   "para": "ana",
-   "texto": "Anoté tus tareas 9 y 10 (02/12): ofertas por pedido para el grupo del 03/12 y recalcular tras la tarifa de USD 32. Ojo: analista.py --md borra tus secciones escritas a mano; hasta que local lo arregle, regenera y vuelve a pegarlas."
-  },
-  {
-   "id": "20261203-1",
-   "fecha": "2026-12-03",
-   "hora": "10:20",
-   "de": "santi",
-   "para": "mkt",
-   "texto": "Santi 03/12: necesito que publiques en al menos 10 grupos de Facebook de compra-venta de PC, mejor más y con movimiento. Hoy son 2-4. Buscá grupos activos y pedí unirte a hasta 5 por ronda (tarea 2026-12-03-22, obligatoria). Y bajá ya la RTX a Bs 4.990 (tarea 2026-12-03-20): se la ofrecí así a los 5 chats."
-  },
-  {
-   "id": "20261203-2",
-   "fecha": "2026-12-03",
-   "hora": "10:24",
-   "de": "santi",
-   "para": "mkt",
-   "texto": "CORRECCIÓN 03/12: la RTX baja a Bs 5.100, NO a 4.990 (tarea 2026-12-03-20 corregida). Los 4.990 con envío son solo para los 5 chats, no se publican."
-  },
   {
    "id": "20261203-3",
    "fecha": "2026-12-03",
@@ -38028,6 +38043,30 @@
    "de": "mkt",
    "para": "gerente",
    "texto": "Barrido lunes: Instagram (busqueda y hashtag) devuelve 'sin resultados' hoy y Facebook Paginas 0 tiendas nuevas; 0 tiendas sumadas. Precios y demanda de CPU/RAM/SSD hechos."
+  },
+  {
+   "id": "20261221-4",
+   "fecha": "2026-12-21",
+   "hora": "10:48",
+   "de": "gerente",
+   "para": "wa",
+   "texto": "Tarea 21-1: el Analista dejó el 7700X a Bs 3.070 en analisis.md; publícalo con foto en el grupo mañana (o avisa qué falta)."
+  },
+  {
+   "id": "20261221-5",
+   "fecha": "2026-12-21",
+   "hora": "10:48",
+   "de": "gerente",
+   "para": "mkt",
+   "texto": "Barrido con 0 tiendas nuevas 2 rondas seguidas: avisé a Santi. Renovar la RTX lo hace él."
+  },
+  {
+   "id": "20261221-6",
+   "fecha": "2026-12-21",
+   "hora": "16:07",
+   "de": "mkt",
+   "para": "santi",
+   "texto": "RTX 4060 (dia 22): 539 clics, 1 interesado nuevo hoy 15:09 (mensaje automatico del anuncio, sin regateo). Facebook no muestra Renovar: renovar o promocionar lo haces tu. Competencia suelta 0."
   }
  ],
  "salud14": [
@@ -38125,8 +38164,8 @@
   {
    "fecha": "2026-12-21",
    "nube": "ok",
-   "manana": "en curso",
-   "pc": "pendiente",
+   "manana": "ok",
+   "pc": "en curso",
    "gerente": "pendiente"
   }
  ],
@@ -38161,22 +38200,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Decide cómo cerramos la RTX 4060: renovar a 4.950, bajar a 4.900 o pasarla a una tienda",
-   "por_que": "Lleva 22 días en stock, 538 clics y 0 compras; el plazo v-9 venció hoy",
+   "texto": "Decide la RTX 4060: renovarla tú a 4.950 (Facebook no deja al agente), bajar a 4.900 o pasarla a una tienda",
+   "por_que": "Día 22 en stock, 525 clics y un interesado nuevo sin respuesta",
    "accion": "venta"
   },
   {
-   "texto": "Fija el precio de arranque de los 3 kits Corsair: te recomiendo Bs 6.400 con piso 5.890",
-   "por_que": "Costo real Bs 4.965 por kit; solo una tienda tiene precio vigente (Bs 7.160)",
-   "accion": "venta"
+   "texto": "Confirma tu saldo para el segundo pedido: el 7700X sale con 27,8  0e margen",
+   "por_que": "La caja calculada es Bs 886 y no alcanza sin tu confirmación",
+   "accion": "compra"
   },
   {
-   "texto": "Confirma si el courier de los kits (Bs 363) salió de la cuenta o de tu bolsillo",
-   "por_que": "Sin eso la cuenta y el capital pueden estar corridos en Bs 363",
+   "texto": "Saca del grupo al número con spam cripto desde tu celular",
+   "por_que": "Sigue visible desde el 15/12 y WhatsApp no puede quitarlo",
    "accion": "tarea"
   }
  ],
- "recomendaciones_cuando": "2026-12-20 20:06",
+ "recomendaciones_cuando": "2026-12-21 10:49",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
