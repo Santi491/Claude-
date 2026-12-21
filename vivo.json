@@ -31,6 +31,11 @@
    "estado": "terminó",
    "texto": "sin ventas nuevas",
    "hora": "16:10"
+  },
+  "oficina": {
+   "estado": "trabajando",
+   "texto": "Regenerar oficina",
+   "hora": "16:10"
   }
  }
 }
