@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-22"
  },
- "actualizado": "2026-12-22 10:51",
+ "actualizado": "2026-12-22 10:54",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -33,14 +33,19 @@
    "hora": "10:51"
   },
   "ana": {
-   "estado": "trabajando",
-   "texto": "Comparación, margen y alertas",
-   "hora": "10:51"
+   "estado": "terminó",
+   "texto": "7700X a Bs 3.250 sigue valiendo; RTX con competencia a 4.700",
+   "hora": "10:52"
   },
   "fin": {
-   "estado": "trabajando",
-   "texto": "Stock, caja y ventas",
+   "estado": "terminó",
+   "texto": "RTX en stock, 3 kits en tránsito; sin venta nueva",
    "hora": "10:51"
+  },
+  "oficina": {
+   "estado": "terminó",
+   "texto": "Oficina publicada 10:55",
+   "hora": "10:54"
   }
  }
 }
