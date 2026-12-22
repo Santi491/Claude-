@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-22"
  },
- "actualizado": "2026-12-22 16:17",
+ "actualizado": "2026-12-22 16:18",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -36,6 +36,11 @@
    "estado": "terminó",
    "texto": "Oficina publicada",
    "hora": "16:17"
+  },
+  "gerente": {
+   "estado": "terminó",
+   "texto": "Aviso enviado a Santi",
+   "hora": "16:18"
   }
  }
 }
