@@ -1,47 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "16:04",
-  "fecha": "2026-12-21",
-  "hasta": "16:13"
+  "desde": "10:35",
+  "fecha": "2026-12-22"
  },
- "actualizado": "2026-12-21 16:13",
- "agentes": {
-  "wa": {
-   "estado": "terminó",
-   "texto": "0 chats nuevos; oferta 7700X sin foto",
-   "hora": "16:06"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX 539 clics, 1 interesado a Santi",
-   "hora": "16:07"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "sin cambios",
-   "hora": "16:08"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "comparación al día",
-   "hora": "16:10"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "sin ventas nuevas",
-   "hora": "16:10"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "oficina publicada 16:11",
-   "hora": "16:12"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "aviso de fin de ronda enviado",
-   "hora": "16:13"
-  }
- }
+ "actualizado": "2026-12-22 10:35",
+ "agentes": {}
 }
