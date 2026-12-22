@@ -7,20 +7,20 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | SSD NVMe 2TB | nuevo | 2.736 | 3.940 | 30.6 % | 44.0 % | 28.5 % | 29.6 % | 22.9 % | 19.5 % | **traer** (aguanta el peor caso (19.5 %)) | 1 anuncio(s) de particular sin marca o configuración descartado(s), 1 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | Ryzen 7 7800X3D | nuevo | 3.851 | 5.120 | 24.8 % | 33.0 % | 22.5 % | 24.0 % | 16.3 % | 12.9 % | **traer** (aguanta el peor caso (12.9 %)) | — |
-| Ryzen 7 7700X | nuevo | 2.653 | 3.480 | 23.8 % | 31.2 % | 21.5 % | 22.7 % | 15.5 % | 11.7 % | **traer** (aguanta el peor caso (11.7 %)) | — |
+| Ryzen 7 7700X | nuevo | 2.843 | 3.480 | 18.3 % | 22.4 % | 15.9 % | 17.2 % | 9.5 % | 5.5 % | **traer** (aguanta el peor caso (5.5 %)) | — |
 | Ryzen 9 9950X3D | nuevo | 6.704 | 8.740 | 23.3 % | 30.4 % | 21.0 % | 22.9 % | 14.7 % | 11.6 % | **traer** (aguanta el peor caso (11.6 %)) | — |
 | Intel Core i5-12400F | nuevo | 1.658 | 2.070 | 19.9 % | 24.8 % | 17.5 % | 18.1 % | 10.8 % | 6.1 % | **traer** (aguanta el peor caso (6.1 %)) | — |
 | Ryzen 5 9600X | nuevo | 2.144 | 2.660 | 19.4 % | 24.1 % | 17.0 % | 18.0 % | 10.3 % | 6.0 % | **traer** (aguanta el peor caso (6.0 %)) | — |
 | Intel Core Ultra 7 265K | nuevo | 3.249 | 3.990 | 18.6 % | 22.8 % | 16.1 % | 17.6 % | 9.5 % | 5.7 % | **traer** (aguanta el peor caso (5.7 %)) | — |
 | RAM DDR4 16GB (2x8) 3200 | usado | 954 | 1.510 | 36.8 % | 58.2 % | 34.9 % | 34.6 % | 29.3 % | 24.7 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core i5-12400F | usado | 1.481 | 2.230 | 33.6 % | 50.6 % | 31.6 % | 31.9 % | 26.0 % | 21.8 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| RAM DDR4 32GB (2x16) 3200 | usado | 1.907 | 2.700 | 29.4 % | 41.6 % | 27.2 % | 28.0 % | 21.5 % | 17.6 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| RAM DDR4 32GB (2x16) 3200 | usado | 2.157 | 2.700 | 20.1 % | 25.2 % | 17.7 % | 18.7 % | 11.2 % | 7.0 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | RAM DDR4 16GB (2x8) 3200 | nuevo | 1.196 | 1.470 | 18.7 % | 22.9 % | 16.2 % | 16.1 % | 9.4 % | 3.7 % | **esperar** (el peor caso lo deja en 3.7 %) | 1 anuncio(s) de particular sin marca o configuración descartado(s), 4 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | Ryzen 5 7600X | nuevo | 2.084 | 2.550 | 18.3 % | 22.4 % | 15.8 % | 16.8 % | 9.0 % | 4.6 % | **esperar** (el peor caso lo deja en 4.6 %) | — |
 | SSD NVMe 1TB | nuevo | 1.492 | 1.800 | 17.1 % | 20.6 % | 14.6 % | 15.0 % | 7.9 % | 2.7 % | **esperar** (el peor caso lo deja en 2.7 %) | 3 anuncio(s) de particular sin marca o configuración descartado(s), 3 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
-| SSD NVMe 1TB | usado | 1.255 | 1.510 | 16.9 % | 20.3 % | 14.4 % | 14.4 % | 7.0 % | 1.4 % | **esperar** (el peor caso lo deja en 1.4 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| SSD NVMe 1TB | usado | 1.167 | 1.510 | 22.7 % | 29.4 % | 20.4 % | 20.3 % | 13.6 % | 8.2 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core i5-14400F | nuevo | 1.954 | 2.290 | 14.7 % | 17.2 % | 12.1 % | 13.0 % | 5.1 % | 0.4 % | **esperar** (el peor caso lo deja en 0.4 %) | — |
-| Ryzen 7 5800X3D | nuevo | 4.098 | 4.710 | 13.0 % | 14.9 % | 10.4 % | 12.2 % | 3.3 % | -0.5 % | **esperar** (el peor caso lo deja en -0.5 %) | — |
+| Ryzen 7 5800X3D | nuevo | 3.814 | 4.710 | 19.0 % | 23.5 % | 16.6 % | 18.2 % | 10.0 % | 6.4 % | **traer** (aguanta el peor caso (6.4 %)) | un solo anuncio nuevo tras agotarse el de USD 330: confirmarlo antes de dar la compra por buena |
 | Ryzen 7 5800XT | nuevo | 2.824 | 3.220 | 12.3 % | 14.0 % | 9.7 % | 10.5 % | 2.6 % | -2.4 % | **esperar** (el peor caso lo deja en -2.4 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | RAM DDR4 32GB (2x16) 3200 | nuevo | 2.251 | 2.470 | 8.9 % | 9.8 % | 6.2 % | 7.4 % | -0.9 % | -5.7 % | **no traer** (margen 9% con el precio sugerido) | — |
 | Ryzen 9 9950X | usado | 5.323 | 5.830 | 8.7 % | 9.5 % | 6.0 % | 8.0 % | -1.4 % | -5.2 % | **no traer** (margen 9% con el precio sugerido) | precio local de usados (se comparó con nuevos) |
@@ -30,9 +30,9 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Ryzen 9 9950X | nuevo | 5.816 | 5.830 | 0.2 % | 0.2 % | -2.8 % | -0.4 % | -10.8 % | -14.8 % | **no traer** (margen 0% con el precio sugerido) | — |
 | Ryzen 5 7500F | nuevo | 1.753 | 1.670 | -5.0 % | -4.7 % | -8.1 % | -7.2 % | -16.9 % | -23.0 % | **no traer** (margen -5% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 5600X | usado | 1.732 | 1.610 | -7.6 % | -7.0 % | -10.8 % | -10.3 % | -19.4 % | -26.1 % | **no traer** (margen -8% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| Ryzen 5 5600G | usado | 1.703 | 1.570 | -8.4 % | -7.8 % | -11.7 % | -11.3 % | -20.8 % | -27.6 % | **no traer** (margen -8% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| Ryzen 5 5600G | usado | 1.695 | 1.570 | -8.0 % | -7.4 % | -11.2 % | -10.8 % | -20.2 % | -27.1 % | **no traer** (margen -8% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 7600 | nuevo | 2.981 | 2.700 | -10.4 % | -9.4 % | -13.7 % | -11.8 % | -22.7 % | -28.0 % | **no traer** (margen -10% con el precio sugerido) | — |
-| Ryzen 7 5700G | nuevo | 2.771 | 2.510 | -10.4 % | -9.4 % | -13.7 % | -12.7 % | -22.6 % | -28.9 % | **no traer** (margen -10% con el precio sugerido) | — |
+| Ryzen 7 5700G | nuevo | 3.852 | 2.510 | -53.5 % | -34.8 % | -58.1 % | -55.7 % | -70.4 % | -78.1 % | **no traer** (margen -53% con el precio sugerido) | — |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | usado | 4.867 | 4.270 | -14.0 % | -12.3 % | -17.4 % | -14.9 % | -26.7 % | -31.6 % | **no traer** (margen -14% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 7600 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | SSD NVMe 2TB | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), 1 anuncio(s) de particular sin marca o configuración descartado(s), 1 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
@@ -111,9 +111,9 @@ Competencia nueva hoy: MSI Ventus 2X usada como nueva, con caja, a **Bs 4.700** 
 | **6.400 (arranque sugerido)** | 22,4 % | Bs 1.435 | Bs 4.305 |
 | 7.160 (Punto por WhatsApp, 18/12) | 30,7 % | Bs 2.195 | Bs 6.585 |
 
-- **Se mantiene arranque 6.400 y piso 5.890.** Los Bs 7.460 (CL40) y 7.560 (CL36) de la web de Punto no cambian nada: es la misma tienda que cotizó 7.160 el 18/12. Sigue habiendo una sola tienda en Cochabamba. PC Components (Santa Cruz, 7.300) no cuenta.
+- **Se mantiene arranque 6.400 y piso 5.890.** Los Bs 7.460 (CL40) y 7.560 (CL36) de la web de Punto no cambian nada: es la misma tienda que cotizó 7.160 el 18/12. Al mediodía había una sola tienda en Cochabamba (ver abajo). PC Components (Santa Cruz, 7.300) no cuenta.
 - A 6.400 quedamos 11 % bajo la cotización de Punto y 14 % bajo su web. Nuestros kits no tienen la caja de Corsair. La referencia del comprador particular es un Kingston Fury 2x16 6000 a Bs 5.800 (21/12).
-- El "mediana local Bs 6.200" de Stock real sale de 3 anuncios de particulares de 36 a 72 días y 2 filas de Punto. El tope del cazador (USD 482, mediana 7.310 de "2 tiendas") cuenta a Punto dos veces: **no usarlo**.
+- **Tarde del 22/12:** ya hay dos tiendas: Punto Tecnológico (7.160 sellado, 6 meses; 7.460 en su web) y Smart Cube (8.580, a pedido; sellado y garantía por confirmar). Contando cada tienda una vez, la referencia de tiendas es 7.160 a 8.580 (7.870 el punto medio). Con los 3 anuncios de particulares (5.800 a 6.200, de 36 a 72 días) la mediana de todo sigue en **Bs 6.200**. La cotización más cara no baja ni sube el arranque de 6.400: es 11 % menos que la más barata. El script da 6.680 (venta 6.340, "esperar") porque cuenta a Punto dos veces; el cazador cuenta "3 tiendas" (7.460) por lo mismo: no usar ninguna de las dos cifras.
 
 ### SSD NVMe 2TB: la tabla dice "traer", la lectura es esperar
 
@@ -135,3 +135,7 @@ Respaldo (una por tienda y por día): Ryzen 5 9600X nuevo y sellado a **Bs 2.600
 La oferta se invalida si el anuncio sube de precio o desaparece (se revisa en la tarde).
 
 **Revalidada en la ronda de la mañana (22/12): sigue valiendo hoy.** eBay (revisión de las 10:50) no la marcó agotada. En Cochabamba no hay nada más barato que Bs 3.250: el suelto de Marketplace pide 3.400 (21/12) y Geek Store 3.451 (16/12). Hoy Cyrex lo tiene agotado y Punto Tecnológico no lo lista, así que hay menos oferta local. La mediana de 3.674 incluye precios de hasta 63 días (entre ellos el de Cyrex del 16/12).
+
+**Tarde del 22/12: la oferta del 7700X a Bs 3.250 queda ANULADA; no subirla.** El anuncio de USD 208 se agotó (revisión de las 16:13). El más barato ahora es USD 209,99 + 13,99 de envío (https://www.ebay.com/itm/267042355650): costo 1 u Bs 2.946 por courier A; a 3.250 deja 9,4 % (mínimo 15 %). El 15 % pide Bs 3.470, por encima del suelto de Marketplace (3.400, 21/12) y de Geek Store (3.451, 16/12): no conviene publicarlo. No consta que la oferta se haya publicado; si Santi la subió a mano, responderla con "YA NO DISPONIBLE".
+
+El respaldo sigue en pie: Ryzen 5 9600X a **Bs 2.600** (eBay USD 164,99 sigue vigente, costo 1 u Bs 2.210, margen 15,0 %; por debajo de la mediana de 2.806, Punto 2.760 y Cyrex 2.784). Hay sueltos de Marketplace más baratos, de 12/11 a 30/11 (2.450 a 2.500).

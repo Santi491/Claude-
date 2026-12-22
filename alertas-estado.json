@@ -235,7 +235,8 @@
   "conviene|Ryzen 5 9600X|usado|2026-12-22": "2026-12-22 07:55",
   "conviene|Ryzen 7 5800X3D|nuevo|2026-12-22": "2026-12-22 07:55",
   "conviene|Ryzen 7 5800XT|nuevo|2026-12-22": "2026-12-22 07:55",
-  "baja|RAM DDR4 32GB (2x16) 3200|usado|2026-12-22": "2026-12-22 07:55"
+  "baja|RAM DDR4 32GB (2x16) 3200|usado|2026-12-22": "2026-12-22 07:55",
+  "baja|Ryzen 7 5800X3D|nuevo|2026-12-22": "2026-12-22 16:14"
  },
  "conviene": {
   "Ryzen 5 7600|nuevo": false,
@@ -265,7 +266,7 @@
   "Ryzen 5 7500F|nuevo": false,
   "Ryzen 5 7500F|usado": true,
   "Ryzen 5 9600X|nuevo": false,
-  "Ryzen 5 9600X|usado": true,
+  "Ryzen 5 9600X|usado": false,
   "Ryzen 5 7600X|nuevo": true,
   "Ryzen 5 7600X|usado": true,
   "Ryzen 9 9950X3D|nuevo": true,
@@ -285,14 +286,7 @@
   "RAM DDR4 32GB (2x16) 3200|usado": false
  },
  "ultimas": [
-  "⬇ Ryzen 5 7600 (nuevo) bajó 18% en eBay: USD 286.59 → 235.65",
-  "⬇ Ryzen 5 7500F (usado) bajó 11% en eBay: USD 121.98 → 108.12",
-  "✅ Ahora conviene Ryzen 5 7500F (usado): +16% · costo puesto Bs 1.470 vs Bs 1.749 en Cochabamba",
-  "⬇ Ryzen 5 9600X (usado) bajó 19% en eBay: USD 169.98 → 137.21",
-  "✅ Ahora conviene Ryzen 5 9600X (usado): +26% · costo puesto Bs 1.815 vs Bs 2.450 en Cochabamba",
-  "✅ Ahora conviene Ryzen 7 5800X3D (nuevo): +16% · costo puesto Bs 4.098 vs Bs 4.900 en Cochabamba",
-  "✅ Ahora conviene Ryzen 7 5800XT (nuevo): +17% · costo puesto Bs 2.824 vs Bs 3.392 en Cochabamba",
-  "⬇ RAM DDR4 32GB (2x16) 3200 (usado) bajó 19% en eBay: USD 179.00 → 145.00"
+  "⬇ Ryzen 7 5800X3D (nuevo) bajó 13% en eBay: USD 349.99 → 306.00"
  ],
- "revisado": "2026-12-22 10:52"
+ "revisado": "2026-12-22 16:14"
 }
