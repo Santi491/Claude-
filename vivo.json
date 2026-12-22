@@ -1,11 +1,12 @@
 {
  "ronda": {
-  "activa": true,
+  "activa": false,
   "quien": "PC de la casa",
   "desde": "10:35",
-  "fecha": "2026-12-22"
+  "fecha": "2026-12-22",
+  "hasta": "10:56"
  },
- "actualizado": "2026-12-22 10:55",
+ "actualizado": "2026-12-22 10:56",
  "agentes": {
   "ebay": {
    "estado": "terminó",
