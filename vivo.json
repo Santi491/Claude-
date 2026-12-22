@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-22"
  },
- "actualizado": "2026-12-22 10:50",
+ "actualizado": "2026-12-22 10:51",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -28,9 +28,9 @@
    "hora": "10:50"
   },
   "pedidos": {
-   "estado": "trabajando",
-   "texto": "Revisa los kits Corsair en camino",
-   "hora": "10:50"
+   "estado": "terminó",
+   "texto": "Kits Corsair sin movimiento nuevo",
+   "hora": "10:51"
   }
  }
 }
