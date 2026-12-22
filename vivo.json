@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-22"
  },
- "actualizado": "2026-12-22 10:52",
+ "actualizado": "2026-12-22 10:53",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -41,6 +41,11 @@
    "estado": "terminó",
    "texto": "RTX en stock, 3 kits en tránsito; sin venta nueva",
    "hora": "10:51"
+  },
+  "oficina": {
+   "estado": "trabajando",
+   "texto": "Regenera y publica la oficina",
+   "hora": "10:53"
   }
  }
 }
