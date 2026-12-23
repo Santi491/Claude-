@@ -17,9 +17,9 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Ryzen 9 9950X3D | nuevo | 6.679 | 8.740 | 23.6 % | 30.9 % | 21.3 % | 23.2 % | 15.0 % | 12.0 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core Ultra 7 265K | nuevo | 3.237 | 3.990 | 18.9 % | 23.3 % | 16.4 % | 17.9 % | 9.8 % | 6.1 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | SSD NVMe 1TB | nuevo | 1.487 | 1.800 | 17.4 % | 21.1 % | 14.9 % | 15.3 % | 8.2 % | 3.1 % | **esperar** (el peor caso lo deja en 3.1 %) | 3 anuncio(s) de particular sin marca o configuración descartado(s), 3 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
+| SSD NVMe 1TB | usado | 1.251 | 1.510 | 17.2 % | 20.7 % | 14.7 % | 14.7 % | 7.3 % | 1.7 % | **esperar** (el peor caso lo deja en 1.7 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | RAM DDR4 32GB (2x16) 3200 | usado | 2.270 | 2.700 | 15.9 % | 18.9 % | 13.4 % | 14.5 % | 6.6 % | 2.2 % | **esperar** (el peor caso lo deja en 2.2 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core i5-14400F | nuevo | 1.947 | 2.290 | 15.0 % | 17.6 % | 12.4 % | 13.3 % | 5.5 % | 0.8 % | **esperar** (el peor caso lo deja en 0.8 %) | — |
-| SSD NVMe 1TB | usado | 1.305 | 1.510 | 13.6 % | 15.7 % | 11.0 % | 11.1 % | 3.3 % | -2.4 % | **esperar** (el peor caso lo deja en -2.4 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 7600 | nuevo | 2.335 | 2.700 | 13.5 % | 15.7 % | 10.9 % | 12.1 % | 3.9 % | -0.6 % | **esperar** (el peor caso lo deja en -0.6 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 5800XT | nuevo | 2.814 | 3.220 | 12.6 % | 14.4 % | 10.0 % | 10.8 % | 3.0 % | -2.0 % | **esperar** (el peor caso lo deja en -2.0 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | nuevo | 5.735 | 6.340 | 9.5 % | 10.6 % | 6.8 % | 9.0 % | -0.4 % | -4.1 % | **esperar** (el peor caso lo deja en -4.1 %) | — |
@@ -33,7 +33,7 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Ryzen 5 7500F | nuevo | 1.746 | 1.670 | -4.6 % | -4.4 % | -7.7 % | -6.8 % | -16.4 % | -22.5 % | **no traer** (margen -5% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 5600X | usado | 1.708 | 1.610 | -6.1 % | -5.7 % | -9.3 % | -8.8 % | -17.8 % | -24.4 % | **no traer** (margen -6% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | usado | 4.690 | 4.270 | -9.8 % | -9.0 % | -13.1 % | -10.7 % | -22.1 % | -26.8 % | **no traer** (margen -10% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| Ryzen 5 5600G | usado | 1.770 | 1.570 | -12.7 % | -11.3 % | -16.1 % | -15.5 % | -25.5 % | -32.5 % | **no traer** (margen -13% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| Ryzen 5 5600G | usado | 1.837 | 1.570 | -17.0 % | -14.6 % | -20.5 % | -19.9 % | -30.3 % | -37.5 % | **no traer** (margen -17% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 5700G | nuevo | 3.658 | 2.510 | -45.7 % | -31.4 % | -50.1 % | -48.0 % | -61.8 % | -69.3 % | **no traer** (margen -46% con el precio sugerido) | — |
 | Ryzen 5 7600 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
 | SSD NVMe 2TB | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), 1 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
@@ -100,3 +100,5 @@ Respaldo: Ryzen 5 9600X nuevo a **Bs 2.590** (eBay USD 164,99, costo 1 u Bs 2.20
 La oferta se invalida si el anuncio sube de precio o desaparece (se revisa en la tarde).
 
 Revalidada por el Analista (PC, 23/12, después de las 10:45) con la ficha de la API de eBay: los dos anuncios siguen al mismo precio, con envío gratis, nuevos y con **1 sola unidad** cada uno. El del 7600X acepta devoluciones; **el del respaldo 9600X no las acepta**, así que usarlo solo si cae el 7600X y sabiendo que un fallado se reclamaría solo por la garantía de eBay.
+
+Revalidada otra vez en la tarde (PC, 23/12 16:15, API de eBay, después de ebay.py --revisar): **7600X sigue vigente** a USD 139 con envío gratis, nuevo, 1 sola unidad, acepta devoluciones; a Bs 2.210 sigue dando 15,3 %. El respaldo 9600X sigue a USD 164,99, 1 unidad, sin devoluciones. La oferta todavía no salió en el grupo (falta la foto) y vale solo hoy.

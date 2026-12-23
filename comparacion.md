@@ -33,7 +33,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 
 | Producto | eBay USD | Costo puesto 2 u (Bs/u) | Costo puesto 4 u (Bs/u) | Mejor local Bs | Ganancia 2 u | Ganancia 4 u | Estado |
 |---|---|---|---|---|---|---|---|
-| Ryzen 5 7600 | [104.99](https://www.ebay.com/itm/880229160199) | 1.428 (B 1 kg) | 1.428 (B 2 kg) | 2.800 | 1.372 (49%) | 1.372 (49%) | conviene |
+| Ryzen 5 7600 | [113.13](https://www.ebay.com/itm/801074942368) | 1.524 (B 1 kg) | 1.524 (B 2 kg) | 2.800 | 1.276 (46%) | 1.276 (46%) | conviene |
 | Ryzen 5 7600X | [114.44](https://www.ebay.com/itm/377753917536) | 1.539 (B 1 kg) | 1.539 (B 2 kg) | 2.550 | 1.011 (40%) | 1.011 (40%) | conviene |
 | Ryzen 9 9950X3D | [480.00](https://www.ebay.com/itm/840242692380) | 5.853 (B 1 kg) | 5.853 (B 2 kg) | 8.700 | 2.847 (33%) | 2.847 (33%) | conviene |
 | Intel Core Ultra 7 265K | [210.00](https://www.ebay.com/itm/227671238090) | 2.667 (B 1 kg) | 2.620 (B 1.5 kg) | 3.950 | 1.283 (32%) | 1.330 (34%) | conviene |
@@ -45,7 +45,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 7 7800X3D | [269.11](https://www.ebay.com/itm/287790178229) | 3.364 (B 1 kg) | 3.364 (B 2 kg) | 4.350 | 986 (23%) | 986 (23%) | conviene |
 | Ryzen 7 5800X3D | [314.99](https://www.ebay.com/itm/168941191046) | 3.906 (B 1 kg) | 3.906 (B 2 kg) | 4.900 | 994 (20%) | 994 (20%) | conviene |
 | Ryzen 5 7500F | [108.12](https://www.ebay.com/itm/801069858220) | 1.465 (B 1 kg) | 1.465 (B 2 kg) | 1.749 | 285 (16%) | 285 (16%) | conviene |
-| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [399.99](https://www.ebay.com/itm/147740538316) | 4.909 (B 1 kg) | 4.814 (B 1 kg) | 5.800 | 891 (15%) | 986 (17%) | conviene |
+| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [400.00](https://www.ebay.com/itm/147733597223) | 4.909 (B 1 kg) | 4.814 (B 1 kg) | 5.800 | 891 (15%) | 986 (17%) | conviene |
 | Ryzen 5 9600X | [169.98](https://www.ebay.com/itm/127803717729) | 2.195 (B 1 kg) | 2.195 (B 2 kg) | 2.450 | 255 (10%) | 255 (10%) | justo |
 | Ryzen 7 5700G | [165.00](https://www.ebay.com/itm/168943938078) | 2.201 (A) | 2.183 (B 2.5 kg) | 2.400 | 199 (8%) | 217 (9%) | justo |
 | SSD NVMe 2TB | [179.99](https://www.ebay.com/itm/198886219659) | 2.313 (B 1 kg) | 2.218 (B 1 kg) | 2.500 | 187 (7%) | 282 (11%) | justo |
@@ -54,8 +54,8 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 5 5600X | [126.34](https://www.ebay.com/itm/820514950189) | 1.708 (A) | 1.708 (A) | 1.699 | -9 (-1%) | -9 (-1%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [381.44](https://www.ebay.com/itm/237267017115) | 4.690 (B 1 kg) | 4.595 (B 1 kg) | 4.500 | -190 (-4%) | -95 (-2%) | no conviene |
 | RAM DDR4 32GB (2x16) 3200 | [176.41](https://www.ebay.com/itm/880228374996) | 2.270 (B 1 kg) | 2.176 (B 1 kg) | 2.000 | -270 (-14%) | -176 (-9%) | no conviene |
-| Ryzen 5 5600G | [131.23](https://www.ebay.com/itm/377746013199) | 1.770 (A) | 1.770 (A) | 1.520 | -250 (-16%) | -250 (-16%) | no conviene |
-| SSD NVMe 1TB | [94.58](https://www.ebay.com/itm/237257762568) | 1.305 (B 1 kg) | 1.210 (B 1 kg) | 1.100 | -205 (-19%) | -110 (-10%) | no conviene |
+| SSD NVMe 1TB | [90.00](https://www.ebay.com/itm/880231213774) | 1.251 (B 1 kg) | 1.156 (B 1 kg) | 1.100 | -151 (-14%) | -56 (-5%) | no conviene |
+| Ryzen 5 5600G | [136.62](https://www.ebay.com/itm/327510135665) | 1.837 (A) | 1.837 (A) | 1.520 | -317 (-21%) | -317 (-21%) | no conviene |
 | RAM DDR4 16GB (2x8) 3200 | [76.24](https://www.ebay.com/itm/900187389189) | 1.075 (A) | 994 (B 1 kg) | 540 | -535 (-99%) | -454 (-84%) | no conviene |
 
 ## Detalle por vendedor (eBay nuevo)
@@ -252,6 +252,7 @@ eBay nuevo: USD 469.99 con envío en EE.UU. (eBay API; vendedor ram_technologies
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 7.460 | 1.725 (23%) | 2026-12-16 |
 | Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 7.460 | 1.725 (23%) | 2026-12-22 |
 | SMART CUBE (WhatsApp) | nuevo | 8.580 | 2.845 (33%) | 2026-12-22 |
+| SMART CUBE (WhatsApp) | nuevo | 8.580 | 2.845 (33%) | 2026-12-23 |
 | SMART CUBE (WhatsApp) | nuevo | 8.580 | 2.845 (33%) | 2026-12-23 |
 
 ### RAM DDR4 16GB (2x8) 3200
