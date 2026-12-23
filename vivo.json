@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-23"
  },
- "actualizado": "2026-12-23 16:13",
+ "actualizado": "2026-12-23 16:14",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -21,6 +21,11 @@
    "estado": "terminó",
    "texto": "Sin cambios: kits en camino a Santa Cruz",
    "hora": "16:13"
+  },
+  "ana": {
+   "estado": "trabajando",
+   "texto": "Recalculando con los anuncios vigentes",
+   "hora": "16:14"
   }
  }
 }
