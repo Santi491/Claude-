@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-23"
  },
- "actualizado": "2026-12-23 10:46",
+ "actualizado": "2026-12-23 10:47",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -23,14 +23,19 @@
    "hora": "10:46"
   },
   "ana": {
-   "estado": "trabajando",
-   "texto": "Costos, márgenes y alertas",
-   "hora": "10:46"
+   "estado": "terminó",
+   "texto": "Oferta de hoy vigente; Corsair pasa a esperar",
+   "hora": "10:47"
   },
   "fin": {
+   "estado": "terminó",
+   "texto": "Sin ventas nuevas; 1 RTX en stock y 3 kits en camino",
+   "hora": "10:47"
+  },
+  "oficina": {
    "estado": "trabajando",
-   "texto": "Caja, stock y ventas",
-   "hora": "10:46"
+   "texto": "Regenerando y publicando",
+   "hora": "10:47"
   }
  }
 }
