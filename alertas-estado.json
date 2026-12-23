@@ -236,10 +236,15 @@
   "conviene|Ryzen 7 5800X3D|nuevo|2026-12-22": "2026-12-22 07:55",
   "conviene|Ryzen 7 5800XT|nuevo|2026-12-22": "2026-12-22 07:55",
   "baja|RAM DDR4 32GB (2x16) 3200|usado|2026-12-22": "2026-12-22 07:55",
-  "baja|Ryzen 7 5800X3D|nuevo|2026-12-22": "2026-12-22 16:14"
+  "baja|Ryzen 7 5800X3D|nuevo|2026-12-22": "2026-12-22 16:14",
+  "baja|Ryzen 5 7600|nuevo|2026-12-23": "2026-12-23 07:55",
+  "conviene|Ryzen 5 7600|nuevo|2026-12-23": "2026-12-23 07:55",
+  "baja|Intel Core i5-12400F|usado|2026-12-23": "2026-12-23 07:55",
+  "conviene|Corsair Vengeance RGB DDR5 32GB (2x16) 6000|usado|2026-12-23": "2026-12-23 07:55",
+  "baja|Ryzen 5 7600X|nuevo|2026-12-23": "2026-12-23 07:55"
  },
  "conviene": {
-  "Ryzen 5 7600|nuevo": false,
+  "Ryzen 5 7600|nuevo": true,
   "Ryzen 5 7600|usado": true,
   "Ryzen 7 7800X3D|nuevo": false,
   "Ryzen 7 7800X3D|usado": true,
@@ -254,7 +259,7 @@
   "Intel Core Ultra 7 265K|usado": true,
   "Corsair Vengeance RGB DDR5 32GB (2x16) 5600|usado": false,
   "Corsair Vengeance RGB DDR5 32GB (2x16) 6000|nuevo": false,
-  "Corsair Vengeance RGB DDR5 32GB (2x16) 6000|usado": false,
+  "Corsair Vengeance RGB DDR5 32GB (2x16) 6000|usado": true,
   "RAM DDR4 16GB (2x8) 3200|nuevo": false,
   "RAM DDR4 16GB (2x8) 3200|usado": false,
   "SSD NVMe 1TB|nuevo": false,
@@ -286,7 +291,11 @@
   "RAM DDR4 32GB (2x16) 3200|usado": false
  },
  "ultimas": [
-  "⬇ Ryzen 7 5800X3D (nuevo) bajó 13% en eBay: USD 349.99 → 306.00"
+  "⬇ Ryzen 5 7600 (nuevo) bajó 23% en eBay: USD 235.65 → 181.84",
+  "✅ Ahora conviene Ryzen 5 7600 (nuevo): +17% · costo puesto Bs 2.335 vs Bs 2.800 en Cochabamba",
+  "⬇ Intel Core i5-12400F (usado) bajó 13% en eBay: USD 108.99 → 94.99",
+  "✅ Ahora conviene Corsair Vengeance RGB DDR5 32GB (2x16) 6000 (usado): +15% · costo puesto Bs 4.909 vs Bs 5.800 en Cochabamba",
+  "⬇ Ryzen 5 7600X (nuevo) bajó 13% en eBay: USD 159.90 → 139.00"
  ],
- "revisado": "2026-12-22 16:14"
+ "revisado": "2026-12-23 07:55"
 }
