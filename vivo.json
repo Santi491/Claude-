@@ -1,9 +1,10 @@
 {
  "ronda": {
-  "activa": true,
+  "activa": false,
   "quien": "PC de la casa",
   "desde": "10:35",
-  "fecha": "2026-12-23"
+  "fecha": "2026-12-23",
+  "hasta": "10:49"
  },
  "actualizado": "2026-12-23 10:49",
  "agentes": {
