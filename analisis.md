@@ -17,7 +17,7 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | RAM DDR4 32GB (2x16) 3200 | usado | 1.866 | 2.700 | 30.9 % | 44.7 % | 28.8 % | 29.5 % | 23.2 % | 19.3 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core Ultra 7 265K | nuevo | 2.787 | 3.990 | 30.1 % | 43.2 % | 28.1 % | 29.2 % | 22.4 % | 18.9 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 9 9950X3D | nuevo | 7.027 | 8.740 | 19.6 % | 24.4 % | 17.2 % | 19.2 % | 10.6 % | 7.4 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| SSD NVMe 1TB | nuevo | 1.488 | 1.800 | 17.3 % | 21.0 % | 14.9 % | 15.2 % | 8.2 % | 3.0 % | **esperar** (el peor caso lo deja en 3.0 %) | 3 anuncio(s) de particular sin marca o configuración descartado(s), 3 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
+| SSD NVMe 1TB | nuevo | 1.488 | 1.810 | 17.8 % | 21.6 % | 15.3 % | 15.7 % | 8.2 % | 3.0 % | **esperar** (el peor caso lo deja en 3.0 %) | 3 anuncio(s) de particular sin marca o configuración descartado(s), 4 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | Intel Core i5-14400F | nuevo | 1.949 | 2.290 | 14.9 % | 17.5 % | 12.4 % | 13.3 % | 5.4 % | 0.7 % | **esperar** (el peor caso lo deja en 0.7 %) | — |
 | Ryzen 5 7600 | nuevo | 2.336 | 2.700 | 13.5 % | 15.6 % | 10.9 % | 12.1 % | 3.8 % | -0.6 % | **esperar** (el peor caso lo deja en -0.6 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 5800XT | nuevo | 2.816 | 3.220 | 12.5 % | 14.3 % | 9.9 % | 10.7 % | 2.9 % | -2.1 % | **esperar** (el peor caso lo deja en -2.1 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
@@ -84,28 +84,3 @@ Solo nuevos, sin el 7700X (ya comprado), ordenados por margen en el peor caso. L
 | 3 | Ryzen 5 7600X | 1.831 | 3.662 / 310 | 2.550 | 719 | 28.2 % | 16.0 % | traer |
 
 Plata = costo por unidad × 2 (pedido por defecto; con 4 u el courier B baja el costo por unidad). Ojo con el SSD NVMe 2TB: compara siempre la misma gama (el más barato de eBay puede ser Gen3 o sin marca y los locales Gen4 de marca); mira qué anuncio y qué precios locales usa la tabla de hoy y no lo des por firme sin decidir cuál se compara.
-
-## Kit Corsair 6000: referencia contando una vez a cada tienda (tarea 2026-12-23-9, 24/12)
-
-La tabla "Stock real" de arriba (mediana Bs 6.680) todavía cuenta dos veces a Punto Tecnológico (WhatsApp 18/12 a 7.160 y web 22/12 a 7.460): el código de `analista.py` no se cambió. Contando una vez:
-
-| Qué entra | Precios | Referencia | 5 % debajo | Margen sobre Bs 4.965 |
-|---|---|---|---|---|
-| Todo lo válido, una vez por fuente | Marketplace 6.200 (11/10) y 6.200 (30/10), los dos modelo RS; Marketplace 5.800 (16/11); Punto 7.160 o 7.460; SMART CUBE 8.580 (23/12) | Bs 6.200 | Bs 5.890 | 15,7 % |
-| Solo los últimos 30 días | Punto 7.460 (web 22/12) y SMART CUBE 8.580 (a pedido del distribuidor) | Bs 8.020 | Bs 7.610 | 34,8 % |
-
-Lectura: la referencia prudente es Bs 6.200; los precios de 30 días son solo de 2 tiendas y los de 6.200 son viejos y de otro modelo (RS). Se mantiene la sugerencia de **arranque Bs 6.400 (margen 22,4 %) y piso Bs 5.890 (15,7 %)**, todavía por debajo de Punto. El precio lo decide Santi (tarea 19-6).
-
-## Oferta por pedido del 24/12 (Ryzen 5 7600X)
-
-Regla (Santi 25/11): 15 % mínimo sobre el precio de venta con el costo de **1 unidad**, por debajo de la mediana local, válida solo hoy. Dólar USDT 11,81. Nada se compra hasta que alguien pague el 100 % por adelantado.
-
-**Elegida: Ryzen 5 7600X nuevo a Bs 2.210**
-- Costo 1 u Bs 1.875 por courier A (eBay USD 139 con envío gratis + 7 % tax + USD 10); ganancia Bs 335 = 15,2 % de margen. Con dólar +3 % y courier +20 % baja a 11,7 %.
-- Cochabamba: mediana Bs 2.665 (una vez por tienda); la más barata es OverCity a Bs 2.550 (08/12).
-- Link (API, 24/12 07:52): https://www.ebay.com/itm/265147681224 · queda 1 unidad · acepta devoluciones.
-- Tiempo a escribir: 4 a 5 semanas. Pago 100 % por adelantado; si no llega, se devuelve todo.
-
-Respaldo: Ryzen 5 9600X nuevo a **Bs 2.600** (sube de 2.590 por el dólar; eBay USD 164,99, costo 1 u Bs 2.203, margen 15,3 %; https://www.ebay.com/itm/900159649698). Queda 1 unidad y **no acepta devoluciones**.
-
-La oferta se invalida si el anuncio sube de precio o desaparece (se revisa en la tarde).

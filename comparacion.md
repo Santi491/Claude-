@@ -49,7 +49,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 7 5700X | [160.00](https://www.ebay.com/itm/960345237043) | 2.079 (B 1 kg) | 2.079 (B 2 kg) | 2.350 | 271 (12%) | 271 (12%) | justo |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [419.99](https://www.ebay.com/itm/116237423865) | 5.149 (B 1 kg) | 5.055 (B 1 kg) | 5.800 | 651 (11%) | 745 (13%) | justo |
 | Ryzen 5 9600X | [169.98](https://www.ebay.com/itm/127803717729) | 2.196 (B 1 kg) | 2.196 (B 2 kg) | 2.450 | 254 (10%) | 254 (10%) | justo |
-| SSD NVMe 2TB | [179.99](https://www.ebay.com/itm/820513578620) | 2.315 (B 1 kg) | 2.220 (B 1 kg) | 2.500 | 185 (7%) | 280 (11%) | justo |
+| SSD NVMe 2TB | [179.99](https://www.ebay.com/itm/920283764490) | 2.315 (B 1 kg) | 2.220 (B 1 kg) | 2.500 | 185 (7%) | 280 (11%) | justo |
 | RAM DDR4 32GB (2x16) 3200 | [142.04](https://www.ebay.com/itm/138027746813) | 1.866 (B 1 kg) | 1.772 (B 1 kg) | 2.000 | 134 (7%) | 228 (11%) | justo |
 | Ryzen 5 5600X | [126.34](https://www.ebay.com/itm/820514950189) | 1.709 (A) | 1.709 (A) | 1.699 | -10 (-1%) | -10 (-1%) | no conviene |
 | Ryzen 9 9950X | [468.35](https://www.ebay.com/itm/198782691027) | 5.720 (B 1 kg) | 5.720 (B 2 kg) | 5.580 | -140 (-3%) | -140 (-3%) | no conviene |
@@ -272,6 +272,7 @@ eBay nuevo: USD 98.00 con envío en EE.UU. (eBay API; vendedor destrierllc 100.0
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1671614161100944/) | nuevo/sin dato | 1.350 | 4 (0%) | 2026-11-25 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1550228100018219/) | nuevo/sin dato | 1.370 | 24 (2%) | 2026-12-03 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1550228100018219/) | nuevo/sin dato | 1.370 | 24 (2%) | 2026-12-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=memoria%20ram%2032gb&daysSinceListed=30) | nuevo/sin dato | 1.370 | 24 (2%) | 2026-12-24 |
 | Marketplace Cochabamba (particular) | 2x8 = 16GB (marca y frecuencia sin dato; antes Bs 1.600; vuelve a aparecer) | 1.400 | 54 (4%) | 2026-10-20 |
 | Soft Computers (WhatsApp) | nuevo/sin dato | 1.420 | 74 (5%) | 2026-11-25 |
 | Soft Computers (WhatsApp) | nuevo/sin dato | 1.440 | 94 (7%) | 2026-12-03 |
@@ -310,6 +311,7 @@ eBay nuevo: USD 109.99 con envío en EE.UU. (eBay API; vendedor netac-official-s
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1412645017712543/) | nuevo (antes Bs 1.730; marca sin dato) | 1.230 | -258 (-21%) | 2026-10-17 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | estado sin dato; Cochabamba (3520 MB/s) | 1.250 | -238 (-19%) | 2026-11-09 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=nvme%201tb) | nuevo/sin dato | 1.250 | -238 (-19%) | 2026-11-20 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 1.280 | -208 (-16%) | 2026-12-24 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Crucial P3 1TB (estado sin dato); Cochabamba | 1.300 | -188 (-14%) | 2026-11-09 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.300 | -188 (-14%) | 2026-11-11 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston M.2 1TB (estado sin dato); Cochabamba | 1.350 | -138 (-10%) | 2026-11-10 |
@@ -350,6 +352,7 @@ eBay nuevo: USD 109.99 con envío en EE.UU. (eBay API; vendedor netac-official-s
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.810 | 322 (18%) | 2026-11-12 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 1.810 | 322 (18%) | 2026-11-26 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=nvme%201tb) | nuevo/sin dato | 1.830 | 342 (19%) | 2026-11-30 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 1.830 | 342 (19%) | 2026-12-24 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?q=nvme) | nuevo/no indica | 1.836 | 348 (19%) | 2026-12-22 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 1.844 | 357 (19%) | 2026-12-16 |
 | Marketplace Cochabamba · [ver](https://www.facebook.com/marketplace/item/1448988227128820/) | no indicado (Kingston NV3 1TB) | 1.850 | 362 (20%) | 2026-10-11 |
@@ -411,9 +414,11 @@ eBay nuevo: USD 109.99 con envío en EE.UU. (eBay API; vendedor netac-official-s
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2891757594521096/) | Lexar NM790 1TB con disipador (estado sin dato) | 2.500 | 1.012 (40%) | 2026-10-19 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%202tb%20nvme) | Lexar NM790 1TB con disipador (estado sin dato); Cochabamba | 2.500 | 1.012 (40%) | 2026-11-06 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2239095353600921/) | nuevo/sin dato | 2.500 | 1.012 (40%) | 2026-11-27 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 2.500 | 1.012 (40%) | 2026-12-24 |
 | Infobest (WhatsApp) | nuevo | 2.700 | 1.212 (45%) | 2026-12-09 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | nuevo/sin dato | 3.000 | 1.512 (50%) | 2026-11-23 |
 | Marketplace Cochabamba (particular) | Samsung 9100 PRO 1TB PCIe 5.0 (gama alta; estado sin dato) | 3.050 | 1.562 (51%) | 2026-10-21 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 3.300 | 1.812 (55%) | 2026-12-24 |
 
 ### SSD NVMe 2TB
 eBay nuevo: USD 214.99 con envío en EE.UU. (eBay API; vendedor netac-official-store 99.9%; Netac Internal SSD 2TB Solid State Drive M.2 2280 PCIe Gen3., 2026-12-24). Costo puesto: **Bs 2.728**/u en pedido de 2, **Bs 2.634**/u en pedido de 4.
