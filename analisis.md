@@ -30,11 +30,11 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Ryzen 9 9950X | usado | 5.720 | 5.830 | 1.9 % | 1.9 % | -1.1 % | 1.2 % | -9.0 % | -13.0 % | **no traer** (margen 2% con el precio sugerido) | precio local de usados (se comparó con nuevos) |
 | Ryzen 9 9950X | nuevo | 5.976 | 5.830 | -2.5 % | -2.4 % | -5.6 % | -3.1 % | -13.8 % | -18.0 % | **no traer** (margen -2% con el precio sugerido) | — |
 | Ryzen 7 5700G | usado | 2.578 | 2.510 | -2.7 % | -2.6 % | -5.8 % | -4.9 % | -14.1 % | -20.0 % | **no traer** (margen -3% con el precio sugerido) | precio local de usados (se comparó con nuevos) |
-| Ryzen 5 7500F | nuevo | 1.748 | 1.670 | -4.6 % | -4.4 % | -7.8 % | -6.9 % | -16.5 % | -22.6 % | **no traer** (margen -5% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| Ryzen 5 5600X | usado | 1.709 | 1.610 | -6.2 % | -5.8 % | -9.4 % | -8.9 % | -17.9 % | -24.5 % | **no traer** (margen -6% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| Ryzen 5 5600X | usado | 1.703 | 1.610 | -5.8 % | -5.4 % | -8.9 % | -8.5 % | -17.4 % | -24.0 % | **no traer** (margen -6% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 5600G | nuevo | 2.266 | 2.090 | -8.4 % | -7.8 % | -11.7 % | -10.9 % | -20.5 % | -27.0 % | **no traer** (margen -8% con el precio sugerido) | 1 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | usado | 4.853 | 4.270 | -13.6 % | -12.0 % | -17.1 % | -14.5 % | -26.4 % | -31.2 % | **no traer** (margen -14% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 5600G | usado | 1.898 | 1.570 | -20.9 % | -17.3 % | -24.5 % | -23.8 % | -34.6 % | -42.0 % | **no traer** (margen -21% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| Ryzen 5 7500F | nuevo | 2.032 | 1.670 | -21.7 % | -17.8 % | -25.3 % | -23.9 % | -35.5 % | -42.1 % | **no traer** (margen -22% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 5700G | nuevo | 3.661 | 2.510 | -45.8 % | -31.4 % | -50.2 % | -48.1 % | -62.0 % | -69.4 % | **no traer** (margen -46% con el precio sugerido) | — |
 | Ryzen 5 7600 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
 | SSD NVMe 2TB | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), 1 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |

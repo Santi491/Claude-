@@ -20,11 +20,11 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 7 7700X | [223.98](https://www.ebay.com/itm/267042355650) | 2.834 (B 1 kg) | 2.834 (B 2 kg) | 3.000 | 166 (6%) | 166 (6%) | justo |
 | Ryzen 7 5700X | [173.87](https://www.ebay.com/itm/336482000381) | 2.242 (B 1 kg) | 2.242 (B 2 kg) | 2.350 | 108 (5%) | 108 (5%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [456.35](https://www.ebay.com/itm/940190032854) | 5.578 (B 1 kg) | 5.484 (B 1 kg) | 5.800 | 222 (4%) | 316 (5%) | no conviene |
-| Ryzen 5 7500F | [131.98](https://www.ebay.com/itm/266430926789) | 1.748 (B 1 kg) | 1.748 (B 2 kg) | 1.749 | 2 (0%) | 2 (0%) | no conviene |
 | Ryzen 9 9950X | [489.99](https://www.ebay.com/itm/800893981003) | 5.976 (B 1 kg) | 5.976 (B 2 kg) | 5.580 | -396 (-7%) | -396 (-7%) | no conviene |
 | Ryzen 5 5600X | [137.04](https://www.ebay.com/itm/336454829124) | 1.850 (A) | 1.850 (A) | 1.699 | -151 (-9%) | -151 (-9%) | no conviene |
 | SSD NVMe 2TB | [214.99](https://www.ebay.com/itm/314891212200) | 2.728 (B 1 kg) | 2.634 (B 1 kg) | 2.500 | -228 (-9%) | -134 (-5%) | no conviene |
 | RAM DDR4 32GB (2x16) 3200 | [174.00](https://www.ebay.com/itm/204739630854) | 2.244 (B 1 kg) | 2.149 (B 1 kg) | 2.000 | -244 (-12%) | -149 (-7%) | no conviene |
+| Ryzen 5 7500F | [156.04](https://www.ebay.com/itm/336475259265) | 2.032 (B 1 kg) | 2.032 (B 2 kg) | 1.749 | -282 (-16%) | -282 (-16%) | no conviene |
 | SSD NVMe 1TB | [109.99](https://www.ebay.com/itm/314675451357) | 1.488 (B 1 kg) | 1.393 (B 1 kg) | 1.100 | -388 (-35%) | -293 (-27%) | no conviene |
 | Ryzen 5 5600G | [169.99](https://www.ebay.com/itm/336957807144) | 2.266 (A) | 2.244 (B 2.5 kg) | 1.520 | -746 (-49%) | -724 (-48%) | no conviene |
 | Ryzen 7 5700G | [285.96](https://www.ebay.com/itm/336521333336) | 3.661 (B 1.5 kg) | 3.613 (B 2.5 kg) | 2.400 | -1.261 (-53%) | -1.213 (-51%) | no conviene |
@@ -39,23 +39,23 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 9 9950X3D | [480.00](https://www.ebay.com/itm/840242692380) | 5.858 (B 1 kg) | 5.858 (B 2 kg) | 8.700 | 2.842 (33%) | 2.842 (33%) | conviene |
 | Intel Core Ultra 7 265K | [210.00](https://www.ebay.com/itm/227671238090) | 2.669 (B 1 kg) | 2.622 (B 1.5 kg) | 3.950 | 1.281 (32%) | 1.328 (34%) | conviene |
 | Ryzen 7 7700X | [159.99](https://www.ebay.com/itm/336952396757) | 2.078 (B 1 kg) | 2.078 (B 2 kg) | 3.000 | 922 (31%) | 922 (31%) | conviene |
+| Intel Core i5-14400F | [119.99](https://www.ebay.com/itm/820481196334) | 1.606 (B 1 kg) | 1.559 (B 1.5 kg) | 2.227 | 621 (28%) | 668 (30%) | conviene |
 | Ryzen 7 5800XT | [184.99](https://www.ebay.com/itm/147730859762) | 2.456 (A) | 2.456 (A) | 3.376 | 920 (27%) | 920 (27%) | conviene |
 | Intel Core i5-12400F | [94.99](https://www.ebay.com/itm/407400417354) | 1.311 (B 1 kg) | 1.264 (B 1.5 kg) | 1.800 | 490 (27%) | 537 (30%) | conviene |
-| Intel Core i5-14400F | [124.99](https://www.ebay.com/itm/377759373431) | 1.665 (B 1 kg) | 1.618 (B 1.5 kg) | 2.227 | 562 (25%) | 609 (27%) | conviene |
 | Intel Core i5-13400 | [129.99](https://www.ebay.com/itm/880215666423) | 1.724 (B 1 kg) | 1.677 (B 1.5 kg) | 2.300 | 576 (25%) | 623 (27%) | conviene |
 | Ryzen 7 7800X3D | [269.11](https://www.ebay.com/itm/287790178229) | 3.367 (B 1 kg) | 3.367 (B 2 kg) | 4.350 | 983 (23%) | 983 (23%) | conviene |
 | Ryzen 7 5800X3D | [314.99](https://www.ebay.com/itm/125617941513) | 3.909 (B 1 kg) | 3.909 (B 2 kg) | 4.900 | 991 (20%) | 991 (20%) | conviene |
 | Ryzen 5 7500F | [108.12](https://www.ebay.com/itm/801069858220) | 1.466 (B 1 kg) | 1.466 (B 2 kg) | 1.749 | 283 (16%) | 283 (16%) | conviene |
 | Ryzen 7 5700X | [160.00](https://www.ebay.com/itm/960345237043) | 2.079 (B 1 kg) | 2.079 (B 2 kg) | 2.350 | 271 (12%) | 271 (12%) | justo |
-| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [419.99](https://www.ebay.com/itm/116237423865) | 5.149 (B 1 kg) | 5.055 (B 1 kg) | 5.800 | 651 (11%) | 745 (13%) | justo |
+| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [419.99](https://www.ebay.com/itm/366902887517) | 5.149 (B 1 kg) | 5.055 (B 1 kg) | 5.800 | 651 (11%) | 745 (13%) | justo |
 | Ryzen 5 9600X | [169.98](https://www.ebay.com/itm/127803717729) | 2.196 (B 1 kg) | 2.196 (B 2 kg) | 2.450 | 254 (10%) | 254 (10%) | justo |
 | SSD NVMe 2TB | [179.99](https://www.ebay.com/itm/920283764490) | 2.315 (B 1 kg) | 2.220 (B 1 kg) | 2.500 | 185 (7%) | 280 (11%) | justo |
 | RAM DDR4 32GB (2x16) 3200 | [142.04](https://www.ebay.com/itm/138027746813) | 1.866 (B 1 kg) | 1.772 (B 1 kg) | 2.000 | 134 (7%) | 228 (11%) | justo |
-| Ryzen 5 5600X | [126.34](https://www.ebay.com/itm/820514950189) | 1.709 (A) | 1.709 (A) | 1.699 | -10 (-1%) | -10 (-1%) | no conviene |
+| Ryzen 5 5600X | [125.77](https://www.ebay.com/itm/287815323301) | 1.703 (A) | 1.703 (A) | 1.699 | -4 (-0%) | -4 (-0%) | no conviene |
 | Ryzen 9 9950X | [468.35](https://www.ebay.com/itm/198782691027) | 5.720 (B 1 kg) | 5.720 (B 2 kg) | 5.580 | -140 (-3%) | -140 (-3%) | no conviene |
 | Ryzen 7 5700G | [194.98](https://www.ebay.com/itm/336714767887) | 2.578 (A) | 2.539 (B 2.5 kg) | 2.400 | -178 (-7%) | -139 (-6%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [394.90](https://www.ebay.com/itm/880127792085) | 4.853 (B 1 kg) | 4.758 (B 1 kg) | 4.500 | -353 (-8%) | -258 (-6%) | no conviene |
-| SSD NVMe 1TB | [99.99](https://www.ebay.com/itm/377759609117) | 1.370 (B 1 kg) | 1.275 (B 1 kg) | 1.100 | -270 (-25%) | -175 (-16%) | no conviene |
+| SSD NVMe 1TB | [99.99](https://www.ebay.com/itm/880231633821) | 1.370 (B 1 kg) | 1.275 (B 1 kg) | 1.100 | -270 (-25%) | -175 (-16%) | no conviene |
 | Ryzen 5 5600G | [141.23](https://www.ebay.com/itm/377754134221) | 1.898 (A) | 1.898 (A) | 1.520 | -378 (-25%) | -378 (-25%) | no conviene |
 | RAM DDR4 16GB (2x8) 3200 | [66.73](https://www.ebay.com/itm/168944655646) | 952 (A) | 883 (B 1 kg) | 540 | -412 (-76%) | -343 (-63%) | no conviene |
 
@@ -491,14 +491,14 @@ eBay nuevo: USD 223.98 con envío en EE.UU. (eBay API; vendedor asusparts2022 99
 | ADN Gamer Store (WhatsApp) | nuevo | 4.106 | 1.272 (31%) | 2026-12-01 |
 
 ### Ryzen 5 7500F
-eBay nuevo: USD 131.98 con envío en EE.UU. (eBay API; vendedor desolate_puppy 99.8%; (New) AMD Ryzen 5 7500F 6-Core 12-Thread Socket AM5 CPU Proc, 2026-12-24). Costo puesto: **Bs 1.748**/u en pedido de 2, **Bs 1.748**/u en pedido de 4.
+eBay nuevo: USD 156.04 con envío en EE.UU. (eBay API; vendedor memoryc_deals 99.2%; AMD Ryzen 5 7500F 3.7GHz 6-core 32MB L3 Socket AM5 Tray 100-, 2026-12-24). Costo puesto: **Bs 2.032**/u en pedido de 2, **Bs 2.032**/u en pedido de 4.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
-| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 1.749 | 2 (0%) | 2026-12-16 |
-| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 1.755 | 8 (0%) | 2026-11-12 |
-| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 1.770 | 22 (1%) | 2026-11-25 |
-| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 1.783 | 35 (2%) | 2026-12-07 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 1.749 | -282 (-16%) | 2026-12-16 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 1.755 | -277 (-16%) | 2026-11-12 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 1.770 | -262 (-15%) | 2026-11-25 |
+| Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/procesadores/1732582305626-dxXRD) | nuevo/no indica | 1.783 | -249 (-14%) | 2026-12-07 |
 
 ### Ryzen 5 9600X
 eBay nuevo: USD 164.99 con envío en EE.UU. (eBay API; vendedor necronyx_zero 100.0%; AMD Ryzen 5 9600X Up to 5.4GHz Zen 5 AM5 CPU (New & Sealed, , 2026-12-24). Costo puesto: **Bs 2.137**/u en pedido de 2, **Bs 2.137**/u en pedido de 4.
