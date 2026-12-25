@@ -18,7 +18,7 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | RAM DDR4 32GB (2x16) 3200 | usado | 1.927 | 2.700 | 28.6 % | 40.1 % | 26.5 % | 27.2 % | 20.7 % | 16.7 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 9 9950X3D | nuevo | 7.033 | 8.740 | 19.5 % | 24.3 % | 17.1 % | 19.1 % | 10.5 % | 7.3 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core Ultra 7 265K | nuevo | 3.262 | 3.990 | 18.2 % | 22.3 % | 15.8 % | 17.3 % | 9.1 % | 5.3 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| SSD NVMe 1TB | nuevo | 1.489 | 1.810 | 17.7 % | 21.5 % | 15.3 % | 15.6 % | 8.1 % | 2.9 % | **esperar** (el peor caso lo deja en 2.9 %) | 3 anuncio(s) de particular sin marca o configuración descartado(s), 4 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
+| SSD NVMe 1TB | nuevo | 1.489 | 1.810 | 17.7 % | 21.5 % | 15.3 % | 15.6 % | 8.1 % | 2.9 % | **esperar** (el peor caso lo deja en 2.9 %) | 2 anuncio(s) de particular sin marca o configuración descartado(s), 5 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | RAM DDR4 16GB (2x8) 3200 | nuevo | 1.249 | 1.470 | 15.1 % | 17.7 % | 12.5 % | 12.5 % | 5.4 % | -0.3 % | **esperar** (el peor caso lo deja en -0.3 %) | 1 anuncio(s) de particular sin marca o configuración descartado(s), 4 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | Ryzen 5 7600 | nuevo | 2.338 | 2.700 | 13.4 % | 15.5 % | 10.8 % | 12.0 % | 3.8 % | -0.7 % | **esperar** (el peor caso lo deja en -0.7 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 5800XT | nuevo | 2.818 | 3.220 | 12.5 % | 14.2 % | 9.8 % | 10.6 % | 2.8 % | -2.2 % | **esperar** (el peor caso lo deja en -2.2 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
@@ -28,6 +28,7 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Ryzen 7 5700X | nuevo | 2.263 | 2.390 | 5.3 % | 5.6 % | 2.5 % | 3.7 % | -5.2 % | -10.2 % | **no traer** (margen 5% con el precio sugerido) | — |
 | Ryzen 5 5600X | nuevo | 1.867 | 1.970 | 5.2 % | 5.5 % | 2.4 % | 2.9 % | -4.9 % | -10.7 % | **no traer** (margen 5% con el precio sugerido) | — |
 | Ryzen 9 9950X | usado | 5.725 | 5.830 | 1.8 % | 1.8 % | -1.1 % | 1.2 % | -9.0 % | -13.1 % | **no traer** (margen 2% con el precio sugerido) | precio local de usados (se comparó con nuevos) |
+| Ryzen 7 5700X | usado | 2.399 | 2.390 | -0.4 % | -0.4 % | -3.4 % | -1.9 % | -11.6 % | -16.7 % | **no traer** (margen -0% con el precio sugerido) | precio local de usados (se comparó con nuevos) |
 | Ryzen 9 9950X | nuevo | 5.981 | 5.830 | -2.6 % | -2.5 % | -5.7 % | -3.2 % | -13.9 % | -18.1 % | **no traer** (margen -3% con el precio sugerido) | — |
 | Ryzen 7 5700G | usado | 2.580 | 2.510 | -2.8 % | -2.7 % | -5.9 % | -5.0 % | -14.2 % | -20.1 % | **no traer** (margen -3% con el precio sugerido) | precio local de usados (se comparó con nuevos) |
 | Ryzen 5 5600X | usado | 1.736 | 1.610 | -7.9 % | -7.3 % | -11.1 % | -10.6 % | -19.8 % | -26.4 % | **no traer** (margen -8% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
@@ -49,7 +50,6 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 7 5800X3D | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 5 9600X | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
-| Ryzen 7 5700X | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos) |
 | Ryzen 5 7500F | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 5600 | nuevo | — | — | — | — | — | — | — | — | sin datos | precio local |
 | Ryzen 5 5600 | usado | — | — | — | — | — | — | — | — | sin datos | precio local de usados (se comparó con nuevos), precio local |
@@ -85,8 +85,22 @@ Solo nuevos, sin el 7700X (ya comprado), ordenados por margen en el peor caso. L
 
 Plata = costo por unidad × 2 (pedido por defecto; con 4 u el courier B baja el costo por unidad). Ojo con el SSD NVMe 2TB: compara siempre la misma gama (el más barato de eBay puede ser Gen3 o sin marca y los locales Gen4 de marca); mira qué anuncio y qué precios locales usa la tabla de hoy y no lo des por firme sin decidir cuál se compara.
 
+## RTX 4060 y kits Corsair (lectura del 25/12, ronda de la mañana)
+
+**RTX 4060 (1 u, costo Bs 4.550).** Día 27 del Plan de venta, 558 clics, sin venta. Competencia suelta: una MSI usada a Bs 4.700.
+
+| Precio Bs | Margen | Ganancia |
+|---|---|---|
+| 4.950 (publicado y piso) | 8,1 % | Bs 400 |
+| 4.700 (igualar a la MSI; bajo el piso, solo Santi) | 3,2 % | Bs 150 |
+
+Recomendación: no bajar del piso. Primero contestar a los 2 interesados del lunes 21 y, según el Plan de venta (día 8 en adelante), ofrecerla a una tienda o dejarla en consignación. Lo decide Santi.
+
+**Kits Corsair DDR5 6000 (3 u, costo Bs 4.965 c/u).** La tabla de arriba (mediana Bs 6.680) cuenta dos veces a Punto Tecnológico. Se mantiene la sugerencia: arranque Bs 6.400 (margen 22,4 %) y piso Bs 5.890 (15,7 %); el precio lo decide Santi. Los kits comprados son Vengeance RGB **RS**: Punto Tecnológico tiene el RS en la web a Bs 7.460 (22/12, stock bajo), y hay que descontar que los nuestros vienen en blíster, sin caja de venta. La fila "traer / esperar" del kit 6000 compara un RS de eBay con locales que en su mayoría son el Vengeance RGB sin RS.
+
 ## Oferta por pedido del 25/12 (vale solo hoy)
 
 - **Ryzen 5 7600X nuevo a Bs 2.210** (1 u por courier A: costo Bs 1.876, margen 15,1 %; mediana local Bs 2.678). eBay USD 139 con envío gratis, queda 1, acepta devoluciones: https://www.ebay.com/itm/265147681224
 - Respaldo: Ryzen 5 9600X nuevo a Bs 2.600 (costo Bs 2.205, margen 15,2 %; no acepta devoluciones): https://www.ebay.com/itm/900159649698
 - Condiciones: 4 a 5 semanas, pago del 100 % por adelantado; si no llega se devuelve todo, si llega fallado se reclama a eBay y se cambia.
+- Revalidada en la ronda de la mañana del 25/12: la revisión de eBay de las 10:43 no la marcó agotada y el cálculo no cambia con los precios locales de hoy. Precio por la regla del 15 %; WhatsApp la publica solo hoy.

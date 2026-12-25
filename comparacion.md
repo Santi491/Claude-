@@ -46,11 +46,11 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Intel Core i5-14400F | [127.99](https://www.ebay.com/itm/820481679717) | 1.702 (B 1 kg) | 1.655 (B 1.5 kg) | 2.227 | 525 (24%) | 572 (26%) | conviene |
 | Ryzen 7 5800X3D | [307.99](https://www.ebay.com/itm/138028593373) | 3.830 (B 1 kg) | 3.830 (B 2 kg) | 4.900 | 1.070 (22%) | 1.070 (22%) | conviene |
 | Ryzen 5 7500F | [108.12](https://www.ebay.com/itm/801069858220) | 1.467 (B 1 kg) | 1.467 (B 2 kg) | 1.749 | 282 (16%) | 282 (16%) | conviene |
-| Ryzen 7 5700X | [160.00](https://www.ebay.com/itm/960345237043) | 2.080 (B 1 kg) | 2.080 (B 2 kg) | 2.350 | 270 (11%) | 270 (11%) | justo |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [420.00](https://www.ebay.com/itm/147733597223) | 5.154 (B 1 kg) | 5.059 (B 1 kg) | 5.800 | 646 (11%) | 741 (13%) | justo |
 | Ryzen 5 9600X | [169.98](https://www.ebay.com/itm/127803717729) | 2.198 (B 1 kg) | 2.198 (B 2 kg) | 2.450 | 252 (10%) | 252 (10%) | justo |
 | SSD NVMe 2TB | [180.00](https://www.ebay.com/itm/327500090155) | 2.317 (B 1 kg) | 2.222 (B 1 kg) | 2.500 | 183 (7%) | 278 (11%) | justo |
 | RAM DDR4 32GB (2x16) 3200 | [147.04](https://www.ebay.com/itm/267881691067) | 1.927 (B 1 kg) | 1.833 (B 1 kg) | 2.000 | 73 (4%) | 167 (8%) | no conviene |
+| Ryzen 7 5700X | [186.94](https://www.ebay.com/itm/137725395437) | 2.399 (B 1 kg) | 2.399 (B 2 kg) | 2.350 | -49 (-2%) | -49 (-2%) | no conviene |
 | Ryzen 5 5600X | [128.51](https://www.ebay.com/itm/227677377130) | 1.736 (A) | 1.736 (A) | 1.699 | -37 (-2%) | -37 (-2%) | no conviene |
 | Ryzen 9 9950X | [468.35](https://www.ebay.com/itm/198782691027) | 5.725 (B 1 kg) | 5.725 (B 2 kg) | 5.580 | -145 (-3%) | -145 (-3%) | no conviene |
 | Ryzen 7 5700G | [194.98](https://www.ebay.com/itm/336714767887) | 2.580 (A) | 2.541 (B 2.5 kg) | 2.400 | -180 (-8%) | -141 (-6%) | no conviene |
@@ -274,6 +274,7 @@ eBay nuevo: USD 89.90 con envío en EE.UU. (eBay API; vendedor destrierllc 100.0
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1550228100018219/) | nuevo/sin dato | 1.370 | 121 (9%) | 2026-12-11 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=memoria%20ram%2032gb&daysSinceListed=30) | nuevo/sin dato | 1.370 | 121 (9%) | 2026-12-24 |
 | Marketplace Cochabamba (particular) | 2x8 = 16GB (marca y frecuencia sin dato; antes Bs 1.600; vuelve a aparecer) | 1.400 | 151 (11%) | 2026-10-20 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=memoria%20ram%20ddr4%20ddr5&daysSinceListed=30) | nuevo/sin dato | 1.400 | 151 (11%) | 2026-12-25 |
 | Soft Computers (WhatsApp) | nuevo/sin dato | 1.420 | 171 (12%) | 2026-11-25 |
 | Soft Computers (WhatsApp) | nuevo/sin dato | 1.440 | 191 (13%) | 2026-12-03 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | Corsair LPX 2x8 3200 (estado sin dato); Cochabamba | 1.450 | 201 (14%) | 2026-11-10 |
@@ -309,6 +310,7 @@ eBay nuevo: USD 109.99 con envío en EE.UU. (eBay API; vendedor netac-official-s
 |---|---|---|---|---|
 | Marketplace Cochabamba (particular) | "Disco duro m2 NVMe 1 tb" marca y estado sin dato; Cochabamba | 1.100 | -389 (-35%) | 2026-10-28 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1412645017712543/) | nuevo (antes Bs 1.730; marca sin dato) | 1.230 | -259 (-21%) | 2026-10-17 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 1.230 | -259 (-21%) | 2026-12-25 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | estado sin dato; Cochabamba (3520 MB/s) | 1.250 | -239 (-19%) | 2026-11-09 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=nvme%201tb) | nuevo/sin dato | 1.250 | -239 (-19%) | 2026-11-20 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 1.280 | -209 (-16%) | 2026-12-24 |
@@ -325,6 +327,7 @@ eBay nuevo: USD 109.99 con envío en EE.UU. (eBay API; vendedor netac-official-s
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1690861589352927/) | nuevo/sin dato | 1.500 | 11 (1%) | 2026-12-11 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1609544227861585/) | nuevo/sin dato | 1.500 | 11 (1%) | 2026-12-11 |
 | Marketplace Cochabamba (particular) | nuevo | 1.500 | 11 (1%) | 2026-12-17 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 1.500 | 11 (1%) | 2026-12-25 |
 | Orange Computer (WhatsApp) | sellado | 1.550 | 61 (4%) | 2026-11-04 |
 | Orange Computer (WhatsApp) | sellado | 1.550 | 61 (4%) | 2026-11-04 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston NV3 1TB (estado sin dato; rebajado de 1.759); Cochabamba | 1.610 | 121 (8%) | 2026-11-05 |
@@ -383,6 +386,7 @@ eBay nuevo: USD 109.99 con envío en EE.UU. (eBay API; vendedor netac-official-s
 | Geek Store Bolivia (web) · [ver](https://geek-store-bolivia.kyte.site/es/c/almacenamiento/1732592627077-dxXRD) | nuevo/no indica | 1.929 | 439 (23%) | 2026-12-07 |
 | La Baticueva-Tec (WhatsApp) | nuevo/no indica | 1.933 | 444 (23%) | 2026-11-27 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2232311467400636/) | nuevo/sin dato | 1.940 | 451 (23%) | 2026-12-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 1.940 | 451 (23%) | 2026-12-25 |
 | Soft Computers (WhatsApp) | sin dato | 1.950 | 461 (24%) | 2026-11-04 |
 | E-Technology Bolivia (WhatsApp) | nuevo | 1.950 | 461 (24%) | 2026-12-17 |
 | HooperBolivia (web) · [ver](https://sites.google.com/view/hooperbolivia-laptops/catalogo-de-productos/componentes-de-pc/discos) | nuevo/sin dato | 1.954 | 465 (24%) | 2026-12-10 |
@@ -687,11 +691,13 @@ eBay nuevo: USD 283.87 con envío en EE.UU. (eBay API; vendedor stellarchoix 99.
 |---|---|---|---|---|
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=procesador%20ryzen&daysSinceListed=30) | nuevo/sin dato | 2.400 | -1.239 (-52%) | 2026-12-21 |
 | Cyrex Store | nuevo | 2.440 | -1.199 (-49%) | 2026-11-27 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207&daysSinceListed=30) | nuevo/sin dato | 2.450 | -1.189 (-49%) | 2026-12-25 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?q=ryzen) | OEM | 2.488 | -1.152 (-46%) | 2026-12-22 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.499 | -1.140 (-46%) | 2026-12-16 |
 | Marketplace Cochabamba (particular) | nuevo (oferta) | 2.600 | -1.039 (-40%) | 2026-11-16 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1165757959168036/) | nuevo/sin dato | 2.600 | -1.039 (-40%) | 2026-12-02 |
 | Marketplace Cochabamba (tienda) · [ver](https://www.facebook.com/marketplace/item/1165757959168036/) | nuevo | 2.600 | -1.039 (-40%) | 2026-12-11 |
+| Marketplace Cochabamba (tienda) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%205%207600%209600x%207500f%207800x3d&daysSinceListed=30) | nuevo/sin dato | 2.600 | -1.039 (-40%) | 2026-12-25 |
 | Cyrex Store | nuevo | 2.603 | -1.036 (-40%) | 2026-11-12 |
 | Cyrex Store América (WhatsApp) | nuevo | 2.605 | -1.034 (-40%) | 2026-12-03 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | nuevo | 2.644 | -995 (-38%) | 2026-12-07 |
