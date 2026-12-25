@@ -44,20 +44,20 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Intel Core i5-12400F | [94.99](https://www.ebay.com/itm/407400417354) | 1.312 (B 1 kg) | 1.265 (B 1.5 kg) | 1.800 | 488 (27%) | 536 (30%) | conviene |
 | Ryzen 7 7800X3D | [259.99](https://www.ebay.com/itm/307352293241) | 3.262 (B 1 kg) | 3.262 (B 2 kg) | 4.350 | 1.088 (25%) | 1.088 (25%) | conviene |
 | Intel Core i5-14400F | [127.99](https://www.ebay.com/itm/820481679717) | 1.702 (B 1 kg) | 1.655 (B 1.5 kg) | 2.227 | 525 (24%) | 572 (26%) | conviene |
-| Ryzen 7 5800X3D | [307.99](https://www.ebay.com/itm/138028593373) | 3.830 (B 1 kg) | 3.830 (B 2 kg) | 4.900 | 1.070 (22%) | 1.070 (22%) | conviene |
+| Ryzen 7 5800X3D | [314.99](https://www.ebay.com/itm/125617941513) | 3.912 (B 1 kg) | 3.912 (B 2 kg) | 4.900 | 988 (20%) | 988 (20%) | conviene |
 | Ryzen 5 7500F | [108.12](https://www.ebay.com/itm/801069858220) | 1.467 (B 1 kg) | 1.467 (B 2 kg) | 1.749 | 282 (16%) | 282 (16%) | conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [420.00](https://www.ebay.com/itm/147733597223) | 5.154 (B 1 kg) | 5.059 (B 1 kg) | 5.800 | 646 (11%) | 741 (13%) | justo |
 | Ryzen 5 9600X | [169.98](https://www.ebay.com/itm/127803717729) | 2.198 (B 1 kg) | 2.198 (B 2 kg) | 2.450 | 252 (10%) | 252 (10%) | justo |
 | SSD NVMe 2TB | [180.00](https://www.ebay.com/itm/327500090155) | 2.317 (B 1 kg) | 2.222 (B 1 kg) | 2.500 | 183 (7%) | 278 (11%) | justo |
-| RAM DDR4 32GB (2x16) 3200 | [147.04](https://www.ebay.com/itm/267881691067) | 1.927 (B 1 kg) | 1.833 (B 1 kg) | 2.000 | 73 (4%) | 167 (8%) | no conviene |
 | Ryzen 7 5700X | [186.94](https://www.ebay.com/itm/137725395437) | 2.399 (B 1 kg) | 2.399 (B 2 kg) | 2.350 | -49 (-2%) | -49 (-2%) | no conviene |
 | Ryzen 5 5600X | [128.51](https://www.ebay.com/itm/227677377130) | 1.736 (A) | 1.736 (A) | 1.699 | -37 (-2%) | -37 (-2%) | no conviene |
 | Ryzen 9 9950X | [468.35](https://www.ebay.com/itm/198782691027) | 5.725 (B 1 kg) | 5.725 (B 2 kg) | 5.580 | -145 (-3%) | -145 (-3%) | no conviene |
 | Ryzen 7 5700G | [194.98](https://www.ebay.com/itm/336714767887) | 2.580 (A) | 2.541 (B 2.5 kg) | 2.400 | -180 (-8%) | -141 (-6%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [395.00](https://www.ebay.com/itm/880233646794) | 4.858 (B 1 kg) | 4.763 (B 1 kg) | 4.500 | -358 (-8%) | -263 (-6%) | no conviene |
-| Ryzen 5 5600G | [135.00](https://www.ebay.com/itm/940193509150) | 1.826 (A) | 1.826 (A) | 1.520 | -306 (-20%) | -306 (-20%) | no conviene |
-| SSD NVMe 1TB | [97.95](https://www.ebay.com/itm/168912055043) | 1.347 (B 1 kg) | 1.252 (B 1 kg) | 1.100 | -247 (-22%) | -152 (-14%) | no conviene |
-| RAM DDR4 16GB (2x8) 3200 | [65.00](https://www.ebay.com/itm/267881556891) | 935 (A) | 863 (B 1 kg) | 540 | -395 (-73%) | -323 (-60%) | no conviene |
+| RAM DDR4 32GB (2x16) 3200 | [169.77](https://www.ebay.com/itm/138028505181) | 2.196 (B 1 kg) | 2.101 (B 1 kg) | 2.000 | -196 (-10%) | -101 (-5%) | no conviene |
+| SSD NVMe 1TB | [99.99](https://www.ebay.com/itm/820509435571) | 1.371 (B 1 kg) | 1.276 (B 1 kg) | 1.100 | -271 (-25%) | -176 (-16%) | no conviene |
+| Ryzen 5 5600G | [141.23](https://www.ebay.com/itm/377754134221) | 1.899 (A) | 1.899 (A) | 1.520 | -379 (-25%) | -379 (-25%) | no conviene |
+| RAM DDR4 16GB (2x8) 3200 | [76.39](https://www.ebay.com/itm/860263273806) | 1.079 (A) | 997 (B 1 kg) | 540 | -539 (-100%) | -457 (-85%) | no conviene |
 
 ## Detalle por vendedor (eBay nuevo)
 
