@@ -246,19 +246,21 @@
   "baja|RAM DDR4 16GB (2x8) 3200|usado|2026-12-24": "2026-12-24 07:56",
   "baja|Ryzen 7 5700X|usado|2026-12-24": "2026-12-24 07:56",
   "baja|Ryzen 5 5600G|nuevo|2026-12-24": "2026-12-24 07:56",
-  "baja|RAM DDR4 32GB (2x16) 3200|usado|2026-12-24": "2026-12-24 07:56"
+  "baja|RAM DDR4 32GB (2x16) 3200|usado|2026-12-24": "2026-12-24 07:56",
+  "conviene|Ryzen 7 7800X3D|nuevo|2026-12-25": "2026-12-25 07:55",
+  "conviene|Intel Core i5-14400F|nuevo|2026-12-25": "2026-12-25 07:55"
  },
  "conviene": {
   "Ryzen 5 7600|nuevo": true,
   "Ryzen 5 7600|usado": true,
-  "Ryzen 7 7800X3D|nuevo": false,
+  "Ryzen 7 7800X3D|nuevo": true,
   "Ryzen 7 7800X3D|usado": true,
   "Ryzen 9 9950X|nuevo": false,
   "Ryzen 9 9950X|usado": false,
   "Intel Core i5-12400F|nuevo": false,
   "Intel Core i5-12400F|usado": true,
   "Intel Core i5-13400|usado": true,
-  "Intel Core i5-14400F|nuevo": false,
+  "Intel Core i5-14400F|nuevo": true,
   "Intel Core i5-14400F|usado": true,
   "Intel Core Ultra 7 265K|nuevo": true,
   "Intel Core Ultra 7 265K|usado": true,
@@ -297,11 +299,8 @@
   "RAM DDR4 32GB (2x16) 3200|usado": false
  },
  "ultimas": [
-  "⬇ Intel Core Ultra 7 265K (nuevo) bajó 15% en eBay: USD 258.29 → 220.00",
-  "⬇ RAM DDR4 16GB (2x8) 3200 (usado) bajó 12% en eBay: USD 76.24 → 66.73",
-  "⬇ Ryzen 7 5700X (usado) bajó 12% en eBay: USD 182.66 → 160.00",
-  "⬇ Ryzen 5 5600G (nuevo) bajó 22% en eBay: USD 217.19 → 169.99",
-  "⬇ RAM DDR4 32GB (2x16) 3200 (usado) bajó 19% en eBay: USD 176.41 → 142.04"
+  "✅ Ahora conviene Ryzen 7 7800X3D (nuevo): +18% · costo puesto Bs 3.581 vs Bs 4.350 en Cochabamba",
+  "✅ Ahora conviene Intel Core i5-14400F (nuevo): +20% · costo puesto Bs 1.792 vs Bs 2.227 en Cochabamba"
  ],
- "revisado": "2026-12-24 16:14"
+ "revisado": "2026-12-25 07:55"
 }
