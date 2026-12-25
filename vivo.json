@@ -1,47 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "10:36",
-  "fecha": "2026-12-25",
-  "hasta": "10:48"
+  "desde": "16:09",
+  "fecha": "2026-12-25"
  },
- "actualizado": "2026-12-25 10:48",
- "agentes": {
-  "wa": {
-   "estado": "terminó",
-   "texto": "Saludo al grupo y 2 respuestas; un interesado en la RTX",
-   "hora": "10:38"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX: 558 clics, 2 interesados esperan a Santi",
-   "hora": "10:42"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "Kits en camino, sin movimiento nuevo",
-   "hora": "10:43"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "Sin cambios de recomendación",
-   "hora": "10:46"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "Sin ventas nuevas; RTX en stock",
-   "hora": "10:46"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "Oficina publicada",
-   "hora": "10:47"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "Mensaje de fin de ronda enviado",
-   "hora": "10:48"
-  }
- }
+ "actualizado": "2026-12-25 16:09",
+ "agentes": {}
 }
