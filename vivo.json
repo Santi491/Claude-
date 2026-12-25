@@ -5,7 +5,7 @@
   "desde": "16:09",
   "fecha": "2026-12-25"
  },
- "actualizado": "2026-12-25 16:12",
+ "actualizado": "2026-12-25 16:13",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -16,6 +16,11 @@
    "estado": "terminó",
    "texto": "RTX 4060: 567 clics, sin interesados nuevos",
    "hora": "16:12"
+  },
+  "pedidos": {
+   "estado": "trabajando",
+   "texto": "Revisando el envío de los kits",
+   "hora": "16:13"
   }
  }
 }
