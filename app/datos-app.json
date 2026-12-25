@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24 16:16",
+ "generado": "2026-12-24 20:08",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -960,7 +960,7 @@
    "margen": 41.2,
    "peor": 30.5,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/407400417354",
    "courier_usd": 16.0,
    "tc": 11.81,
@@ -978,7 +978,7 @@
    "margen": 37.0,
    "peor": 24.9,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/168944655646",
    "courier_usd": 13.85,
    "tc": 11.81,
@@ -996,7 +996,7 @@
    "margen": 30.9,
    "peor": 19.3,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/138027746813",
    "courier_usd": 16.0,
    "tc": 11.81,
@@ -1014,7 +1014,7 @@
    "margen": 30.1,
    "peor": 18.9,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/128267077203",
    "courier_usd": 16.0,
    "tc": 11.81,
@@ -1032,7 +1032,7 @@
    "margen": 19.6,
    "peor": 7.4,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/307282888401",
    "courier_usd": 16.0,
    "tc": 11.81,
@@ -1464,7 +1464,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1500,7 +1500,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1518,7 +1518,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1536,7 +1536,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -2357,7 +2357,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 17,
+   "acciones": 18,
    "serie": [
     3,
     2,
@@ -2365,10 +2365,10 @@
     3,
     3,
     3,
-    2
+    3
    ],
-   "ultima": "Fin de ronda tarde 24/12: verificar.py todo sin ERROR; 3 tareas de Santi sin decidir pasadas al 28/12; propuesta de WhatsApp sumada a la tarea 16-2; 3 recomendaciones y aviso por Telegram",
-   "cuando": "2026-12-24 16:16"
+   "ultima": "Informe de las 20:00 del 24/12: verificar.py sin ERROR; 4 tareas para 25-26/12 aprobadas por rutina y 0 propuestas nuevas; 5 arreglos de código con plazo nuevo 31/12; 0 mensajes de chat por contestar; 0 notas de libreta ",
+   "cuando": "2026-12-24 20:08"
   },
   {
    "agente": "ana",
@@ -2685,13 +2685,13 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "16:00"
   },
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -9927,6 +9927,42 @@
  "decididas": [
   {
    "tipo": "plan",
+   "ref": "2026-12-24-4",
+   "agente": "wa",
+   "titulo": "Sábado ligero: responder y hacer solo los seguimientos que marque agenda.py",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-26"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-24-1",
+   "agente": "mkt",
+   "titulo": "Revisar la bandeja de la RTX 4060 (sin contestar ni cambiar precio) y pasar a Santi cada interesado; anotar clics y si sigue la MSI usada a Bs 4.700",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-25"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-24-2",
+   "agente": "wa",
+   "titulo": "Navidad: solo leer No leídos y contestar a quien escriba, y saludo corto al grupo de clientes; sin seguimientos ni chats nuevos con tiendas",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-25"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-24-3",
+   "agente": "pedidos",
+   "titulo": "Revisar real-4 (3 kits Corsair) sin volver a preguntar a Santi; si él avisa que llegaron, pasar la etapa y avisar al Gerente el mismo día",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-25"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-23-7",
    "agente": "wa",
    "titulo": "Jueves por la mañana: leer No leídos, un solo seguimiento a Geek Store, Infobest y E-Technology (agenda.py) y resumen del día al grupo; nada de seguimientos el 25/12",
@@ -10318,7 +10354,7 @@
    "agente": "local",
    "titulo": "Que analista.py --md conserve las secciones escritas a mano de analisis.md (propuesta del segundo pedido y RTX 4060) al regenerar",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 03/12 tarde: volvió a pasar (analisis.md regenerado 16:32 sin las secciones escritas a mano de hoy); sube a prioridad alta · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 10/12 tarde: volvió a pasar (lo corrió la Oficina; secciones repuestas) · Gerente 16/12 10:58: volvió a perderse contenido en la revisión de la nube del 16/12; ya es prioridad alta, es el primero de los arreglos de código. Mientras tanto nadie corre analista.py --md · Gerente 18/12: código, no entra en las rondas; plazo 22/12 · Gerente 21/12: código, no entra en las rondas; plazo 31/12",
+   "decision": "auto (rutina) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 03/12 tarde: volvió a pasar (analisis.md regenerado 16:32 sin las secciones escritas a mano de hoy); sube a prioridad alta · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 10/12 tarde: volvió a pasar (lo corrió la Oficina; secciones repuestas) · Gerente 16/12 10:58: volvió a perderse contenido en la revisión de la nube del 16/12; ya es prioridad alta, es el primero de los arreglos de código. Mientras tanto nadie corre analista.py --md · Gerente 18/12: código, no entra en las rondas; plazo 22/12 · Gerente 21/12: código, no entra en las rondas; plazo 31/12 · Gerente 24/12: sigue sin hacerse (arreglo de código); plazo nuevo 31/12",
    "fecha": "2026-12-16"
   },
   {
@@ -10444,7 +10480,7 @@
    "agente": "local",
    "titulo": "Que ebay.py descarte RAM de laptop (SO-DIMM) y kits mezclados al buscar RAM de escritorio, y los anuncios cuyo número de parte no es del modelo (12400 sin F)",
    "estado": "aprobado",
-   "decision": "auto (rutina) · reprogramada Gerente 02/12 al 03/12 (código de local, no hecha en la ronda) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 18/12: código, no entra en las rondas; plazo 22/12 · Gerente 21/12: código, no entra en las rondas; plazo 31/12",
+   "decision": "auto (rutina) · reprogramada Gerente 02/12 al 03/12 (código de local, no hecha en la ronda) · Gerente 03/12: reprogramada al 04/12 (código de local, no hecha en la ronda de la mañana) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 18/12: código, no entra en las rondas; plazo 22/12 · Gerente 21/12: código, no entra en las rondas; plazo 31/12 · Gerente 24/12: sigue sin hacerse (arreglo de código); plazo nuevo 31/12",
    "fecha": "2026-12-14"
   },
   {
@@ -10462,7 +10498,7 @@
    "agente": "local",
    "titulo": "Que analista.py cuente una sola vez por tienda aunque cambie la fuente (web / WhatsApp)",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 18/12: se repite con Punto Tecnológico (WhatsApp) y Punto Tecnológico / Supermall (web), que cuentan como 2 tiendas; plazo 22/12 · Gerente 21/12: código, no entra en las rondas; plazo 31/12",
+   "decision": "auto (rutina) · Gerente 04/12 tarde: no hecha (código de local); reprogramada al 07/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 18/12: se repite con Punto Tecnológico (WhatsApp) y Punto Tecnológico / Supermall (web), que cuentan como 2 tiendas; plazo 22/12 · Gerente 21/12: código, no entra en las rondas; plazo 31/12 · Gerente 24/12: sigue sin hacerse (arreglo de código); plazo nuevo 31/12",
    "fecha": "2026-12-14"
   },
   {
@@ -10489,7 +10525,7 @@
    "agente": "local",
    "titulo": "Que cazador.py muestre la ayuda con --help y no busque ni avise si recibe una opción que no conoce",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 18/12: código, no entra en las rondas; plazo 22/12 · Gerente 21/12: código, no entra en las rondas; plazo 31/12",
+   "decision": "auto (rutina) · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 18/12: código, no entra en las rondas; plazo 22/12 · Gerente 21/12: código, no entra en las rondas; plazo 31/12 · Gerente 24/12: sigue sin hacerse (arreglo de código); plazo nuevo 31/12",
    "fecha": "2026-12-14"
   },
   {
@@ -10498,7 +10534,7 @@
    "agente": "local",
    "titulo": "Que agenda.py respete la fecha de la ficha (\"no escribir hasta DD/MM\") antes de marcar un seguimiento; y que tampoco marque seguimiento si nuestro último mensaje solo agradece o cierra la charla",
    "estado": "aprobado",
-   "decision": "auto (rutina) · Gerente 05/12: no hecha (código de local); reprogramada al 07/12 y sumada la idea de wa del 05/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 11/12 tarde: agenda.py marca seguimiento a 5 tiendas (Cyrex, Electro-TTS, Viadata, PC Armagedon, ELVYCOMP) que WhatsApp dice que ya respondieron: sigue siendo el bug de esta tarea, sin tocar el script en ronda · Gerente 18/12: código, no entra en las rondas; plazo 22/12 · Gerente 21/12: código, no entra en las rondas; plazo 31/12",
+   "decision": "auto (rutina) · Gerente 05/12: no hecha (código de local); reprogramada al 07/12 y sumada la idea de wa del 05/12 · Gerente 07/12: no hecha en la ronda de la mañana (código de local); pasa al 08/12 · Gerente 08/12 tarde: no hecha (código de local); pasa al 09/12 · Gerente 10/12: no entra en las rondas (código); reprogramada, ver propuesta 2026-12-10-1 · Gerente 11/12 tarde: agenda.py marca seguimiento a 5 tiendas (Cyrex, Electro-TTS, Viadata, PC Armagedon, ELVYCOMP) que WhatsApp dice que ya respondieron: sigue siendo el bug de esta tarea, sin tocar el script en ronda · Gerente 18/12: código, no entra en las rondas; plazo 22/12 · Gerente 21/12: código, no entra en las rondas; plazo 31/12 · Gerente 24/12: sigue sin hacerse (arreglo de código); plazo nuevo 31/12",
    "fecha": "2026-12-14"
   },
   {
@@ -10967,42 +11003,6 @@
    "titulo": "Lunes 07/12 (ronda de la mañana): barrido semanal de tiendas nuevas en Instagram, Facebook, TikTok, Google Maps y webs (zona Cochabamba, Quillacollo y Sacaba) y pasar las nuevas a WhatsApp",
    "estado": "hecho",
    "decision": "auto (rutina) · 07/12 mkt: barrido hecho; 1 tienda nueva (Google Maps, T118) para WhatsApp; Instagram, Facebook, TikTok y webs 0",
-   "fecha": "2026-12-07"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-05-3",
-   "agente": "ana",
-   "titulo": "Lunes 07/12: correr candidatos.py --ebay --proponer y proponer en ideas.csv hasta 3 productos nuevos (margen ≥ 20 %, peor caso ≥ 5 %, 2 tiendas o más), mirando primero los AM4",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 07/12 ana: candidatos.py corrido; ningún AM4 pasa (5900XT 9,6 %). Propuestos en ideas.csv: i9-14900K, Ultra 9 285K, Ultra 5 225F",
-   "fecha": "2026-12-07"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-05-4",
-   "agente": "wa",
-   "titulo": "Lunes 07/12 (ronda de la mañana): leer los No leídos, contestar lo pendiente, seguimientos de agenda.py respetando la fecha de la ficha (Global PC no hasta ~09/12), resumen en el grupo y revisar con las 7 tiendas sin respuesta 3 días cuáles quedan frías",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 07/12 10:43 wa: sin leer de negocio: 0; 2 seguimientos (Win, Pixel & Core); resumen en el grupo. De las 7: solo Win Tecnologías seguía sin responder; Cyrex, Electro-TTS, Viadata, PC Armagedon y ELVYCOMP ya respondieron y la charla está cerrada (no quedan frías); Global PC espera al ~09/12; T&T borra sus mensajes: no se insiste",
-   "fecha": "2026-12-07"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-06-1",
-   "agente": "ana",
-   "titulo": "Lunes 07/12: sumar a analisis.md el kit Corsair Vengeance DDR5 32GB (2x16) 6000 CL38 (CMG32GX5M2D6000Z38) con eBay nuevo (USD 450 hoy, tope del cazador 425) y el precio local; decir si conviene con el courier B solo o junto a otras cosas",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 07/12 ana: sumado a analisis.md; eBay nuevo USD 456,39, sin precio local exacto: no traer a ese precio; solo a USD 400 o menos junto a otras cosas",
-   "fecha": "2026-12-07"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-06-2",
-   "agente": "mkt",
-   "titulo": "Lunes 07/12: contar cuántos miembros nuevos entraron al grupo de clientes y de dónde (solo cantidades) y avanzar gru-3; si hay interesados nuevos en la RTX 4060, pasarlos a Santi el mismo día por el chat",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 07/12 mkt: según el registro de WhatsApp, 0 miembros nuevos desde el 05/12 y 1 solicitud sin aprobar (origen sin dato); gru-3 sin avance; 1 interesado nuevo en la RTX, avisado a Santi",
    "fecha": "2026-12-07"
   }
  ],
@@ -16909,11 +16909,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-24 16:08",
+  "ultima_ronda": "2026-12-24 16:17",
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-24 16:15",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-24 16:16"
+  "armado": "2026-12-24 20:08"
  },
  "clientes": [
   {
@@ -37296,16 +37296,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-12-24",
+   "fecha": "2026-12-25",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2026-12-25",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-24",
@@ -37320,13 +37327,6 @@
    "fecha": "2026-12-24",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-24.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
-   "fecha": "2026-12-24",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
-   "carpeta": "Informes"
   },
   {
    "titulo": "Informe diario 2026-12-24",
@@ -37576,6 +37576,11 @@
  ],
  "informes": [
   {
+   "fecha": "2026-12-24",
+   "tipo": "diario",
+   "url": "https://docs.google.com/document/d/1HvvbB4-gu_vY80d_b3_PSRCpA4ThnoYVNqgf7Skqjxs/edit"
+  },
+  {
    "fecha": "2026-12-23",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/16xEx-48X4uNArBWz3WkdMjzro0jzmDA4NgLtr6PjI1g/edit"
@@ -37719,11 +37724,6 @@
    "fecha": "2026-11-24",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1prgu-awN1vHWyyiADJmwNwZR4BjEeYm6JNfZ9Y_uXC0/edit"
-  },
-  {
-   "fecha": "2026-11-23",
-   "tipo": "diario",
-   "url": "https://docs.google.com/document/d/1H-tULqUxQwcsCDGjkPy8776_yPNUyKEIFrF9Kcj_Q1w/edit"
   }
  ],
  "memoria": [
@@ -39579,8 +39579,8 @@
    "fecha": "2026-12-24",
    "nube": "ok",
    "manana": "ok",
-   "pc": "en curso",
-   "gerente": "pendiente"
+   "pc": "ok",
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -39614,22 +39614,17 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Contesta a los 2 que preguntaron por la RTX 4060; para cerrarla, ofréceles Bs 4.900",
-   "por_que": "Esperan desde el lunes y mañana es feriado; hay una usada a Bs 4.700. A 4.900 ganamos Bs 350 (bajo el piso, decides tú)",
+   "texto": "Si puedes hoy, contesta a los 2 que preguntaron por la RTX 4060; para cerrarla, ofréceles Bs 4.900",
+   "por_que": "Esperan desde el lunes y hay una usada a Bs 4.700; a 4.900 ganamos Bs 350 (bajo el piso, decides tú)",
    "accion": "venta"
   },
   {
-   "texto": "Fija el precio de los kits Corsair antes de que lleguen: arranque Bs 6.400, piso 5.890",
-   "por_que": "Cada kit nos costó Bs 4.965; las tiendas piden Bs 7.160 y 8.580",
+   "texto": "Deja fijado el precio de los kits Corsair: arranque Bs 6.400, piso 5.890",
+   "por_que": "Cada kit costó Bs 4.965 y vienen en camino desde el 15/12",
    "accion": "venta"
-  },
-  {
-   "texto": "Revisa la solicitud de ingreso al grupo de clientes antes de aprobarla",
-   "por_que": "Hay 1 pendiente y ya entró antes un número que mandó spam",
-   "accion": ""
   }
  ],
- "recomendaciones_cuando": "2026-12-24 16:16",
+ "recomendaciones_cuando": "2026-12-24 20:08",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
