@@ -5,7 +5,7 @@
   "desde": "16:09",
   "fecha": "2026-12-25"
  },
- "actualizado": "2026-12-25 16:13",
+ "actualizado": "2026-12-25 16:14",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -21,6 +21,11 @@
    "estado": "terminó",
    "texto": "Kits en camino, sin cambios",
    "hora": "16:13"
+  },
+  "ana": {
+   "estado": "trabajando",
+   "texto": "Recalculando con eBay revisado",
+   "hora": "16:14"
   }
  }
 }
