@@ -5,7 +5,7 @@
   "desde": "16:09",
   "fecha": "2026-12-25"
  },
- "actualizado": "2026-12-25 16:15",
+ "actualizado": "2026-12-25 16:16",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -33,9 +33,14 @@
    "hora": "16:14"
   },
   "oficina": {
-   "estado": "trabajando",
-   "texto": "Regenerando y publicando",
+   "estado": "terminó",
+   "texto": "Oficina publicada 16:15",
    "hora": "16:15"
+  },
+  "gerente": {
+   "estado": "terminó",
+   "texto": "Aviso de fin de ronda enviado",
+   "hora": "16:16"
   }
  }
 }
