@@ -5,7 +5,7 @@
   "desde": "16:09",
   "fecha": "2026-12-25"
  },
- "actualizado": "2026-12-25 16:14",
+ "actualizado": "2026-12-25 16:15",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -31,6 +31,11 @@
    "estado": "terminó",
    "texto": "Sin cambios en caja ni stock",
    "hora": "16:14"
+  },
+  "oficina": {
+   "estado": "trabajando",
+   "texto": "Regenerando y publicando",
+   "hora": "16:15"
   }
  }
 }
