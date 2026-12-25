@@ -1,52 +1,16 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "16:08",
-  "fecha": "2026-12-24",
-  "hasta": "16:17"
+  "desde": "10:36",
+  "fecha": "2026-12-25"
  },
- "actualizado": "2026-12-24 16:17",
+ "actualizado": "2026-12-25 10:38",
  "agentes": {
   "wa": {
    "estado": "terminó",
-   "texto": "2 tiendas respondidas: sin RAM; grupo sin consultas",
-   "hora": "16:11"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX 572 clics, sin interesados nuevos",
-   "hora": "16:12"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "Sin cambios; kits en camino",
-   "hora": "16:12"
-  },
-  "ebay": {
-   "estado": "terminó",
-   "texto": "Ofertas revisadas",
-   "hora": "16:13"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "Sin cambios de recomendación",
-   "hora": "16:14"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "Sin ventas nuevas",
-   "hora": "16:14"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "Oficina publicada",
-   "hora": "16:15"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "Aviso enviado a Santi",
-   "hora": "16:16"
+   "texto": "Saludo al grupo y 2 respuestas; un interesado en la RTX",
+   "hora": "10:38"
   }
  }
 }
