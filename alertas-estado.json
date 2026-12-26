@@ -248,10 +248,11 @@
   "baja|Ryzen 5 5600G|nuevo|2026-12-24": "2026-12-24 07:56",
   "baja|RAM DDR4 32GB (2x16) 3200|usado|2026-12-24": "2026-12-24 07:56",
   "conviene|Ryzen 7 7800X3D|nuevo|2026-12-25": "2026-12-25 07:55",
-  "conviene|Intel Core i5-14400F|nuevo|2026-12-25": "2026-12-25 07:55"
+  "conviene|Intel Core i5-14400F|nuevo|2026-12-25": "2026-12-25 07:55",
+  "baja|RAM DDR4 16GB (2x8) 3200|usado|2026-12-26": "2026-12-26 07:54"
  },
  "conviene": {
-  "Ryzen 5 7600|nuevo": true,
+  "Ryzen 5 7600|nuevo": false,
   "Ryzen 5 7600|usado": true,
   "Ryzen 7 7800X3D|nuevo": true,
   "Ryzen 7 7800X3D|usado": true,
@@ -299,8 +300,7 @@
   "RAM DDR4 32GB (2x16) 3200|usado": false
  },
  "ultimas": [
-  "✅ Ahora conviene Ryzen 7 7800X3D (nuevo): +18% · costo puesto Bs 3.581 vs Bs 4.350 en Cochabamba",
-  "✅ Ahora conviene Intel Core i5-14400F (nuevo): +20% · costo puesto Bs 1.792 vs Bs 2.227 en Cochabamba"
+  "⬇ RAM DDR4 16GB (2x8) 3200 (usado) bajó 13% en eBay: USD 76.39 → 66.73"
  ],
- "revisado": "2026-12-25 16:14"
+ "revisado": "2026-12-26 07:54"
 }
