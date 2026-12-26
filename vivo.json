@@ -1,47 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "16:09",
-  "fecha": "2026-12-25",
-  "hasta": "16:16"
+  "desde": "16:08",
+  "fecha": "2026-12-26"
  },
- "actualizado": "2026-12-25 16:16",
- "agentes": {
-  "wa": {
-   "estado": "terminó",
-   "texto": "Grupo y no leídos al día; sin venta nueva",
-   "hora": "16:11"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX 4060: 567 clics, sin interesados nuevos",
-   "hora": "16:12"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "Kits en camino, sin cambios",
-   "hora": "16:13"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "Sin cambios de recomendación",
-   "hora": "16:14"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "Sin cambios en caja ni stock",
-   "hora": "16:14"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "Oficina publicada 16:15",
-   "hora": "16:15"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "Aviso de fin de ronda enviado",
-   "hora": "16:16"
-  }
- }
+ "actualizado": "2026-12-26 16:08",
+ "agentes": {}
 }
