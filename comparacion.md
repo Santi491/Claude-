@@ -8,12 +8,12 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Producto | eBay USD | Costo puesto 2 u (Bs/u) | Costo puesto 4 u (Bs/u) | Mejor local Bs | Ganancia 2 u | Ganancia 4 u | Estado |
 |---|---|---|---|---|---|---|---|
 | Ryzen 5 7600X | [129.00](https://www.ebay.com/itm/265147681224) | 1.723 (B 1 kg) | 1.723 (B 2 kg) | 2.550 | 827 (32%) | 827 (32%) | conviene |
-| Ryzen 7 5800X3D | [306.49](https://www.ebay.com/itm/960340756384) | 3.833 (B 1 kg) | 3.833 (B 2 kg) | 4.900 | 1.067 (22%) | 1.067 (22%) | conviene |
 | Intel Core i5-14400F | [135.59](https://www.ebay.com/itm/407443051143) | 1.802 (B 1 kg) | 1.754 (B 1.5 kg) | 2.227 | 425 (19%) | 473 (21%) | conviene |
 | Ryzen 9 9950X3D | [579.00](https://www.ebay.com/itm/307282888401) | 7.072 (B 1 kg) | 7.072 (B 2 kg) | 8.700 | 1.628 (19%) | 1.628 (19%) | conviene |
 | Ryzen 7 7800X3D | [287.00](https://www.ebay.com/itm/960348451081) | 3.601 (B 1 kg) | 3.601 (B 2 kg) | 4.350 | 749 (17%) | 749 (17%) | conviene |
 | Intel Core Ultra 7 265K | [259.99](https://www.ebay.com/itm/267864864298) | 3.280 (B 1 kg) | 3.233 (B 1.5 kg) | 3.950 | 670 (17%) | 717 (18%) | conviene |
 | Ryzen 7 5800XT | [213.50](https://www.ebay.com/itm/920282001004) | 2.834 (A) | 2.834 (A) | 3.376 | 542 (16%) | 542 (16%) | conviene |
+| Ryzen 7 5800X3D | [332.78](https://www.ebay.com/itm/138030868824) | 4.145 (B 1 kg) | 4.145 (B 2 kg) | 4.900 | 755 (15%) | 755 (15%) | conviene |
 | Ryzen 5 9600X | [164.99](https://www.ebay.com/itm/900159649698) | 2.151 (B 1 kg) | 2.151 (B 2 kg) | 2.450 | 299 (12%) | 299 (12%) | justo |
 | Intel Core i5-12400F | [124.00](https://www.ebay.com/itm/188895031520) | 1.664 (B 1 kg) | 1.616 (B 1.5 kg) | 1.800 | 137 (8%) | 184 (10%) | justo |
 | Ryzen 7 7700X | [223.98](https://www.ebay.com/itm/267042355650) | 2.852 (B 1 kg) | 2.852 (B 2 kg) | 3.000 | 148 (5%) | 148 (5%) | no conviene |
@@ -37,8 +37,8 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 5 7600 | [113.13](https://www.ebay.com/itm/801074942368) | 1.535 (B 1 kg) | 1.535 (B 2 kg) | 2.800 | 1.265 (45%) | 1.265 (45%) | conviene |
 | Ryzen 5 7600X | [121.23](https://www.ebay.com/itm/137986334234) | 1.631 (B 1 kg) | 1.631 (B 2 kg) | 2.550 | 919 (36%) | 919 (36%) | conviene |
 | Ryzen 9 9950X3D | [460.00](https://www.ebay.com/itm/840242692380) | 5.657 (B 1 kg) | 5.657 (B 2 kg) | 8.700 | 3.043 (35%) | 3.043 (35%) | conviene |
-| Intel Core Ultra 7 265K | [210.00](https://www.ebay.com/itm/227671238090) | 2.686 (B 1 kg) | 2.638 (B 1.5 kg) | 3.950 | 1.264 (32%) | 1.312 (33%) | conviene |
 | Ryzen 7 7700X | [156.13](https://www.ebay.com/itm/307334013657) | 2.046 (B 1 kg) | 2.046 (B 2 kg) | 3.000 | 954 (32%) | 954 (32%) | conviene |
+| Intel Core Ultra 7 265K | [219.99](https://www.ebay.com/itm/920279991853) | 2.805 (B 1 kg) | 2.757 (B 1.5 kg) | 3.950 | 1.145 (29%) | 1.193 (30%) | conviene |
 | Ryzen 7 5800XT | [184.99](https://www.ebay.com/itm/366902847767) | 2.471 (A) | 2.471 (A) | 3.376 | 904 (27%) | 904 (27%) | conviene |
 | Intel Core i5-12400F | [94.99](https://www.ebay.com/itm/407400417354) | 1.319 (B 1 kg) | 1.272 (B 1.5 kg) | 1.800 | 481 (27%) | 529 (29%) | conviene |
 | Intel Core i5-13400 | [129.99](https://www.ebay.com/itm/880215666423) | 1.735 (B 1 kg) | 1.688 (B 1.5 kg) | 2.300 | 565 (25%) | 612 (27%) | conviene |
@@ -57,7 +57,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 5 5600X | [147.94](https://www.ebay.com/itm/137888163641) | 1.994 (A) | 1.994 (A) | 1.699 | -295 (-17%) | -295 (-17%) | no conviene |
 | SSD NVMe 1TB | [97.05](https://www.ebay.com/itm/257917221562) | 1.344 (B 1 kg) | 1.249 (B 1 kg) | 1.100 | -244 (-22%) | -149 (-14%) | no conviene |
 | Ryzen 5 5600G | [137.88](https://www.ebay.com/itm/168293039301) | 1.872 (A) | 1.872 (A) | 1.520 | -352 (-23%) | -352 (-23%) | no conviene |
-| RAM DDR4 16GB (2x8) 3200 | [66.73](https://www.ebay.com/itm/168944655646) | 958 (A) | 888 (B 1 kg) | 540 | -418 (-77%) | -348 (-64%) | no conviene |
+| RAM DDR4 16GB (2x8) 3200 | [76.39](https://www.ebay.com/itm/860263273806) | 1.085 (A) | 1.003 (B 1 kg) | 540 | -545 (-101%) | -463 (-86%) | no conviene |
 
 ## Detalle por vendedor (eBay nuevo)
 
@@ -592,22 +592,22 @@ eBay nuevo: USD 579.00 con envío en EE.UU. (eBay API; vendedor completecomputer
 | ELVYCOMP (WhatsApp) | nuevo sellado | 11.200 | 4.128 (37%) | 2026-11-26 |
 
 ### Ryzen 7 5800X3D
-eBay nuevo: USD 306.49 con envío en EE.UU. (eBay API; vendedor prices4u 98.8%; AMD Ryzen 7 5800X3D Processor (3.4GHz, 8 Cores, AM4) - 100-0, 2026-12-26). Costo puesto: **Bs 3.833**/u en pedido de 2, **Bs 3.833**/u en pedido de 4.
+eBay nuevo: USD 332.78 con envío en EE.UU. (eBay API; vendedor jamie4033 100.0%; AMD Ryzen 7 5800X3D 8-Core Socket AM4 3.4GHz 100MB L3 PCIe 4, 2026-12-26). Costo puesto: **Bs 4.145**/u en pedido de 2, **Bs 4.145**/u en pedido de 4.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
-| Marketplace Cochabamba (particular) | nuevo (box) | 4.900 | 1.067 (22%) | 2026-11-16 |
-| Marketplace Cochabamba (particular) | no indica | 4.900 | 1.067 (22%) | 2026-11-17 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1482203107117783/) | nuevo | 4.900 | 1.067 (22%) | 2026-12-02 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1482203107117783/) | nuevo | 4.900 | 1.067 (22%) | 2026-12-11 |
-| Punto Tecnológico (WhatsApp) | nuevo | 4.950 | 1.117 (23%) | 2026-12-02 |
-| Punto Tecnológico / Supermall | nuevo | 4.960 | 1.127 (23%) | 2026-11-03 |
-| Punto Tecnológico / Supermall | nuevo | 4.960 | 1.127 (23%) | 2026-11-12 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 4.960 | 1.127 (23%) | 2026-12-08 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 4.960 | 1.127 (23%) | 2026-12-16 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 4.960 | 1.127 (23%) | 2026-12-22 |
-| OverCity | no indica | 4.970 | 1.137 (23%) | 2026-11-12 |
-| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo | 4.970 | 1.137 (23%) | 2026-12-08 |
+| Marketplace Cochabamba (particular) | nuevo (box) | 4.900 | 755 (15%) | 2026-11-16 |
+| Marketplace Cochabamba (particular) | no indica | 4.900 | 755 (15%) | 2026-11-17 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1482203107117783/) | nuevo | 4.900 | 755 (15%) | 2026-12-02 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1482203107117783/) | nuevo | 4.900 | 755 (15%) | 2026-12-11 |
+| Punto Tecnológico (WhatsApp) | nuevo | 4.950 | 805 (16%) | 2026-12-02 |
+| Punto Tecnológico / Supermall | nuevo | 4.960 | 815 (16%) | 2026-11-03 |
+| Punto Tecnológico / Supermall | nuevo | 4.960 | 815 (16%) | 2026-11-12 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 4.960 | 815 (16%) | 2026-12-08 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 4.960 | 815 (16%) | 2026-12-16 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/procesadores) | nuevo | 4.960 | 815 (16%) | 2026-12-22 |
+| OverCity | no indica | 4.970 | 825 (17%) | 2026-11-12 |
+| OverCity (web) · [ver](https://overcitygaming.com/categorias/procesadores) | nuevo | 4.970 | 825 (17%) | 2026-12-08 |
 
 ### Ryzen 7 5800XT
 eBay nuevo: USD 213.50 con envío en EE.UU. (eBay API; vendedor boxcatsells 100.0%; AMD Ryzen 7 5800XT 8-Core 16-Thread 3.8 GHz (4.8 GHz Boost) , 2026-12-26). Costo puesto: **Bs 2.834**/u en pedido de 2, **Bs 2.834**/u en pedido de 4.
