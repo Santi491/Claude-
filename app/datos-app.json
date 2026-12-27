@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26 16:17",
+ "generado": "2026-12-26 20:07",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -960,7 +960,7 @@
    "margen": 40.8,
    "peor": 30.1,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/407400417354",
    "courier_usd": 16.0,
    "tc": 11.885,
@@ -978,7 +978,7 @@
    "margen": 28.1,
    "peor": 14.5,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/860263273806",
    "courier_usd": 14.9,
    "tc": 11.885,
@@ -996,7 +996,7 @@
    "margen": 19.1,
    "peor": 6.8,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/307282888401",
    "courier_usd": 16.0,
    "tc": 11.885,
@@ -1410,7 +1410,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1446,7 +1446,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1464,7 +1464,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1482,7 +1482,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1976,6 +1976,16 @@
  },
  "decidir": [
   {
+   "tipo": "plan",
+   "ref": "2026-12-26-7",
+   "agente": "gerente",
+   "fecha": "2026-12-26",
+   "titulo": "Santi: qué se responde al cliente del grupo que pide una RX 6800 XT. Aprobar = decirle que con Bs 6.000 no sale y preguntarle si le interesa una RX 6700 XT usada (sin precio todavía)",
+   "detalle": "RX 6800 XT por pedido sale Bs 9.660 (estimado) y su presupuesto es Bs 6.000; la 6700 XT ronda Bs 6.100 (estimado, sin precio local)",
+   "plazo": "2026-12-28",
+   "fecha_para": "2026-12-28"
+  },
+  {
    "tipo": "necesidad",
    "ref": "91",
    "agente": "ana",
@@ -2355,6 +2365,22 @@
  ],
  "equipo": [
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 18,
+   "serie": [
+    1,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2
+   ],
+   "ultima": "Informe diario 26/12: ronda ligera completa, verificar sin errores; RTX 588 clics con 2 interesados sin respuesta; plan del 28/12: 6 tareas aprobadas por rutina y 1 propuesta (RX 6800 XT); 0 mensajes de chat por contesta",
+   "cuando": "2026-12-26 20:07"
+  },
+  {
    "agente": "ana",
    "nombre": "Analista",
    "acciones": 18,
@@ -2465,22 +2491,6 @@
    ],
    "ultima": "Revisión diaria 26/12: dólar USDT 11.885, eBay, comparación, análisis, alerta de DDR4 16GB usada (-13 %), Excel, copia del día e informe",
    "cuando": "2026-12-26 07:55"
-  },
-  {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 16,
-   "serie": [
-    1,
-    3,
-    3,
-    3,
-    3,
-    3,
-    0
-   ],
-   "ultima": "Informe diario 25/12: verificar sin ERROR; 0 tareas propuestas nuevas, 3 aprobadas por rutina para el sábado 26; 0 mensajes del chat por contestar; 0 notas de libreta cerradas o anotadas; 3 recomendaciones",
-   "cuando": "2026-12-25 20:06"
   },
   {
    "agente": "dem",
@@ -2661,13 +2671,13 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "16:00"
   },
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -10115,6 +10125,69 @@
  "decididas": [
   {
    "tipo": "plan",
+   "ref": "2026-12-20-3",
+   "agente": "mkt",
+   "titulo": "Semana nueva: sumar miembros al grupo de clientes con el link en los anuncios y en los grupos de PC que lo permitan, y dejar el conteo de entradas (sin números) en actividad.csv",
+   "estado": "aprobado",
+   "decision": "auto (rutina) · Gerente 26/12 tarde: parcial (1 miembro nuevo y 1 salida; en grupos no se publicó, espera la 22-1); pasa al 28/12",
+   "fecha": "2026-12-28"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-26-1",
+   "agente": "wa",
+   "titulo": "Grupo de clientes: resumen del lunes y revisión de la tarde; al miembro que pide la RX 6800 XT contestarle solo lo que Santi decida (sin precio sin su OK)",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-28"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-26-2",
+   "agente": "wa",
+   "titulo": "Abrir en WhatsApp las 27 tiendas que agenda.py marca como revisar en el chat y anotar las respuestas sin anotar; no escribir a las frías",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-28"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-26-3",
+   "agente": "mkt",
+   "titulo": "Lunes: barrido semanal de tiendas nuevas en redes, Maps y webs (Cochabamba, Quillacollo y Sacaba)",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-28"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-26-4",
+   "agente": "mkt",
+   "titulo": "RTX 4060: revisar bandeja, clics y la MSI usada (sin cambiar precio ni contestar por Santi) y pasarle cada interesado",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-28"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-26-5",
+   "agente": "ana",
+   "titulo": "Lunes: candidatos.py --ebay --proponer (sin analista.py --md) y actualizar la referencia local del kit Corsair 6000 contando cada tienda una vez",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-28"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-26-6",
+   "agente": "pedidos",
+   "titulo": "Revisar real-4 (3 kits Corsair) sin volver a preguntar a Santi; si avisa que llegaron, pasar la etapa y avisar al Gerente",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-28"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-24-4",
    "agente": "wa",
    "titulo": "Sábado ligero: responder y hacer solo los seguimientos que marque agenda.py",
@@ -10265,15 +10338,6 @@
    "estado": "hecho",
    "decision": "auto (rutina) · 23/12 10:39 wa: agenda sin seguimientos hoy; Smart Cube confirmó kit sellado y entrega en el día, se preguntó la garantía; quedan Geek Store, Infobest y E-Technology el 24/12 · 23/12 16:10 wa: Smart Cube contestó garantía 2 meses (kit Corsair 6000 Bs 8.580, sellado); sin más seguimientos hoy (Geek Store, Infobest y E-Technology tocan el 24/12)",
    "fecha": "2026-12-23"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-20-3",
-   "agente": "mkt",
-   "titulo": "Semana nueva: sumar miembros al grupo de clientes con el link en los anuncios y en los grupos de PC que lo permitan, y dejar el conteo de entradas (sin números) en actividad.csv",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
-   "fecha": "2026-12-22"
   },
   {
    "tipo": "plan",
@@ -11138,60 +11202,6 @@
    "estado": "rechazado",
    "decision": "auto (rutina) · Gerente 02/12: sigue sin permiso de fotos-privadas en la sesión; reprogramada al 03/12 · 02/12 16:21 wa: un intento de file_upload desde fotos-privadas, rechazado (la sesión no puede leer la carpeta); no se rodeó ni se publicó · 03/12 10:40 wa: un intento de file_upload, rechazado; stock salió sin foto; oferta por pedido pendiente del segundo turno · Gerente 03/12: reprogramada al 04/12; la sesión de la ronda sigue sin poder leer las fotos (necesidad abierta, Santi) · 03/12 16:20 wa: un intento de file_upload desde fotos-privadas\\grupo, rechazado (la sesión no puede leer la carpeta para subir); no se rodeó; ofertas por pedido NO publicadas · 04/12 10:43 wa: un intento de file_upload, rechazado; RTX con foto y oferta por pedido NO publicadas; sigue 0/3 · Gerente 04/12: reprogramada al 07/12; depende de la carpeta en las tareas programadas · 07/12 10:41 wa: un intento de file_upload, rechazado; no se rodeó; RTX con foto y oferta por pedido NO publicadas (sin oferta verificada de hoy) · Gerente 07/12: sin acceso a fotos-privadas; reprogramada al 08/12 (falta la carpeta del proyecto) · 08/12 10:39 wa: un intento de file_upload, rechazado (la sesión no puede leer fotos-privadas); no se rodeó; RTX con foto y oferta por pedido NO publicadas; avisado a Santi · Gerente 08/12: sigue sin acceso a las fotos; pasa al 09/12 · 09/12 10:40 wa: un intento de file_upload, rechazado (la sesión no puede leer fotos-privadas); no se rodeó; RTX con foto y oferta por pedido NO publicadas · 09/12 16:14 wa: un intento de file_upload (tarde), rechazado; no se rodeó; sin publicar · 10/12 10:38 wa: un intento de file_upload, rechazado; no se rodeó; salió solo el resumen; RTX con foto y oferta por pedido NO publicadas · 11/12 10:42 wa: un intento de file_upload, rechazado; no se rodeó; RTX con foto y oferta por pedido NO publicadas (Santi ya avisado; necesidad abierta) · Gerente 11/12: vencida; el intento de foto queda en la 12-10-7 y la carpeta en la necesidad de Santi",
    "fecha": "2026-12-09"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-03-24",
-   "agente": "wa",
-   "titulo": "Miércoles 09/12: primera publicación de contenido útil en el grupo (\"¿Qué PC armo con Bs X?\") y contestar las dudas en el grupo (skill whatsapp)",
-   "estado": "hecho",
-   "decision": "Santi 03/12 10:27 · 09/12 10:38 wa: salió el contenido '¿Qué PC armo con Bs 8.000?' (tema 1) y el resumen; sin dudas aún, se contestan en la tarde/mañana si aparecen",
-   "fecha": "2026-12-09"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-08-1",
-   "agente": "mkt",
-   "titulo": "Miércoles 09/12: seguir la RTX 4060 (clics, chats, competencia) y pasarle a Santi por el chat cada interesado el mismo día; sin tocar el precio sin su OK; sumar al conteo de miembros nuevos del grupo (solo cantidades)",
-   "estado": "hecho",
-   "decision": "Hecho 09/12 11:05 (mkt): 444 clics (+20), 1 interesado nuevo avisado a Santi por el chat, competencia 0, precio sin tocar, 0 miembros nuevos del grupo hoy (dato de WhatsApp).",
-   "fecha": "2026-12-09"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-08-2",
-   "agente": "ana",
-   "titulo": "Miércoles 09/12: si hay una oferta por pedido con margen ≥ 15 % para el grupo, dejarla lista (7800X3D, 9600X, 7600X) con precio por debajo de la mediana local, y decir si la RTX 4060 sigue bien a 5.100",
-   "estado": "hecho",
-   "decision": "auto (rutina) · ana 09/12: ofertas por pedido listas (7800X3D 5.120, 9600X 2.670, 7600X 2.570); 4060 bien a 5.100",
-   "fecha": "2026-12-09"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-08-3",
-   "agente": "wa",
-   "titulo": "Miércoles 09/12: 7 tiendas con 3 días o más sin responder: un solo seguimiento si toca según agenda.py y marcar frías las que ya tuvieron 2; respetar la fecha de la ficha (Global PC desde el 09/12)",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 09/12 wa: de los 6 que marca agenda.py solo Global PC (ficha: desde 09/12) recibió seguimiento; Cyrex, Electro-TTS, Viadata, PC Armagedon y ELVYCOMP ya respondieron el 02/12 y se cerró cordial el 03/12 (la agenda cuenta ese cierre como 'sin respuesta'): no se les escribió; ninguna llegó a 2 seguimientos sin respuesta, no hay nuevas frías",
-   "fecha": "2026-12-09"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-08-4",
-   "agente": "fin",
-   "titulo": "Miércoles 09/12: registrar la venta o reserva de la RTX 4060 el mismo día que Santi la avise y recalcular caja (hoy neta Bs -3.170) para el segundo pedido",
-   "estado": "hecho",
-   "decision": "auto (rutina) · hecho 09/12 10:43 (fin): sin venta ni reserva, Santi no avisó (el interesado de Marketplace no cuenta); caja neta Bs -3.170 (cobrado 12.000 - invertido 15.170)",
-   "fecha": "2026-12-09"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-07-1",
-   "agente": "wa",
-   "titulo": "Martes 08/12 (ronda de la mañana): leer No leídos, hacer los seguimientos de agenda.py (respetando la fecha de la ficha de Global PC) y pasar a \"fría\" las tiendas con 2 seguimientos sin respuesta; resumen en el grupo",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 08/12 10:40 wa: No leídos leído (Infobest contestada); 0 seguimientos (las 5 charlas de la agenda ya cerradas o con ficha de no insistir; Global PC desde el 09/12); frías según agenda.py (Pixel & Core anotada); resumen publicado en el grupo",
-   "fecha": "2026-12-08"
   }
  ],
  "libreta": [
@@ -17097,11 +17107,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-26 16:08",
+  "ultima_ronda": "2026-12-26 16:19",
   "ultima_ronda_quien": "pc",
-  "oficina_publicada": "2026-12-25 16:15",
+  "oficina_publicada": "2026-12-26 16:17",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-26 16:17"
+  "armado": "2026-12-26 20:07"
  },
  "clientes": [
   {
@@ -37271,9 +37281,9 @@
  },
  "whatsapp": {
   "tiendas_total": 123.0,
-  "contactadas_7d": 7.0,
-  "respondieron_7d": 6.0,
-  "tasa_7d": 0.857,
+  "contactadas_7d": 6.0,
+  "respondieron_7d": 5.0,
+  "tasa_7d": 0.833,
   "lista_pedida": 81,
   "lista_faltan": 2,
   "seguimiento": [],
@@ -37281,12 +37291,6 @@
   "frias": 27,
   "respondieron": 38,
   "serie": [
-   {
-    "fecha": "2026-12-05",
-    "nuevos": 1.0,
-    "respuestas": 1.0,
-    "con_precio": 0
-   },
    {
     "fecha": "2026-12-06",
     "nuevos": 0,
@@ -37405,6 +37409,12 @@
     "fecha": "2026-12-25",
     "nuevos": 1.0,
     "respuestas": 3.0,
+    "con_precio": 0
+   },
+   {
+    "fecha": "2026-12-26",
+    "nuevos": 1.0,
+    "respuestas": 1.0,
     "con_precio": 0
    }
   ]
@@ -37675,16 +37685,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-12-26",
+   "fecha": "2026-12-27",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-12-26",
+   "fecha": "2026-12-27",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2026-12-27",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-26",
@@ -37699,13 +37716,6 @@
    "fecha": "2026-12-26",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2026-12-26.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
-   "fecha": "2026-12-26",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
-   "carpeta": "Informes"
   },
   {
    "titulo": "Informe diario 2026-12-26",
@@ -37955,6 +37965,11 @@
  ],
  "informes": [
   {
+   "fecha": "2026-12-26",
+   "tipo": "diario",
+   "url": "https://docs.google.com/document/d/1hJa3nRa2E2Rw0GwtKCmCCyUJVtITzzFJkoFVOknNo20/edit"
+  },
+  {
    "fecha": "2026-12-25",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1aSse_VHW2KmEpr7m1vlzXns4-bUdf5WrgHIYdcUmZYw/edit"
@@ -38098,11 +38113,6 @@
    "fecha": "2026-11-26",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1Nq-gCXVhsRsADtWpAmZmdsUGFeXOh5yvE-z5RgC0WUw/edit"
-  },
-  {
-   "fecha": "2026-11-25",
-   "tipo": "diario",
-   "url": "https://docs.google.com/document/d/1Or1X8FmBga5HxtlCeT7AAyiLs1a54GqPQTwO4C4_qzs/edit"
   }
  ],
  "memoria": [
@@ -39958,8 +39968,8 @@
    "fecha": "2026-12-26",
    "nube": "ok",
    "manana": "no toca",
-   "pc": "en curso",
-   "gerente": "pendiente"
+   "pc": "ok",
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -39994,21 +40004,21 @@
  "recomendaciones": [
   {
    "texto": "Contesta a los 2 que esperan por la RTX 4060; si piden rebaja, Bs 4.900 es decisión tuya",
-   "por_que": "Esperan desde el lunes 21 y hay una usada a Bs 4.700; a 4.900 ganamos Bs 350 (bajo el piso)",
+   "por_que": "Esperan desde el lunes 21, lleva 28 días del plan y hay una usada a Bs 4.700; a 4.900 ganamos Bs 350 (bajo el piso)",
    "accion": "venta"
   },
   {
-   "texto": "Fija antes del lunes 28 el precio de los kits Corsair: arranque Bs 6.400, piso 5.890",
-   "por_que": "Cada kit costó Bs 4.965; la referencia local puede ser Bs 6.200, así que el arranque queda algo arriba",
+   "texto": "Fija el precio de los kits Corsair antes de que lleguen: arranque Bs 6.400, piso 5.890",
+   "por_que": "Cada kit costó Bs 4.965 y van en camino desde el 15/12",
    "accion": "venta"
   },
   {
-   "texto": "Si los kits ya llegaron a Santa Cruz, márcalo en la app",
-   "por_que": "Salieron el 15/12 y ese tramo no tiene rastreo",
-   "accion": "pedido"
+   "texto": "Decide qué le decimos al que pide la RX 6800 XT: yo no la traería",
+   "por_que": "Por pedido sale Bs 9.660 (estimado) y su presupuesto es Bs 6.000",
+   "accion": ""
   }
  ],
- "recomendaciones_cuando": "2026-12-25 20:06",
+ "recomendaciones_cuando": "2026-12-26 20:07",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
