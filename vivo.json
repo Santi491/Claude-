@@ -1,52 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "10:35",
-  "fecha": "2026-12-28",
-  "hasta": "11:01"
+  "desde": "16:08",
+  "fecha": "2026-12-28"
  },
- "actualizado": "2026-12-28 11:01",
- "agentes": {
-  "ebay": {
-   "estado": "terminó",
-   "texto": "Vendidos de 5 productos anotados",
-   "hora": "10:37"
-  },
-  "wa": {
-   "estado": "terminó",
-   "texto": "Resumen en el grupo y precios pedidos a 5 tiendas",
-   "hora": "10:45"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX revisada, 1 tienda nueva y demanda",
-   "hora": "10:53"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "Kits en camino, sin cambios",
-   "hora": "10:54"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "Análisis y 2 ofertas por pedido listas",
-   "hora": "10:58"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "Stock y caja al día, sin ventas nuevas",
-   "hora": "10:58"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "Oficina publicada",
-   "hora": "10:59"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "Equipo controlado y mensaje enviado a Santi",
-   "hora": "11:00"
-  }
- }
+ "actualizado": "2026-12-28 16:08",
+ "agentes": {}
 }
