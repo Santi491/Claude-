@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-28"
  },
- "actualizado": "2026-12-28 16:18",
+ "actualizado": "2026-12-28 16:19",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -26,6 +26,11 @@
    "estado": "terminó",
    "texto": "Kits en camino, sin novedad",
    "hora": "16:18"
+  },
+  "ana": {
+   "estado": "trabajando",
+   "texto": "Recalcula costos y márgenes",
+   "hora": "16:19"
   }
  }
 }
