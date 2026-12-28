@@ -27,7 +27,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 5 5600X | [163.98](https://www.ebay.com/itm/266806835063) | 2.194 (A) | 2.188 (B 2.5 kg) | 1.699 | -495 (-29%) | -489 (-29%) | no conviene |
 | SSD NVMe 1TB | [109.99](https://www.ebay.com/itm/314675451357) | 1.499 (B 1 kg) | 1.403 (B 1 kg) | 1.100 | -399 (-36%) | -303 (-28%) | no conviene |
 | Ryzen 5 5600G | [169.99](https://www.ebay.com/itm/336957807144) | 2.283 (A) | 2.260 (B 2.5 kg) | 1.520 | -763 (-50%) | -740 (-49%) | no conviene |
-| Ryzen 7 5700G | [283.87](https://www.ebay.com/itm/900114350963) | 3.662 (B 1.5 kg) | 3.615 (B 2.5 kg) | 2.400 | -1.262 (-53%) | -1.215 (-51%) | no conviene |
+| Ryzen 7 5700G | [283.87](https://www.ebay.com/itm/900114350963) | 3.662 (B 1.5 kg) | 3.615 (B 2.5 kg) | 2.350 | -1.312 (-56%) | -1.265 (-54%) | no conviene |
 | RAM DDR4 16GB (2x8) 3200 | [100.74](https://www.ebay.com/itm/880198236784) | 1.389 (B 1 kg) | 1.293 (B 1 kg) | 540 | -849 (-157%) | -753 (-140%) | no conviene |
 
 ## eBay usado (mejor caso: se compara contra precios locales de nuevos)
@@ -52,8 +52,8 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 7 5700X | [186.94](https://www.ebay.com/itm/137725395437) | 2.414 (B 1 kg) | 2.414 (B 2 kg) | 2.350 | -64 (-3%) | -64 (-3%) | no conviene |
 | Ryzen 9 9950X | [468.35](https://www.ebay.com/itm/198782691027) | 5.761 (B 1 kg) | 5.761 (B 2 kg) | 5.580 | -181 (-3%) | -181 (-3%) | no conviene |
 | Ryzen 5 5600X | [130.00](https://www.ebay.com/itm/900201244260) | 1.774 (A) | 1.774 (A) | 1.699 | -75 (-4%) | -75 (-4%) | no conviene |
-| Ryzen 7 5700G | [194.98](https://www.ebay.com/itm/336714767887) | 2.596 (A) | 2.557 (B 2.5 kg) | 2.400 | -196 (-8%) | -157 (-7%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [395.00](https://www.ebay.com/itm/880233646794) | 4.889 (B 1 kg) | 4.794 (B 1 kg) | 4.500 | -389 (-9%) | -294 (-7%) | no conviene |
+| Ryzen 7 5700G | [194.98](https://www.ebay.com/itm/336714767887) | 2.596 (A) | 2.557 (B 2.5 kg) | 2.350 | -246 (-10%) | -207 (-9%) | no conviene |
 | RAM DDR4 32GB (2x16) 3200 | [169.77](https://www.ebay.com/itm/138028505181) | 2.210 (B 1 kg) | 2.115 (B 1 kg) | 2.000 | -210 (-10%) | -115 (-6%) | no conviene |
 | Ryzen 5 5600G | [126.34](https://www.ebay.com/itm/820533317647) | 1.722 (A) | 1.722 (A) | 1.520 | -202 (-13%) | -202 (-13%) | no conviene |
 | SSD NVMe 1TB | [98.99](https://www.ebay.com/itm/336927933556) | 1.368 (B 1 kg) | 1.273 (B 1 kg) | 1.100 | -268 (-24%) | -173 (-16%) | no conviene |
@@ -268,6 +268,7 @@ eBay nuevo: USD 100.74 con envío en EE.UU. (eBay API; vendedor tech2upcrepair 1
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/2364297060992282/) | nuevo/sin dato | 950 | -439 (-46%) | 2026-12-01 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1452236746515391/) | nuevo/sin dato | 1.000 | -389 (-39%) | 2026-12-01 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | nuevo/sin dato | 1.100 | -289 (-26%) | 2026-11-30 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=memoria%20ram%20ddr4%2016gb&daysSinceListed=30) | nuevo/sin dato | 1.200 | -189 (-16%) | 2026-12-28 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ram%20ddr4%2016gb%203200) | nuevo/sin dato | 1.300 | -89 (-7%) | 2026-11-30 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1671614161100944/) | nuevo/sin dato | 1.350 | -39 (-3%) | 2026-11-25 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1550228100018219/) | nuevo/sin dato | 1.370 | -19 (-1%) | 2026-12-03 |
@@ -316,6 +317,7 @@ eBay nuevo: USD 109.99 con envío en EE.UU. (eBay API; vendedor netac-official-s
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 1.280 | -219 (-17%) | 2026-12-24 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Crucial P3 1TB (estado sin dato); Cochabamba | 1.300 | -199 (-15%) | 2026-11-09 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.300 | -199 (-15%) | 2026-11-11 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 1.300 | -199 (-15%) | 2026-12-28 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | Kingston M.2 1TB (estado sin dato); Cochabamba | 1.350 | -149 (-11%) | 2026-11-10 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | estado sin dato; Cochabamba | 1.400 | -99 (-7%) | 2026-11-09 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | usado/no indica | 1.400 | -99 (-7%) | 2026-11-11 |
@@ -659,6 +661,7 @@ eBay nuevo: USD 163.98 con envío en EE.UU. (eBay API; vendedor asusparts2022 99
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?q=ryzen) | OEM | 2.073 | -121 (-6%) | 2026-12-22 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.082 | -112 (-5%) | 2026-12-16 |
 | Cyrex Store | oem | 2.090 | -104 (-5%) | 2026-11-12 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%205%205600&daysSinceListed=30) | nuevo/sin dato | 2.100 | -94 (-4%) | 2026-12-28 |
 | Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=procesadores) | OEM | 2.123 | -72 (-3%) | 2026-12-07 |
 
 ### Ryzen 5 5600G
@@ -689,6 +692,7 @@ eBay nuevo: USD 283.87 con envío en EE.UU. (eBay API; vendedor stellarchoix 99.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207&daysSinceListed=30) | nuevo/sin dato | 2.350 | -1.312 (-56%) | 2026-12-28 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=procesador%20ryzen&daysSinceListed=30) | nuevo/sin dato | 2.400 | -1.262 (-53%) | 2026-12-21 |
 | Cyrex Store | nuevo | 2.440 | -1.222 (-50%) | 2026-11-27 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ryzen%207&daysSinceListed=30) | nuevo/sin dato | 2.450 | -1.212 (-49%) | 2026-12-25 |
