@@ -5,7 +5,7 @@
   "desde": "16:08",
   "fecha": "2026-12-28"
  },
- "actualizado": "2026-12-28 16:19",
+ "actualizado": "2026-12-28 16:20",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -33,9 +33,9 @@
    "hora": "16:19"
   },
   "fin": {
-   "estado": "trabajando",
-   "texto": "Actualiza inventario y caja",
-   "hora": "16:19"
+   "estado": "terminó",
+   "texto": "Inventario y caja al día",
+   "hora": "16:20"
   }
  }
 }
