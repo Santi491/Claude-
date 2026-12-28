@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-28"
  },
- "actualizado": "2026-12-28 10:53",
+ "actualizado": "2026-12-28 10:54",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -23,9 +23,9 @@
    "hora": "10:53"
   },
   "pedidos": {
-   "estado": "trabajando",
-   "texto": "Rastrear los kits en camino",
-   "hora": "10:53"
+   "estado": "terminó",
+   "texto": "Kits en camino, sin cambios",
+   "hora": "10:54"
   }
  }
 }
