@@ -5,7 +5,7 @@
   "desde": "10:35",
   "fecha": "2026-12-28"
  },
- "actualizado": "2026-12-28 10:45",
+ "actualizado": "2026-12-28 10:46",
  "agentes": {
   "ebay": {
    "estado": "terminó",
@@ -16,6 +16,11 @@
    "estado": "terminó",
    "texto": "Resumen en el grupo y precios pedidos a 5 tiendas",
    "hora": "10:45"
+  },
+  "mkt": {
+   "estado": "trabajando",
+   "texto": "RTX 4060, barrido de tiendas y demanda",
+   "hora": "10:46"
   }
  }
 }
