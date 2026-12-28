@@ -6,5 +6,11 @@
   "fecha": "2026-12-28"
  },
  "actualizado": "2026-12-28 10:35",
- "agentes": {}
+ "agentes": {
+  "ebay": {
+   "estado": "trabajando",
+   "texto": "Ventas completadas de la semana",
+   "hora": "10:35"
+  }
+ }
 }
