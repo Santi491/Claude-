@@ -11,6 +11,7 @@ en Cochabamba → entregado.
   courier suele despacharlo en 2 a 3 días). Desde ahí avanza solo con lo que diga Santi:
   llegó a Santa Cruz → "en camino a Cochabamba"; llegó a Cochabamba (lo va a recoger) → "en Cochabamba";
   lo recogió / ya lo tiene → "entregado".
+- En pausa (pausas.csv, Santi 28/12: fila sin "hasta"): el pedido no se mueve ni se pregunta; esos días no cuentan como demora.
 - Si a los 7 días de salir hacia Santa Cruz Santi no avisó nada, se le pregunta UNA sola vez (una fila en
   necesidades.csv por paquete; nunca se repite, aunque siga abierta: Santi, 10/11, no quiere que le pregunten varias veces).
 """
@@ -63,7 +64,11 @@ def main():
     for archivo in ("pedidos.csv", "pedidos-prueba.csv"):
         campos, filas = leer(archivo)
         cambio = False
+        _, pausas = leer("pausas.csv") if os.path.exists(os.path.join(RAIZ, "pausas.csv")) else ([], [])
+        en_pausa = {x["pedido_id"] for x in pausas if x.get("desde") and not x.get("hasta")}
         for p in filas:
+            if p["id"] in en_pausa:   # Santi 28/12: en pausa (de viaje); no se mueve ni se pregunta hasta que avise
+                continue
             ev = [s for s in seg if s["id"] == p["id"]]
             ultimo = max((fecha_de(s["fecha"]) for s in ev if fecha_de(s["fecha"])), default=None)
             if p["estado"] == "en bodega del courier":

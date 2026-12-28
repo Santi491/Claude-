@@ -235,7 +235,8 @@ def extras(D, caz):
 
 # ---------- Plan de venta (CLAUDE.md, "Plan de venta", Santi 27/11) ----------
 # Piso y arranque que fijó Santi por producto (CLAUDE.md); si cambia, se corrige acá y en CLAUDE.md.
-PISOS = {"RTX 4060 8GB": {"arranque": 5190, "piso": 4950}, "Ryzen 7 7700X": {"piso": 3050}}
+PISOS = {"RTX 4060 8GB": {"arranque": 5190, "piso": 4950}, "Ryzen 7 7700X": {"piso": 3050},
+         "Corsair Vengeance RGB DDR5 32GB (2x16) 6000": {"arranque": 6400, "piso": 5890}}  # kits: Santi 28/12
 PASOS_VENTA = [
     (1, "Publicar", "Marketplace, al menos 10 grupos de Facebook de PC, el grupo de WhatsApp y el estado de André, al precio de arranque."),
     (2, "Revisar", "Pocos clics: más grupos de PC. Muchos clics y ningún mensaje: precio por 2 unidades y frases de confianza (sellado, entrega en mano)."),
@@ -280,6 +281,14 @@ def plan_venta(pedidos, ventas, publicaciones, hoy):
             "pasos": [{"dia": n, "titulo": t, "texto": x} for n, t, x in PASOS_VENTA],
         })
     return out
+
+
+def pausa_de(pid):
+    """Pausa abierta del pedido (pausas.csv, Santi 28/12): {desde, motivo} o None. Mientras dure, esos días no cuentan como demora."""
+    for r in reversed(leer_csv("pausas.csv")):
+        if r.get("pedido_id") == pid and r.get("desde") and not r.get("hasta"):
+            return {"desde": r["desde"], "motivo": r.get("motivo", "")}
+    return None
 
 
 _PED = None
@@ -367,6 +376,7 @@ def main():
             "fecha_compra": p.get("fecha_compra", ""), "actualizado": p.get("actualizado", ""),
             "tienda": p.get("tienda", ""), "courier": p.get("courier", ""),
             "costo_unit_bs": costo_pedido(p["id"]),
+            "pausa": pausa_de(p["id"]),
             "eventos": [{"fecha": e["fecha"], "hora": e.get("hora", ""), "lugar": e.get("lugar", ""),
                          "evento": e.get("evento", ""), "lat": num(e.get("lat")), "lon": num(e.get("lon"))}
                         for e in p.get("eventos", [])],

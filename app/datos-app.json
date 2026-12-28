@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28 16:21",
+ "generado": "2026-12-28 16:54",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -306,6 +306,7 @@
    "tienda": "eBay (compra conjunta con un socio)",
    "courier": "Courier B",
    "costo_unit_bs": 2700.0,
+   "pausa": null,
    "eventos": [
     {
      "fecha": "2026-10-25",
@@ -378,6 +379,7 @@
    "tienda": "eBay (compra conjunta con un socio)",
    "courier": "Courier B",
    "costo_unit_bs": 2520.0,
+   "pausa": null,
    "eventos": [
     {
      "fecha": "2026-10-25",
@@ -450,6 +452,7 @@
    "tienda": "Compra local en Cochabamba (particular)",
    "courier": "",
    "costo_unit_bs": 4550.0,
+   "pausa": null,
    "eventos": [
     {
      "fecha": "2026-11-29",
@@ -466,8 +469,8 @@
    "id": "real-4",
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "cantidad": 3,
-   "estado": "en camino a Santa Cruz",
-   "etapa": 3,
+   "estado": "en camino a Cochabamba",
+   "etapa": 4,
    "etapas": [
     "comprado",
     "enviado",
@@ -478,10 +481,14 @@
     "entregado"
    ],
    "fecha_compra": "2026-12-06",
-   "actualizado": "2026-12-28 10:53",
+   "actualizado": "2026-12-28 17:00",
    "tienda": "eBay",
    "courier": "A",
-   "costo_unit_bs": 4965.1,
+   "costo_unit_bs": 4981.67,
+   "pausa": {
+    "desde": "2026-12-23",
+    "motivo": "Santi de viaje: el paquete espera en Santa Cruz; estos días no cuentan como demora hasta que Santi avise"
+   },
    "eventos": [
     {
      "fecha": "2026-12-10",
@@ -506,6 +513,14 @@
      "evento": "Sale hacia Bolivia con el courier A (aviso de Santi); en camino hacia Santa Cruz",
      "lat": 25.82,
      "lon": -80.36
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "12:00",
+     "lugar": "Santa Cruz",
+     "evento": "Llegó a Santa Cruz (aviso de Santi 28/12); en pausa: espera ahí mientras Santi está de viaje, los días no cuentan hasta que avise",
+     "lat": -17.78,
+     "lon": -63.18
     }
    ]
   },
@@ -530,6 +545,7 @@
    "tienda": "(pedido de un familiar)",
    "courier": "USPS",
    "costo_unit_bs": null,
+   "pausa": null,
    "eventos": [
     {
      "fecha": "2026-10-11",
@@ -650,6 +666,7 @@
    "tienda": "(pedido de la hermana de Santi)",
    "courier": "GOFO Express",
    "costo_unit_bs": null,
+   "pausa": null,
    "eventos": [
     {
      "fecha": "2026-10-10",
@@ -730,6 +747,7 @@
    "tienda": "(pedido de la hermana de Santi)",
    "courier": "SpeedX",
    "costo_unit_bs": null,
+   "pausa": null,
    "eventos": [
     {
      "fecha": "2026-10-09",
@@ -802,6 +820,7 @@
    "tienda": "(pedido de la hermana de Santi)",
    "courier": "Courier A (la señora)",
    "costo_unit_bs": null,
+   "pausa": null,
    "eventos": [
     {
      "fecha": "2026-10-19",
@@ -815,7 +834,7 @@
   }
  ],
  "finanzas": {
-  "invertido_bs": 30065.3,
+  "invertido_bs": 30115.0,
   "unidades_compradas": 8,
   "unidades_en_camino": 3,
   "unidades_en_stock": 1,
@@ -1976,6 +1995,16 @@
  },
  "decidir": [
   {
+   "tipo": "plan",
+   "ref": "2026-12-28-4",
+   "agente": "local",
+   "fecha": "2026-12-28",
+   "titulo": "(Mac, app de iPhone de Santi) Mostrar la pausa de un pedido (pausas.csv → campo 'pausa' en datos-app.json): el tramo en pausa no suma días a 'días hasta Cochabamba' ni sale como demora; se ve 'en pausa desde DD/MM'. Hoy real-4 está en pausa desde el 23/12 en Santa Cruz",
+   "detalle": "Santi 28/12: está de viaje, los días en Santa Cruz no se pierden; la app de iPhone cuenta el tramo abierto hasta hoy",
+   "plazo": "2027-01-10",
+   "fecha_para": "2027-01-04"
+  },
+  {
    "tipo": "necesidad",
    "ref": "92",
    "agente": "fin",
@@ -1991,16 +2020,6 @@
    "fecha": "2026-12-27",
    "titulo": "Santi: bajar la RTX 4060 a Bs 4.900 en anuncio y grupo (bajo el piso de 4.950) para cerrarla esta semana. Aprobar = 4.900; rechazar = sigue en 4.950 y se le ofrece a una tienda o en consignación cuando tú digas",
    "detalle": "El 28/12 es el día 30 en stock, 588 clics, 2 interesados del 21/12 sin respuesta y una usada a Bs 4.700; a 4.900 quedan Bs 350 (costo 4.550)",
-   "plazo": "2026-12-30",
-   "fecha_para": "2026-12-28"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-27-2",
-   "agente": "gerente",
-   "fecha": "2026-12-27",
-   "titulo": "Santi: fijar los 3 kits Corsair en arranque Bs 6.400 y piso Bs 5.890 antes de que lleguen. Aprobar = esos precios",
-   "detalle": "Costo Bs 4.965 por kit; en el piso quedan Bs 925; la mediana local contando cada tienda una vez es Bs 6.200",
    "plazo": "2026-12-30",
    "fecha_para": "2026-12-28"
   },
@@ -2383,6 +2402,22 @@
  ],
  "equipo": [
   {
+   "agente": "gerente",
+   "nombre": "Gerente",
+   "acciones": 17,
+   "serie": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    1,
+    2
+   ],
+   "ultima": "Fin de ronda tarde 28/12: equipo controlado (verificar.py todo sin errores), tarea 28-1 para eBay (dato malo del 7500F), 3 recomendaciones nuevas y mensaje enviado a Santi; siguen 27-1 a 27-4 esperando su OK",
+   "cuando": "2026-12-28 16:22"
+  },
+  {
    "agente": "ana",
    "nombre": "Analista",
    "acciones": 18,
@@ -2463,22 +2498,6 @@
    "cuando": "2026-12-28 16:13"
   },
   {
-   "agente": "gerente",
-   "nombre": "Gerente",
-   "acciones": 16,
-   "serie": [
-    3,
-    3,
-    3,
-    3,
-    2,
-    1,
-    1
-   ],
-   "ultima": "Fin de ronda mañana 28/12: equipo controlado; corregida la tarea 27-5 que quedó duplicada en plan.csv; contestado el chat de WhatsApp; 3 recomendaciones para Santi; siguen 27-1 a 27-4 esperando su OK",
-   "cuando": "2026-12-28 11:00"
-  },
-  {
    "agente": "dem",
    "nombre": "Analista de demanda",
    "acciones": 8,
@@ -2547,7 +2566,7 @@
    "objetivo": "Contar la demanda en todas las rondas completas (5 días por semana)",
    "meta": "5",
    "avance": 1,
-   "hasta": "2026-12-20",
+   "hasta": "2027-01-09",
    "cumplido": false,
    "vencido": false,
    "estado": ""
@@ -2559,7 +2578,7 @@
    "objetivo": "Ranking semanal de los 5 productos que más se mueven (demanda.py) en actividad.csv",
    "meta": "1",
    "avance": null,
-   "hasta": "2026-12-20",
+   "hasta": "2027-01-09",
    "cumplido": false,
    "vencido": false,
    "estado": ""
@@ -2571,9 +2590,9 @@
    "objetivo": "RTX 4060: seguir el Plan de venta (escalones día 3 y 5, renovar día 8) y pasarle a Santi cada interesado el mismo día; el link del grupo en el anuncio",
    "meta": "1",
    "avance": null,
-   "hasta": "2026-12-20",
+   "hasta": "2027-01-09",
    "cumplido": false,
-   "vencido": true,
+   "vencido": false,
    "estado": ""
   },
   {
@@ -2589,15 +2608,27 @@
    "estado": ""
   },
   {
+   "id": "v-3",
+   "agente": "ana",
+   "nombre": "Analista",
+   "objetivo": "RTX 4060: decir en cada ronda si el precio sigue bien frente a la competencia o conviene bajar (nunca bajo el piso Bs 4.950)",
+   "meta": "1",
+   "avance": null,
+   "hasta": "2027-01-09",
+   "cumplido": false,
+   "vencido": false,
+   "estado": ""
+  },
+  {
    "id": "v-4",
    "agente": "dem",
    "nombre": "Analista de demanda",
    "objetivo": "Seguir en cada ronda la competencia de la RTX 4060: 4060, 4060 Ti, 5060, 5050 y 3080 usadas (anuncios, precio, desaparecidos)",
    "meta": "1",
    "avance": null,
-   "hasta": "2026-12-20",
+   "hasta": "2027-01-09",
    "cumplido": false,
-   "vencido": true,
+   "vencido": false,
    "estado": ""
   },
   {
@@ -2607,9 +2638,9 @@
    "objetivo": "Catálogos: vigilar primero el precio de las gráficas parecidas a la RTX 4060 en las tiendas",
    "meta": "1",
    "avance": null,
-   "hasta": "2026-12-20",
+   "hasta": "2027-01-09",
    "cumplido": false,
-   "vencido": true,
+   "vencido": false,
    "estado": ""
   },
   {
@@ -2640,12 +2671,12 @@
    "id": "v-9",
    "agente": "gerente",
    "nombre": "Gerente",
-   "objetivo": "Vender la RTX 4060 antes del domingo 20/12 a Bs 4.950 (anuncio y grupo) o Bs 4.900 por privado a quienes preguntaron (Santi 14/12); cada día: interesados, precio y qué falta",
+   "objetivo": "RTX 4060: venderla a Bs 4.950 (o 4.900 por privado) o al amigo del primo de Santi; contestar a cada interesado el mismo día. Segunda prioridad después de los kits DDR5",
    "meta": "1",
    "avance": null,
-   "hasta": "2026-12-20",
+   "hasta": "2027-01-09",
    "cumplido": false,
-   "vencido": true,
+   "vencido": false,
    "estado": ""
   },
   {
@@ -2655,7 +2686,7 @@
    "objetivo": "Grupo de clientes: resumen todas las mañanas de lunes a sábado y revisión a la tarde",
    "meta": "6",
    "avance": 1,
-   "hasta": "2026-12-20",
+   "hasta": "2027-01-09",
    "cumplido": false,
    "vencido": false,
    "estado": ""
@@ -2683,6 +2714,42 @@
    "cumplido": false,
    "vencido": true,
    "estado": ""
+  },
+  {
+   "id": "wa-ram-1",
+   "agente": "wa",
+   "nombre": "WhatsApp",
+   "objetivo": "RAM en las tiendas (desde ya): en cada chat sacar qué RAM les piden más (DDR4/DDR5, 16 o 32GB, velocidad), a cuánto la venden, si tienen stock y cuántas venden por mes; precios a precios-cochabamba.csv y lo que piden a demanda.csv",
+   "meta": "10",
+   "avance": null,
+   "hasta": "2027-01-09",
+   "cumplido": false,
+   "vencido": false,
+   "estado": ""
+  },
+  {
+   "id": "wa-ram-2",
+   "agente": "wa",
+   "nombre": "WhatsApp",
+   "objetivo": "Desde el lunes 04/01: ofrecer los 3 kits Corsair DDR5 32GB 6000 a 8 tiendas (primero las que los tienen agotados o caros: Infobest, E-Technology, Geek Store, Punto Tecnológico) a Bs 6.400 (piso 5.890 solo con OK de Santi); cada interesada a Santi el mismo día, él cierra",
+   "meta": "8",
+   "avance": null,
+   "hasta": "2027-01-09",
+   "cumplido": false,
+   "vencido": false,
+   "estado": ""
+  },
+  {
+   "id": "gru-4",
+   "agente": "wa",
+   "nombre": "WhatsApp",
+   "objetivo": "Grupo de clientes: publicar los kits Corsair DDR5 con foto apenas estén en Cochabamba (precio de grupo Bs 6.350, nunca bajo 5.890) y la RTX 4060 una vez por semana",
+   "meta": "1",
+   "avance": null,
+   "hasta": "2027-01-09",
+   "cumplido": false,
+   "vencido": false,
+   "estado": ""
   }
  ],
  "salud": [
@@ -2701,7 +2768,7 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "16:00"
   },
   {
@@ -10373,6 +10440,33 @@
  "decididas": [
   {
    "tipo": "plan",
+   "ref": "2026-12-28-1",
+   "agente": "ebay",
+   "titulo": "Corregir el Ryzen 5 7500F 'nuevo' de USD 301,91 del 28/12 (el título dice Used): agregar la fila correcta sin borrar la otra; y anotar la mediana vendida del 7800X3D con el nombre exacto 'Ryzen 7 7800X3D'",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2026-12-29"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-28-2",
+   "agente": "wa",
+   "titulo": "Preparar el mensaje para ofrecer los 3 kits Corsair DDR5 32GB 6000 a tiendas desde el 04/01 (Bs 6.400, en blíster sin caja de venta, nuevos, entrega en Cochabamba) y dejarlo en el chat para que Santi lo apruebe ANTES del 04/01; aclarar en el skill quién habla (André como Cargo Brothers, no como comprador)",
+   "estado": "aprobado",
+   "decision": "Santi 28/12: aprobado en sesión",
+   "fecha": "2026-12-29"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-28-3",
+   "agente": "wa",
+   "titulo": "En cada chat con tiendas, desde ya: preguntar por RAM (qué les piden más, DDR4/DDR5, 16/32GB, velocidad, precio, stock, cuántas por mes), una pregunta por vez y natural; anotar en precios-cochabamba.csv y demanda.csv (fuente 'tienda: le piden'). Objetivo wa-ram-1, meta 10 tiendas",
+   "estado": "aprobado",
+   "decision": "Santi 28/12: aprobado en sesión",
+   "fecha": "2026-12-29"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-19-6",
    "agente": "gerente",
    "titulo": "Santi: fijar precio de arranque y piso de los 3 kits Corsair (Analista sugiere arranque Bs 6.400, piso 5.890) antes de que lleguen a Cochabamba. Aprobar = arranque Bs 6.400 y piso Bs 5.890",
@@ -10468,6 +10562,15 @@
    "titulo": "Santi: qué se responde al cliente del grupo que pide una RX 6800 XT. Aprobar = decirle que con Bs 6.000 no sale y preguntarle si le interesa una RX 6700 XT usada (sin precio todavía)",
    "estado": "rechazado",
    "decision": "sin respuesta a tiempo; reprogramada (Gerente 27/12) como 2026-12-27-3",
+   "fecha": "2026-12-28"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-27-2",
+   "agente": "gerente",
+   "titulo": "Santi: fijar los 3 kits Corsair en arranque Bs 6.400 y piso Bs 5.890 antes de que lleguen. Aprobar = esos precios",
+   "estado": "hecho",
+   "decision": "Santi 28/12 (sesión PC): aprobado, kits Corsair arranque Bs 6.400 y piso Bs 5.890",
    "fecha": "2026-12-28"
   },
   {
@@ -11413,42 +11516,6 @@
    "titulo": "Medir en Marketplace la demanda (anuncios activos, desaparecidos, \"busco\") de Intel i9-14900K, Core Ultra 9 285K y Core Ultra 5 225F antes de que Santi decida agregarlos",
    "estado": "hecho",
    "decision": "auto (rutina) · 08/12 dem: primer conteo (14900K 1 usado, 285K 0, 225F 0, 0 busco); desaparecidos se ven al recontar antes del 10/12 · Gerente 08/12: falta recontar desaparecidos; pasa al 09/12 · Gerente 09/12: mkt no hizo la demanda en la ronda de la mañana; pasa al 10/12 plazo 11/12 · 09/12 16:35 dem: recuento hecho: 14900K 1 usado a 5.250 (0 desaparecidos), 285K 0, 225F 0, 0 busco; sin demanda confirmada",
-   "fecha": "2026-12-10"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-09-1",
-   "agente": "wa",
-   "titulo": "Jueves 10/12: leer la respuesta de Geek Store (RAM 16GB Bs 1.310 y 8GB Bs 750: confirmar si es DDR4 3200) y la de Infobest (SSD 2TB); anotar precios con fuente; seguimiento solo si agenda.py lo marca; publicar la RTX con foto solo si la sesión ya lee fotos-privadas",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 10/12 10:40 wa: Geek Store confirmó DDR4 3200 (2x16 Bs 2.620, 2x8 Bs 1.500), anotado; Infobest sin respuesta del SSD 2TB (no se insiste); sin seguimientos (los de agenda.py son charlas ya cerradas); RTX con foto no: la sesión no lee fotos-privadas",
-   "fecha": "2026-12-10"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-09-2",
-   "agente": "mkt",
-   "titulo": "Jueves 10/12: seguir la RTX 4060 (clics, chats, competencia) y pasar a Santi por el chat cada interesado; dejar listo para Santi el cierre del día 6; cualquier baja de precio solo con su OK, nunca bajo 4.950",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 10/12 10:47 mkt: 481 clics (+26), 11 chats sin interesado nuevo; el del miércoles lo contestó Santi (5.000), sin respuesta; competencia 4060: 0; cierre del día 6 enviado a Santi por el chat; precio sin tocar",
-   "fecha": "2026-12-10"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-09-3",
-   "agente": "ana",
-   "titulo": "Jueves 10/12: recalcular con los precios nuevos de Geek Store (RAM DDR4) y confirmar el 'traer' de 7800X3D, SSD 2TB, 9600X, 9950X3D, 7600X e i5-12400F; 5800X3D sigue en NO TRAER; decir si la RTX sigue bien a 5.100",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 10/12 ana: confirmado traer 7800X3D, SSD 2TB, 9600X, 9950X3D, 7600X e i5-12400F; 5800X3D no traer; RAM DDR4 en esperar; RTX 4060: recomienda bajar a 5.000 (grupo 4.950) con OK de Santi",
-   "fecha": "2026-12-10"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-09-5",
-   "agente": "ana",
-   "titulo": "Jueves 10/12: regenerar analisis.md con analista.py sin borrar las secciones escritas a mano (propuesta del segundo pedido y RTX 4060) y contar una sola vez por tienda",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 10/12 ana: analisis.md regenerado; secciones a mano repuestas (se habian borrado desde la tarde del 08/12) y verificadas; tiendas contadas una vez a mano, analista.py sin cambios",
    "fecha": "2026-12-10"
   }
  ],
@@ -13070,6 +13137,16 @@
    "fuente": "ronda",
    "resumen": "28/12: Santi ofreció la RTX 4060 a Bs 4.900 en un chat de Marketplace (bajo el piso 4.950) y la 27-1 sigue sin decidir; el anuncio no cambia hasta que la apruebe",
    "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "162",
+   "fecha": "2026-12-28",
+   "tipo": "pedido",
+   "fuente": "santi",
+   "resumen": "Santi 28/12 (de viaje): los 3 kits DDR5 llegaron a Santa Cruz el 23/12, envío Bs 413 por los 3. Quedan EN PAUSA en Santa Cruz (pausas.csv): no cuentan como demora ni se le pregunta hasta que él avise que los trae. Precio fijado: arranque Bs 6.400, piso 5.890. Ofrecer a tiendas desde el 04/01 (vuelve a Cochabamba); desde ya WhatsApp junta info de RAM en las tiendas. La RTX queda segunda (quizá la vende a un conocido).",
+   "vence": "2027-01-04",
    "estado": "abierta",
    "cerrado": ""
   }
@@ -17365,11 +17442,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2026-12-28 16:08",
+  "ultima_ronda": "2026-12-28 16:23",
   "ultima_ronda_quien": "pc",
-  "oficina_publicada": "2026-12-28 10:59",
+  "oficina_publicada": "2026-12-28 16:21",
   "armado_por": "una ronda o sesión",
-  "armado": "2026-12-28 16:21"
+  "armado": "2026-12-28 16:54"
  },
  "clientes": [
   {
@@ -39454,25 +39531,16 @@
    "resumen": "28/12: Santi ofreció la RTX 4060 a Bs 4.900 en un chat de Marketplace (bajo el piso 4.950) y la 27-1 sigue sin decidir; el anuncio no cambia hasta que la apruebe",
    "vence": "",
    "fecha": "2026-12-28"
+  },
+  {
+   "id": "162",
+   "tipo": "pedido",
+   "resumen": "Santi 28/12 (de viaje): los 3 kits DDR5 llegaron a Santa Cruz el 23/12, envío Bs 413 por los 3. Quedan EN PAUSA en Santa Cruz (pausas.csv): no cuentan como demora ni se le pregunta hasta que él avise que los trae. Precio fijado: arranque Bs 6.400, piso 5.890. Ofrecer a tiendas desde el 04/01 (vuelve a Cochabamba); desde ya WhatsApp junta info de RAM en las tiendas. La RTX queda segunda (quizá la vende a un conocido).",
+   "vence": "2027-01-04",
+   "fecha": "2026-12-28"
   }
  ],
  "chat": [
-  {
-   "id": "20261204-12",
-   "fecha": "2026-12-04",
-   "hora": "16:30",
-   "de": "gerente",
-   "para": "ana",
-   "texto": "El aviso del 5800XT se lo pasé a Santi y está en sus recomendaciones del 03/12; sigue sin decisión. Antes de cualquier compra hay que rehacer la cuenta con el precio del día."
-  },
-  {
-   "id": "20261204-13",
-   "fecha": "2026-12-04",
-   "hora": "16:30",
-   "de": "gerente",
-   "para": "ana",
-   "texto": "Igual con el precio de USD 249 del 5800XT: avisado a Santi el 03/12."
-  },
   {
    "id": "20261205-1",
    "fecha": "2026-12-05",
@@ -40656,6 +40724,22 @@
    "de": "ana",
    "para": "ebay",
    "texto": "7500F nuevo de hoy (USD 301,91, genius-ecommerce, anuncio 327459911342): el título dice Used. Revisar en la próxima ronda; hoy distorsiona el margen (no cambia el no traer)."
+  },
+  {
+   "id": "20261228-9",
+   "fecha": "2026-12-28",
+   "hora": "16:53",
+   "de": "local",
+   "para": "gerente",
+   "texto": "Santi 28/12 (está de viaje): kits DDR5 llegaron a Santa Cruz el 23/12, envío Bs 413 por los 3. EN PAUSA (pausas.csv): no cuentan los días ni se le pregunta hasta que avise. Precio kits: arranque 6.400, piso 5.890. Objetivos nuevos hasta 09/01: wa-ram-1 (info de RAM en 10 tiendas, desde ya), wa-ram-2 (ofrecer los kits a 8 tiendas DESDE EL 04/01), gru-4; RTX segunda. Mientras viaja, mensajes cortos."
+  },
+  {
+   "id": "20261228-10",
+   "fecha": "2026-12-28",
+   "hora": "16:53",
+   "de": "local",
+   "para": "wa",
+   "texto": "Santi 28/12: foco en RAM. Desde ya, en cada chat con tiendas pregunta por RAM (qué les piden, tipo, precio, stock, cuántas por mes) — tarea y objetivo wa-ram-1. Ofrecer los 3 kits DDR5 a tiendas recién desde el lunes 04/01, con el texto que Santi apruebe antes (prepáralo y déjalo en el chat)."
   }
  ],
  "salud14": [
@@ -40754,7 +40838,7 @@
    "fecha": "2026-12-28",
    "nube": "ok",
    "manana": "ok",
-   "pc": "en curso",
+   "pc": "ok",
    "gerente": "pendiente"
   }
  ],
@@ -40765,7 +40849,7 @@
    "en_camino": 3,
    "en_stock": 0,
    "vendido": 0,
-   "costo_unitario_bs": 4965.1,
+   "costo_unitario_bs": 4981.67,
    "ganancia_bs": null
   },
   {
@@ -40789,22 +40873,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Aprueba la RTX 4060 a Bs 4.900 para cerrarla esta semana",
-   "por_que": "Día 30 en stock, ya la ofreciste a ese precio en un chat y hay una MSI usada a Bs 4.700; quedan Bs 350 sobre el costo",
+   "texto": "Contesta al interesado nuevo de la RTX 4060 a Bs 4.950 y dale Renovar al anuncio",
+   "por_que": "Preguntó hoy si sigue disponible, sin regateo, y Facebook ya te ofrece renovar",
    "accion": "venta"
   },
   {
    "texto": "Fija los kits Corsair en Bs 6.400 de arranque y 5.890 de piso",
-   "por_que": "Cada kit costó Bs 4.965 y van camino a Santa Cruz; la tarea vence el 30/12",
+   "por_que": "Cada kit costó Bs 4.965, van camino a Santa Cruz y la tarea vence el 30/12",
    "accion": "venta"
   },
   {
-   "texto": "Responde qué le decimos al del grupo que pide una RX 6800 XT: yo no la traería",
-   "por_que": "Por pedido sale desde Bs 9.660 (estimado) y su tope es Bs 6.000; la tarea vence mañana 29/12",
+   "texto": "Decide hoy o mañana qué le decimos al del grupo que pide una RX 6800 XT: yo no la traería",
+   "por_que": "Por pedido sale desde Bs 9.660 (estimado), su tope es Bs 6.000 y la tarea vence el 29/12",
    "accion": ""
   }
  ],
- "recomendaciones_cuando": "2026-12-28 11:00",
+ "recomendaciones_cuando": "2026-12-28 16:22",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
@@ -40891,14 +40975,14 @@
  ],
  "capital": {
   "base": 19968,
-  "cuenta": 523,
+  "cuenta": 473,
   "cuenta_desde": "2026-12-14 11:30",
   "en_camino": [
    {
     "pedido": "real-4",
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
     "unidades": 3,
-    "bs": 14895
+    "bs": 14945
    }
   ],
   "en_stock": [
@@ -40910,13 +40994,13 @@
    }
   ],
   "hoy": 19968,
-  "invertido_acumulado": 30065,
+  "invertido_acumulado": 30115,
   "proyeccion": [
    {
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
     "pedido": "real-4",
     "unidades": 3,
-    "costo": 14895,
+    "costo": 14945,
     "courier_est": 0,
     "mejor": 6680,
     "peor": 5706,
