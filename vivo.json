@@ -1,52 +1,10 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "16:08",
-  "fecha": "2026-12-28",
-  "hasta": "16:23"
+  "desde": "13:49",
+  "fecha": "2027-01-01"
  },
- "actualizado": "2026-12-28 16:23",
- "agentes": {
-  "wa": {
-   "estado": "terminó",
-   "texto": "1 chat nuevo y 2 precios anotados",
-   "hora": "16:13"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "Anuncio revisado: 585 clics y 1 interesado",
-   "hora": "16:15"
-  },
-  "cat": {
-   "estado": "terminó",
-   "texto": "4 webs revisadas, 37 precios",
-   "hora": "16:18"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "Kits en camino, sin novedad",
-   "hora": "16:18"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "Márgenes recalculados",
-   "hora": "16:21"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "Inventario y caja al día",
-   "hora": "16:20"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "Oficina publicada",
-   "hora": "16:22"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "Aviso de fin de ronda enviado",
-   "hora": "16:23"
-  }
- }
+ "actualizado": "2027-01-01 13:49",
+ "agentes": {}
 }
