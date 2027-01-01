@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 01:37",
+ "generado": "2027-01-01 03:34",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -1995,6 +1995,16 @@
  },
  "decidir": [
   {
+   "tipo": "plan",
+   "ref": "2027-01-01-5",
+   "agente": "gerente",
+   "fecha": "2027-01-01",
+   "titulo": "Santi: para los 2 kits que quedan, que quien venda en Santa Cruz respete el piso de Bs 5.890. Aprobar = piso 5.890; rechazar = decir el nuevo mínimo",
+   "detalle": "El primero se vendió el 31/12 a Bs 5.800, Bs 90 bajo el piso (ganancia Bs 818)",
+   "plazo": "2027-01-05",
+   "fecha_para": "2027-01-04"
+  },
+  {
    "tipo": "necesidad",
    "ref": "93",
    "agente": "ebay",
@@ -2151,15 +2161,6 @@
    "detalle": "Necesidad abierta de Finanzas: la cuenta y el capital quedan Bs 363 distintos según la respuesta",
    "plazo": "2027-01-10",
    "fecha_para": "2026-12-16"
-  },
-  {
-   "tipo": "necesidad",
-   "ref": "81",
-   "agente": "fin",
-   "fecha": "2026-12-15",
-   "titulo": "Confirmar si el courier A de los 3 kits Corsair (USD 30 = Bs 363 a 12,11) se pagó de la cuenta boliviana o de tu bolsillo. Si fue de tu bolsillo, lo anotamos como aporte de Bs 363 en capital.csv (hoy la cuenta baja Bs 363 y el capital queda Bs 363 menos)",
-   "detalle": "El capital y la cuenta (Bs 523 con el courier descontado) dependen de esto; el costo unitario de los kits ya incluye el courier (Bs 4.965/u)",
-   "plazo": ""
   },
   {
    "tipo": "necesidad",
@@ -2374,7 +2375,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 10,
+   "acciones": 12,
    "serie": [
     2,
     1,
@@ -2382,10 +2383,10 @@
     0,
     0,
     3,
-    1
+    3
    ],
-   "ultima": "Sesión con Santi (Mac): una unidad vendida antes de llegar a Cochabamba ya no se cuenta también como en camino (finanzas.py, app_datos.py, objetivos.py): quedan 2 kits, capital corregido y la etapa vuelve a 3 por la RTX.",
-   "cuando": "2027-01-01 01:37"
+   "ultima": "Informe atrasado del 29 al 31/12 (paro por plan vencido): 1 kit vendido a Bs 5.800 (ganancia Bs 818, bajo el piso 5.890), RTX sin venta, precios del 29/12, PC apagada. Tareas: 1 propuesta, 4 aprobadas por rutina, 2 venci",
+   "cuando": "2027-01-01 03:34"
   },
   {
    "agente": "ebay",
@@ -2756,7 +2757,7 @@
   {
    "parte": "gerente",
    "nombre": "Gerente · informe 20:00",
-   "estado": "pendiente",
+   "estado": "ok",
    "hora": "20:00"
   },
   {
@@ -10435,17 +10436,8 @@
    "agente": "wa",
    "titulo": "Contestarle en el grupo al que pide una RX 6800 XT, tal cual: con Bs 6.000 no sale; por pedido sale desde unos Bs 9.660 (antes revalidar en eBay y el precio con el Analista), 4 a 5 semanas y pago por adelantado; si le interesa, avisar a Santi",
    "estado": "aprobado",
-   "decision": "Gerente 28/12: Santi de viaje, puede esperar; reprogramada al 04/01 · Santi 01/01 en sesión: decirle tal cual como son las cosas",
-   "fecha": "2027-01-04"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-28-1",
-   "agente": "ebay",
-   "titulo": "Corregir el Ryzen 5 7500F 'nuevo' de USD 301,91 del 28/12 (el título dice Used): agregar la fila correcta sin borrar la otra; y anotar la mediana vendida del 7800X3D con el nombre exacto 'Ryzen 7 7800X3D'",
-   "estado": "hecho",
-   "decision": "auto (rutina). Hecho 29/12 07:57 (nube): no hay ningún 7500F nuevo real hoy en eBay (los 2 anuncios que salen como nuevos dicen Used), así que no se guardó fila nueva de hoy y la del 28/12 queda sin borrar; vendidos del 7800X3D repetidos con el nombre exacto",
-   "fecha": "2026-12-29"
+   "decision": "Gerente 28/12: Santi de viaje, puede esperar; reprogramada al 04/01 · Santi 01/01 en sesión: decirle tal cual como son las cosas · Gerente: adelantada al 02/01 porque ya está aprobada",
+   "fecha": "2027-01-02"
   },
   {
    "tipo": "plan",
@@ -10454,6 +10446,51 @@
    "titulo": "Preparar el mensaje para ofrecer los 3 kits Corsair DDR5 32GB 6000 a tiendas desde el 04/01 (Bs 6.400, en blíster sin caja de venta, nuevos, entrega en Cochabamba) y dejarlo en el chat para que Santi lo apruebe ANTES del 04/01; aclarar en el skill quién habla (André como Cargo Brothers, no como comprador)",
    "estado": "aprobado",
    "decision": "Santi 28/12: aprobado en sesión",
+   "fecha": "2027-01-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2027-01-01-1",
+   "agente": "mkt",
+   "titulo": "RTX 4060: revisar bandeja, clics y la MSI usada (sin contestar por Santi ni cambiar precio), pasarle cada interesado y avisarle si toca renovar",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2027-01-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2027-01-01-2",
+   "agente": "wa",
+   "titulo": "Contestar a la tienda que espera respuesta (La Baticueva-Tec) y al grupo: resumen del sábado y revisión; sin escribir a tiendas frías",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2027-01-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2027-01-01-3",
+   "agente": "ebay",
+   "titulo": "Traer precios de eBay y dólar USDT si la nube no los trajo (ebay.py --vigilar --guardar y dolar.py --guardar)",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2027-01-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2027-01-01-4",
+   "agente": "pedidos",
+   "titulo": "Kits Corsair (real-4, 2 sin vender): anotar en el pedido el plazo de reclamo y avisar al Gerente cuántos días quedan; no preguntar a Santi mientras dure la pausa",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2027-01-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2026-12-28-1",
+   "agente": "ebay",
+   "titulo": "Corregir el Ryzen 5 7500F 'nuevo' de USD 301,91 del 28/12 (el título dice Used): agregar la fila correcta sin borrar la otra; y anotar la mediana vendida del 7800X3D con el nombre exacto 'Ryzen 7 7800X3D'",
+   "estado": "hecho",
+   "decision": "auto (rutina). Hecho 29/12 07:57 (nube): no hay ningún 7500F nuevo real hoy en eBay (los 2 anuncios que salen como nuevos dicen Used), así que no se guardó fila nueva de hoy y la del 28/12 queda sin borrar; vendidos del 7800X3D repetidos con el nombre exacto",
    "fecha": "2026-12-29"
   },
   {
@@ -10470,8 +10507,8 @@
    "ref": "2026-12-28-5",
    "agente": "mkt",
    "titulo": "RTX 4060: revisar bandeja, clics y la MSI usada (sin contestar por Santi ni cambiar precio) y pasarle cada interesado el mismo día",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "rechazado",
+   "decision": "vencida (Gerente): sin rondas del 29 al 31/12 (plan vencido); reprogramada como 2027-01-01-1",
    "fecha": "2026-12-29"
   },
   {
@@ -10479,8 +10516,8 @@
    "ref": "2026-12-28-6",
    "agente": "wa",
    "titulo": "Grupo de clientes: resumen de la mañana y revisión de la tarde; sin escribir precio de la RX 6800 XT",
-   "estado": "aprobado",
-   "decision": "auto (rutina)",
+   "estado": "rechazado",
+   "decision": "vencida (Gerente): sin rondas del 29 al 31/12 (plan vencido); reprogramada como 2027-01-01-2",
    "fecha": "2026-12-29"
   },
   {
@@ -11222,6 +11259,15 @@
    "fecha": "2026-12-15"
   },
   {
+   "tipo": "necesidad",
+   "ref": "81",
+   "agente": "fin",
+   "titulo": "Confirmar si el courier A de los 3 kits Corsair (USD 30 = Bs 363 a 12,11) se pagó de la cuenta boliviana o de tu bolsillo. Si fue de tu bolsillo, lo anotamos como aporte de Bs 363 en capital.csv (hoy la cuenta baja Bs 363 y el capital queda Bs 363 menos)",
+   "estado": "resuelta",
+   "decision": "2027-01-01 libreta 138 (Santi): el courier de las RAM se paga de la cuenta; no es plata nueva",
+   "fecha": "2026-12-15"
+  },
+  {
    "tipo": "plan",
    "ref": "2026-12-03-23",
    "agente": "mkt",
@@ -11462,51 +11508,6 @@
    "titulo": "Jueves 10/12: registrar la venta o reserva de la RTX 4060 el mismo día que Santi la avise y recalcular caja (hoy neta Bs -3.170)",
    "estado": "rechazado",
    "decision": "auto (rutina) · Gerente 10/12 tarde: sin venta avisada; sigue el 11/12 · Gerente 11/12: sin venta avisada; se cierra por vencida, la cubre la 12-10-8 (si Santi avisa una venta, Finanzas la registra ese día)",
-   "fecha": "2026-12-11"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-10-3",
-   "agente": "dem",
-   "titulo": "Contar un anuncio como desaparecido solo después de abrir su link guardado (no porque falte en la búsqueda)",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 11/12 dem: desaparecidos contados solo tras abrir el link guardado (1: 5600G Agotado)",
-   "fecha": "2026-12-11"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-10-4",
-   "agente": "wa",
-   "titulo": "Viernes 11/12: leer si Doctor Tech (T119) respondió si vende piezas sueltas y anotarlo en su ficha; no insistir si no contesta",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 11/12 10:41 wa: sin respuesta de Doctor Tech; anotado en su ficha; no se insiste",
-   "fecha": "2026-12-11"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-10-5",
-   "agente": "mkt",
-   "titulo": "Viernes 11/12: seguir la RTX 4060 (clics, chats, competencia) y pasar a Santi cada interesado; precio solo con su OK, nunca bajo 4.950",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 11/12 mkt: 507 clics, 12 chats, 1 interesado nuevo pasado a Santi, 0 4060 sueltas en competencia; precio sin tocar",
-   "fecha": "2026-12-11"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-10-6",
-   "agente": "ana",
-   "titulo": "Viernes 11/12: confirmar con el anuncio de eBay del día si SSD 2TB y 5800X3D siguen en esperar y decir cuál es comparable (Gen3 o Gen4), sin borrar las secciones a mano de analisis.md",
-   "estado": "hecho",
-   "decision": "auto (rutina) · ana 11/12: SSD 2TB sigue en esperar (anuncio Gen3, no comparable; comparable Gen4 de marca); 5800X3D pasa a no traer (USD 349,99, 6,9 %)",
-   "fecha": "2026-12-11"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-10-7",
-   "agente": "wa",
-   "titulo": "Viernes 11/12: resumen de la mañana en el grupo de clientes y revisión de la tarde; si la sesión lee fotos-privadas, publicar la RTX con foto; si no, un solo intento y anotarlo (sin rodear el rechazo)",
-   "estado": "hecho",
-   "decision": "auto (rutina) · 11/12 10:42 wa: salió el resumen; un intento de file_upload de la foto de la RTX, rechazado (la sesión no puede leer fotos-privadas); no se rodeó; falta la revisión de la tarde · Gerente 11/12 tarde: revisión de la tarde hecha (Global PC cerró, solo equipos completos; grupo sin consultas ni ofertas por pedido); foto de la RTX: 2º intento rechazado (sin acceso a fotos-privadas), no se rodeó; queda aprobado hasta el plazo 12/12 · Gerente 12/12 17:35: revisión de la tarde cubierta en la ronda del sábado: grupo sin consultas",
    "fecha": "2026-12-11"
   }
  ],
@@ -13167,6 +13168,16 @@
    "tipo": "dato",
    "fuente": "ronda",
    "resumen": "01/01: del 29 al 31/12 no corrió nada porque venció el plan de Claude; Santi pagó el 31/12 o 01/01. La PC además no prende por la red desde el 29/12 (sin causa confirmada). El interesado de la RTX del 28/12 ya lo contestó Santi, sin respuesta.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "166",
+   "fecha": "2027-01-01",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "01/01 Santi: la PC está apagada porque la apagó él por AnyDesk (28/12 o después) creyendo que se prendería sola. No se puede prender desde lejos: la Raspberry dejó de verla en la red el 24/12 entre las 20:00 y las 23:00. Un familiar la va a prender con el botón y revisar el cable. Hasta que la Raspberry la vea, no apagarla de lejos.",
    "vence": "",
    "estado": "abierta",
    "cerrado": ""
@@ -17467,7 +17478,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-28 16:21",
   "armado_por": "una ronda o sesión",
-  "armado": "2027-01-01 01:37"
+  "armado": "2027-01-01 03:34"
  },
  "clientes": [
   {
@@ -38212,9 +38223,9 @@
  },
  "whatsapp": {
   "tiendas_total": 124.0,
-  "contactadas_7d": 12.0,
-  "respondieron_7d": 9.0,
-  "tasa_7d": 0.75,
+  "contactadas_7d": 7.0,
+  "respondieron_7d": 5.0,
+  "tasa_7d": 0.714,
   "lista_pedida": 81,
   "lista_faltan": 2,
   "seguimiento": [
@@ -38227,18 +38238,6 @@
   "frias": 27,
   "respondieron": 35,
   "serie": [
-   {
-    "fecha": "2026-12-08",
-    "nuevos": 1.0,
-    "respuestas": 2.0,
-    "con_precio": 0
-   },
-   {
-    "fecha": "2026-12-09",
-    "nuevos": 2.0,
-    "respuestas": 5.0,
-    "con_precio": 3.0
-   },
    {
     "fecha": "2026-12-10",
     "nuevos": 2.0,
@@ -38352,6 +38351,18 @@
     "nuevos": 2.0,
     "respuestas": 8.0,
     "con_precio": 2.0
+   },
+   {
+    "fecha": "2026-12-31",
+    "nuevos": 0,
+    "respuestas": 0,
+    "con_precio": 0
+   },
+   {
+    "fecha": "2027-01-01",
+    "nuevos": 0,
+    "respuestas": 0,
+    "con_precio": 0
    }
   ]
  },
@@ -38621,21 +38632,21 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2026-12-31",
+   "fecha": "2027-01-01",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2026-12-31",
+   "fecha": "2027-01-01",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
   },
   {
    "titulo": "Comparación EE.UU. → Cochabamba",
    "tipo": "Tabla de comparación",
-   "fecha": "2026-12-31",
+   "fecha": "2027-01-01",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
    "carpeta": "Informes"
   },
@@ -38901,6 +38912,11 @@
  ],
  "informes": [
   {
+   "fecha": "2026-12-31",
+   "tipo": "diario",
+   "url": "https://docs.google.com/document/d/19Qc8QYyqLNHVPH-5QQS3XQ1jhT8jTklDkKoNWmTzUwI/edit"
+  },
+  {
    "fecha": "2026-12-28",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1lun0txvJelqEmq1ZIwclZa4-6Ceh_NKW2TrQKIWjM0Y/edit"
@@ -39044,11 +39060,6 @@
    "fecha": "2026-11-30",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1RHjh1NuAnJlU4Z1rr7JOi1j5Ef5reeAvwV1T6CqZC-M/edit"
-  },
-  {
-   "fecha": "2026-11-30",
-   "tipo": "diario",
-   "url": "https://docs.google.com/document/d/1fSRI-bBC-ZEjdPnQ3K1Iz8qIZNAPSajTtMxB0_QioTg/edit"
   }
  ],
  "memoria": [
@@ -39625,17 +39636,16 @@
    "resumen": "01/01: del 29 al 31/12 no corrió nada porque venció el plan de Claude; Santi pagó el 31/12 o 01/01. La PC además no prende por la red desde el 29/12 (sin causa confirmada). El interesado de la RTX del 28/12 ya lo contestó Santi, sin respuesta.",
    "vence": "",
    "fecha": "2027-01-01"
+  },
+  {
+   "id": "166",
+   "tipo": "dato",
+   "resumen": "01/01 Santi: la PC está apagada porque la apagó él por AnyDesk (28/12 o después) creyendo que se prendería sola. No se puede prender desde lejos: la Raspberry dejó de verla en la red el 24/12 entre las 20:00 y las 23:00. Un familiar la va a prender con el botón y revisar el cable. Hasta que la Raspberry la vea, no apagarla de lejos.",
+   "vence": "",
+   "fecha": "2027-01-01"
   }
  ],
  "chat": [
-  {
-   "id": "20261205-3",
-   "fecha": "2026-12-05",
-   "hora": "16:22",
-   "de": "gerente",
-   "para": "wa",
-   "texto": "Visto. Las fotos dependen de que Santi ponga la carpeta del proyecto en las tareas programadas; hoy se lo repito. Lo de los miembros del grupo sigue sin su respuesta y va en las recomendaciones."
-  },
   {
    "id": "20261205-4",
    "fecha": "2026-12-05",
@@ -40827,6 +40837,14 @@
    "de": "ebay",
    "para": "ana",
    "texto": "Hecho 28-1: hoy no hay 7500F nuevo real en eBay (los que salen como nuevos dicen Used), no guardé fila; los vendidos del 7800X3D quedaron con el nombre exacto."
+  },
+  {
+   "id": "20270101-1",
+   "fecha": "2027-01-01",
+   "hora": "03:33",
+   "de": "gerente",
+   "para": "wa",
+   "texto": "Santi aprobó el 01/01 contestar lo de la RX 6800 XT tal cual (tarea 27-3, adelantada al 02/01): con Bs 6.000 no sale; por pedido desde unos Bs 9.660, revalidando antes en eBay. El texto de los kits (28-2) hace falta antes del 04/01."
   }
  ],
  "salud14": [
@@ -40919,14 +40937,14 @@
    "nube": "no corrió",
    "manana": "no corrió",
    "pc": "no corrió",
-   "gerente": "no corrió"
+   "gerente": "ok"
   },
   {
    "fecha": "2027-01-01",
    "nube": "pendiente",
    "manana": "pendiente",
    "pc": "pendiente",
-   "gerente": "pendiente"
+   "gerente": "ok"
   }
  ],
  "finanzas_productos": [
@@ -40960,17 +40978,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Contesta al interesado de la RTX 4060 y dale Renovar al anuncio",
-   "por_que": "Preguntó hoy si sigue disponible y Facebook ya te deja renovar",
-   "accion": "venta"
+   "texto": "Pide que prendan la PC con el botón antes del sábado a las 16:00",
+   "por_que": "Está apagada y sin ella no hay WhatsApp ni Marketplace",
+   "accion": ""
   },
   {
-   "texto": "Antes del 09/01 haz traer y probar los kits DDR5",
-   "por_que": "Ese día vence el reclamo a eBay y los kits están en pausa en Santa Cruz",
+   "texto": "El 04/01 haz traer y probar los 2 kits DDR5",
+   "por_que": "El reclamo a eBay vence el 09/01",
    "accion": "pedido"
+  },
+  {
+   "texto": "Confirma que en Santa Cruz respeten el piso de Bs 5.890 por kit",
+   "por_que": "El primero salió a Bs 5.800",
+   "accion": "venta"
   }
  ],
- "recomendaciones_cuando": "2026-12-28 20:06",
+ "recomendaciones_cuando": "2027-01-01 03:34",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
