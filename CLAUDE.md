@@ -65,6 +65,8 @@ Vale para todo producto que compramos para vender. El Gerente lo revisa cada noc
 - **Piso:** lo fija Santi por producto (7700X: Bs 3.050; RTX 4060 8GB Inno3D Twin X2: arranque Bs 5.190, piso Bs 4.950, Santi 29/11; kits Corsair Vengeance RGB DDR5 32GB 6000: arranque Bs 6.400, piso Bs 5.890, Santi 28/12). Solo Santi puede bajar más (7700X: hasta Bs 3.000).
 - Nada el domingo; el sábado es la ronda ligera. Cada cambio de precio lo aprueba Santi (`plan.csv`) y queda en `publicaciones.csv`.
 
+**Ganancia por unidad (Santi, 01/01/2027):** en los análisis cuentan la plata y el porcentaje: un producto caro que deja **Bs 700 o más por unidad** se toma aunque el margen sea bajo (`GANANCIA_GRANDE` en `comparar.py`; vale para Analista, cazador, candidatos y alertas; lo cambia Santi). **Comisión:** si el familiar de Santa Cruz vende algo de Santi se queda con Bs 50, y al revés igual; en `ventas.csv` va el precio real en `precio_bs` y los 50 en `comision_bs`.
+
 ## Etapas y objetivos (Santi, 03/11; etapas nuevas 19/11)
 Los objetivos cambian según la etapa del negocio; `python objetivos.py [agente]` (`objetivos.csv`) dice la etapa y el avance de cada uno, medido con los CSV. Los entregables se marcan con `objetivos.py hecho <id> "nota"`. Los objetivos son por semana (lunes a domingo). Un objetivo vale en las etapas de su columna `etapa` ("1-2-3" = en todas).
 - **Etapa 1, búsqueda de productos:** no hay pedido real en camino ni producto por vender. Precios, tiendas nuevas, catálogos, demanda, eBay y proponer el próximo pedido (ana-5).

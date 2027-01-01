@@ -21,6 +21,7 @@ B_USD_KG, B_MIN_KG, B_PASO_KG = 32, 1.0, 0.5
 A_USD_UNIDAD = 10
 A_TAX_DEF = 0.07                # sales tax del courier A (pendiente de confirmar)
 CONVIENE, JUSTO = 0.15, 0.05     # margen sobre el mejor precio local
+GANANCIA_GRANDE = 700            # Bs por unidad: desde acá un producto entra aunque el porcentaje sea bajo (Santi 01/01/2027; lo cambia él)
 
 
 def leer(nombre):
@@ -109,8 +110,8 @@ def locales(filas, producto):
             and not any(c in f["fuente"] for c in ("La Paz", "Santa Cruz")) and not vencida(f)]
 
 
-def veredicto(m):
-    return "conviene" if m >= CONVIENE else "justo" if m >= JUSTO else "no conviene"
+def veredicto(m, g=0):
+    return "conviene" if m >= CONVIENE or g >= GANANCIA_GRANDE else "justo" if m >= JUSTO else "no conviene"
 
 
 def tabla(vigilar, eeuu, cbba, condicion, a):
@@ -130,7 +131,7 @@ def tabla(vigilar, eeuu, cbba, condicion, a):
         est = "" if of["tipo"] == "real" else " (est.)"
         usd = float(of["precio_usd"]) + float(of["envio_usd"] or 0)
         filas.append((g2 / p, f"| {prod} | [{usd:,.2f}]({of['link']}){est} | {bs(c2)} ({via2}) | {bs(c4)} ({via4}) "
-                              f"| {bs(p)} | {bs(g2)} ({g2 / p:.0%}) | {bs(g4)} ({g4 / p:.0%}) | {veredicto(g2 / p)} |"))
+                              f"| {bs(p)} | {bs(g2)} ({g2 / p:.0%}) | {bs(g4)} ({g4 / p:.0%}) | {veredicto(g2 / p, g2)} |"))
         lineas = []
         for f in sorted(loc, key=lambda f: float(f["precio_bs"])):
             pl = float(f["precio_bs"])
@@ -167,7 +168,7 @@ def main():
         f"Tipo de cambio **{a.tc:.2f} Bs/USD** · Courier B: USD {B_USD_KG}/kg, mínimo {B_MIN_KG:g} kg, saltos de {B_PASO_KG:g} kg, "
         f"+ {CAJA_EXTERIOR_G} g de caja exterior · Courier A: USD {A_USD_UNIDAD}/u + {a.tax:.0%} tax · "
         f"Aduana: {a.aduana:.0%}{' (incluida en los dos couriers)' if not a.aduana else ' extra'}.",
-        f"Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ {CONVIENE:.0%}, justo {JUSTO:.0%}–{CONVIENE:.0%}, "
+        f"Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ {CONVIENE:.0%} o ≥ Bs {GANANCIA_GRANDE} por unidad, justo {JUSTO:.0%}–{CONVIENE:.0%}, "
         f"no conviene < {JUSTO:.0%}. Los precios de Marketplace son lo que piden los vendedores.", "",
         "## eBay nuevo", "", enc, *nuevo, "",
         "## eBay usado (mejor caso: se compara contra precios locales de nuevos)", "", enc, *usado, "",

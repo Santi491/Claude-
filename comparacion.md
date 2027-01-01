@@ -1,7 +1,7 @@
-# Comparación EE.UU. → Cochabamba (2026-12-29)
+# Comparación EE.UU. → Cochabamba (2027-01-01)
 
 Tipo de cambio **11.95 Bs/USD** · Courier B: USD 32/kg, mínimo 1 kg, saltos de 0.5 kg, + 300 g de caja exterior · Courier A: USD 10/u + 7% tax · Aduana: 0% (incluida en los dos couriers).
-Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%–15%, no conviene < 5%. Los precios de Marketplace son lo que piden los vendedores.
+Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15% o ≥ Bs 700 por unidad, justo 5%–15%, no conviene < 5%. Los precios de Marketplace son lo que piden los vendedores.
 
 ## eBay nuevo
 
@@ -13,7 +13,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15%, justo 5%
 | Ryzen 9 9950X3D | [578.98](https://www.ebay.com/itm/168947001573) | 7.110 (B 1 kg) | 7.110 (B 2 kg) | 8.700 | 1.590 (18%) | 1.590 (18%) | conviene |
 | Ryzen 7 5800XT | [213.50](https://www.ebay.com/itm/920282001004) | 2.849 (A) | 2.849 (A) | 3.376 | 526 (16%) | 526 (16%) | conviene |
 | Ryzen 5 7600 | [181.84](https://www.ebay.com/itm/327326823612) | 2.364 (B 1 kg) | 2.364 (B 2 kg) | 2.800 | 436 (16%) | 436 (16%) | conviene |
-| Ryzen 7 5800X3D | [334.95](https://www.ebay.com/itm/128217021047) | 4.194 (B 1 kg) | 4.194 (B 2 kg) | 4.900 | 706 (14%) | 706 (14%) | justo |
+| Ryzen 7 5800X3D | [334.95](https://www.ebay.com/itm/128217021047) | 4.194 (B 1 kg) | 4.194 (B 2 kg) | 4.900 | 706 (14%) | 706 (14%) | conviene |
 | Ryzen 5 9600X | [160.00](https://www.ebay.com/itm/900159649698) | 2.103 (B 1 kg) | 2.103 (B 2 kg) | 2.450 | 347 (14%) | 347 (14%) | justo |
 | Intel Core i5-14400F | [145.59](https://www.ebay.com/itm/407443051143) | 1.931 (B 1 kg) | 1.883 (B 1.5 kg) | 2.227 | 296 (13%) | 344 (15%) | justo |
 | Intel Core i5-12400F | [124.00](https://www.ebay.com/itm/188895031520) | 1.673 (B 1 kg) | 1.625 (B 1.5 kg) | 1.800 | 127 (7%) | 175 (10%) | justo |

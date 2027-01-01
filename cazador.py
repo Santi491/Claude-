@@ -51,6 +51,12 @@ def margen(usd, peso, tc, mediana, dx=1.0, cx=1.0, lx=1.0):
     return ((venta - costo) / venta if venta else -1), costo, venta, via
 
 
+def alcanza(usd, peso, tc, mediana):
+    """15 % de margen, o Bs 700 por unidad aunque el porcentaje sea menor (Santi 01/01/2027)."""
+    m, costo, venta, _ = margen(usd, peso, tc, mediana)
+    return m >= MARGEN_META or venta - costo >= C.GANANCIA_GRANDE
+
+
 def topes():
     """Tope en USD (precio + envío en EE.UU.) de cada producto de vigilar.csv, con su referencia de Cochabamba."""
     vig, pcb = C.leer("vigilar.csv"), C.leer("precios-cochabamba.csv")
@@ -71,13 +77,13 @@ def topes():
         med = statistics.median(A.num(f["precio_bs"]) for f in recientes)
         tiendas = {(f.get("fuente") or "").split("(")[0].strip().lower() for f in recientes}
         lo, hi = 0.0, 20000.0
-        if margen(1, peso, tc, med)[0] < MARGEN_META:
+        if not alcanza(1, peso, tc, med):
             fila |= {"mediana_bs": round(med), "tiendas": len(tiendas), "por_que": f"ni regalado deja {round(MARGEN_META*100)} %"}
             out.append(fila)
             continue
         for _ in range(40):   # búsqueda binaria del precio más alto que deja el margen meta
             mid = (lo + hi) / 2
-            lo, hi = (mid, hi) if margen(mid, peso, tc, med)[0] >= MARGEN_META else (lo, mid)
+            lo, hi = (mid, hi) if alcanza(mid, peso, tc, med) else (lo, mid)
         fila |= {"tope_usd": math.floor(lo), "mediana_bs": round(med), "tiendas": len(tiendas),
                  "por_que": f"mediana de {len(recientes)} precio(s) de {len(tiendas)} tienda(s) en 30 días"}
         out.append(fila)

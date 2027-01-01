@@ -64,10 +64,10 @@ def revisar():
                 p = min(float(f["precio_bs"]) for f in loc)
                 m = (p - c2) / p
                 k = f"{prod}|{cond}"
-                conviene[k] = m >= C.CONVIENE
+                conviene[k] = m >= C.CONVIENE or p - c2 >= C.GANANCIA_GRANDE   # Santi 01/01: también por plata, no solo por %
                 if conviene[k] and not conviene_antes.get(k):
                     nuevas.append((f"conviene|{k}|{datetime.now(TZ):%Y-%m-%d}",
-                                   f"✅ Ahora conviene {prod} ({cond}): +{m:.0%} · costo puesto Bs {C.bs(c2)} vs Bs {C.bs(p)} en Cochabamba"))
+                                   f"✅ Ahora conviene {prod} ({cond}): deja Bs {C.bs(p - c2)} por unidad (+{m:.0%}) · costo puesto Bs {C.bs(c2)} vs Bs {C.bs(p)} en Cochabamba"))
     if len(fx) >= 2:
         a, b = num(fx[-2]["usado"]), num(fx[-1]["usado"])
         clave = f"dolar|{fx[-1]['fecha']}"

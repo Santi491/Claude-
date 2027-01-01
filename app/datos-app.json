@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 03:34",
+ "generado": "2027-01-01 03:39",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -839,7 +839,7 @@
   "unidades_en_camino": 2,
   "unidades_en_stock": 1,
   "unidades_vendidas": 5,
-  "ventas_bs": 17800.0,
+  "ventas_bs": 17850.0,
   "ganancia_bs": 2198.33
  },
  "productos": [
@@ -1024,24 +1024,6 @@
    "via": "B 1 kg"
   },
   {
-   "producto": "Intel Core i5-12400F",
-   "condicion": "nuevo",
-   "ebay_usd": 124.0,
-   "costo_bs": 1673,
-   "local_bs": 2142,
-   "sugerido_bs": 2030,
-   "margen": 17.6,
-   "peor": 3.7,
-   "recomendacion": "esperar",
-   "por_que": "el peor caso lo deja en 3.7 %",
-   "link": "https://www.ebay.com/itm/188895031520",
-   "courier_usd": 16.0,
-   "tc": 11.95,
-   "ganancia_bs": 357,
-   "precios_locales": 19,
-   "via": "B 1 kg"
-  },
-  {
    "producto": "Ryzen 7 7700X",
    "condicion": "nuevo",
    "ebay_usd": 223.98,
@@ -1057,6 +1039,24 @@
    "tc": 11.95,
    "ganancia_bs": 612,
    "precios_locales": 21,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "Intel Core i5-12400F",
+   "condicion": "nuevo",
+   "ebay_usd": 124.0,
+   "costo_bs": 1673,
+   "local_bs": 2142,
+   "sugerido_bs": 2030,
+   "margen": 17.6,
+   "peor": 3.7,
+   "recomendacion": "esperar",
+   "por_que": "el peor caso lo deja en 3.7 %",
+   "link": "https://www.ebay.com/itm/188895031520",
+   "courier_usd": 16.0,
+   "tc": 11.95,
+   "ganancia_bs": 357,
+   "precios_locales": 19,
    "via": "B 1 kg"
   },
   {
@@ -1809,7 +1809,7 @@
    },
    {
     "producto": "Ryzen 7 7800X3D",
-    "tope_usd": 376,
+    "tope_usd": 387,
     "mediana_bs": 5813,
     "hoy_usd": 280.5,
     "link": "https://www.ebay.com/itm/960348451081",
@@ -1817,7 +1817,7 @@
    },
    {
     "producto": "Ryzen 9 9950X",
-    "tope_usd": 399,
+    "tope_usd": 414,
     "mediana_bs": 6150,
     "hoy_usd": 489.99,
     "link": "https://www.ebay.com/itm/800893981003",
@@ -1857,7 +1857,7 @@
    },
    {
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 5600",
-    "tope_usd": 490,
+    "tope_usd": 521,
     "mediana_bs": 7500,
     "hoy_usd": null,
     "link": "",
@@ -1865,7 +1865,7 @@
    },
    {
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
-    "tope_usd": 487,
+    "tope_usd": 517,
     "mediana_bs": 7460,
     "hoy_usd": 485.69,
     "link": "https://www.ebay.com/itm/227659515232",
@@ -1929,7 +1929,7 @@
    },
    {
     "producto": "Ryzen 9 9950X3D",
-    "tope_usd": 629,
+    "tope_usd": 685,
     "mediana_bs": 9565,
     "hoy_usd": 578.98,
     "link": "https://www.ebay.com/itm/168947001573",
@@ -2375,7 +2375,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 12,
+   "acciones": 13,
    "serie": [
     2,
     1,
@@ -2383,10 +2383,10 @@
     0,
     0,
     3,
-    3
+    4
    ],
-   "ultima": "Informe atrasado del 29 al 31/12 (paro por plan vencido): 1 kit vendido a Bs 5.800 (ganancia Bs 818, bajo el piso 5.890), RTX sin venta, precios del 29/12, PC apagada. Tareas: 1 propuesta, 4 aprobadas por rutina, 2 venci",
-   "cuando": "2027-01-01 03:34"
+   "ultima": "Regla nueva de Santi: además del %, un producto que deja Bs 700 o más por unidad se toma (Analista, cazador, candidatos y alertas; el Analista ordena por ganancia por unidad). Venta del kit corregida: Bs 5.850 con Bs 50 ",
+   "cuando": "2027-01-01 03:39"
   },
   {
    "agente": "ebay",
@@ -2797,12 +2797,12 @@
    "fecha": "2026-12-31",
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "cantidad": 1.0,
-   "precio_bs": 5800.0,
+   "precio_bs": 5850.0,
    "canal": "Conocido",
    "pedido_id": "real-4",
    "estado": "vendida",
-   "cobrado_bs": 5800.0,
-   "comision_bs": null
+   "cobrado_bs": 5850.0,
+   "comision_bs": 50.0
   }
  ],
  "demanda_serie": {
@@ -13181,6 +13181,16 @@
    "vence": "",
    "estado": "abierta",
    "cerrado": ""
+  },
+  {
+   "id": "167",
+   "fecha": "2027-01-01",
+   "tipo": "preferencia",
+   "fuente": "ronda",
+   "resumen": "01/01 Santi: en los análisis cuenta la ganancia en Bs por unidad además del %. Desde Bs 700 por unidad, un producto caro se toma aunque el % sea bajo (se puede cambiar). Comisión con su familiar: Bs 50 para el que vende cosas del otro. No quiere pagar la cuenta de Apple: firma la app cada semana.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
@@ -17478,7 +17488,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2026-12-28 16:21",
   "armado_por": "una ronda o sesión",
-  "armado": "2027-01-01 03:34"
+  "armado": "2027-01-01 03:39"
  },
  "clientes": [
   {
@@ -24039,14 +24049,14 @@
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 5813,
-   "tope_usd": 376
+   "tope_usd": 387
   },
   {
    "producto": "Ryzen 9 9950X",
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 6150,
-   "tope_usd": 399
+   "tope_usd": 414
   },
   {
    "producto": "Intel Core i5-12400F",
@@ -24081,14 +24091,14 @@
    "cat": "RAM",
    "peso_g": 150.0,
    "mediana_bs": 7500,
-   "tope_usd": 490
+   "tope_usd": 521
   },
   {
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "cat": "RAM",
    "peso_g": 150.0,
    "mediana_bs": 7460,
-   "tope_usd": 487
+   "tope_usd": 517
   },
   {
    "producto": "RAM DDR4 16GB (2x8) 3200",
@@ -24144,7 +24154,7 @@
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 9565,
-   "tope_usd": 629
+   "tope_usd": 685
   },
   {
    "producto": "Ryzen 7 5800X3D",
@@ -38630,25 +38640,25 @@
  ],
  "documentos": [
   {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2027-01-01",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
+  },
+  {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2027-01-01",
+   "fecha": "2026-12-31",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2027-01-01",
+   "fecha": "2026-12-31",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
-   "fecha": "2027-01-01",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
-   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2026-12-29",
@@ -39641,6 +39651,13 @@
    "id": "166",
    "tipo": "dato",
    "resumen": "01/01 Santi: la PC está apagada porque la apagó él por AnyDesk (28/12 o después) creyendo que se prendería sola. No se puede prender desde lejos: la Raspberry dejó de verla en la red el 24/12 entre las 20:00 y las 23:00. Un familiar la va a prender con el botón y revisar el cable. Hasta que la Raspberry la vea, no apagarla de lejos.",
+   "vence": "",
+   "fecha": "2027-01-01"
+  },
+  {
+   "id": "167",
+   "tipo": "preferencia",
+   "resumen": "01/01 Santi: en los análisis cuenta la ganancia en Bs por unidad además del %. Desde Bs 700 por unidad, un producto caro se toma aunque el % sea bajo (se puede cambiar). Comisión con su familiar: Bs 50 para el que vende cosas del otro. No quiere pagar la cuenta de Apple: firma la app cada semana.",
    "vence": "",
    "fecha": "2027-01-01"
   }

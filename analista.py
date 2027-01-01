@@ -11,7 +11,7 @@ Usa los mismos supuestos que comparar.py (pedido de 2 unidades, courier más bar
   El precio de venta de referencia es 5 % debajo de la MEDIANA de los precios locales válidos (redondeado a 10 hacia
   abajo; antes era el más barato). Se descartan particulares de Marketplace sin marca/configuración y los 30 % bajo la mediana. Si a ese precio no queda al menos 10 % sobre el costo, no se trae.
 - Escenarios: dólar +3 %, courier +20 %, precio local −10 % y los tres juntos (el peor caso).
-- Recomendación: "traer" solo si el margen aguanta el peor caso (≥ 5 %) y hay al menos 2 precios locales recientes;
+- Recomendación: "traer" si el margen aguanta el peor caso (≥ 5 %) o deja ≥ Bs 700 por unidad (Santi 01/01/2027), y hay al menos 2 precios locales recientes;
   "esperar" si conviene hoy pero el peor caso lo borra o faltan datos; "no traer" si hoy no conviene.
 Nunca inventa: si falta un dato, lo dice en `faltan`.
 """
@@ -144,12 +144,14 @@ def analizar():
                     v2 = math.floor(mejor * lx * 0.95 / 10) * 10
                     esc[nombre] = round((v2 - c2) / v2 * 100, 1) if v2 else None
                 margen = g / venta
-                if g / costo < 0.10 or margen < C.JUSTO:
+                grande = g >= C.GANANCIA_GRANDE   # Santi 01/01: no solo el porcentaje, también la plata que deja cada unidad
+                if not grande and (g / costo < 0.10 or margen < C.JUSTO):
                     rec, por = "no traer", f"margen {margen:.0%} con el precio sugerido"
-                elif (esc["peor caso"] or -1) >= 5 and len(tiendas) >= 2 and not any("viejo" in x or "usados" in x for x in faltan):
-                    rec, por = "traer", f"aguanta el peor caso ({esc['peor caso']} %)"
+                elif (grande or (esc["peor caso"] or -1) >= 5) and len(tiendas) >= 2 and not any("viejo" in x or "usados" in x for x in faltan):
+                    rec, por = "traer", (f"aguanta el peor caso ({esc['peor caso']} %)" if (esc["peor caso"] or -1) >= 5 else
+                                         f"deja Bs {C.bs(round(g))} por unidad; ojo, el peor caso es {esc['peor caso']} %")
                 else:
-                    rec, por = "esperar", ("el peor caso lo deja en " + f"{esc['peor caso']} %" if (esc["peor caso"] or -1) < 5
+                    rec, por = "esperar", ("el peor caso lo deja en " + f"{esc['peor caso']} %" if (esc["peor caso"] or -1) < 5 and not grande
                                            else "faltan datos: " + ", ".join(faltan))
                 # idea 2 (Santi 12/11): un usado sin usados en Cochabamba no está "en espera": no hay con qué compararlo
                 if rec == "esperar" and cond == "usado" and any("precio local de usados" in x for x in faltan):
@@ -163,9 +165,9 @@ def analizar():
                 fila |= {"recomendacion": "sin datos", "por_que": "faltan: " + ", ".join(faltan)}
             out.append(fila)
     orden = {"traer": 0, "esperar": 1, "no traer": 2, "sin datos": 3}
-    out.sort(key=lambda f: (orden[f["recomendacion"]], -(f.get("margen_pct") or -999)))
+    out.sort(key=lambda f: (orden[f["recomendacion"]], -(f.get("ganancia_bs") or -99999)))
     return {"fecha": HOY.isoformat(), "tc": tc, "supuestos": "pedido de 2 u, courier más barato, aduana 0 %, tax A 7 %, "
-            "precio de venta = 5 % debajo de la mediana local (si no deja 10 % sobre el costo: no traer)", "productos": out}
+            "precio de venta = 5 % debajo de la mediana local (si no deja 10 % sobre el costo ni Bs 700 por unidad: no traer); orden: ganancia por unidad", "productos": out}
 
 
 def texto(a):
@@ -176,7 +178,7 @@ def texto(a):
             continue
         e = f["escenarios_margen_pct"]
         L.append(f"- {f['producto']} ({f['condicion']}): {f['recomendacion'].upper()} · costo Bs {f['costo_bs']:,} ({f['via']}) · "
-                 f"venta sugerida Bs {f['precio_sugerido_bs']:,} · margen {f['margen_pct']} % / recargo {f['recargo_pct']} % · "
+                 f"venta sugerida Bs {f['precio_sugerido_bs']:,} · ganancia Bs {f['ganancia_bs']:,}/u · margen {f['margen_pct']} % / recargo {f['recargo_pct']} % · "
                  f"peor caso {e['peor caso']} % · {f['por_que']}".replace(",", "."))
     return "\n".join(L)
 
@@ -185,14 +187,14 @@ def md(a):
     L = [f"# Análisis del Analista ({a['fecha']})", "", f"Dólar {a['tc']} · {a['supuestos']}.",
          "Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: margen si el dólar sube 3 %, el courier cobra 20 % más, "
          "el precio local baja 10 % o todo junto.", "",
-         "| Producto | Cond. | Costo Bs/u | Venta sugerida | Margen | Recargo | Dólar +3 % | Courier +20 % | Local −10 % | Peor caso | Recomendación | Falta |",
-         "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+         "| Producto | Cond. | Costo Bs/u | Venta sugerida | Ganancia Bs/u | Margen | Recargo | Dólar +3 % | Courier +20 % | Local −10 % | Peor caso | Recomendación | Falta |",
+         "|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for f in a["productos"]:
         if f["recomendacion"] == "sin datos":
-            L.append(f"| {f['producto']} | {f['condicion']} | — | — | — | — | — | — | — | — | sin datos | {', '.join(f['faltan'])} |")
+            L.append(f"| {f['producto']} | {f['condicion']} | — | — | — | — | — | — | — | — | — | sin datos | {', '.join(f['faltan'])} |")
             continue
         e = f["escenarios_margen_pct"]
-        L.append(f"| {f['producto']} | {f['condicion']} | {C.bs(f['costo_bs'])} | {C.bs(f['precio_sugerido_bs'])} | {f['margen_pct']} % | "
+        L.append(f"| {f['producto']} | {f['condicion']} | {C.bs(f['costo_bs'])} | {C.bs(f['precio_sugerido_bs'])} | {C.bs(f['ganancia_bs'])} | {f['margen_pct']} % | "
                  f"{f['recargo_pct']} % | {e['dólar +3 %']} % | {e['courier +20 %']} % | {e['local −10 %']} % | {e['peor caso']} % | "
                  f"**{f['recomendacion']}** ({f['por_que']}) | {', '.join(f['faltan']) or '—'} |")
     return "\n".join(L) + "\n"
@@ -252,12 +254,12 @@ def stock_real(a):
 
 
 def segundo_pedido(a):
-    """Los 3 mejores candidatos nuevos para el segundo pedido (sin el 7700X, que ya es el primero), por margen del peor caso."""
+    """Los 3 mejores candidatos nuevos para el segundo pedido (sin el 7700X, que ya es el primero), por ganancia por unidad (Santi 01/01)."""
     c = [f for f in a["productos"] if f["condicion"] == "nuevo" and f["recomendacion"] in ("traer", "esperar")
-         and not f["producto"].startswith("Ryzen 7 7700X") and (f["escenarios_margen_pct"]["peor caso"] or -1) >= 5]
-    c.sort(key=lambda f: -(f["escenarios_margen_pct"]["peor caso"] or -999))
+         and not f["producto"].startswith("Ryzen 7 7700X") and ((f["escenarios_margen_pct"]["peor caso"] or -1) >= 5 or f["ganancia_bs"] >= C.GANANCIA_GRANDE)]
+    c.sort(key=lambda f: -f["ganancia_bs"])
     L = ["", "## Segundo pedido: 3 mejores candidatos (ana-2, ana-4)", "",
-         "Solo nuevos, sin el 7700X (ya comprado), ordenados por margen en el peor caso. La decisión es de Santi; nada se compra ni se ofrece.", "",
+         "Solo nuevos, sin el 7700X (ya comprado), ordenados por ganancia por unidad. La decisión es de Santi; nada se compra ni se ofrece.", "",
          "| # | Producto | Costo Bs/u | Plata para 2 u (Bs / USD) | Venta sugerida | Ganancia/u | Margen | Peor caso | Estado |", "|---|---|---|---|---|---|---|---|---|"]
     for i, f in enumerate(c[:3], 1):
         est = "traer" if f["recomendacion"] == "traer" else "esperar: " + ", ".join(f["faltan"] or [f["por_que"]])

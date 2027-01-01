@@ -18,7 +18,7 @@ Cazador (courier más barato, dólar USDT, venta 5 % debajo de la mediana local)
     python3 candidatos.py --ebay --proponer   # además, propone a Santi (ideas.csv) los mejores, como máximo 3
     python3 candidatos.py --importar-notas # una sola vez: pasa a mercado.csv los precios que estaban en notas
 
-Se propone un producto solo si: margen ≥ 20 %, peor caso ≥ 5 %, al menos 2 tiendas con precio en 45 días, no está en
+Se propone un producto solo si: margen ≥ 20 % y peor caso ≥ 5 %, o ≥ Bs 700 por unidad (Santi 01/01/2027); al menos 2 tiendas con precio en 45 días, no está en
 vigilar.csv y no se propuso en los últimos 14 días. Agregarlo a la lista lo decide Santi (como el 9600X).
 """
 import csv
@@ -37,6 +37,8 @@ for _s in (sys.stdout, sys.stderr):
 
 DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, DIR)
+import comparar as C  # noqa: E402
+
 ARCH = os.path.join(DIR, "mercado.csv")
 COLS = ["fecha", "producto", "categoria", "precio_bs", "moneda", "precio_original", "estado", "tienda", "canal", "en_stock", "notas"]
 DIAS = 45
@@ -160,7 +162,7 @@ def juntar():
 
 
 def con_ebay(cands, maximo=15):
-    import cazador as Z
+    import cazador as Z  # noqa: E402
     import ebay
     ebay.cargar_claves()
     tok = ebay.token()
@@ -185,7 +187,7 @@ def proponer(cands):
     ideas = leer("ideas.csv")
     hace14 = (HOY - timedelta(days=14)).isoformat()
     ya = {i["idea"] for i in ideas if i["fecha"] >= hace14}
-    buenos = [x for x in cands if (x.get("margen") or 0) >= 20 and (x.get("peor") or -99) >= 5 and len(x["tiendas"]) >= 2
+    buenos = [x for x in cands if (((x.get("margen") or 0) >= 20 and (x.get("peor") or -99) >= 5) or x.get("venta_bs", 0) - x.get("costo_bs", 0) >= C.GANANCIA_GRANDE) and len(x["tiendas"]) >= 2
               and not any(x["producto"] in i for i in ya)]
     buenos.sort(key=lambda x: (-(x["peor"]), -len(x["tiendas"])))
     hora = datetime.now(ZoneInfo("America/La_Paz")).strftime("%H:%M")
