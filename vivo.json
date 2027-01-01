@@ -5,7 +5,7 @@
   "desde": "13:49",
   "fecha": "2027-01-01"
  },
- "actualizado": "2027-01-01 14:15",
+ "actualizado": "2027-01-01 14:16",
  "agentes": {
   "wa": {
    "estado": "terminó",
@@ -18,9 +18,9 @@
    "hora": "14:15"
   },
   "pedidos": {
-   "estado": "trabajando",
-   "texto": "Revisar pedidos y plazos",
-   "hora": "14:15"
+   "estado": "terminó",
+   "texto": "Sin guías por rastrear; kits: reclamo vence el 09/01",
+   "hora": "14:16"
   }
  }
 }
