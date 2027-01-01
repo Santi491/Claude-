@@ -21,9 +21,9 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15% o ≥ Bs 
 | Ryzen 7 7700X | [223.98](https://www.ebay.com/itm/267042355650) | 2.882 (B 1 kg) | 2.882 (B 2 kg) | 3.000 | 118 (4%) | 118 (4%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | [485.69](https://www.ebay.com/itm/227659515232) | 6.025 (B 1 kg) | 5.929 (B 1 kg) | 5.800 | -225 (-4%) | -129 (-2%) | no conviene |
 | Ryzen 5 7500F | [135.60](https://www.ebay.com/itm/178171158022) | 1.821 (B 1 kg) | 1.821 (B 2 kg) | 1.749 | -71 (-4%) | -71 (-4%) | no conviene |
-| SSD NVMe 2TB | [206.99](https://www.ebay.com/itm/227686534166) | 2.678 (B 1 kg) | 2.582 (B 1 kg) | 2.500 | -178 (-7%) | -82 (-3%) | no conviene |
 | Ryzen 9 9950X | [489.99](https://www.ebay.com/itm/800893981003) | 6.077 (B 1 kg) | 6.077 (B 2 kg) | 5.580 | -497 (-9%) | -497 (-9%) | no conviene |
 | RAM DDR4 32GB (2x16) 3200 | [174.00](https://www.ebay.com/itm/204739630854) | 2.282 (B 1 kg) | 2.186 (B 1 kg) | 2.000 | -282 (-14%) | -186 (-9%) | no conviene |
+| SSD NVMe 2TB | [229.99](https://www.ebay.com/itm/920266151425) | 2.954 (B 1 kg) | 2.858 (B 1 kg) | 2.500 | -454 (-18%) | -358 (-14%) | no conviene |
 | SSD NVMe 1TB | [117.00](https://www.ebay.com/itm/287787947056) | 1.597 (B 1 kg) | 1.501 (B 1 kg) | 1.100 | -497 (-45%) | -401 (-36%) | no conviene |
 | Ryzen 5 5600X | [182.99](https://www.ebay.com/itm/298557022128) | 2.472 (A) | 2.438 (B 2.5 kg) | 1.699 | -773 (-45%) | -739 (-43%) | no conviene |
 | Ryzen 7 5700G | [283.32](https://www.ebay.com/itm/336521333336) | 3.691 (B 1.5 kg) | 3.643 (B 2.5 kg) | 2.350 | -1.341 (-57%) | -1.293 (-55%) | no conviene |
@@ -54,7 +54,7 @@ Estado sobre el **mejor precio local** y pedido de 2: conviene ≥ 15% o ≥ Bs 
 | Ryzen 5 5600X | [132.00](https://www.ebay.com/itm/327535926921) | 1.816 (A) | 1.816 (A) | 1.699 | -117 (-7%) | -117 (-7%) | no conviene |
 | Corsair Vengeance RGB DDR5 32GB (2x16) 5600 | [399.99](https://www.ebay.com/itm/377716263647) | 4.996 (B 1 kg) | 4.900 (B 1 kg) | 4.500 | -496 (-11%) | -400 (-9%) | no conviene |
 | RAM DDR4 32GB (2x16) 3200 | [186.85](https://www.ebay.com/itm/128263443296) | 2.436 (B 1 kg) | 2.340 (B 1 kg) | 2.000 | -436 (-22%) | -340 (-17%) | no conviene |
-| SSD NVMe 1TB | [96.90](https://www.ebay.com/itm/227680139298) | 1.356 (B 1 kg) | 1.260 (B 1 kg) | 1.100 | -256 (-23%) | -160 (-15%) | no conviene |
+| SSD NVMe 1TB | [97.99](https://www.ebay.com/itm/397554599239) | 1.369 (B 1 kg) | 1.273 (B 1 kg) | 1.100 | -269 (-24%) | -173 (-16%) | no conviene |
 | Ryzen 5 5600G | [149.99](https://www.ebay.com/itm/377772300463) | 2.048 (A) | 2.042 (B 2.5 kg) | 1.520 | -528 (-35%) | -522 (-34%) | no conviene |
 | RAM DDR4 16GB (2x8) 3200 | [85.06](https://www.ebay.com/itm/860279421852) | 1.207 (A) | 1.118 (B 1 kg) | 540 | -667 (-124%) | -578 (-107%) | no conviene |
 
@@ -320,6 +320,7 @@ eBay nuevo: USD 117.00 con envío en EE.UU. (eBay API; vendedor moiace_29 100.0%
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
 | Marketplace Cochabamba (particular) | "Disco duro m2 NVMe 1 tb" marca y estado sin dato; Cochabamba | 1.100 | -497 (-45%) | 2026-10-28 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 1.200 | -397 (-33%) | 2027-01-01 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/1412645017712543/) | nuevo (antes Bs 1.730; marca sin dato) | 1.230 | -367 (-30%) | 2026-10-17 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 1.230 | -367 (-30%) | 2026-12-25 |
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb) | estado sin dato; Cochabamba (3520 MB/s) | 1.250 | -347 (-28%) | 2026-11-09 |
@@ -440,44 +441,46 @@ eBay nuevo: USD 117.00 con envío en EE.UU. (eBay API; vendedor moiace_29 100.0%
 | Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 3.300 | 1.703 (52%) | 2026-12-24 |
 
 ### SSD NVMe 2TB
-eBay nuevo: USD 206.99 con envío en EE.UU. (eBay API; vendedor chrisbris15 99.6%; New Western Digital WD M.2 2280 Green SN350 2TB PCIe Gen3 x4, 2027-01-01). Costo puesto: **Bs 2.678**/u en pedido de 2, **Bs 2.582**/u en pedido de 4.
+eBay nuevo: USD 229.99 con envío en EE.UU. (eBay API; vendedor yukiiiw 99.8%; Fikwot FX910 2TB SSD M.2 2280 NVMe PCIe 4.0 Internal Solid S, 2027-01-01). Costo puesto: **Bs 2.954**/u en pedido de 2, **Bs 2.858**/u en pedido de 4.
 
 | Vendedor en Cochabamba | Estado | Precio Bs | Ganancia por u (2 u) | Fecha |
 |---|---|---|---|---|
-| Marketplace Cochabamba (particular) | nuevo | 2.500 | -178 (-7%) | 2026-12-17 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 2.500 | -178 (-7%) | 2026-12-21 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=SSD%20NVMe%202TB) | SanDisk 2TB 'recién llegadas' (interfaz sin confirmar); 3.100 a 3.550 | 3.100 | 422 (14%) | 2026-10-30 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 3.100 | 422 (14%) | 2026-12-23 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 3.500 | 822 (23%) | 2026-12-23 |
-| La Baticueva-Tec (WhatsApp) | nuevo/no indica | 3.747 | 1.069 (29%) | 2026-12-28 |
-| Punto Tecnológico (WhatsApp) | sin dato | 3.800 | 1.122 (30%) | 2026-11-04 |
-| Punto Tecnológico (WhatsApp) | nuevo | 3.800 | 1.122 (30%) | 2026-11-04 |
-| Tienda Supermall (Marketplace) (WhatsApp) | nuevo | 3.860 | 1.182 (31%) | 2026-11-20 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 3.860 | 1.182 (31%) | 2026-12-01 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 3.860 | 1.182 (31%) | 2026-12-08 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 3.860 | 1.182 (31%) | 2026-12-16 |
-| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | stock bajo (web; Apacer M.2 2TB 7400 MB/s) | 4.060 | 1.382 (34%) | 2026-10-12 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?q=nvme) | nuevo/no indica | 4.086 | 1.408 (34%) | 2026-12-22 |
-| Cyrex Store (WhatsApp) | nuevo | 4.088 | 1.410 (34%) | 2026-11-13 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?q=nvme) | nuevo/no indica | 4.104 | 1.426 (35%) | 2026-12-28 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 4.106 | 1.427 (35%) | 2026-12-16 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 4.119 | 1.441 (35%) | 2026-11-12 |
-| Microworld (WhatsApp) | nuevo | 4.147 | 1.469 (35%) | 2026-11-13 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 4.154 | 1.476 (36%) | 2026-11-25 |
-| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 4.185 | 1.507 (36%) | 2026-12-07 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%202tb) | nuevo/sin dato | 4.260 | 1.582 (37%) | 2026-11-26 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 4.260 | 1.582 (37%) | 2026-12-28 |
-| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | disponible (web; Hiksemi Futurex M.2 2TB) | 4.560 | 1.882 (41%) | 2026-10-12 |
-| ELVYCOMP (WhatsApp) | nuevo/sellado sin confirmar | 4.880 | 2.202 (45%) | 2026-11-10 |
-| ELVYCOMP (WhatsApp) | nuevo/sellado | 4.880 | 2.202 (45%) | 2026-11-10 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%202tb) | sellado | 5.050 | 2.372 (47%) | 2026-11-26 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%202tb) | nuevo/sin dato | 5.500 | 2.822 (51%) | 2026-11-20 |
-| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/990545207331112/) | nuevo/sin dato | 5.500 | 2.822 (51%) | 2026-11-27 |
-| Punto Tecnológico (WhatsApp) | nuevo | 5.860 | 3.182 (54%) | 2026-11-12 |
-| Punto Tecnológico / Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | nuevo | 5.860 | 3.182 (54%) | 2026-11-12 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 5.860 | 3.182 (54%) | 2026-11-18 |
-| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 5.860 | 3.182 (54%) | 2026-11-24 |
-| Infobest (WhatsApp) | nuevo | 6.700 | 4.022 (60%) | 2026-12-18 |
+| Marketplace Cochabamba (particular) | nuevo | 2.500 | -454 (-18%) | 2026-12-17 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 2.500 | -454 (-18%) | 2026-12-21 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=SSD%20NVMe%202TB) | SanDisk 2TB 'recién llegadas' (interfaz sin confirmar); 3.100 a 3.550 | 3.100 | 146 (5%) | 2026-10-30 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 3.100 | 146 (5%) | 2026-12-23 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 3.100 | 146 (5%) | 2027-01-01 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 3.500 | 546 (16%) | 2026-12-23 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%201tb%202tb&daysSinceListed=30) | nuevo/sin dato | 3.500 | 546 (16%) | 2027-01-01 |
+| La Baticueva-Tec (WhatsApp) | nuevo/no indica | 3.747 | 793 (21%) | 2026-12-28 |
+| Punto Tecnológico (WhatsApp) | sin dato | 3.800 | 846 (22%) | 2026-11-04 |
+| Punto Tecnológico (WhatsApp) | nuevo | 3.800 | 846 (22%) | 2026-11-04 |
+| Tienda Supermall (Marketplace) (WhatsApp) | nuevo | 3.860 | 906 (23%) | 2026-11-20 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 3.860 | 906 (23%) | 2026-12-01 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 3.860 | 906 (23%) | 2026-12-08 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/memoria-ram) | nuevo | 3.860 | 906 (23%) | 2026-12-16 |
+| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | stock bajo (web; Apacer M.2 2TB 7400 MB/s) | 4.060 | 1.106 (27%) | 2026-10-12 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?q=nvme) | nuevo/no indica | 4.086 | 1.132 (28%) | 2026-12-22 |
+| Cyrex Store (WhatsApp) | nuevo | 4.088 | 1.134 (28%) | 2026-11-13 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?q=nvme) | nuevo/no indica | 4.104 | 1.149 (28%) | 2026-12-28 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 4.106 | 1.151 (28%) | 2026-12-16 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 4.119 | 1.165 (28%) | 2026-11-12 |
+| Microworld (WhatsApp) | nuevo | 4.147 | 1.193 (29%) | 2026-11-13 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 4.154 | 1.199 (29%) | 2026-11-25 |
+| Cyrex Store (web) · [ver](https://cyrexstore.com/tienda?category=almacenamiento) | nuevo/no indica | 4.185 | 1.231 (29%) | 2026-12-07 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%202tb) | nuevo/sin dato | 4.260 | 1.306 (31%) | 2026-11-26 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 4.260 | 1.306 (31%) | 2026-12-28 |
+| Punto Tecnológico · Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | disponible (web; Hiksemi Futurex M.2 2TB) | 4.560 | 1.606 (35%) | 2026-10-12 |
+| ELVYCOMP (WhatsApp) | nuevo/sellado sin confirmar | 4.880 | 1.926 (39%) | 2026-11-10 |
+| ELVYCOMP (WhatsApp) | nuevo/sellado | 4.880 | 1.926 (39%) | 2026-11-10 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%202tb) | sellado | 5.050 | 2.096 (41%) | 2026-11-26 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/cochabamba/search?query=ssd%20nvme%202tb) | nuevo/sin dato | 5.500 | 2.546 (46%) | 2026-11-20 |
+| Marketplace Cochabamba (particular) · [ver](https://www.facebook.com/marketplace/item/990545207331112/) | nuevo/sin dato | 5.500 | 2.546 (46%) | 2026-11-27 |
+| Punto Tecnológico (WhatsApp) | nuevo | 5.860 | 2.906 (50%) | 2026-11-12 |
+| Punto Tecnológico / Supermall (web) · [ver](https://www.puntotecnologic.com/categories/disco-solido) | nuevo | 5.860 | 2.906 (50%) | 2026-11-12 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 5.860 | 2.906 (50%) | 2026-11-18 |
+| Punto Tecnológico / Supermall (web) · [ver](https://puntotecnologic.com/categories/disco-solido) | nuevo | 5.860 | 2.906 (50%) | 2026-11-24 |
+| Infobest (WhatsApp) | nuevo | 6.700 | 3.746 (56%) | 2026-12-18 |
 
 ### Ryzen 7 7700X
 eBay nuevo: USD 223.98 con envío en EE.UU. (eBay API; vendedor asusparts2022 99.9%; AMD Ryzen 7 7700X - Zen 4 8-Core 4.5 GHz - Socket AM5 - 105W, 2027-01-01). Costo puesto: **Bs 2.882**/u en pedido de 2, **Bs 2.882**/u en pedido de 4.
