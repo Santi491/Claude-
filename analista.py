@@ -135,13 +135,14 @@ def analizar():
                 costo, via, partes = costo_completo(of, peso, 2, tc)
                 mejor = statistics.median(num(f["precio_bs"]) for f in loc)  # referencia local = mediana de los válidos
                 # precio de mercado: 5 % debajo de la mediana local; si no deja ni 10 % sobre el costo, no se trae
-                venta = math.floor(mejor * 0.95 / 10) * 10
+                real = C.venta_real(prod) if cond == "nuevo" else None
+                venta = C.precio_venta(mejor, real)
                 g = venta - costo
                 esc = {}
                 for nombre, (dx, cx, lx) in {"dólar +3 %": (1.03, 1, 1), "courier +20 %": (1, 1.2, 1),
                                              "local −10 %": (1, 1, 0.9), "peor caso": (1.03, 1.2, 0.9)}.items():
                     c2, _, _ = costo_completo(of, peso, 2, tc * dx, courier_x=cx)
-                    v2 = math.floor(mejor * lx * 0.95 / 10) * 10
+                    v2 = C.precio_venta(mejor, real, lx)
                     esc[nombre] = round((v2 - c2) / v2 * 100, 1) if v2 else None
                 margen = g / venta
                 grande = g >= C.GANANCIA_GRANDE   # Santi 01/01: no solo el porcentaje, también la plata que deja cada unidad
@@ -158,7 +159,7 @@ def analizar():
                     rec, por = "sin datos", "sin oferta local de usados: en Cochabamba no hay usados para comparar"
                 fila |= {"ebay_usd": partes["ebay_usd"], "courier_usd": partes["courier_usd"], "via": via, "tc": tc,
                          "costo_bs": round(costo), "mejor_local_bs": round(mejor), "precios_locales": len(loc),
-                         "precio_sugerido_bs": venta, "ganancia_bs": round(g), "margen_pct": round(margen * 100, 1),
+                         "precio_sugerido_bs": venta, "venta_real_bs": real, "ganancia_bs": round(g), "margen_pct": round(margen * 100, 1),
                          "recargo_pct": round(g / costo * 100, 1), "escenarios_margen_pct": esc,
                          "recomendacion": rec, "por_que": por, "link_ebay": of.get("link", "")}
             else:
@@ -167,7 +168,7 @@ def analizar():
     orden = {"traer": 0, "esperar": 1, "no traer": 2, "sin datos": 3}
     out.sort(key=lambda f: (orden[f["recomendacion"]], -(f.get("ganancia_bs") or -99999)))
     return {"fecha": HOY.isoformat(), "tc": tc, "supuestos": "pedido de 2 u, courier más barato, aduana 0 %, tax A 7 %, "
-            "precio de venta = 5 % debajo de la mediana local (si no deja 10 % sobre el costo ni Bs 700 por unidad: no traer); orden: ganancia por unidad", "productos": out}
+            "precio de venta = 5 % debajo de la mediana local, o nuestro precio real de venta de los últimos 90 días si es menor (si no deja 10 % sobre el costo ni Bs 700 por unidad: no traer); orden: ganancia por unidad", "productos": out}
 
 
 def texto(a):

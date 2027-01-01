@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 14:22",
+ "generado": "2027-01-01 15:14",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -925,7 +925,7 @@
    "margen": 32.2,
    "peor": 20.1,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/880212226894",
    "courier_usd": 16.0,
    "tc": 12.01,
@@ -943,7 +943,7 @@
    "margen": 23.1,
    "peor": 9.4,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/397554599239",
    "courier_usd": 16.0,
    "tc": 12.01,
@@ -961,7 +961,7 @@
    "margen": 20.1,
    "peor": 5.1,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/860279421852",
    "courier_usd": 15.45,
    "tc": 12.01,
@@ -979,7 +979,7 @@
    "margen": 20.0,
    "peor": 7.3,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/267884005650",
    "courier_usd": 16.0,
    "tc": 12.01,
@@ -997,30 +997,12 @@
    "margen": 18.2,
    "peor": 5.9,
    "recomendacion": "esperar",
-   "por_que": "faltan datos: precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "https://www.ebay.com/itm/168947001573",
    "courier_usd": 16.0,
    "tc": 12.01,
    "ganancia_bs": 1594,
    "precios_locales": 7,
-   "via": "B 1 kg"
-  },
-  {
-   "producto": "Ryzen 7 7700X",
-   "condicion": "nuevo",
-   "ebay_usd": 223.98,
-   "costo_bs": 2882,
-   "local_bs": 3674,
-   "sugerido_bs": 3480,
-   "margen": 17.2,
-   "peor": 4.2,
-   "recomendacion": "esperar",
-   "por_que": "el peor caso lo deja en 4.2 %",
-   "link": "https://www.ebay.com/itm/267042355650",
-   "courier_usd": 16.0,
-   "tc": 12.01,
-   "ganancia_bs": 598,
-   "precios_locales": 21,
    "via": "B 1 kg"
   },
   {
@@ -1429,7 +1411,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1465,7 +1447,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio local de usados (se comparÃ³ con nuevos), precio local",
+   "por_que": "faltan: precio local de usados (se comparó con nuevos), precio local",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1483,7 +1465,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1501,7 +1483,7 @@
    "margen": null,
    "peor": null,
    "recomendacion": "sin datos",
-   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 dÃ­as) de al menos 2 tiendas distintas",
+   "por_que": "faltan: precio de eBay nuevo, precios recientes (14 días) de al menos 2 tiendas distintas",
    "link": "",
    "courier_usd": null,
    "tc": null,
@@ -1582,21 +1564,21 @@
    "via": "B 1 kg"
   },
   {
-   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+   "producto": "Ryzen 7 7700X",
    "condicion": "nuevo",
-   "ebay_usd": 485.69,
-   "costo_bs": 6025,
-   "local_bs": 6680,
-   "sugerido_bs": 6340,
-   "margen": 5.0,
-   "peor": -9.4,
+   "ebay_usd": 223.98,
+   "costo_bs": 2882,
+   "local_bs": 3674,
+   "sugerido_bs": 3000,
+   "margen": 3.9,
+   "peor": -11.4,
    "recomendacion": "no traer",
-   "por_que": "margen 5% con el precio sugerido",
-   "link": "https://www.ebay.com/itm/227659515232",
+   "por_que": "margen 4% con el precio sugerido",
+   "link": "https://www.ebay.com/itm/267042355650",
    "courier_usd": 16.0,
    "tc": 12.01,
-   "ganancia_bs": 315,
-   "precios_locales": 6,
+   "ganancia_bs": 118,
+   "precios_locales": 21,
    "via": "B 1 kg"
   },
   {
@@ -1651,6 +1633,24 @@
    "tc": 12.01,
    "ganancia_bs": -32,
    "precios_locales": 25,
+   "via": "B 1 kg"
+  },
+  {
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+   "condicion": "nuevo",
+   "ebay_usd": 485.69,
+   "costo_bs": 6025,
+   "local_bs": 6680,
+   "sugerido_bs": 5850,
+   "margen": -3.0,
+   "peor": -18.7,
+   "recomendacion": "no traer",
+   "por_que": "margen -3% con el precio sugerido",
+   "link": "https://www.ebay.com/itm/227659515232",
+   "courier_usd": 16.0,
+   "tc": 12.01,
+   "ganancia_bs": -175,
+   "precios_locales": 6,
    "via": "B 1 kg"
   },
   {
@@ -1865,11 +1865,11 @@
    },
    {
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
-    "tope_usd": 515,
+    "tope_usd": 412,
     "mediana_bs": 7460,
     "hoy_usd": 485.69,
     "link": "https://www.ebay.com/itm/227659515232",
-    "bajo_tope": true
+    "bajo_tope": false
    },
    {
     "producto": "RAM DDR4 16GB (2x8) 3200",
@@ -1897,7 +1897,7 @@
    },
    {
     "producto": "Ryzen 7 7700X",
-    "tope_usd": 220,
+    "tope_usd": 196,
     "mediana_bs": 3518,
     "hoy_usd": 223.98,
     "link": "https://www.ebay.com/itm/267042355650",
@@ -2393,7 +2393,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 14,
+   "acciones": 15,
    "serie": [
     2,
     1,
@@ -2401,10 +2401,10 @@
     0,
     0,
     3,
-    5
+    6
    ],
-   "ultima": "Fin de ronda 01/01: controlado (verificar sin errores; coma corregida en necesidades.csv), tarea para WhatsApp (2 tiendas sin contestar), necesidad por el cruce de tareas de las 13:48 y 3 recomendaciones; aviso de fin de",
-   "cuando": "2027-01-01 14:22"
+   "ultima": "Ventas con id, unidades y ciudad; corregido el cobro del kit (5.850, la comisión se resta aparte: cuenta Bs 6.273); los topes, el análisis y las alertas usan nuestro precio real de venta (tope del kit Corsair 6000: USD 5",
+   "cuando": "2027-01-01 15:14"
   },
   {
    "agente": "wa",
@@ -2763,7 +2763,7 @@
   {
    "parte": "manana",
    "nombre": "PC · ronda 10:30",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "10:30"
   },
   {
@@ -2800,7 +2800,10 @@
    "pedido_id": "real-1",
    "estado": "vendida",
    "cobrado_bs": 9000.0,
-   "comision_bs": 0.0
+   "comision_bs": 0.0,
+   "ref": "v1",
+   "unidades": "R1-1 R1-2 R1-3",
+   "ciudad": "Cochabamba"
   },
   {
    "fecha": "2026-11-29",
@@ -2811,7 +2814,10 @@
    "pedido_id": "real-2",
    "estado": "vendida",
    "cobrado_bs": 3000.0,
-   "comision_bs": 0.0
+   "comision_bs": 0.0,
+   "ref": "v2",
+   "unidades": "R2-1",
+   "ciudad": "Cochabamba"
   },
   {
    "fecha": "2026-12-31",
@@ -2821,8 +2827,11 @@
    "canal": "Conocido",
    "pedido_id": "real-4",
    "estado": "vendida",
-   "cobrado_bs": 5800.0,
-   "comision_bs": 50.0
+   "cobrado_bs": 5850.0,
+   "comision_bs": 50.0,
+   "ref": "v3",
+   "unidades": "R4-1",
+   "ciudad": "Santa Cruz"
   }
  ],
  "demanda_serie": {
@@ -13251,6 +13260,16 @@
    "vence": "",
    "estado": "abierta",
    "cerrado": ""
+  },
+  {
+   "id": "168",
+   "fecha": "2027-01-01",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "Santi aprobó la app completa (36 ideas y 8 mejoras) y solo él la usa. Entrega 1 en marcha: repositorio privado, unidades con código, venta completa, cobros, pagos y copias. cobrado_bs en ventas.csv es lo que pagó el cliente sin restar la comisión: el kit se corrigió a 5.850 porque los 50 se restaban dos veces (la cuenta quedó en Bs 6.273).",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
@@ -17544,11 +17563,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2027-01-01 13:48",
+  "ultima_ronda": "2027-01-01 14:23",
   "ultima_ronda_quien": "pc",
-  "oficina_publicada": "2027-01-01 14:20",
+  "oficina_publicada": "2027-01-01 14:22",
   "armado_por": "una ronda o sesión",
-  "armado": "2027-01-01 14:22"
+  "armado": "2027-01-01 15:14"
  },
  "clientes": [
   {
@@ -24101,182 +24120,208 @@
    "cat": "CPU",
    "peso_g": 450.0,
    "mediana_bs": null,
-   "tope_usd": null
+   "tope_usd": null,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 7 5700X3D",
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": null,
-   "tope_usd": null
+   "tope_usd": null,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 5 7600",
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 2855,
-   "tope_usd": 175
+   "tope_usd": 175,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 7 7800X3D",
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 5813,
-   "tope_usd": 385
+   "tope_usd": 385,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 9 9950X",
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 6150,
-   "tope_usd": 411
+   "tope_usd": 411,
+   "venta_real_bs": null
   },
   {
    "producto": "Intel Core i5-12400F",
    "cat": "CPU",
    "peso_g": 250.0,
    "mediana_bs": 2132,
-   "tope_usd": 126
+   "tope_usd": 126,
+   "venta_real_bs": null
   },
   {
    "producto": "Intel Core i5-13400",
    "cat": "CPU",
    "peso_g": 300.0,
    "mediana_bs": 2510,
-   "tope_usd": 152
+   "tope_usd": 152,
+   "venta_real_bs": null
   },
   {
    "producto": "Intel Core i5-14400F",
    "cat": "CPU",
    "peso_g": 250.0,
    "mediana_bs": 2259,
-   "tope_usd": 135
+   "tope_usd": 135,
+   "venta_real_bs": null
   },
   {
    "producto": "Intel Core Ultra 7 265K",
    "cat": "CPU",
    "peso_g": 300.0,
    "mediana_bs": 4380,
-   "tope_usd": 278
+   "tope_usd": 278,
+   "venta_real_bs": null
   },
   {
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 5600",
    "cat": "RAM",
    "peso_g": 150.0,
    "mediana_bs": 7500,
-   "tope_usd": 518
+   "tope_usd": 518,
+   "venta_real_bs": null
   },
   {
    "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
    "cat": "RAM",
    "peso_g": 150.0,
    "mediana_bs": 7460,
-   "tope_usd": 515
+   "tope_usd": 412,
+   "venta_real_bs": 5850.0
   },
   {
    "producto": "RAM DDR4 16GB (2x8) 3200",
    "cat": "RAM",
    "peso_g": 120.0,
    "mediana_bs": 1500,
-   "tope_usd": 84
+   "tope_usd": 84,
+   "venta_real_bs": null
   },
   {
    "producto": "SSD NVMe 1TB",
    "cat": "SSD",
    "peso_g": 80.0,
    "mediana_bs": 1906,
-   "tope_usd": 112
+   "tope_usd": 112,
+   "venta_real_bs": null
   },
   {
    "producto": "SSD NVMe 2TB",
    "cat": "SSD",
    "peso_g": 80.0,
    "mediana_bs": 4095,
-   "tope_usd": 259
+   "tope_usd": 259,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 7 7700X",
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 3518,
-   "tope_usd": 220
+   "tope_usd": 196,
+   "venta_real_bs": 3000.0
   },
   {
    "producto": "Ryzen 5 7500F",
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 1766,
-   "tope_usd": 102
+   "tope_usd": 102,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 5 9600X",
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 2844,
-   "tope_usd": 175
+   "tope_usd": 175,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 5 7600X",
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 2671,
-   "tope_usd": 163
+   "tope_usd": 163,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 9 9950X3D",
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 9565,
-   "tope_usd": 681
+   "tope_usd": 681,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 7 5800X3D",
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 4955,
-   "tope_usd": 317
+   "tope_usd": 317,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 7 5800XT",
    "cat": "CPU",
    "peso_g": 800.0,
    "mediana_bs": 3392,
-   "tope_usd": 203
+   "tope_usd": 203,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 7 5700X",
    "cat": "CPU",
    "peso_g": 350.0,
    "mediana_bs": 2605,
-   "tope_usd": 158
+   "tope_usd": 158,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 5 5600X",
    "cat": "CPU",
    "peso_g": 450.0,
    "mediana_bs": 2082,
-   "tope_usd": 120
+   "tope_usd": 120,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 5 5600G",
    "cat": "CPU",
    "peso_g": 450.0,
    "mediana_bs": 2165,
-   "tope_usd": 126
+   "tope_usd": 126,
+   "venta_real_bs": null
   },
   {
    "producto": "Ryzen 7 5700G",
    "cat": "CPU",
    "peso_g": 450.0,
    "mediana_bs": 2625,
-   "tope_usd": 155
+   "tope_usd": 155,
+   "venta_real_bs": null
   },
   {
    "producto": "RAM DDR4 32GB (2x16) 3200",
    "cat": "RAM",
    "peso_g": 120.0,
    "mediana_bs": 2600,
-   "tope_usd": 158
+   "tope_usd": 158,
+   "venta_real_bs": null
   }
  ],
  "historial": {
@@ -39815,6 +39860,13 @@
    "resumen": "01/01 Santi: en los análisis cuenta la ganancia en Bs por unidad además del %. Desde Bs 700 por unidad, un producto caro se toma aunque el % sea bajo (se puede cambiar). Comisión con su familiar: Bs 50 para el que vende cosas del otro. No quiere pagar la cuenta de Apple: firma la app cada semana.",
    "vence": "",
    "fecha": "2027-01-01"
+  },
+  {
+   "id": "168",
+   "tipo": "dato",
+   "resumen": "Santi aprobó la app completa (36 ideas y 8 mejoras) y solo él la usa. Entrega 1 en marcha: repositorio privado, unidades con código, venta completa, cobros, pagos y copias. cobrado_bs en ventas.csv es lo que pagó el cliente sin restar la comisión: el kit se corrigió a 5.850 porque los 50 se restaban dos veces (la cuenta quedó en Bs 6.273).",
+   "vence": "",
+   "fecha": "2027-01-01"
   }
  ],
  "chat": [
@@ -41114,7 +41166,7 @@
   {
    "fecha": "2027-01-01",
    "nube": "ok",
-   "manana": "en curso",
+   "manana": "ok",
    "pc": "pendiente",
    "gerente": "ok"
   }
@@ -41252,7 +41304,7 @@
  ],
  "capital": {
   "base": 19968,
-  "cuenta": 6223,
+  "cuenta": 6273,
   "cuenta_desde": "2026-12-14 11:30",
   "en_camino": [
    {
@@ -41270,7 +41322,7 @@
     "bs": 4550
    }
   ],
-  "hoy": 20736,
+  "hoy": 20786,
   "invertido_acumulado": 30115,
   "proyeccion": [
    {
@@ -41280,9 +41332,9 @@
     "costo": 9963,
     "courier_est": 0,
     "mejor": 6680,
-    "peor": 5706,
+    "peor": 5265,
     "fuente_mejor": "la mediana de Cochabamba",
-    "fuente_peor": "5 % bajo la mediana y 10 % menos (venta lenta o a una tienda)",
+    "fuente_peor": "10 % menos que el precio sugerido (venta lenta o a una tienda)",
     "estado": "en camino"
    },
    {
@@ -41298,7 +41350,7 @@
     "estado": "en stock"
    }
   ],
-  "cobrado_acumulado": 17750,
+  "cobrado_acumulado": 17800,
   "movimientos": [
    {
     "fecha": "2026-12-14",

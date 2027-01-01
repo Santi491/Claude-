@@ -1,6 +1,6 @@
 # Análisis del Analista (2027-01-01)
 
-Dólar 12.01 · pedido de 2 u, courier más barato, aduana 0 %, tax A 7 %, precio de venta = 5 % debajo de la mediana local (si no deja 10 % sobre el costo ni Bs 700 por unidad: no traer); orden: ganancia por unidad.
+Dólar 12.01 · pedido de 2 u, courier más barato, aduana 0 %, tax A 7 %, precio de venta = 5 % debajo de la mediana local, o nuestro precio real de venta de los últimos 90 días si es menor (si no deja 10 % sobre el costo ni Bs 700 por unidad: no traer); orden: ganancia por unidad.
 Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: margen si el dólar sube 3 %, el courier cobra 20 % más, el precio local baja 10 % o todo junto.
 
 | Producto | Cond. | Costo Bs/u | Venta sugerida | Ganancia Bs/u | Margen | Recargo | Dólar +3 % | Courier +20 % | Local −10 % | Peor caso | Recomendación | Falta |
@@ -12,7 +12,6 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Ryzen 9 9950X3D | nuevo | 7.146 | 8.740 | 1.594 | 18.2 % | 22.3 % | 15.8 % | 17.8 % | 9.1 % | 5.9 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core Ultra 7 265K | nuevo | 3.193 | 3.990 | 797 | 20.0 % | 24.9 % | 17.6 % | 19.0 % | 11.0 % | 7.3 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core i5-12400F | usado | 1.513 | 2.230 | 717 | 32.2 % | 47.4 % | 30.1 % | 30.4 % | 24.4 % | 20.1 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| Ryzen 7 7700X | nuevo | 2.882 | 3.480 | 598 | 17.2 % | 20.7 % | 14.7 % | 16.1 % | 8.2 % | 4.2 % | **esperar** (el peor caso lo deja en 4.2 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | SSD NVMe 1TB | usado | 1.369 | 1.780 | 411 | 23.1 % | 30.0 % | 20.8 % | 20.9 % | 14.4 % | 9.4 % | **esperar** (faltan datos: precios recientes (14 días) de al menos 2 tiendas distintas) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 5800XT | nuevo | 2.864 | 3.220 | 356 | 11.1 % | 12.4 % | 8.4 % | 9.2 % | 0.9 % | -4.2 % | **esperar** (el peor caso lo deja en -4.2 %) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Intel Core i5-12400F | nuevo | 1.681 | 2.030 | 349 | 17.2 % | 20.7 % | 14.7 % | 15.3 % | 8.1 % | 3.2 % | **esperar** (el peor caso lo deja en 3.2 %) | — |
@@ -22,13 +21,14 @@ Margen = ganancia / precio de venta · Recargo = ganancia / costo. Escenarios: m
 | Intel Core i5-14400F | nuevo | 2.030 | 2.280 | 250 | 11.0 % | 12.3 % | 8.3 % | 9.3 % | 1.0 % | -3.9 % | **esperar** (el peor caso lo deja en -3.9 %) | — |
 | SSD NVMe 1TB | nuevo | 1.597 | 1.800 | 203 | 11.3 % | 12.7 % | 8.6 % | 9.1 % | 1.4 % | -4.0 % | **esperar** (el peor caso lo deja en -4.0 %) | 2 anuncio(s) de particular sin marca o configuración descartado(s), 6 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | Ryzen 7 5800X3D | nuevo | 4.335 | 4.710 | 375 | 8.0 % | 8.6 % | 5.2 % | 7.1 % | -2.3 % | -6.3 % | **no traer** (margen 8% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
-| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | nuevo | 6.025 | 6.340 | 315 | 5.0 % | 5.2 % | 2.1 % | 4.4 % | -5.5 % | -9.4 % | **no traer** (margen 5% con el precio sugerido) | — |
 | RAM DDR4 32GB (2x16) 3200 | nuevo | 2.282 | 2.470 | 188 | 7.6 % | 8.2 % | 4.8 % | 6.1 % | -2.3 % | -7.2 % | **no traer** (margen 8% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 5700X | nuevo | 2.253 | 2.390 | 137 | 5.7 % | 6.1 % | 2.9 % | 4.1 % | -4.8 % | -9.8 % | **no traer** (margen 6% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| Ryzen 7 7700X | nuevo | 2.882 | 3.000 | 118 | 3.9 % | 4.1 % | 1.0 % | 2.6 % | -6.7 % | -11.4 % | **no traer** (margen 4% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 7 5700X | usado | 2.354 | 2.390 | 36 | 1.5 % | 1.5 % | -1.4 % | -0.1 % | -9.5 % | -14.6 % | **no traer** (margen 2% con el precio sugerido) | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 9 9950X | usado | 5.817 | 5.830 | 13 | 0.2 % | 0.2 % | -2.8 % | -0.4 % | -10.8 % | -14.9 % | **no traer** (margen 0% con el precio sugerido) | precio local de usados (se comparó con nuevos), precios recientes (14 días) de al menos 2 tiendas distintas |
 | RAM DDR4 16GB (2x8) 3200 | nuevo | 1.452 | 1.420 | -32 | -2.3 % | -2.2 % | -5.3 % | -5.0 % | -13.4 % | -19.9 % | **no traer** (margen -2% con el precio sugerido) | 1 anuncio(s) de particular sin marca o configuración descartado(s), 4 precio(s) local(es) atípico(s) (30 % bajo la mediana) descartado(s) |
 | Ryzen 5 7500F | nuevo | 1.821 | 1.670 | -151 | -9.0 % | -8.3 % | -12.3 % | -11.3 % | -21.4 % | -27.7 % | **no traer** (margen -9% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
+| Corsair Vengeance RGB DDR5 32GB (2x16) 6000 | nuevo | 6.025 | 5.850 | -175 | -3.0 % | -2.9 % | -6.1 % | -3.7 % | -14.5 % | -18.7 % | **no traer** (margen -3% con el precio sugerido) | — |
 | Ryzen 5 5600X | usado | 1.816 | 1.610 | -206 | -12.8 % | -11.4 % | -16.2 % | -15.7 % | -25.3 % | -32.3 % | **no traer** (margen -13% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 9 9950X | nuevo | 6.077 | 5.830 | -247 | -4.2 % | -4.1 % | -7.4 % | -4.9 % | -15.8 % | -20.0 % | **no traer** (margen -4% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
 | Ryzen 5 5600G | usado | 2.048 | 1.570 | -478 | -30.4 % | -23.3 % | -34.3 % | -33.6 % | -45.2 % | -53.2 % | **no traer** (margen -30% con el precio sugerido) | precios recientes (14 días) de al menos 2 tiendas distintas |
@@ -70,7 +70,7 @@ Precio publicado (publicaciones.csv): Bs 4.950 · margen 8.1 % · ganancia Bs 40
 | Precio | Bs/u | Margen | Ganancia por lote |
 |---|---|---|---|
 | Rápido (mínimo del cálculo: 10 % de recargo) | 5.480 | 9.1 % | Bs 997 |
-| Sugerido (5 % bajo la mediana) | 6.340 | 21.4 % | Bs 2.717 |
+| Sugerido (5 % bajo la mediana) | 5.850 | 14.8 % | Bs 1.737 |
 | Tope (de tienda: la mediana) | 6.680 | 25.4 % | Bs 3.397 |
 
 ## Segundo pedido: 3 mejores candidatos (ana-2, ana-4)

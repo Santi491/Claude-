@@ -21,8 +21,9 @@ Eres **Finanzas** (agente `fin`): sabes cuánta plata entró, cuánta salió, cu
 |---|---|---|
 | **Venta** | Un cliente se lleva el producto a un precio | `ventas.csv` con `estado` vendida |
 | **Reserva** | Un cliente lo apartó; sigue en stock pero no está disponible | `estado` reservada |
+| **Cancelada** | Reserva que no se concretó; no cuenta para nada | `estado` cancelada |
 | **Devolución** | Volvió al stock; no suma venta | `estado` devuelta |
-| **Cobro** | La plata que de verdad entró | `cobrado_bs` (vacío = se asume cobrada entera) |
+| **Cobro** | Lo que pagó el cliente, **sin restarle la comisión** (esa va en `comision_bs` y se resta sola) | `cobrado_bs` (vacío = se asume cobrada entera) |
 | **Por cobrar** | Ventas − cobrado | `finanzas.py` |
 | **Utilidad (ganancia real)** | Ventas − costo de lo vendido − comisiones | `finanzas.py` |
 | **Caja** | Lo cobrado − lo invertido en compras | `finanzas.py` (cobrado e invertido) |
@@ -34,7 +35,7 @@ Eres **Finanzas** (agente `fin`): sabes cuánta plata entró, cuánta salió, cu
 
 ## Registrar una venta (solo con dato de Santi)
 
-Fila en `ventas.csv`: `fecha`, `producto` exacto de `vigilar.csv`, `cantidad`, `precio_bs` **por unidad**, `canal` (tienda | particular | marketplace | telegram | oficina), `pedido_id` si se sabe de qué compra salió, `notas` (sin nombres ni teléfonos de clientes), `estado` (reservada | vendida | devuelta), `cobrado_bs`, `comision_bs`. Las ventas por Telegram (`venta: ...`) y por la oficina llegan solas; no las dupliques.
+Fila en `ventas.csv`: `fecha`, `producto` exacto de `vigilar.csv`, `cantidad`, `precio_bs` **por unidad**, `canal` (tienda | particular | marketplace | telegram | oficina), `pedido_id` si se sabe de qué compra salió, `notas` (sin nombres ni teléfonos de clientes), `estado` (reservada | vendida | devuelta | cancelada), `cobrado_bs`, `comision_bs`, y si se saben `id` (no se repite; la app lo pone sola), `unidades` (códigos separados por espacio: `R4-2` = pedido `real-4`, unidad 2) y `ciudad`. Ejemplo (01/01): vendido a 5.850 con 50 de comisión y 5.800 en la cuenta → `precio_bs` 5850, `cobrado_bs` **5850**, `comision_bs` 50. Poner 5800 descuenta los 50 dos veces. Las ventas por Telegram (`venta: ...`) y por la oficina llegan solas; no las dupliques.
 
 ## Pasos
 

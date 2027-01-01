@@ -15,6 +15,7 @@ import sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
+import comparar
 import finanzas
 
 DIR = os.path.dirname(os.path.abspath(__file__))
@@ -73,7 +74,8 @@ def extras(D, caz):
     for v in leer_csv("vigilar.csv"):
         t = topes.get(v["producto"], {})
         vig.append({"producto": v["producto"], "cat": cats.get(v["producto"], ""),
-                    "peso_g": num(v.get("peso_g_con_caja")) or 350, "mediana_bs": t.get("mediana_bs"), "tope_usd": t.get("tope_usd")})
+                    "peso_g": num(v.get("peso_g_con_caja")) or 350, "mediana_bs": t.get("mediana_bs"), "tope_usd": t.get("tope_usd"),
+                    "venta_real_bs": comparar.venta_real(v["producto"])})
     # historial de precios por producto (de historial/historial.csv): último mes
     hist = {}
     for f in leer_csv("historial/historial.csv"):
@@ -214,7 +216,9 @@ def extras(D, caz):
     # ---------- gráficos (Santi, 20/11): ventas y anuncios por día de Marketplace por producto ----------
     ventas = [{"fecha": v["fecha"], "producto": v["producto"], "cantidad": num(v.get("cantidad")) or 1, "precio_bs": num(v.get("precio_bs")),
                "canal": v.get("canal", ""), "pedido_id": v.get("pedido_id", ""), "estado": v.get("estado", "") or "vendida",
-               "cobrado_bs": num(v.get("cobrado_bs")), "comision_bs": num(v.get("comision_bs"))} for v in leer_csv("ventas.csv") if v.get("fecha")]
+               "cobrado_bs": num(v.get("cobrado_bs")), "comision_bs": num(v.get("comision_bs")),
+               "ref": v.get("id") or f"fila-{i}", "unidades": v.get("unidades") or "", "ciudad": v.get("ciudad") or ""}
+              for i, v in enumerate(leer_csv("ventas.csv"), 1) if v.get("fecha")]
     dserie = {}
     for f in leer_csv("demanda.csv"):
         if (f.get("fuente") or "marketplace") == "marketplace" and (f.get("ciudad") or "Cochabamba") == "Cochabamba":
@@ -324,7 +328,7 @@ def capital(pedidos, ventas, productos=None, planes=None):
         f = filas[idx]
         cuenta = (num(f.get("monto_bs")) or 0) + (cobrado_now - (num(f.get("cobrado_bs")) or 0)) - (costo_now - (num(f.get("costo_pedidos_bs")) or 0))
         for g in filas[idx + 1:]:
-            if g.get("tipo") in ("aporte", "retiro"):
+            if g.get("tipo") in ("aporte", "retiro", "gasto"):   # gasto: baja la cuenta, no el capital base (01/01/2027)
                 cuenta += (num(g.get("monto_bs")) or 0) * (1 if g["tipo"] == "aporte" else -1)
     vendidas = finanzas.vendidas_por_pedido(leer_csv("pedidos.csv"), leer_csv("ventas.csv"))
     camino, stock = [], []
@@ -347,7 +351,7 @@ def capital(pedidos, ventas, productos=None, planes=None):
             fm, fp = "el precio del anuncio hoy", "tu piso"
         elif an and an.get("local_bs"):
             mejor, peor = an["local_bs"], round((an.get("sugerido_bs") or an["local_bs"]) * 0.9)
-            fm, fp = "la mediana de Cochabamba", "5 % bajo la mediana y 10 % menos (venta lenta o a una tienda)"
+            fm, fp = "la mediana de Cochabamba", "10 % menos que el precio sugerido (venta lenta o a una tienda)"
         else:
             continue
         courier = 0

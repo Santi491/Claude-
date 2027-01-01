@@ -5,7 +5,7 @@
     python3 finanzas.py --json     # para la oficina y el Gerente
 
 Fuentes: pedidos.csv (compras reales; los de prueba no cuentan), ventas.csv (fecha, producto, cantidad, precio_bs, canal,
-pedido_id, notas, estado reservada|vendida|devuelta, cobrado_bs = lo cobrado de esa fila, comision_bs = comisiones o gastos de
+pedido_id, notas, estado reservada|vendida|devuelta|cancelada, cobrado_bs = lo que pagó el cliente, SIN restar la comisión, comision_bs = comisiones o gastos de
 la venta) y tipo-cambio.csv (dólar del día de la compra). El costo de cada unidad es precio_usd + envio_usd
 (el envío del courier, cuando ya se conoce) pasado a Bs con el dólar de la fecha de compra. Nunca inventa cifras:
 si no hay compras ni ventas, lo dice.
@@ -113,6 +113,8 @@ def calcular():
                                              "vendido": 0, "costo_bs": 0.0, "unidades_con_costo": 0, "ventas_bs": 0.0,
                                              "reservado": 0, "devuelto": 0, "cobrado_bs": 0.0, "comisiones_bs": 0.0})
         est = (v.get("estado") or "vendida").lower()
+        if est.startswith("cancel"):
+            continue                     # reserva que no se concretó: no cuenta para nada
         if est.startswith("reserv"):
             x["reservado"] += n          # apartado por un cliente: sigue en stock pero no está disponible
             continue

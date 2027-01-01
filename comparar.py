@@ -110,6 +110,27 @@ def locales(filas, producto):
             and not any(c in f["fuente"] for c in ("La Paz", "Santa Cruz")) and not vencida(f)]
 
 
+def venta_real(producto, dias=90):
+    """A cuánto vendimos de verdad este producto (mediana por unidad de los últimos 90 días) o None si no lo vendimos.
+    Santi 01/01/2027: los avisos usan nuestro precio real, no solo lo que piden las tiendas (el kit salió en 5.850 con una mediana de 7.460)."""
+    hoy, p = datetime.now(ZoneInfo("America/La_Paz")).date(), []
+    for v in (leer("ventas.csv") if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ventas.csv")) else []):
+        if v.get("producto") != producto or not (v.get("estado") or "vendida").lower().startswith("vendid"):
+            continue
+        try:
+            if (hoy - date.fromisoformat(v["fecha"][:10])).days <= dias:
+                p += [float(str(v["precio_bs"]).replace(",", "."))] * max(1, int(float(v.get("cantidad") or 1)))
+        except (TypeError, ValueError):
+            continue
+    p.sort()
+    return None if not p else p[len(p) // 2] if len(p) % 2 else (p[len(p) // 2 - 1] + p[len(p) // 2]) / 2
+
+
+def precio_venta(mediana, real=None, lx=1.0):
+    """Precio de venta de los cálculos: 5 % debajo de la mediana local, y nunca más que lo que ya conseguimos nosotros."""
+    return math.floor(min(mediana * 0.95, real or float("inf")) * lx / 10) * 10
+
+
 def veredicto(m, g=0):
     return "conviene" if m >= CONVIENE or g >= GANANCIA_GRANDE else "justo" if m >= JUSTO else "no conviene"
 

@@ -61,7 +61,7 @@ def revisar():
             of, loc = C.oferta(eeuu, prod, cond), C.locales(cbba, prod)
             if of and loc:
                 c2, via = C.costo(of, peso, 2, tc, C.A_TAX_DEF, 0)
-                p = min(float(f["precio_bs"]) for f in loc)
+                p = min([float(f["precio_bs"]) for f in loc] + ([C.venta_real(prod)] if cond == "nuevo" and C.venta_real(prod) else []))
                 m = (p - c2) / p
                 k = f"{prod}|{cond}"
                 conviene[k] = m >= C.CONVIENE or p - c2 >= C.GANANCIA_GRANDE   # Santi 01/01: también por plata, no solo por %

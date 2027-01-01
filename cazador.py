@@ -44,16 +44,16 @@ REAVISO = 0.97              # el mismo anuncio se vuelve a avisar solo si baja 3
 AHORA = datetime.now(ZoneInfo("America/La_Paz"))
 
 
-def margen(usd, peso, tc, mediana, dx=1.0, cx=1.0, lx=1.0):
+def margen(usd, peso, tc, mediana, dx=1.0, cx=1.0, lx=1.0, real=None):
     of = {"precio_usd": usd, "envio_usd": 0}
     costo, via, _ = A.costo_completo(of, peso, 2, tc * dx, courier_x=cx)
-    venta = math.floor(mediana * lx * 0.95 / 10) * 10
+    venta = C.precio_venta(mediana, real, lx)
     return ((venta - costo) / venta if venta else -1), costo, venta, via
 
 
-def alcanza(usd, peso, tc, mediana):
+def alcanza(usd, peso, tc, mediana, real=None):
     """15 % de margen, o Bs 700 por unidad aunque el porcentaje sea menor (Santi 01/01/2027)."""
-    m, costo, venta, _ = margen(usd, peso, tc, mediana)
+    m, costo, venta, _ = margen(usd, peso, tc, mediana, real=real)
     return m >= MARGEN_META or venta - costo >= C.GANANCIA_GRANDE
 
 
@@ -76,16 +76,17 @@ def topes():
             continue
         med = statistics.median(A.num(f["precio_bs"]) for f in recientes)
         tiendas = {(f.get("fuente") or "").split("(")[0].strip().lower() for f in recientes}
+        real = C.venta_real(prod)   # lo que ya conseguimos nosotros manda si es menor (Santi 01/01)
         lo, hi = 0.0, 20000.0
-        if not alcanza(1, peso, tc, med):
+        if not alcanza(1, peso, tc, med, real):
             fila |= {"mediana_bs": round(med), "tiendas": len(tiendas), "por_que": f"ni regalado deja {round(MARGEN_META*100)} %"}
             out.append(fila)
             continue
         for _ in range(40):   # búsqueda binaria del precio más alto que deja el margen meta
             mid = (lo + hi) / 2
-            lo, hi = (mid, hi) if alcanza(mid, peso, tc, med) else (lo, mid)
-        fila |= {"tope_usd": math.floor(lo), "mediana_bs": round(med), "tiendas": len(tiendas),
-                 "por_que": f"mediana de {len(recientes)} precio(s) de {len(tiendas)} tienda(s) en 30 días"}
+            lo, hi = (mid, hi) if alcanza(mid, peso, tc, med, real) else (lo, mid)
+        fila |= {"tope_usd": math.floor(lo), "mediana_bs": round(med), "tiendas": len(tiendas), "venta_real_bs": real,
+                 "por_que": f"mediana de {len(recientes)} precio(s) de {len(tiendas)} tienda(s) en 30 días" + (f"; nosotros lo vendimos a Bs {real:,.0f}".replace(",", ".") if real else "")}
         out.append(fila)
     return out
 
@@ -129,8 +130,8 @@ def cazar(probar=False):
         if previo and it["total_usd"] > previo * REAVISO:
             print(f"{t['producto']}: USD {it['total_usd']:.2f} ya avisado")
             continue
-        m, costo, venta, via = margen(it["total_usd"], t["peso"], t["tc"], t["mediana_bs"])
-        peor = margen(it["total_usd"], t["peso"], t["tc"], t["mediana_bs"], 1.03, 1.2, 0.9)[0]
+        m, costo, venta, via = margen(it["total_usd"], t["peso"], t["tc"], t["mediana_bs"], real=t.get("venta_real_bs"))
+        peor = margen(it["total_usd"], t["peso"], t["tc"], t["mediana_bs"], 1.03, 1.2, 0.9, real=t.get("venta_real_bs"))[0]
         ojo = " Ojo: el precio de Cochabamba sale de una sola tienda." if t["tiendas"] < 2 else ""
         bs = lambda x: f"{x:,.0f}".replace(",", ".")
         texto = (f"Santi, apareció una oferta en eBay: {t['producto']} nuevo a USD {it['total_usd']:.2f} con envío "

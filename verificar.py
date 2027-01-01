@@ -479,8 +479,8 @@ def fin(R, ronda=False):
     falta = [c for c in ("fecha", "producto", "cantidad", "precio_bs", "canal", "estado", "cobrado_bs", "comision_bs") if c not in (cols or [])]
     (R.error if falta else R.ok)(f"ventas.csv: columnas {'faltan ' + ', '.join(falta) if falta else 'completas'}")
     for i, v in enumerate(ven, 2):
-        if v.get("estado") not in ("reservada", "vendida", "devuelta", ""):
-            R.error(f"ventas.csv línea {i}: estado '{v.get('estado')}' (reservada | vendida | devuelta)")
+        if v.get("estado") not in ("reservada", "vendida", "devuelta", "cancelada", ""):
+            R.error(f"ventas.csv línea {i}: estado '{v.get('estado')}' (reservada | vendida | devuelta | cancelada)")
         for c in ("cantidad", "precio_bs"):
             try:
                 float(str(v.get(c)).replace(",", "."))
@@ -488,6 +488,30 @@ def fin(R, ronda=False):
                 R.error(f"ventas.csv línea {i}: {c} no es un número")
         if re.search(r"\b\d{8}\b|\+591", v.get("notas", "")):
             R.error(f"ventas.csv línea {i}: la nota parece tener un teléfono")
+    vistos, ids = {}, set()
+    for i, v in enumerate(ven, 2):
+        def n_(c):
+            try:
+                return float(str(v.get(c) or "").replace(",", "."))
+            except ValueError:
+                return None
+        total, cob, com = (n_("precio_bs") or 0) * (n_("cantidad") or 1), n_("cobrado_bs"), n_("comision_bs") or 0
+        if v.get("estado") == "vendida" and cob is not None:
+            if cob > total + 0.01:
+                R.error(f"ventas.csv línea {i}: cobrado {cob:g} es más que el total {total:g}")
+            elif com and abs(cob - (total - com)) < 0.01:
+                R.aviso(f"ventas.csv línea {i}: cobrado_bs parece tener la comisión ya restada ({cob:g} = {total:g} − {com:g}); "
+                        "va lo que pagó el cliente, la comisión se resta sola")
+        if v.get("id"):
+            if v["id"] in ids:
+                R.error(f"ventas.csv línea {i}: id repetido {v['id']}")
+            ids.add(v["id"])
+        if v.get("estado") not in ("cancelada", "devuelta"):
+            k = (v.get("producto"), v.get("cantidad"), n_("precio_bs"), v.get("fecha"))
+            uni = v.get("unidades") or None
+            if k in vistos and not (uni and vistos[k] and uni != vistos[k]):
+                R.aviso(f"ventas.csv línea {i}: puede ser una venta repetida ({v.get('cantidad')} × {v.get('producto')}, mismo día y precio)")
+            vistos[k] = uni
     try:
         import finanzas
         f = finanzas.calcular()
