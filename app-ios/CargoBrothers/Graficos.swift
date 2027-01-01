@@ -20,7 +20,7 @@ enum G {
     static func n(_ s: String) -> Double? { Double(s.replacingOccurrences(of: ",", with: ".").filter { "0123456789.".contains($0) }) }
     static func corto(_ p: String) -> String {
         var x = p
-        for (a, b) in [("Ryzen 9 ", "R9 "), ("Ryzen 7 ", "R7 "), ("Ryzen 5 ", "R5 "), ("Intel Core ", ""), ("Corsair Vengeance RGB ", ""), ("SSD NVMe ", "SSD "), ("Kingston ", ""), ("Samsung ", "")] {
+        for (a, b) in [("Ryzen 9 ", "R9 "), ("Ryzen 7 ", "R7 "), ("Ryzen 5 ", "R5 "), ("Intel Core ", ""), ("Corsair Vengeance RGB ", ""), ("SSD NVMe ", "SSD "), ("Kingston ", ""), ("Samsung ", ""), (" (2x16)", ""), (" (2x8)", "")] {
             x = x.replacingOccurrences(of: a, with: b)
         }
         return x.count > 16 ? String(x.prefix(15)) + "…" : x

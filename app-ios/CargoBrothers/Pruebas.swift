@@ -1,0 +1,91 @@
+#if DEBUG
+import Foundation
+
+/// Autoprueba de lo que escribe la app, solo en el simulador y solo sobre una copia (-repos-carpeta … -autoprueba).
+/// Deja el resultado en <carpeta>/resultado.txt.
+enum Pruebas {
+    @MainActor static func correr(_ s: Store) async {
+        guard let raiz = GitHub.pruebas, ProcessInfo.processInfo.arguments.contains("-autoprueba") else { return }
+        var l: [String] = []
+        func vale(_ n: String, _ ok: Bool, _ d: String = "") { l.append("\(ok ? "ok   " : "FALLA") \(n)\(ok ? "" : " → \(d)")") }
+        func filas(_ f: String, _ r: GitHub.Repo = .publico) async -> [Fila] { ((try? await GitHub.leer(f, en: r).0).flatMap { try? Privado.filas($0) }) ?? [] }
+        func hacer(_ op: Op) async -> String? { do { try await s.ejecutar(op, hoy: "2027-01-02", hora: "10:00", sello: "App prueba"); return nil } catch { return error.localizedDescription } }
+
+        // reparto por pedido: cada uno con su parte de lo cobrado y de la comisión
+        var v = Venta(); v.id = "t1"; v.producto = "Ryzen 7 7700X"; v.precioBs = "1000"; v.unidades = ["R1-1", "R1-2", "R2-1"]; v.cantidad = 3; v.cobrado = false; v.pagado = 2500; v.comision = 50; v.fecha = "2027-01-02"; v.ciudad = "Cochabamba"
+        let p = v.partes
+        vale("partes", p.count == 2 && p[0].pedido == "real-1" && p[0].cobrado == 2000 && p[1].cobrado == 500 && p[0].id == "t1" && p[1].id == "t1-2", "\(p)")
+        vale("comisión sin perder centavos", abs(p.reduce(0) { $0 + $1.comision } - 50) < 0.001, "\(p)")
+        // una venta guardada por la versión anterior de la app se puede leer
+        let vieja = #"{"producto":"X","cantidad":2,"precioBs":"10","canal":"Tienda","cobrado":true,"reservada":false,"pedidoID":"","nota":""}"#
+        let w = try? JSONDecoder().decode(Venta.self, from: Data(vieja.utf8))
+        vale("venta de la versión anterior", w?.cantidad == 2 && w?.cobradoBs == 20 && w?.partes.count == 1)
+
+        let n0 = await filas("ventas.csv").count
+        v.quien = "Persona de prueba"; v.vence = "2027-01-05"
+        var e = await hacer(.venta(v)); let e2 = await hacer(.venta(v))
+        var vs = await filas("ventas.csv")
+        vale("venta en dos pedidos, sin duplicar al reintentar", e == nil && e2 == nil && vs.count == n0 + 2, "\(e ?? "") \(vs.count - n0)")
+        let texto = (try? await GitHub.leer("ventas.csv").0) ?? ""
+        vale("el nombre no está en lo público", !texto.contains("Persona de prueba"))
+        vale("quién debe, solo en la parte con saldo", await filas("por-cobrar.csv", .privado).filter { ($0["venta"] ?? "").hasPrefix("t1") }.map { $0["venta"] ?? "" } == ["t1-2"])
+
+        var c = Cobro(); c.id = "ct1"; c.ref = "t1-2"; c.producto = v.producto; c.monto = 300; c.privado = true
+        e = await hacer(.cobro(c)); _ = await hacer(.cobro(c))
+        vs = await filas("ventas.csv")
+        vale("cobro parcial, sin duplicar", e == nil && vs.last?["cobrado_bs"] == "800", "\(e ?? "") \(vs.last ?? [:])")
+        c.id = "ct2"; c.monto = 999
+        vale("no deja cobrar de más", await hacer(.cobro(c)) != nil)
+        vs = await filas("ventas.csv"); vale("y no cambia la venta", vs.last?["cobrado_bs"] == "800")
+
+        var r = Venta(); r.id = "t2"; r.producto = "RTX 4060 8GB"; r.precioBs = "4950"; r.unidades = ["R3-1"]; r.reservada = true
+        _ = await hacer(.venta(r))
+        vs = await filas("ventas.csv"); vale("reserva sin cobro", vs.last?["estado"] == "reservada" && vs.last?["cobrado_bs"] == "0", "\(vs.last ?? [:])")
+        _ = await hacer(.ventaEstado(ref: "t2", producto: r.producto, estado: "vendida", pagado: 4950))
+        vs = await filas("ventas.csv"); vale("reserva que se concreta", vs.last?["estado"] == "vendida" && vs.last?["cobrado_bs"] == "4950" && vs.last?["fecha"] == "2027-01-02")
+        _ = await hacer(.ventaEstado(ref: "t2", producto: r.producto, estado: "devuelta", pagado: nil))
+        vs = await filas("ventas.csv"); vale("devolución", vs.last?["estado"] == "devuelta")
+        vale("venta que no existe", await hacer(.ventaEstado(ref: "nada", producto: "", estado: "vendida", pagado: 0)) != nil)
+
+        var g = Pago(); g.id = "pt1"; g.concepto = "Publicidad"; g.monto = "70"; g.aQuien = "Persona de prueba"
+        _ = await hacer(.pago(g)); _ = await hacer(.pago(g))
+        var cap = await filas("capital.csv")
+        vale("gasto descontado una vez", cap.filter { ($0["nota"] ?? "").contains("#pt1") }.count == 1 && cap.last?["tipo"] == "gasto" && cap.last?["monto_bs"] == "70")
+        vale("a quién se pagó no sale en lo público", !((try? await GitHub.leer("capital.csv").0) ?? "").contains("Persona de prueba"))
+        _ = await hacer(.pagoEstado(id: "pt1", concepto: "Publicidad", monto: 70, estado: "anulado", cuenta: true))
+        cap = await filas("capital.csv"); vale("gasto anulado: vuelve la plata", cap.last?["monto_bs"] == "-70")
+        var q = Pago(); q.id = "pt2"; q.concepto = "Courier de un pedido"; q.monto = "500"; q.pagado = false; q.cuenta = false; q.vence = "2027-01-03"
+        let antes = cap.count
+        _ = await hacer(.pago(q)); _ = await hacer(.pagoEstado(id: "pt2", concepto: q.concepto, monto: 500, estado: "pagado", cuenta: false))
+        vale("el courier no se resta dos veces", await filas("capital.csv").count == antes)
+        vale("y queda pagado", await filas("pagos.csv", .privado).last { $0["id"] == "pt2" }?["estado"] == "pagado")
+
+        var m = Movida(); m.id = "mt1"; m.unidades = ["R4-2", "R4-3"]; m.a = "Santa Cruz"; m.responsable = "Familiar"
+        _ = await hacer(.movida(m)); _ = await hacer(.movida(m))
+        vale("movimiento de 2 unidades, sin duplicar", await filas("movimientos.csv", .privado).filter { ($0["id"] ?? "").hasPrefix("mt1") }.count == 2)
+
+        // dónde queda cada unidad
+        if let d = s.datos, let ped = d.pedidos.first(where: { $0.id == "real-4" }) {
+            func sit(_ f: [Fila]) -> (EstadoUnidad, String) { Unidades.situacion(ped, f) }
+            let rec = ["fecha": "2027-01-02", "hora": "10:00", "tipo": "recibida", "a": "Santa Cruz"], tras = ["fecha": "2027-01-03", "hora": "10:00", "tipo": "traslado", "de": "Santa Cruz", "a": "Cochabamba"]
+            vale("en camino", sit([]).0 == .camino)
+            vale("recibida en Santa Cruz", sit([rec]) == (.disponible, "Santa Cruz"))
+            vale("trasladándose", sit([rec, tras]).0 == .camino)
+            vale("con falla no es vendible", sit([rec, ["tipo": "falla"]]).0 == .fallada)
+            vale("reparada", sit([rec, ["tipo": "falla"], ["tipo": "reparada"]]).0 == .disponible)
+            var llego = ped; llego.etapa = 5; llego.eventos.append(Evento(fecha: "2027-01-04", hora: "09:00", lugar: "Cochabamba", evento: "llegó"))
+            vale("el pedido llegó: está en Cochabamba", Unidades.situacion(llego, [rec, tras]) == (.disponible, "Cochabamba"))
+            // ventas sin código (Telegram) toman una unidad libre y nunca dos veces la misma
+            let suelta = VentaReg(fecha: "2027-01-02", producto: ped.producto, cantidad: 2, precio_bs: 6000, canal: "telegram", pedido_id: "", estado: "vendida")
+            let us = Unidades.armar(d, nil, ventas: (d.ventas ?? []).filter { $0.ref == "v3" } + [suelta]).filter { $0.pedido.id == "real-4" }
+            vale("ventas sin código", us.allSatisfy { $0.estado == .vendida } && us[0].venta?.ref == "v3", "\(us.map(\.estado))")
+        }
+        // lo recién guardado se ve al instante y no se cuenta dos veces cuando llegan los datos
+        var base = VentaReg(fecha: "2027-01-02", producto: "X", cantidad: 1, precio_bs: 1000, canal: "", pedido_id: "", estado: "vendida"); base.cobrado_bs = 400
+        let k = CambioVenta(id: UUID(), ref: "z", cobrado: 700)
+        vale("cobro al instante", k.aplicar(base).falta == 300 && k.aplicar(k.aplicar(base)).falta == 300)
+        vale("el precio real manda", Calculo.venta(mediana: 7460, real: 5850) == 5850 && Calculo.venta(mediana: 3000, real: 5850) == 2850 && Calculo.venta(mediana: 7460) == 7080)
+        try? l.joined(separator: "\n").write(to: raiz.appendingPathComponent("resultado.txt"), atomically: true, encoding: .utf8)
+    }
+}
+#endif

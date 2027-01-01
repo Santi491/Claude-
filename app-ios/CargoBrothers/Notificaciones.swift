@@ -266,7 +266,7 @@ enum Avisador {
 
     static func margenTexto(_ d: Datos, _ p: String, _ usd: Double?) -> String {
         guard let u = usd, let k = d.constantes, let tc = d.dolar.usado, let v = d.vigilar?.first(where: { $0.producto == p }) else { return "Mira el margen en Precios." }
-        let c = Calculo.hacer(usd: u, envio: 0, peso: v.peso_g, cant: 2, tc: tc, mediana: v.mediana_bs, k: k)
+        let c = Calculo.hacer(usd: u, envio: 0, peso: v.peso_g, cant: 2, tc: tc, mediana: v.mediana_bs, real: v.venta_real_bs, k: k)
         guard let m = c.margen else { return "Puesto acá: \(F.bs(c.costoBs))." }
         return "Puesto acá \(F.bs(c.costoBs)), vendido a \(F.bs(c.ventaBs)) deja \(F.pct(m * 100)) (peor caso \(F.pct((c.peor ?? 0) * 100)))."
     }

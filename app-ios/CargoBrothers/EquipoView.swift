@@ -54,6 +54,7 @@ struct EquipoView: View {
     @State private var oficina = false
     var body: some View {
         Pantalla(titulo: "Equipo") {
+            EquipoTab.secciones(store)
             if let d = store.datos {
                 Button { oficina = true } label: {
                     HStack(spacing: 12) {

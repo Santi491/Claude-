@@ -17,20 +17,21 @@ struct Calculo {
         return a < b ? (a * x, "Courier A") : (b * x, "Courier B (\(String(format: "%g", kg)) kg)")
     }
 
-    static func venta(mediana: Double?, factor: Double = 1) -> Double? {
+    /// 5 % debajo de la mediana, y nunca más que lo que ya conseguimos nosotros (real), como comparar.precio_venta
+    static func venta(mediana: Double?, factor: Double = 1, real: Double? = nil) -> Double? {
         guard let m = mediana else { return nil }
-        return (m * factor * 0.95 / 10).rounded(.down) * 10
+        return (min(m * 0.95, real ?? .infinity) * factor / 10).rounded(.down) * 10
     }
 
-    static func hacer(usd: Double, envio: Double, peso: Double, cant: Int, tc: Double, mediana: Double?, k: Constantes) -> Calculo {
+    static func hacer(usd: Double, envio: Double, peso: Double, cant: Int, tc: Double, mediana: Double?, real: Double? = nil, k: Constantes) -> Calculo {
         func costo(_ dx: Double, _ cx: Double) -> (Double, Double, String) {
             let (c, via) = courier(usd: usd, peso: peso, cant: cant, k: k, x: cx)
             return ((usd + envio + c) * tc * dx, c, via)
         }
         let (cb, cu, via) = costo(1, 1)
-        let v = venta(mediana: mediana)
+        let v = venta(mediana: mediana, real: real)
         let m = v.map { ($0 - cb) / $0 }
-        let vp = venta(mediana: mediana, factor: 0.9)
+        let vp = venta(mediana: mediana, factor: 0.9, real: real)
         let p = vp.map { ($0 - costo(1.03, 1.2).0) / $0 }
         return Calculo(costoBs: cb, courierUSD: cu, via: via, ventaBs: v, margen: m, peor: p)
     }

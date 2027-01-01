@@ -68,6 +68,15 @@ final class Store: ObservableObject {
     @Published var toast: Toast?
     /// a dónde llevó el último aviso tocado (lo abre RaizView)
     @Published var destino: Destino?
+    /// lo del repositorio privado (Privado.swift): quién debe, pagos y movimientos de las unidades
+    @Published var privado: Privado? = (try? Data(contentsOf: Privado.cache)).flatMap { try? JSONDecoder().decode(Privado.self, from: $0) }
+    @Published var estadoPrivado: EstadoPrivado = .listo
+    /// la sección abierta en las pestañas Negocio, Inventario y Equipo (un aviso o un botón puede llevar a una)
+    @Published var seccion: [Int: Int] = [:]
+    /// ventas recién guardadas que todavía no llegaron en los datos: así la misma unidad no se ofrece dos veces
+    @Published var ventasLocales: [VentaReg] = []
+    /// cobros y cambios de estado recién guardados: se ven al instante, hasta que los datos los traen
+    @Published var cambiosVenta: [CambioVenta] = []
     /// la etapa que Santi acaba de elegir, hasta que lleguen los datos nuevos ("1"…"3" o "auto")
     @Published var etapaLocal: String?
     /// lo que se guardó desde este iPhone (para la pantalla de Sincronización): texto y fecha-hora de Bolivia
@@ -102,7 +111,12 @@ final class Store: ObservableObject {
     init() {
         // lo último que se cargó se muestra al instante (sin pantalla en blanco) mientras llega lo nuevo
         if let d = try? Data(contentsOf: Fuente.cache), let x = try? JSONDecoder().decode(Datos.self, from: d) { datos = x }
-        Task { await refrescar(); await subirPendientes() }
+        Task {
+            await refrescar(); await subirPendientes()
+            #if DEBUG
+            await Pruebas.correr(self)
+            #endif
+        }
         empezarReloj()
         Red.compartida.empezar(self)
     }
@@ -110,13 +124,16 @@ final class Store: ObservableObject {
     func refrescar() async {
         cargando = true
         async let v = Fuente.vivo(token: Llavero.token)
+        async let priv: Void = refrescarPrivado()
         let (d, online) = await Fuente.cargar(token: Llavero.token)
         if let v = await v { vivo = v }
         if let d { datos = d }
+        await priv
         enLinea = online
         cargando = false
         if let d {
             let pendientes = Set(d.decidir.map(\.id))
+            limpiarLocales(d)
             enviadas = enviadas.filter { pendientes.contains($0.key) }
             UserDefaults.standard.set(enviadas, forKey: "enviadas")
             let ids = Set((d.chat ?? []).map { $0.de + $0.texto })
@@ -124,6 +141,7 @@ final class Store: ObservableObject {
             await actualizarActividades(d)
             await Avisador.revisar(d, avisar: false)
             WidgetCenter.shared.reloadAllTimelines()
+            await Vencimientos.programar(self)
         }
     }
 
@@ -229,17 +247,24 @@ struct RaizView: View {
     var body: some View {
         TabView(selection: $pestana) {
             HoyView().tabItem { Label("Hoy", systemImage: "house") }.tag(0)
-            PedidosView().tabItem { Label("Pedidos", systemImage: "shippingbox") }.tag(1)
-            PreciosView().tabItem { Label("Precios", systemImage: "chart.line.uptrend.xyaxis") }.tag(2)
-            DecidirView().tabItem { Label("Decidir", systemImage: "checkmark.seal") }.tag(3)
+            NegocioTab().tabItem { Label("Negocio", systemImage: "banknote") }.tag(1)
+            InventarioTab().tabItem { Label("Inventario", systemImage: "shippingbox") }.tag(2)
+            PreciosView().tabItem { Label("Mercado", systemImage: "chart.line.uptrend.xyaxis") }.tag(3)
+            EquipoTab().tabItem { Label("Equipo", systemImage: "person.3") }.tag(4)
                 .badge(store.datos.map { $0.decidir.filter { store.enviadas[$0.id] == nil }.count } ?? 0)
-            EquipoView().tabItem { Label("Equipo", systemImage: "person.3") }.tag(4)
         }
         // aviso tocado: la pestaña que corresponde y, si es un pedido, un producto o un chat, se abre directo
         .onReceive(store.$destino) { d in   // también si el aviso llegó antes de que se dibujara la pantalla
             guard let d else { return }
             pestana = d.pestana
-            switch d { case .pedido, .producto, .chat: hoja = d; default: break }
+            switch d {
+            case .pedido, .producto, .chat: hoja = d
+            case .decidir: store.seccion[4] = 1
+            case .equipo: store.seccion[4] = 0
+            case .pedidos: store.seccion[2] = 1
+            case .ventas: store.seccion[1] = 1
+            case .hoy: break
+            }
             store.destino = nil
         }
         .sheet(item: $hoja) { HojaDestino(destino: $0).environmentObject(store) }

@@ -5,6 +5,7 @@ struct DecidirView: View {
     @State private var vista = 0
     var body: some View {
         Pantalla(titulo: "Decidir") {
+            EquipoTab.secciones(store)
             if let d = store.datos {
                 let vencidas = d.decidir.filter(\.vencida), pendientes = d.decidir.filter { !$0.vencida }
                 Picker("", selection: $vista) {

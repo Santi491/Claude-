@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 15:14",
+ "generado": "2027-01-01 15:28",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -2393,7 +2393,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 15,
+   "acciones": 16,
    "serie": [
     2,
     1,
@@ -2401,10 +2401,10 @@
     0,
     0,
     3,
-    6
+    7
    ],
-   "ultima": "Ventas con id, unidades y ciudad; corregido el cobro del kit (5.850, la comisión se resta aparte: cuenta Bs 6.273); los topes, el análisis y las alertas usan nuestro precio real de venta (tope del kit Corsair 6000: USD 5",
-   "cuando": "2027-01-01 15:14"
+   "ultima": "App completa, entrega 1 lista en código y probada en el simulador (28 comprobaciones): venta completa, unidades con código, cobros, pagos y gastos, aviso de duplicados, copias y espacio privado. Falta que Santi la instal",
+   "cuando": "2027-01-01 15:28"
   },
   {
    "agente": "wa",
@@ -13270,6 +13270,16 @@
    "vence": "",
    "estado": "abierta",
    "cerrado": ""
+  },
+  {
+   "id": "169",
+   "fecha": "2027-01-01",
+   "tipo": "compromiso",
+   "fuente": "ronda",
+   "resumen": "App completa: entrega 1 lista; Santi tiene que instalarla y agregar el repositorio privado a su clave de GitHub. Después sigue la entrega 2 (plata e inventario).",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
@@ -17567,7 +17577,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2027-01-01 14:22",
   "armado_por": "una ronda o sesión",
-  "armado": "2027-01-01 15:14"
+  "armado": "2027-01-01 15:28"
  },
  "clientes": [
   {
@@ -39865,6 +39875,13 @@
    "id": "168",
    "tipo": "dato",
    "resumen": "Santi aprobó la app completa (36 ideas y 8 mejoras) y solo él la usa. Entrega 1 en marcha: repositorio privado, unidades con código, venta completa, cobros, pagos y copias. cobrado_bs en ventas.csv es lo que pagó el cliente sin restar la comisión: el kit se corrigió a 5.850 porque los 50 se restaban dos veces (la cuenta quedó en Bs 6.273).",
+   "vence": "",
+   "fecha": "2027-01-01"
+  },
+  {
+   "id": "169",
+   "tipo": "compromiso",
+   "resumen": "App completa: entrega 1 lista; Santi tiene que instalarla y agregar el repositorio privado a su clave de GitHub. Después sigue la entrega 2 (plata e inventario).",
    "vence": "",
    "fecha": "2027-01-01"
   }

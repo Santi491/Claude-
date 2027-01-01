@@ -317,7 +317,7 @@ struct CajaView: View {
             let courier = enB.contains(i) ? bMejor * (peso / max(pesoB, 1)) : (k.a_usd + u * k.a_tax)
             let bs = (u + courier) * tc
             total += bs * Double(c)
-            let venta = Calculo.venta(mediana: med)
+            let venta = Calculo.venta(mediana: med, real: store.datos?.vigilar?.first { $0.producto == p }?.venta_real_bs)
             por.append((p, bs, venta.map { ($0 - bs) / $0 }))
         }
         let expl: String

@@ -84,18 +84,12 @@ struct MapaRuta: View {
     func punto(_ c: Color) -> some View { Circle().fill(c).frame(width: 12, height: 12).overlay(Circle().stroke(.black, lineWidth: 2)) }
 }
 
-struct PedidosView: View {
+/// los pedidos con su mapa (sección de la pestaña Inventario)
+struct PedidosLista: View {
     @EnvironmentObject var store: Store
     @State private var filtro = ""
-    @State private var seccion = 0
     var body: some View {
-        Pantalla(titulo: ["Pedidos", "Anuncios", "Clientes", "Tiendas"][seccion], inline: true) {
-            Picker("", selection: $seccion) { Text("Pedidos").tag(0); Text("Anuncios").tag(1); Text("Clientes").tag(2); Text("Tiendas").tag(3) }
-                .pickerStyle(.segmented)
-            if seccion == 1 { AnunciosView() }
-            else if seccion == 2 { ClientesView() }
-            else if seccion == 3 { TiendasView() }
-            else if let d = store.datos {
+        if let d = store.datos {
                 let reales = d.pedidos.filter { !$0.esPrueba }
                 let productos = Array(Set(reales.map(\.producto))).sorted()
                 let visibles = filtro == "__pruebas" ? d.pedidos.filter(\.esPrueba) : reales.filter { filtro.isEmpty || $0.producto == filtro }
@@ -135,7 +129,6 @@ struct PedidosView: View {
                         }
                     }.buttonStyle(.plain)
                 }
-            }
         }
     }
 

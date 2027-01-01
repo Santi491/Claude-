@@ -140,7 +140,13 @@ struct PlanVenta: Codable, Identifiable, Hashable {
 }
 
 struct VentaReg: Codable, Identifiable, Hashable { var fecha: String; var producto: String; var cantidad: Double; var precio_bs: Double?; var canal: String; var pedido_id: String; var estado: String; var cobrado_bs: Double?; var comision_bs: Double?
-    var id: String { fecha + producto + canal + String(precio_bs ?? 0) + estado + pedido_id } }
+    /// identificador de la fila, códigos de las unidades ("R4-1 R4-2") y ciudad donde se vendió (01/01/2027)
+    var ref: String?; var unidades: String?; var ciudad: String?
+    var id: String { ref ?? (fecha + producto + canal + String(precio_bs ?? 0) + estado + pedido_id) }
+    var total: Double { (precio_bs ?? 0) * cantidad }
+    /// lo que falta cobrar (sin dato de cobrado = se cobró todo)
+    var falta: Double { estado == "vendida" ? max(0, total - (cobrado_bs ?? total)) : 0 }
+    var codigos: [String] { (unidades ?? "").split(separator: " ").map(String.init) } }
 struct DemandaDia: Codable, Identifiable, Hashable { var fecha: String; var anuncios: Double; var nuevos: Double; var desaparecidos: Double; var min_bs: Double?; var med_bs: Double?; var id: String { fecha } }
 
 struct Decidida: Codable, Identifiable, Hashable { var tipo: String; var ref: String; var agente: String; var titulo: String; var estado: String; var decision: String; var fecha: String; var id: String { tipo + ref } }
@@ -163,7 +169,7 @@ struct Catalogo: Codable, Identifiable, Hashable { var fecha: String; var tienda
     var productos: String; var precios: String; var ruta: String; var id: String { fecha + tienda + formato + descripcion.prefix(20) } }
 struct Captura: Codable, Identifiable, Hashable { var fecha: String; var hora: String; var agente: String; var descripcion: String; var ruta: String; var id: String { ruta } }
 
-struct Vigilado: Codable, Identifiable, Hashable { var producto: String; var cat: String; var peso_g: Double; var mediana_bs: Double?; var tope_usd: Double?; var id: String { producto } }
+struct Vigilado: Codable, Identifiable, Hashable { var producto: String; var cat: String; var peso_g: Double; var mediana_bs: Double?; var tope_usd: Double?; var venta_real_bs: Double?; var id: String { producto } }
 struct Hist: Codable, Identifiable, Hashable { var fecha: String; var nuevo: Double?; var usado: Double?; var mkt: Double?; var tienda: Double?; var id: String { fecha } }
 struct Local: Codable, Identifiable, Hashable { var bs: Double?; var src: String; var vendedor: String; var estado: String; var fecha: String; var url: String; var cuenta: Bool; var id: String { vendedor + fecha + String(bs ?? 0) } }
 struct SerieWA: Codable, Identifiable, Hashable { var fecha: String; var nuevos: Double; var respuestas: Double; var con_precio: Double; var id: String { fecha } }

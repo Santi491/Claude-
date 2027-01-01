@@ -310,8 +310,17 @@ struct NegocioView: View {
     @State private var barraSel: String?
     @State private var hoja: HojaCapital?
 
+    /// dentro de la pestaña Negocio va sin su propio scroll
+    var incrustada = false
     var body: some View {
-        ScrollView {
+        Group {
+            if incrustada { contenido }
+            else { ScrollView { contenido.padding(16) }.background(Tema.fondo).navigationTitle("La plata").navigationBarTitleDisplayMode(.inline) }
+        }
+        .sheet(item: $hoja) { h in AnotarCapital(tipo: h).presentationDetents([.medium]) }
+    }
+
+    @ViewBuilder var contenido: some View {
             if let d = store.datos {
                 VStack(alignment: .leading, spacing: 14) {
                     resumen(d)
@@ -324,11 +333,8 @@ struct NegocioView: View {
                     }.buttonStyle(.plain)
                     Text("El capital sale de capital.csv (lo que anotás acá); lo demás de pedidos.csv y ventas.csv: lo que registres en la app aparece apenas se sube. Los costos de un pedido en camino todavía no incluyen el courier si no está cargado.")
                         .font(.caption).foregroundStyle(Tema.gris)
-                }.padding(16)
+                }
             }
-        }
-        .background(Tema.fondo).navigationTitle("La plata").navigationBarTitleDisplayMode(.inline)
-        .sheet(item: $hoja) { h in AnotarCapital(tipo: h).presentationDetents([.medium]) }
     }
 
     // el capital de Santi (14/12): la base que puso, y dónde está hoy a costo (sin ganancias)
@@ -787,10 +793,10 @@ struct InvertidoDetalle: View {
                             ForEach(c.movimientos.reversed(), id: \.self) { m in
                                 HStack(alignment: .top) {
                                     VStack(alignment: .leading, spacing: 1) {
-                                        Text(m.nota.hasPrefix("Capital base") ? "Capital base" : m.tipo == "aporte" ? "Puse plata" : m.tipo == "retiro" ? "Saqué plata" : "Saldo de la cuenta").font(.subheadline.weight(.semibold))
-                                        Text("\(F.dia(m.fecha)) \(m.hora)\(m.nota.isEmpty ? "" : " · " + m.nota)").font(.caption).foregroundStyle(Tema.gris)
+                                        Text(m.nota.hasPrefix("Capital base") ? "Capital base" : m.tipo == "aporte" ? "Puse plata" : m.tipo == "retiro" ? "Saqué plata" : m.tipo == "gasto" ? ((m.bs ?? 0) < 0 ? "Gasto anulado" : "Gasto") : "Saldo de la cuenta").font(.subheadline.weight(.semibold))
+                                        Text("\(F.dia(m.fecha)) \(m.hora)\(m.nota.isEmpty ? "" : " · " + (m.nota.components(separatedBy: " #").first ?? m.nota))").font(.caption).foregroundStyle(Tema.gris)
                                     }
-                                    Spacer(); Text(F.bs(m.bs)).font(.subheadline.monospacedDigit()).foregroundStyle(m.tipo == "retiro" ? Tema.rojo : Tema.texto)
+                                    Spacer(); Text(F.bs(m.bs)).font(.subheadline.monospacedDigit()).foregroundStyle(m.tipo == "retiro" || (m.tipo == "gasto" && (m.bs ?? 0) > 0) ? Tema.rojo : Tema.texto)
                                 }
                             }
                         }

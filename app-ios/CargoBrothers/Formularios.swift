@@ -1,11 +1,11 @@
 import SwiftUI
 
-private struct BotonCerrar: ToolbarContent {
+struct BotonCerrar: ToolbarContent {
     @Environment(\.dismiss) var cerrar
     var body: some ToolbarContent { ToolbarItem(placement: .topBarLeading) { Button("Cerrar") { cerrar() } } }
 }
 
-private struct SinClave: View {
+struct SinClave: View {
     @EnvironmentObject var store: Store
     var body: some View {
         if !store.hayClave {
@@ -55,6 +55,7 @@ struct CompraForm: View {
                 Toggle("Es un pedido de prueba (familia)", isOn: $c.prueba)
                 TextField("Nota (opcional)", text: $c.nota)
             }
+            if let r = repetida { Section { Label(r, systemImage: "doc.on.doc").font(.footnote).foregroundStyle(Tema.ambar) } }
             if let calc = calculo {
                 Section("Puesto en Cochabamba (estimado)") {
                     fila("Costo por unidad", F.bs(calc.costoBs))
@@ -69,72 +70,23 @@ struct CompraForm: View {
             ToolbarItem(placement: .topBarTrailing) { Button("Guardar") { confirmar = true }.disabled(producto.isEmpty || Accion.num(c.precioUSD) == nil) }
         }
         .onAppear { if c.tc.isEmpty, let u = store.datos?.dolar.usado { c.tc = F.num(u) } }
-        .alert("¿Guardar esta compra?", isPresented: $confirmar) {
+        .alert(repetida == nil ? "¿Guardar esta compra?" : "Parece repetida", isPresented: $confirmar) {
             Button("Guardar") { Task { var x = c; x.producto = producto; if await store.registrarCompra(x) { cerrar() } } }
             Button("Cancelar", role: .cancel) { }
         } message: {
-            Text("\(c.cantidad) × \(producto) a USD \(c.precioUSD) c/u, \(c.courier), \(F.bo("dd/MM", c.fecha))\(c.prueba ? " (prueba)" : "").")
+            Text("\(repetida.map { $0 + " ¿Es otra distinta?\n\n" } ?? "")\(c.cantidad) × \(producto) a USD \(c.precioUSD) c/u, \(c.courier), \(F.bo("dd/MM", c.fecha))\(c.prueba ? " (prueba)" : "").")
         }
     }
+
+    var repetida: String? { var x = c; x.producto = producto; return producto.isEmpty || Accion.num(c.precioUSD) == nil ? nil : store.parecida(.compra(x)) }
 
     var calculo: Calculo? {
         guard let d = store.datos, let k = d.constantes, let u = Accion.num(c.precioUSD), let tc = Accion.num(c.tc) ?? d.dolar.usado else { return nil }
         let v = d.vigilar?.first { $0.producto == producto }
-        return Calculo.hacer(usd: u, envio: Accion.num(c.envioUSD) ?? 0, peso: v?.peso_g ?? 350, cant: c.cantidad, tc: tc, mediana: v?.mediana_bs, k: k)
+        return Calculo.hacer(usd: u, envio: Accion.num(c.envioUSD) ?? 0, peso: v?.peso_g ?? 350, cant: c.cantidad, tc: tc, mediana: v?.mediana_bs, real: v?.venta_real_bs, k: k)
     }
 
     func fila(_ a: String, _ b: String) -> some View { HStack { Text(a); Spacer(); Text(b).foregroundStyle(Tema.gris).monospacedDigit() } }
-}
-
-// ---------- Registrar venta ----------
-struct VentaForm: View {
-    @EnvironmentObject var store: Store
-    @Environment(\.dismiss) var cerrar
-    @State private var v = Venta()
-    @State private var confirmar = false
-
-    var body: some View {
-        Form {
-            SinClave()
-            Section("Qué vendiste") {
-                Picker("Producto", selection: $v.producto) {
-                    Text("Elegir…").tag("")
-                    ForEach(productosConocidos(store.datos), id: \.self) { Text($0).tag($0) }
-                }
-                Stepper("Cantidad: \(v.cantidad)", value: $v.cantidad, in: 1...50)
-                LabeledContent("Precio c/u (Bs)") { TextField("0", text: $v.precioBs).keyboardType(.decimalPad).multilineTextAlignment(.trailing) }
-            }
-            Section("Cómo") {
-                Picker("Canal", selection: $v.canal) {
-                    ForEach(["Marketplace", "Tienda", "Conocido", "WhatsApp", "Otro"], id: \.self) { Text($0).tag($0) }
-                }
-                Toggle("Solo reservada (todavía no se entregó)", isOn: $v.reservada)
-                if !v.reservada { Toggle("Ya cobré", isOn: $v.cobrado) }
-                TextField("Nota (sin nombres ni teléfonos)", text: $v.nota)
-            }
-            if let g = ganancia {
-                Section("Resultado") {
-                    HStack { Text("Ganancia estimada"); Spacer(); Text("\(F.bs(g.0)) por unidad · \(F.bs(g.0 * Double(v.cantidad))) en total").foregroundStyle(g.0 >= 0 ? Tema.verde : Tema.rojo) }
-                    HStack { Text("Margen"); Spacer(); Text(F.pct(g.1 * 100)) }
-                }
-            }
-        }
-        .navigationTitle("Registrar venta").navigationBarTitleDisplayMode(.inline)
-        .toolbar {
-            BotonCerrar()
-            ToolbarItem(placement: .topBarTrailing) { Button("Guardar") { confirmar = true }.disabled(v.producto.isEmpty || Accion.num(v.precioBs) == nil) }
-        }
-        .alert("¿Guardar esta venta?", isPresented: $confirmar) {
-            Button("Guardar") { Task { if await store.registrarVenta(v) { cerrar() } } }
-            Button("Cancelar", role: .cancel) { }
-        } message: { Text("\(v.cantidad) × \(v.producto) a Bs \(v.precioBs) c/u por \(v.canal)\(v.reservada ? " (reservada)" : "").") }
-    }
-
-    var ganancia: (Double, Double)? {
-        guard let p = Accion.num(v.precioBs), p > 0,
-              let c = store.datos?.finanzas_productos?.first(where: { $0.producto == v.producto })?.costo_unitario_bs else { return nil }
-        return (p - c, (p - c) / p)
-    }
 }
 
 // ---------- Avisar cómo va un pedido ----------
@@ -246,20 +198,20 @@ struct AjustesView: View {
             Section {
                 if store.hayClave {
                     Label("Clave guardada en el llavero del iPhone", systemImage: "checkmark.seal.fill").foregroundStyle(Tema.verde)
-                    Button("Probar la clave") { Task { probando = true; estado = await GitHub.probar() ?? "Funciona: la app puede leer y guardar."; probando = false } }
+                    Button("Probar la clave") { Task { probando = true; estado = await store.probarClave(); probando = false } }
                     Button("Borrar la clave", role: .destructive) { Llavero.borrar(); store.objectWillChange.send(); estado = "Clave borrada." }
                 } else {
                     SecureField("Pega la clave (github_pat_…)", text: $clave).textInputAutocapitalization(.never).autocorrectionDisabled()
                     Button("Guardar la clave") {
                         Llavero.guardar(clave.trimmingCharacters(in: .whitespacesAndNewlines)); clave = ""
                         store.objectWillChange.send()
-                        Task { probando = true; estado = await GitHub.probar() ?? "Funciona: la app puede leer y guardar."; probando = false }
+                        Task { probando = true; estado = await store.probarClave(); probando = false }
                     }.disabled(clave.count < 20)
                 }
                 if probando { ProgressView() }
                 if let estado { Text(estado).font(.footnote) }
             } header: { Text("Clave de GitHub") } footer: {
-                Text("Créala en GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens: solo el repo Claude-, permiso Contents en Read and write, vence en 1 año. Si pierdes el celular, bórrala en GitHub y deja de servir al instante.")
+                Text("Créala en GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens: solo los repos Claude- y cargo-privado, permiso Contents en Read and write, vence en 1 año. Si pierdes el celular, bórrala en GitHub y deja de servir al instante.")
             }
             Section("Apariencia") {
                 NavigationLink { AparienciaView() } label: { Label("Modo, colores y fondo", systemImage: "paintpalette") }
@@ -277,6 +229,7 @@ struct AjustesView: View {
                 NavigationLink { NotificacionesView() } label: { Label("Notificaciones", systemImage: "bell.badge") }
             }
             Section("Datos") {
+                NavigationLink { CopiasView() } label: { Label("Copias y cambios", systemImage: "externaldrive.badge.checkmark") }
                 NavigationLink { SincView() } label: { Label("Sincronización", systemImage: "arrow.triangle.2.circlepath") }
                 if let d = store.datos { Text("Última actualización: \(F.dia(d.generado)) \(d.generado.suffix(5))") }
                 Text("Se leen de GitHub (app/datos-app.json), que arma cada ronda. Lo que guardas desde la app va directo a los archivos del equipo.")
@@ -338,7 +291,7 @@ struct CalculadoraView: View {
                     fila("Puesto en Cochabamba", F.bs(c.costoBs) + " c/u")
                     fila("Courier", "\(F.usd(c.courierUSD)) c/u · \(c.via)")
                     if let v = c.ventaBs {
-                        fila("Venta sugerida (5 % debajo)", F.bs(v))
+                        fila(producto.isEmpty || vig?.venta_real_bs == nil ? "Venta sugerida (5 % debajo)" : "Venta sugerida (según lo que ya vendiste)", F.bs(v))
                         fila("Ganancia", "\(F.bs(c.gananciaUnidad)) c/u · \(F.bs((c.gananciaUnidad ?? 0) * Double(cant))) el lote")
                         HStack {
                             Text("Margen"); Spacer()
@@ -358,12 +311,13 @@ struct CalculadoraView: View {
         guard let d = store.datos, let k = d.constantes, let u = Accion.num(usd), let t = Accion.num(tc) else { return nil }
         let med = producto.isEmpty ? Accion.num(mediana) : vig?.mediana_bs
         return Calculo.hacer(usd: u, envio: Accion.num(envio) ?? 0, peso: producto.isEmpty ? (Accion.num(peso) ?? 350) : (vig?.peso_g ?? 350),
-                             cant: cant, tc: t, mediana: med, k: k)
+                             cant: cant, tc: t, mediana: med, real: producto.isEmpty ? nil : vig?.venta_real_bs, k: k)
     }
 
     func veredicto(_ c: Calculo) -> String {
         let m = c.margen ?? 0, p = c.peor ?? 0
         if m >= 0.15 && p >= 0.05 { return "Conviene: deja buen margen y aguanta el peor caso." }
+        if m < 0.15, let g = c.gananciaUnidad, g >= 700 { return "Conviene por la plata: deja \(F.bs(g)) por unidad aunque el porcentaje sea bajo\(p < 0.05 ? "; ojo, en el peor caso casi no queda nada" : "")." }
         if m >= 0.15 { return "Conviene, pero justo: en el peor caso casi no queda nada." }
         if m >= 0.05 { return "Justo: hay poco margen." }
         return "No conviene a este precio."

@@ -16,6 +16,13 @@ enum Op: Codable, Hashable {
     case etapaNegocio(String)
     /// capital.csv (14/12): aporte, retiro o saldo_cuenta, con lo invertido y cobrado del momento
     case capital(tipo: String, monto: Double, nota: String, costo: Double, cobrado: Double)
+    // venta completa, cobros, pagos y unidades (01/01/2027)
+    case cobro(Cobro)
+    case acuerdo(ref: String, quien: String, vence: String, nota: String)
+    case ventaEstado(ref: String, producto: String, estado: String, pagado: Double?)
+    case pago(Pago)
+    case pagoEstado(id: String, concepto: String, monto: Double, estado: String, cuenta: Bool)
+    case movida(Movida)
 }
 
 struct Pendiente: Codable, Identifiable, Hashable {
@@ -41,6 +48,14 @@ extension Store {
     func encolar(_ op: Op, titulo: String) {
         let p = Pendiente(op: op, titulo: titulo, hoy: hoy, hora: hora, sello: sello)
         cola.append(p); guardarCola()
+        Huella.anotar(op, id: p.id)
+        switch op {
+        case .venta(let v): ventasLocales += v.registros(hoy)
+        case .cobro(let c):
+            if let v = ventas.first(where: { $0.id == c.ref }) { cambiosVenta.append(CambioVenta(id: p.id, ref: c.ref, cobrado: min(v.total, v.total - v.falta + c.monto))) }
+        case .ventaEstado(let ref, _, let e, let pagado): cambiosVenta.append(CambioVenta(id: p.id, ref: ref, cobrado: e == "vendida" ? pagado : nil, estado: e))
+        default: break
+        }
         mostrar(Toast(texto: "Guardado: \(titulo)", tipo: .ok, deshacer: p.id))
         UIImpactFeedbackGenerator(style: .light).impactOccurred()
         Task { try? await Task.sleep(for: .seconds(Store.segundosDeshacer)); await subir(p.id) }
@@ -49,6 +64,8 @@ extension Store {
     func deshacer(_ id: UUID) {
         guard let i = cola.firstIndex(where: { $0.id == id && $0.estado != "subiendo" }) else { return }
         let p = cola.remove(at: i); guardarCola()
+        cambiosVenta.removeAll { $0.id == p.id }
+        Huella.olvidar(p.id)
         revertir(p.op)
         mostrar(Toast(texto: "Deshecho: \(p.titulo)", tipo: .info))
         UISelectionFeedbackGenerator().selectionChanged()
@@ -60,6 +77,7 @@ extension Store {
         case .decision(let d, _): enviadas[d.id] = nil; UserDefaults.standard.set(enviadas, forKey: "enviadas")
         case .chat(_, let texto): if let k = enviadosChat.lastIndex(where: { $0.texto == texto }) { enviadosChat.remove(at: k) }
         case .etapaNegocio: etapaLocal = nil
+        case .venta(let v): let ids = Set(v.partes.map(\.id)); ventasLocales.removeAll { ids.contains($0.id) }
         default: break
         }
     }
@@ -72,14 +90,14 @@ extension Store {
             try await ejecutar(p.op, hoy: p.hoy, hora: p.hora, sello: p.sello)
             cola.removeAll { $0.id == id }; guardarCola()
             anotarAccion(p.titulo)
-            Task { await subirNotasPendientes(); try? await Task.sleep(for: .seconds(8)); await refrescar() }
+            Task { await subirNotasPendientes(); await refrescarPrivado(); try? await Task.sleep(for: .seconds(8)); await refrescar() }
         } catch let e as URLError where [.notConnectedToInternet, .networkConnectionLost, .timedOut, .cannotFindHost, .cannotConnectToHost, .dataNotAllowed, .internationalRoamingOff].contains(e.code) {
             if let k = cola.firstIndex(where: { $0.id == id }) { cola[k].estado = "sin señal" }
             guardarCola()
             mostrar(Toast(texto: "Sin señal: quedó guardado en el teléfono y se sube solo cuando vuelva la conexión.", tipo: .info))
         } catch {
             cola.removeAll { $0.id == id }; guardarCola()
-            revertir(p.op)
+            revertir(p.op); Huella.olvidar(p.id); cambiosVenta.removeAll { $0.id == p.id }
             mostrar(Toast(texto: "No se pudo guardar «\(p.titulo)»: \(error.localizedDescription)", tipo: .error))
             UINotificationFeedbackGenerator().notificationOccurred(.error)
         }
@@ -150,11 +168,11 @@ struct ToastVista: View {
 
 /// A dónde lleva un aviso al tocarlo (Santi, 19/11: "que los avisos me lleven al lugar justo")
 enum Destino: Identifiable, Hashable {
-    case pedido(String), producto(String), chat(String), decidir, equipo, hoy, pedidos
+    case pedido(String), producto(String), chat(String), decidir, equipo, hoy, pedidos, ventas
     var id: String { "\(self)" }
     /// la pestaña donde cae
     var pestana: Int {
-        switch self { case .hoy: return 0; case .pedido, .pedidos: return 1; case .producto: return 2; case .decidir: return 3; case .chat, .equipo: return 4 }
+        switch self { case .hoy: return 0; case .ventas: return 1; case .pedido, .pedidos: return 2; case .producto: return 3; case .decidir, .chat, .equipo: return 4 }
     }
     static func de(_ info: [String: String]) -> Destino {
         switch info["tipo"] ?? "" {
@@ -163,7 +181,7 @@ enum Destino: Identifiable, Hashable {
         case "decision": return .decidir
         case "mensaje": return info["agente"].map { .chat($0) } ?? .equipo
         case "ronda": return .equipo
-        case "venta": return .pedidos
+        case "venta": return .ventas
         default: return .hoy
         }
     }

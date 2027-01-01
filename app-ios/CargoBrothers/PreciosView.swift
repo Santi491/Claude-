@@ -130,7 +130,7 @@ struct PreciosView: View {
     @State private var filtro = "traer"
     @State private var tabla = false
     var body: some View {
-        Pantalla(titulo: tabla ? "Tabla de precios" : "Precios") {
+        Pantalla(titulo: tabla ? "Tabla de precios" : "Mercado") {
             if tabla { TablaProductos() }
             else if let d = store.datos {
                 Picker("Filtro", selection: $filtro) {

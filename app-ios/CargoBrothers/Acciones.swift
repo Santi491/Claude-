@@ -26,6 +26,97 @@ struct Venta: Codable, Hashable {
     var reservada = false
     var pedidoID = ""
     var nota = ""
+    // venta completa (01/01/2027)
+    var id = "v" + F.bo("yyMMddHHmmss")
+    var unidades: [String] = []
+    var ciudad = ""
+    /// lo que ya pagó el cliente, sin restar la comisión (nil = según `cobrado`)
+    var pagado: Double?
+    var comision: Double = 0
+    /// solo para el espacio privado: quién debe y hasta cuándo
+    var quien = ""
+    var vence = ""
+    /// día de la venta (vacío = hoy)
+    var fecha = ""
+
+    init() {}
+    /// las ventas que quedaron en la cola de una versión anterior no traen los campos nuevos
+    init(from d: Decoder) throws {
+        self.init()
+        let c = try d.container(keyedBy: CodingKeys.self)
+        producto = try c.decodeIfPresent(String.self, forKey: .producto) ?? ""
+        cantidad = try c.decodeIfPresent(Int.self, forKey: .cantidad) ?? 1
+        precioBs = try c.decodeIfPresent(String.self, forKey: .precioBs) ?? ""
+        canal = try c.decodeIfPresent(String.self, forKey: .canal) ?? "Otro"
+        cobrado = try c.decodeIfPresent(Bool.self, forKey: .cobrado) ?? true
+        reservada = try c.decodeIfPresent(Bool.self, forKey: .reservada) ?? false
+        pedidoID = try c.decodeIfPresent(String.self, forKey: .pedidoID) ?? ""
+        nota = try c.decodeIfPresent(String.self, forKey: .nota) ?? ""
+        id = try c.decodeIfPresent(String.self, forKey: .id) ?? id
+        unidades = try c.decodeIfPresent([String].self, forKey: .unidades) ?? []
+        ciudad = try c.decodeIfPresent(String.self, forKey: .ciudad) ?? ""
+        pagado = try c.decodeIfPresent(Double.self, forKey: .pagado)
+        comision = try c.decodeIfPresent(Double.self, forKey: .comision) ?? 0
+        quien = try c.decodeIfPresent(String.self, forKey: .quien) ?? ""
+        vence = try c.decodeIfPresent(String.self, forKey: .vence) ?? ""
+        fecha = try c.decodeIfPresent(String.self, forKey: .fecha) ?? ""
+    }
+    var total: Double { (Accion.num(precioBs) ?? 0) * Double(cantidad) }
+    /// lo que pagó el cliente hasta ahora
+    var cobradoBs: Double { reservada ? 0 : pagado ?? (cobrado ? total : 0) }
+
+    /// las mismas filas, como las va a mostrar la app cuando lleguen los datos
+    func registros(_ hoy: String) -> [VentaReg] {
+        partes.map { VentaReg(fecha: fecha.ifVacio(hoy), producto: producto, cantidad: Double($0.cantidad), precio_bs: Accion.num(precioBs), canal: canal, pedido_id: $0.pedido,
+                              estado: reservada ? "reservada" : "vendida", cobrado_bs: $0.cobrado, comision_bs: $0.comision, ref: $0.id, unidades: $0.unidades.joined(separator: " "), ciudad: ciudad) }
+    }
+
+    struct Parte: Equatable { var id: String; var pedido: String; var unidades: [String]; var cantidad: Int; var cobrado: Double; var comision: Double }
+    /// una fila por pedido del que salen las unidades (cada pedido tiene su costo): reparte lo cobrado y la comisión sin perder centavos
+    var partes: [Parte] {
+        let precio = Accion.num(precioBs) ?? 0
+        guard !unidades.isEmpty else { return [Parte(id: id, pedido: pedidoID, unidades: [], cantidad: cantidad, cobrado: cobradoBs, comision: comision)] }
+        var orden: [String] = [], grupos: [String: [String]] = [:]
+        for u in unidades { let p = Unidades.pedido(u); if grupos[p] == nil { orden.append(p) }; grupos[p, default: []].append(u) }
+        var restaCobro = cobradoBs, restaCom = comision, out: [Parte] = []
+        for (i, p) in orden.enumerated() {
+            let us = grupos[p]!, total = precio * Double(us.count), ultimo = i == orden.count - 1
+            let cob = min(restaCobro, total); restaCobro -= cob
+            let com = ultimo ? restaCom : (comision * Double(us.count) / Double(unidades.count) * 100).rounded() / 100; restaCom -= com
+            out.append(Parte(id: i == 0 ? id : "\(id)-\(i + 1)", pedido: p, unidades: us, cantidad: us.count, cobrado: cob, comision: (com * 100).rounded() / 100))
+        }
+        return out
+    }
+}
+
+/// un pago que hizo un cliente de una venta con saldo
+struct Cobro: Codable, Hashable {
+    var id = "c" + F.bo("yyMMddHHmmss")
+    var ref = "", producto = ""
+    var monto = 0.0
+    var medio = "QR", nota = ""
+    var privado = false
+}
+
+/// algo que hay que pagar, o un gasto ya hecho
+struct Pago: Codable, Hashable {
+    var id = "p" + F.bo("yyMMddHHmmss")
+    var concepto = "Transporte"
+    var aQuien = "", monto = "", vence = "", nota = ""
+    var pagado = true
+    /// se descuenta de la cuenta del negocio (no, si ya está dentro del costo de un pedido)
+    var cuenta = true
+    static let conceptos = ["Transporte", "Publicidad", "Plan de Claude", "Courier de un pedido", "Compra de producto", "Herramientas", "Otro"]
+    /// lo que ya cuenta en el costo del pedido: si además se descontara de la cuenta, se restaría dos veces
+    static func yaCuenta(_ c: String) -> Bool { c == "Courier de un pedido" || c == "Compra de producto" }
+}
+
+/// algo que le pasó a una o más unidades
+struct Movida: Codable, Hashable {
+    var id = "m" + F.bo("yyMMddHHmmss")
+    var unidades: [String] = []
+    var tipo = "recibida"        // recibida | traslado | falla | reparada | nota
+    var de = "", a = "", responsable = "", costo = "", nota = ""
 }
 
 enum Accion {
@@ -34,7 +125,7 @@ enum Accion {
 }
 
 extension Store {
-    var hayClave: Bool { Llavero.token?.isEmpty == false }
+    var hayClave: Bool { GitHub.pruebas != nil || Llavero.token?.isEmpty == false }
     var sello: String { "App \(F.bo("dd/MM HH:mm"))" }
     var hoy: String { F.bo("yyyy-MM-dd") }
     var hora: String { F.bo("HH:mm") }
@@ -77,7 +168,20 @@ extension Store {
     }
     func registrarVenta(_ v: Venta) async -> Bool {
         guard let precio = Accion.num(v.precioBs), precio > 0, v.cantidad > 0, !v.producto.isEmpty else { aviso = "Falta el producto, la cantidad o el precio."; return false }
-        return guardar("venta de \(v.cantidad) × \(v.producto) a Bs \(Accion.n(precio))", .venta(v))
+        return guardar("\(v.reservada ? "reserva" : "venta") de \(v.cantidad) × \(v.producto) a Bs \(Accion.n(precio))", .venta(v))
+    }
+    func registrarCobro(_ c: Cobro) -> Bool {
+        guard c.monto > 0, !c.ref.isEmpty else { aviso = "Falta el monto."; return false }
+        return guardar("cobro de \(F.bs(c.monto)) · \(G.corto(c.producto))", .cobro(c))
+    }
+    func registrarPago(_ p: Pago) -> Bool {
+        guard let m = Accion.num(p.monto), m > 0, !p.concepto.isEmpty else { aviso = "Falta el concepto o el monto."; return false }
+        return guardar("\(p.pagado ? "gasto" : "por pagar"): \(p.concepto) \(F.bs(m))", .pago(p))
+    }
+    func registrarMovida(_ m: Movida) -> Bool {
+        guard !m.unidades.isEmpty else { aviso = "Falta elegir la unidad."; return false }
+        let que = ["recibida": "recibida en \(m.a)", "traslado": "sale a \(m.a)", "falla": "con falla", "reparada": "ya está bien", "nota": "nota"][m.tipo] ?? m.tipo
+        return guardar("\(m.unidades.joined(separator: ", ")): \(que)", .movida(m))
     }
 
     static let ciudades: [String: (String, Double, Double)] = [
@@ -136,6 +240,35 @@ extension Store {
         return ok
     }
 
+    // ---------- ayudas de la venta completa, los cobros y los pagos ----------
+    /// agrega la fila solo si su id no está (un reintento no la duplica)
+    static func agregarUna(_ t: String, _ f: [String: String]) throws -> String {
+        let csv = try CSV(t)
+        return csv.registros.contains { csv.dic($0)["id"] == f["id"] } ? t : csv.agregar(f)
+    }
+    /// la venta por su id, o por el número de fila si la anotó un agente sin id (las filas nunca se borran)
+    static func esVenta(_ i: Int, _ d: [String: String], _ ref: String) -> Bool { ref.hasPrefix("fila-") ? "fila-\(i + 1)" == ref : d["id"] == ref }
+
+    func anotarAcuerdo(ref: String, quien: String, vence: String, nota: String, _ hoy: String, _ hora: String) async throws {
+        try await GitHub.modificar("por-cobrar.csv", en: .privado, mensaje: "App: por cobrar \(ref)") { t in
+            let csv = try CSV(t)
+            if let u = csv.registros.map({ csv.dic($0) }).last(where: { $0["venta"] == ref }), u["quien"] == quien, u["vence"] == vence, u["nota"] == nota { return t }
+            return csv.agregar(["fecha": hoy, "hora": hora, "venta": ref, "quien": quien, "vence": vence, "nota": nota])
+        }
+    }
+    /// baja la cuenta del negocio (capital.csv es público: solo el concepto, nunca a quién)
+    func moverCuenta(id: String, monto: Double, concepto: String, _ hoy: String, _ hora: String) async throws {
+        try await GitHub.modificar("capital.csv", mensaje: "App: gasto (\(concepto))") { t in
+            t.contains("#\(id) pagado") ? t : try CSV(t).agregar(["fecha": hoy, "hora": hora, "tipo": "gasto", "monto_bs": Accion.n(monto), "nota": "\(concepto) #\(id) pagado"])
+        }
+    }
+    func devolverCuenta(id: String, monto: Double, concepto: String, _ hoy: String, _ hora: String) async throws {
+        try await GitHub.modificar("capital.csv", mensaje: "App: gasto anulado (\(concepto))") { t in
+            guard t.contains("#\(id) pagado"), !t.contains("#\(id) anulado") else { return t }
+            return try CSV(t).agregar(["fecha": hoy, "hora": hora, "tipo": "gasto", "monto_bs": Accion.n(-monto), "nota": "\(concepto) #\(id) anulado"])
+        }
+    }
+
     // ---------- lo que de verdad se escribe en GitHub (lo corre la cola, con la fecha y hora de cuando Santi lo hizo) ----------
     func ejecutar(_ op: Op, hoy: String, hora: String, sello: String) async throws {
         switch op {
@@ -163,13 +296,101 @@ extension Store {
         case .venta(let v):
             let precio = Accion.num(v.precioBs) ?? 0
             let resumen = "\(v.cantidad) × \(v.producto) a Bs \(Accion.n(precio)) (\(v.canal))\(v.reservada ? ", reservada" : "")"
+            // primero lo privado (quién debe): si la clave no tiene permiso, no queda una venta a medias
+            if !v.quien.isEmpty || !v.vence.isEmpty {
+                for p in v.partes where v.reservada || p.cobrado < precio * Double(p.cantidad) { try await anotarAcuerdo(ref: p.id, quien: v.quien, vence: v.vence, nota: "", hoy, hora) }
+            }
             try await GitHub.modificar("ventas.csv", mensaje: "App: venta \(resumen)") { t in
-                try CSV(t).agregar(["fecha": hoy, "producto": v.producto, "cantidad": String(v.cantidad), "precio_bs": Accion.n(precio),
-                                    "canal": v.canal, "pedido_id": v.pedidoID, "notas": ("desde la app. " + v.nota).trimmingCharacters(in: .whitespaces),
-                                    "estado": v.reservada ? "reservada" : "vendida",
-                                    "cobrado_bs": v.cobrado && !v.reservada ? Accion.n(precio * Double(v.cantidad)) : "0", "comision_bs": ""])
+                let csv = try CSV(t)
+                if csv.registros.contains(where: { csv.dic($0)["id"] == v.id }) { return t }   // ya se había subido (reintento)
+                var s = t
+                for p in v.partes {
+                    s = try CSV(s).agregar(["fecha": v.fecha.ifVacio(hoy), "producto": v.producto, "cantidad": String(p.cantidad), "precio_bs": Accion.n(precio),
+                                            "canal": v.canal, "pedido_id": p.pedido, "notas": ("desde la app. " + v.nota).trimmingCharacters(in: .whitespaces),
+                                            "estado": v.reservada ? "reservada" : "vendida", "cobrado_bs": Accion.n(p.cobrado), "comision_bs": Accion.n(p.comision),
+                                            "id": p.id, "unidades": p.unidades.joined(separator: " "), "ciudad": v.ciudad])
+                }
+                return s
             }
             try await actividad("venta registrada: \(resumen)", hoy, hora)
+        case .cobro(let c):
+            if c.privado {
+                try await GitHub.modificar("cobros.csv", en: .privado, mensaje: "App: cobro \(c.ref)") { t in
+                    try Self.agregarUna(t, ["id": c.id, "fecha": hoy, "hora": hora, "venta": c.ref, "monto_bs": Accion.n(c.monto), "medio": c.medio, "nota": c.nota])
+                }
+            }
+            try await GitHub.modificar("ventas.csv", mensaje: "App: cobro de Bs \(Accion.n(c.monto))") { t in
+                let csv = try CSV(t)
+                var error: String?
+                let (n, k) = csv.cambiar(donde: { i, d in Self.esVenta(i, d, c.ref) }) { d in
+                    guard !(d["notas"] ?? "").contains("#\(c.id)") else { return }
+                    let total = (Accion.num(d["precio_bs"] ?? "") ?? 0) * (Accion.num(d["cantidad"] ?? "") ?? 1)
+                    let nuevo = (Accion.num(d["cobrado_bs"] ?? "") ?? total) + c.monto
+                    if nuevo > total + 0.01 { error = "esa venta ya no debe tanto: el total es \(F.bs(total))"; return }
+                    d["cobrado_bs"] = Accion.n(nuevo)
+                    d["notas"] = ((d["notas"] ?? "") + " Cobro de Bs \(Accion.n(c.monto)) el \(F.dia(hoy)) #\(c.id)").trimmingCharacters(in: .whitespaces)
+                }
+                if let error { throw GitHubError.datos(error) }
+                guard k > 0 else { throw GitHubError.datos("no encontré esa venta") }
+                return n
+            }
+            try await actividad("cobro de Bs \(Accion.n(c.monto)) de una venta de \(c.producto)", hoy, hora)
+        case .acuerdo(let ref, let quien, let vence, let nota):
+            try await anotarAcuerdo(ref: ref, quien: quien, vence: vence, nota: nota, hoy, hora)
+        case .ventaEstado(let ref, let producto, let estado, let pagado):
+            try await GitHub.modificar("ventas.csv", mensaje: "App: venta \(estado)") { t in
+                let (n, k) = try CSV(t).cambiar(donde: { i, d in Self.esVenta(i, d, ref) }) { d in
+                    guard d["estado"] != estado else { return }
+                    let antes = (d["estado"] ?? "").ifVacio("vendida")
+                    if antes == "reservada", estado == "vendida" {
+                        d["notas"] = (d["notas"] ?? "") + " Reservada el \(F.dia(d["fecha"] ?? "")), entregada el \(F.dia(hoy))."
+                        d["fecha"] = hoy; d["cobrado_bs"] = Accion.n(pagado ?? 0)
+                    } else { d["notas"] = (d["notas"] ?? "") + " Pasó de \(antes) a \(estado) el \(F.dia(hoy))." }
+                    d["estado"] = estado
+                }
+                guard k > 0 else { throw GitHubError.datos("no encontré esa venta") }
+                return n
+            }
+            try await actividad("venta de \(producto): \(estado)", hoy, hora)
+        case .pago(let p):
+            let monto = Accion.num(p.monto) ?? 0
+            try await GitHub.modificar("pagos.csv", en: .privado, mensaje: "App: \(p.pagado ? "gasto" : "por pagar") \(p.concepto)") { t in
+                try Self.agregarUna(t, ["id": p.id, "fecha": hoy, "hora": hora, "tipo": p.pagado ? "gasto" : "por pagar", "concepto": p.concepto, "a_quien": p.aQuien,
+                                        "monto_bs": Accion.n(monto), "vence": p.vence, "estado": p.pagado ? "pagado" : "pendiente", "pagado": p.pagado ? hoy : "",
+                                        "cuenta": p.cuenta ? "sí" : "no", "nota": p.nota])
+            }
+            if p.pagado && p.cuenta { try await moverCuenta(id: p.id, monto: monto, concepto: p.concepto, hoy, hora) }
+        case .pagoEstado(let id, let concepto, let monto, let estado, let cuenta):
+            var antes = ""
+            try await GitHub.modificar("pagos.csv", en: .privado, mensaje: "App: \(concepto) \(estado)") { t in
+                let (n, k) = try CSV(t).cambiar(donde: { _, d in d["id"] == id }) { d in
+                    antes = d["estado"] ?? ""
+                    d["estado"] = estado
+                    if estado == "pagado" { d["pagado"] = hoy } else if antes == "pagado" { d["nota"] = (d["nota"] ?? "") + " Anulado el \(F.dia(hoy))." }
+                }
+                guard k > 0 else { throw GitHubError.datos("no encontré ese pago") }
+                return n
+            }
+            if cuenta && estado == "pagado" { try await moverCuenta(id: id, monto: monto, concepto: concepto, hoy, hora) }
+            // anular algo que ya se había descontado: la plata vuelve a la cuenta (no se borra la fila)
+            if cuenta && estado == "anulado" { try await devolverCuenta(id: id, monto: monto, concepto: concepto, hoy, hora) }
+        case .movida(let m):
+            let costo = Accion.num(m.costo) ?? 0
+            try await GitHub.modificar("movimientos.csv", en: .privado, mensaje: "App: \(m.tipo) \(m.unidades.joined(separator: " "))") { t in
+                var s = t
+                for u in m.unidades {
+                    s = try Self.agregarUna(s, ["id": "\(m.id)-\(u)", "fecha": hoy, "hora": hora, "unidad": u, "tipo": m.tipo, "de": m.de, "a": m.a, "responsable": m.responsable,
+                                                "costo_bs": costo > 0 ? Accion.n((costo / Double(m.unidades.count) * 100).rounded() / 100) : "", "nota": m.nota])
+                }
+                return s
+            }
+            if costo > 0 {
+                try await GitHub.modificar("pagos.csv", en: .privado, mensaje: "App: transporte") { t in
+                    try Self.agregarUna(t, ["id": m.id, "fecha": hoy, "hora": hora, "tipo": "gasto", "concepto": "Transporte", "a_quien": m.responsable, "monto_bs": Accion.n(costo),
+                                            "estado": "pagado", "pagado": hoy, "cuenta": "sí", "nota": "Traslado de \(m.unidades.joined(separator: ", "))"])
+                }
+                try await moverCuenta(id: m.id, monto: costo, concepto: "Transporte", hoy, hora)
+            }
         case .etapa(let ids, let archivo, let producto, let etapa):
             let evento: String = ["en camino a Cochabamba": "Llegó a Santa Cruz (aviso de Santi en la app); sigue a Cochabamba",
                                   "en Cochabamba": "Llegó a Cochabamba (aviso de Santi en la app)",

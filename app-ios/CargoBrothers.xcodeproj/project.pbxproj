@@ -18,6 +18,7 @@
 		21BA8F6403F4D24BBDCE042C /* Muebles3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = A331833B9E75180E015CF4FC /* Muebles3D.swift */; };
 		22BAB56C8D0DB99F575D74B8 /* VentaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E055386B3C14F3F8100EA3BB /* VentaView.swift */; };
 		2B5AFF8346100FC0FA1A7AE1 /* DecidirView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1972F47C18837AD9A732BF5 /* DecidirView.swift */; };
+		3038C20BC75E0F103B34C730 /* Privado.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF26C57A71DC714024821A7 /* Privado.swift */; };
 		314806A88F36DBF1740EE171 /* PreciosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB966AC3E3A469EA59DF573A /* PreciosView.swift */; };
 		36DCC1A5561A59AC5834F4E8 /* Extras.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9178CBA57C8D6EBA5763BB7A /* Extras.swift */; };
 		39C530296CE27EC849C77BF4 /* PedidosView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B85EC49E114571E35BAB5B5 /* PedidosView.swift */; };
@@ -30,6 +31,7 @@
 		51AA2C0CBC367C84AD9D98F3 /* CargoWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 11C131FA598268FF87C0C103 /* CargoWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		5430657223D8DCA1FCE22859 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8FE87379E0E0F3E844DEF2A4 /* Assets.xcassets */; };
 		57DFAC234F64C4DAD68DA651 /* PantallasOficina.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B6D9B5CE241FCCBB0486B75 /* PantallasOficina.swift */; };
+		61567D995B74C76E663EB70D /* Pruebas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F26926317F31B69F34BF2AE /* Pruebas.swift */; };
 		658F89D2843EBDDF51517647 /* cb-mensaje.caf in Resources */ = {isa = PBXBuildFile; fileRef = F379D72065CE6B5BA36B6BD2 /* cb-mensaje.caf */; };
 		65E0B88A311E66231F23F8BE /* Formularios.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F307845EB1BA3750F894444 /* Formularios.swift */; };
 		664E1E2C1411A0E510DFEDD3 /* Orientacion.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE395085E899C00EE8925875 /* Orientacion.swift */; };
@@ -40,6 +42,7 @@
 		7AB9A9B73C24DF111799E0D5 /* Oficina3D in Resources */ = {isa = PBXBuildFile; fileRef = 638EF099DB456882B60C2333 /* Oficina3D */; };
 		7B461266F228387F9383D1F7 /* Personas3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24A012048F7428B9A01717E2 /* Personas3D.swift */; };
 		7EDFC7D17900C3E6DFBACA18 /* MasWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5323D1B098D1BCB461A1CA55 /* MasWidgets.swift */; };
+		80C8AEC7B553D3F114547562 /* Ventas.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7B5B004140B2F42F608431A /* Ventas.swift */; };
 		83596903A97FDAA983B3391A /* Detalle3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = F140A08282DA18EB225D290E /* Detalle3D.swift */; };
 		8D35708ACBED1341CFB5C3EC /* Calculo.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB1B336C54BCE76DE79D8F1C /* Calculo.swift */; };
 		9BBC8A70982F2008C6D83632 /* Graficos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1530C2C90401CE13EDF4605D /* Graficos.swift */; };
@@ -60,6 +63,7 @@
 		E378004B54AFE601200B489B /* Oficina3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9236FFED311223CA063EA75F /* Oficina3D.swift */; };
 		E43B83A5093DFB7F370DBC57 /* Bienvenida.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6AEA9DBDF1CBE0B8A546027 /* Bienvenida.swift */; };
 		EB0B203E00434695642F5CFF /* VentasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C2A15194E2CC3B99416EB40 /* VentasView.swift */; };
+		F2E60A2A462845F9915F6282 /* Inventario.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4DAA0EED9D6D58B30A82C36 /* Inventario.swift */; };
 		F5DACBDB7BFDA38034F338AE /* cb-venta.caf in Resources */ = {isa = PBXBuildFile; fileRef = B1C6ECB443A010EBF412B184 /* cb-venta.caf */; };
 		F61C8953A3A4FF979E1A1B85 /* cb-ronda.caf in Resources */ = {isa = PBXBuildFile; fileRef = CFDD41044CA17447A60A6FED /* cb-ronda.caf */; };
 		F84F325D497F4E9166FD674E /* Gym3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E830331EC6226C671A1BF66 /* Gym3D.swift */; };
@@ -99,6 +103,7 @@
 		1530C2C90401CE13EDF4605D /* Graficos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Graficos.swift; sourceTree = "<group>"; };
 		24A012048F7428B9A01717E2 /* Personas3D.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Personas3D.swift; sourceTree = "<group>"; };
 		2C2A15194E2CC3B99416EB40 /* VentasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VentasView.swift; sourceTree = "<group>"; };
+		2F26926317F31B69F34BF2AE /* Pruebas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pruebas.swift; sourceTree = "<group>"; };
 		3B37864CBDDB4B818CB0FE26 /* Fotos.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Fotos.xcassets; sourceTree = "<group>"; };
 		3C83D2B23602459B6C36474D /* Acciones.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Acciones.swift; sourceTree = "<group>"; };
 		3F307845EB1BA3750F894444 /* Formularios.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formularios.swift; sourceTree = "<group>"; };
@@ -108,6 +113,7 @@
 		4C6273E57DB7F514097317CA /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
 		5323D1B098D1BCB461A1CA55 /* MasWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasWidgets.swift; sourceTree = "<group>"; };
 		59127BEB2EE9C2570661CC34 /* HoyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoyView.swift; sourceTree = "<group>"; };
+		5EF26C57A71DC714024821A7 /* Privado.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Privado.swift; sourceTree = "<group>"; };
 		638EF099DB456882B60C2333 /* Oficina3D */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Oficina3D; path = CargoBrothers/Oficina3D; sourceTree = SOURCE_ROOT; };
 		6B85EC49E114571E35BAB5B5 /* PedidosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PedidosView.swift; sourceTree = "<group>"; };
 		7D03DF6ACA1FC4F697264724 /* Notificaciones.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notificaciones.swift; sourceTree = "<group>"; };
@@ -129,8 +135,10 @@
 		BEF81893D5F19E454303E8E1 /* Comportamiento.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Comportamiento.swift; sourceTree = "<group>"; };
 		C1E7BC6E4A520F297C8E5938 /* cb-decision.caf */ = {isa = PBXFileReference; path = "cb-decision.caf"; sourceTree = "<group>"; };
 		C2119375EA1812EAD54E5C13 /* Tocable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tocable.swift; sourceTree = "<group>"; };
+		C4DAA0EED9D6D58B30A82C36 /* Inventario.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Inventario.swift; sourceTree = "<group>"; };
 		C6AEA9DBDF1CBE0B8A546027 /* Bienvenida.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bienvenida.swift; sourceTree = "<group>"; };
 		CFDD41044CA17447A60A6FED /* cb-ronda.caf */ = {isa = PBXFileReference; path = "cb-ronda.caf"; sourceTree = "<group>"; };
+		D7B5B004140B2F42F608431A /* Ventas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Ventas.swift; sourceTree = "<group>"; };
 		D7BD44D0FC4004978F31E952 /* CargoBrothers.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CargoBrothers.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E055386B3C14F3F8100EA3BB /* VentaView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VentaView.swift; sourceTree = "<group>"; };
 		E0EC8E9B13C35881B2DA1798 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -216,6 +224,7 @@
 				1530C2C90401CE13EDF4605D /* Graficos.swift */,
 				59127BEB2EE9C2570661CC34 /* HoyView.swift */,
 				A959C99911657117CA0FBF04 /* Info.plist */,
+				C4DAA0EED9D6D58B30A82C36 /* Inventario.swift */,
 				A94B2953F13E92D943008DFC /* Manejo.swift */,
 				48B7B393C9731DA7722949D9 /* Negocio.swift */,
 				7D03DF6ACA1FC4F697264724 /* Notificaciones.swift */,
@@ -224,7 +233,10 @@
 				0B6D9B5CE241FCCBB0486B75 /* PantallasOficina.swift */,
 				6B85EC49E114571E35BAB5B5 /* PedidosView.swift */,
 				AB966AC3E3A469EA59DF573A /* PreciosView.swift */,
+				5EF26C57A71DC714024821A7 /* Privado.swift */,
+				2F26926317F31B69F34BF2AE /* Pruebas.swift */,
 				C2119375EA1812EAD54E5C13 /* Tocable.swift */,
+				D7B5B004140B2F42F608431A /* Ventas.swift */,
 				2C2A15194E2CC3B99416EB40 /* VentasView.swift */,
 				E055386B3C14F3F8100EA3BB /* VentaView.swift */,
 				2039539F66FCD6E92726F1C7 /* Sonidos */,
@@ -404,6 +416,7 @@
 				9BBC8A70982F2008C6D83632 /* Graficos.swift in Sources */,
 				799A2A972DB8EB97F9628117 /* Gym3D.swift in Sources */,
 				3D93E0F03A86622F2B3DF443 /* HoyView.swift in Sources */,
+				F2E60A2A462845F9915F6282 /* Inventario.swift in Sources */,
 				459BA0C202AE10892C268E02 /* Manejo.swift in Sources */,
 				77DAC811BF99D96E1EBBC59A /* Modelo.swift in Sources */,
 				1DA2560759C7EE7BD8F49817 /* Muebles3D.swift in Sources */,
@@ -416,9 +429,12 @@
 				39C530296CE27EC849C77BF4 /* PedidosView.swift in Sources */,
 				B8644EEA6FED254B50CA4E3A /* Personas3D.swift in Sources */,
 				314806A88F36DBF1740EE171 /* PreciosView.swift in Sources */,
+				3038C20BC75E0F103B34C730 /* Privado.swift in Sources */,
+				61567D995B74C76E663EB70D /* Pruebas.swift in Sources */,
 				C3F96E9156DDB072B5DC4DFE /* Relojes3D.swift in Sources */,
 				02F77E61D618CA09CA539B82 /* Tocable.swift in Sources */,
 				22BAB56C8D0DB99F575D74B8 /* VentaView.swift in Sources */,
+				80C8AEC7B553D3F114547562 /* Ventas.swift in Sources */,
 				EB0B203E00434695642F5CFF /* VentasView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

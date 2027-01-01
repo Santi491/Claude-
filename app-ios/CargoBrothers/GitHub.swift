@@ -34,6 +34,7 @@ enum GitHubError: LocalizedError {
         switch self {
         case .sinClave: return "Falta la clave de GitHub (Ajustes)."
         case .http(401, _), .http(403, _): return "GitHub no aceptó la clave: puede haber vencido o no tener permiso de escritura."
+        case .http(404, _): return "No encontré el archivo, o la clave no tiene permiso para el espacio privado."
         case .http(409, _), .http(422, _): return "GitHub estaba ocupado guardando otra cosa al mismo tiempo (una ronda). Probá de nuevo en un minuto."
         case .http(let c, let m): return "GitHub respondió \(c): \(m)"
         case .datos(let m): return m
@@ -42,12 +43,27 @@ enum GitHubError: LocalizedError {
 }
 
 enum GitHub {
-    static let repo = "Santi491/Claude-"
-    static let rama = "claude/agente-independiente-s3uc8z"
+    /// el repositorio del equipo (público) y el privado (Santi, 01/01/2027): quién debe, pagos, movimientos y copias
+    enum Repo: String {
+        case publico = "Santi491/Claude-", privado = "Santi491/cargo-privado"
+        var rama: String { self == .publico ? "claude/agente-independiente-s3uc8z" : "main" }
+        var carpeta: String { self == .publico ? "publico" : "privado" }
+    }
 
-    private static func url(_ ruta: String) -> URL {
+    #if DEBUG
+    /// pruebas en el simulador sin clave ni internet: -repos-carpeta /ruta (con publico/ y privado/ adentro)
+    static let pruebas: URL? = {
+        let a = ProcessInfo.processInfo.arguments
+        guard let i = a.firstIndex(of: "-repos-carpeta"), i + 1 < a.count else { return nil }
+        return URL(fileURLWithPath: a[i + 1])
+    }()
+    #else
+    static let pruebas: URL? = nil
+    #endif
+
+    private static func url(_ ruta: String, _ en: Repo) -> URL {
         let r = ruta.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? ruta
-        return URL(string: "https://api.github.com/repos/\(repo)/contents/\(r)?ref=\(rama.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed)!)")!
+        return URL(string: "https://api.github.com/repos/\(en.rawValue)/contents/\(r)?ref=\(en.rama.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed)!)")!
     }
 
     private static func pedido(_ u: URL, _ metodo: String = "GET", raw: Bool = false) throws -> URLRequest {
@@ -68,17 +84,22 @@ enum GitHub {
         return h.finalize().map { String(format: "%02x", $0) }.joined()
     }
 
-    static func leer(_ ruta: String) async throws -> (String, String) {
-        let (d, resp) = try await URLSession.shared.data(for: try pedido(url(ruta), raw: true))
+    static func leer(_ ruta: String, en: Repo = .publico) async throws -> (String, String) {
+        if let p = pruebas {
+            guard let d = try? Data(contentsOf: p.appendingPathComponent(en.carpeta).appendingPathComponent(ruta)), let s = String(data: d, encoding: .utf8) else { throw GitHubError.http(404, "prueba: no está \(ruta)") }
+            return (s, shaGit(d))
+        }
+        let (d, resp) = try await URLSession.shared.data(for: try pedido(url(ruta, en), raw: true))
         let c = (resp as? HTTPURLResponse)?.statusCode ?? 0
         guard c == 200 else { throw GitHubError.http(c, String(data: d, encoding: .utf8)?.prefix(120).description ?? "") }
         guard let s = String(data: d, encoding: .utf8) else { throw GitHubError.datos("\(ruta) no es texto") }
         return (s, shaGit(d))
     }
 
-    static func escribir(_ ruta: String, _ texto: String, sha: String, mensaje: String) async throws {
-        var r = try pedido(url(ruta).deletingQuery(), "PUT")
-        let cuerpo: [String: Any] = ["message": mensaje, "content": Data(texto.utf8).base64EncodedString(), "sha": sha, "branch": rama]
+    static func escribir(_ ruta: String, _ texto: String, sha: String, mensaje: String, en: Repo = .publico) async throws {
+        if let p = pruebas { try Data(texto.utf8).write(to: p.appendingPathComponent(en.carpeta).appendingPathComponent(ruta)); return }
+        var r = try pedido(url(ruta, en).deletingQuery(), "PUT")
+        let cuerpo: [String: Any] = ["message": mensaje, "content": Data(texto.utf8).base64EncodedString(), "sha": sha, "branch": en.rama]
         r.httpBody = try JSONSerialization.data(withJSONObject: cuerpo)
         let (d, resp) = try await URLSession.shared.data(for: r)
         let c = (resp as? HTTPURLResponse)?.statusCode ?? 0
@@ -86,16 +107,33 @@ enum GitHub {
     }
 
     /// Lee, cambia y guarda. Si alguien (una ronda) lo cambió en el medio, lo vuelve a leer y reintenta.
-    static func modificar(_ ruta: String, mensaje: String, _ cambio: (String) throws -> String) async throws {
+    static func modificar(_ ruta: String, en: Repo = .publico, mensaje: String, _ cambio: (String) throws -> String) async throws {
         // hasta 7 intentos con espera creciente (~30 s en total): alcanza para que termine de subir una ronda (23/11)
         for intento in 0..<7 {
-            let (txt, sha) = try await leer(ruta)
+            let (txt, sha) = try await leer(ruta, en: en)
             let nuevo = try cambio(txt)
             if nuevo == txt { return }
-            do { try await escribir(ruta, nuevo, sha: sha, mensaje: mensaje); return }
+            do { try await escribir(ruta, nuevo, sha: sha, mensaje: mensaje, en: en); return }
             catch GitHubError.http(let c, _) where (c == 409 || c == 422) && intento < 6 {
                 try await Task.sleep(for: .seconds(1.5 * Double(intento + 1))); continue
             }
+        }
+    }
+
+    struct Cambio: Identifiable, Hashable { var id: String; var mensaje: String; var fecha: Date; var repo: String }
+    /// los últimos cambios guardados de un repositorio (el historial de git: no se puede editar desde la app)
+    static func cambios(en: Repo, ruta: String? = nil, cuantos: Int = 40) async throws -> [Cambio] {
+        if pruebas != nil { return [Cambio(id: "prueba-\(en.carpeta)", mensaje: "App: cambio de prueba", fecha: Date(), repo: en.carpeta)] }
+        var c = URLComponents(string: "https://api.github.com/repos/\(en.rawValue)/commits")!
+        c.queryItems = [URLQueryItem(name: "sha", value: en.rama), URLQueryItem(name: "per_page", value: String(cuantos))] + (ruta.map { [URLQueryItem(name: "path", value: $0)] } ?? [])
+        let (d, resp) = try await URLSession.shared.data(for: try pedido(c.url!))
+        let cod = (resp as? HTTPURLResponse)?.statusCode ?? 0
+        guard cod == 200, let l = try JSONSerialization.jsonObject(with: d) as? [[String: Any]] else { throw GitHubError.http(cod, "") }
+        let f = ISO8601DateFormatter()
+        return l.compactMap { x in
+            guard let sha = x["sha"] as? String, let k = x["commit"] as? [String: Any], let m = k["message"] as? String,
+                  let a = (k["committer"] as? [String: Any])?["date"] as? String, let dia = f.date(from: a) else { return nil }
+            return Cambio(id: sha, mensaje: m.components(separatedBy: "\n").first ?? m, fecha: dia, repo: en.carpeta)
         }
     }
 

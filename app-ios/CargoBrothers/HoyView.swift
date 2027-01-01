@@ -2,7 +2,7 @@ import SwiftUI
 import Charts
 
 enum Hoja: String, Identifiable {
-    case compra, venta, etapa, calculadora, tarea, ajustes, prepararVenta, buscar
+    case pago, movida, compra, venta, etapa, calculadora, tarea, ajustes, prepararVenta, buscar
     var id: String { rawValue }
 }
 
@@ -18,6 +18,7 @@ struct HoyView: View {
             if let d = store.datos {
                 NavigationLink { ScrollView { EquipoEnVivo().padding(16) }.background(Tema.fondo).navigationTitle("En vivo") } label: { LuzVivo() }.buttonStyle(.plain)
                 encabezado(d)
+                TarjetaVencimientos()
                 if let s = RondaFaltante.cual(d) { AvisoRonda(s: s) }
                 if let r = d.recomendaciones, !r.isEmpty { tarjetaGerente(r, cuando: d.recomendaciones_cuando ?? "") }
                 if let p = principal(d) { NavigationLink(value: p) { tarjetaPedido(p) }.buttonStyle(.plain) }
@@ -50,7 +51,7 @@ struct HoyView: View {
                         }
                 }
                 tarjetaOfertas(d)
-                tarjetaDecidir(d)
+                Button { store.destino = .decidir } label: { tarjetaDecidir(d) }.buttonStyle(.plain)
                 tarjetaSalud(d)
                 if !d.alertas.isEmpty {
                     Tarjeta(titulo: "Últimas alertas", icono: "bell") {
@@ -66,7 +67,10 @@ struct HoyView: View {
             Menu {
                 Button { hoja = .compra } label: { Label("Registrar compra", systemImage: "cart.badge.plus") }
                 Button { hoja = .venta } label: { Label("Registrar venta", systemImage: "banknote") }
+                Button { hoja = .pago } label: { Label("Pago o gasto", systemImage: "creditcard") }
+                Divider()
                 Button { hoja = .etapa } label: { Label("Avisar cómo va un pedido", systemImage: "shippingbox") }
+                Button { hoja = .movida } label: { Label("Mover o revisar una unidad", systemImage: "arrow.left.arrow.right") }
                 Divider()
                 Button { hoja = .calculadora } label: { Label("Calculadora: ¿cuánto me sale?", systemImage: "function") }
                 Button { hoja = .tarea } label: { Label("Encargar una tarea", systemImage: "checklist") }
@@ -77,6 +81,8 @@ struct HoyView: View {
             NavigationStack {
                 switch h {
                 case .compra: CompraForm()
+                case .pago: PagoForm()
+                case .movida: MovidaForm()
                 case .venta: VentaForm()
                 case .etapa: EtapaForm()
                 case .calculadora: CalculadoraView()
@@ -217,7 +223,7 @@ struct HoyView: View {
             HStack {
                 Text(n == 0 ? "Nada pendiente" : "\(n) cosas por decidir").font(.headline)
                 Spacer()
-                if n > 0 { Chip(texto: "Pestaña Decidir", color: Tema.bronce) }
+                if n > 0 { Image(systemName: "chevron.right").foregroundStyle(Tema.gris) }
             }
         }
     }
