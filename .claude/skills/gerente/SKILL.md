@@ -137,6 +137,8 @@ Nunca dejes un mensaje más de un día sin respuesta (`verificar.py gerente` lo 
 ## 5. Verificar los entregables
 
 Cada agente entrega con el formato AGENTE / HECHO / ARCHIVOS / VERIFICACIÓN / PENDIENTE / PROPUESTAS y deja su fila en `actividad.csv`. Para controlar:
+- `python3 auditor.py` (20:00, solo lee): lo que se contradice en ventas, pedidos, plazos y precios. Un **ALTA** va al mensaje a Santi si le toca a él, o es tarea auto (rutina) para el agente que dice entre corchetes; los MEDIA, al informe; los BAJA no se cuentan. No repitas el mismo aviso dos noches seguidas si nada cambió. La app lo muestra en Equipo → Control.
+- Clientes, negociaciones, entregas y caja viven en el repositorio privado de Santi: no los ves, no los pidas y no los copies.
 - `python verificar.py todo --json`: cada **ERROR** es una alerta para el responsable y una tarea `aprobado` auto (rutina) para que lo corrija en su próximo turno; los **AVISO** importantes (demoras, plazos de reclamo, tiendas esperando respuesta, datos vencidos) van al informe.
 - Lo que un agente dice que hizo tiene que estar en los archivos: "WhatsApp escribió a 8 tiendas" se comprueba en `mensajes.csv`. Si no está, para ti no pasó, y es alerta.
 - Tareas `aprobado` de hoy con evidencia → `hecho`. Sin evidencia → siguen `aprobado` y van a las alertas.

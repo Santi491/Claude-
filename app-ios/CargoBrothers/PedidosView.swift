@@ -209,6 +209,7 @@ struct PedidoDetalle: View {
                     }
                     if pedido.eventos.isEmpty { Text("Sin movimientos todavía.").foregroundStyle(Tema.gris) }
                 }
+                if !pedido.esPrueba { TarjetaEvidencias(ref: "pedido:\(pedido.id)") }
             }
             .padding(16)
         }

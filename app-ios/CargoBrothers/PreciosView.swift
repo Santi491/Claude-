@@ -138,7 +138,7 @@ struct PreciosView: View {
                 case 1: LoCompro(incrustada: true)
                 case 2: Vendedores()
                 case 3: SimuladorView(); Reposicion()
-                case 4: PrecioDeAca(d: d); GraficosMercado(d: d)
+                case 4: PrecioDeAca(d: d); GraficosMercado(d: d); Generaciones(d: d); Perdidas(l: d.perdidas ?? []); Temporadas(l: d.temporadas ?? []); DemandaPorCiudad(d: d)
                 default: queTraer(d)
                 }
             }

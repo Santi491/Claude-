@@ -32,9 +32,9 @@ struct Secciones: View {
 
 struct EquipoTab: View {
     @EnvironmentObject var store: Store
-    var body: some View { if store.seccion[4] == 1 { DecidirView() } else { EquipoView() } }
+    var body: some View { if store.seccion[4] == 1 { DecidirView() } else if store.seccion[4] == 2 { ControlView() } else { EquipoView() } }
     static func secciones(_ s: Store) -> some View {
-        Secciones(tab: 4, nombres: ["Equipo", "Decidir"], globos: [1: s.datos.map { $0.decidir.filter { s.enviadas[$0.id] == nil }.count } ?? 0])
+        Secciones(tab: 4, nombres: ["Equipo", "Decidir", "Control"], globos: [1: s.datos.map { $0.decidir.filter { s.enviadas[$0.id] == nil }.count } ?? 0, 2: s.hallazgos.filter { $0.gravedad == "alta" && !(UserDefaults.standard.string(forKey: "auditor_vistos") ?? "").contains($0.id) }.count])
     }
 }
 
@@ -171,6 +171,7 @@ struct UnidadFicha: View {
                     if let v = u.venta {
                         NavigationLink { VentaDetalle(ref: v.id) } label: { Tarjeta { HStack { Label("Ver la venta", systemImage: "doc.text").font(.subheadline.weight(.semibold)); Spacer(); Image(systemName: "chevron.right").foregroundStyle(Tema.gris) } } }.buttonStyle(.plain)
                     }
+                    TarjetaEvidencias(ref: "unidad:\(codigo)")
                     Tarjeta(titulo: "Su historia", icono: "clock") {
                         ForEach(hitos(u).reversed()) { x in
                             HStack(alignment: .top, spacing: 10) {

@@ -32,6 +32,8 @@
 	<array>
 		<string>tg</string>
 	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>Para guardar fotos de productos y comprobantes.</string>
 	<key>NSFaceIDUsageDescription</key>
 	<string>Para confirmar que eres tú antes de aprobar o rechazar.</string>
 	<key>NSSupportsLiveActivities</key>

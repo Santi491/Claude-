@@ -265,6 +265,8 @@ struct RaizView: View {
             case .equipo: store.seccion[4] = 0
             case .pedidos: store.seccion[2] = 1
             case .ventas: store.seccion[1] = 1
+            case .clientes: store.seccion[1] = 3; UserDefaults.standard.set("personas", forKey: "clientes_vista")
+            case .control: store.seccion[4] = 2
             case .hoy: break
             }
             store.destino = nil

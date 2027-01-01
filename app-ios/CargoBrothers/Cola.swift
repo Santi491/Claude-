@@ -30,6 +30,16 @@ enum Op: Codable, Hashable {
     case meta(Double)
     // entrega 3
     case revision(Revision)
+    // entrega 4 (todo privado)
+    case persona(Persona)
+    case negociacion(Negociacion, [OfertaDicha], Persona?)
+    case ofertaDicha(OfertaDicha)
+    case negociacionEstado(id: String, estado: String, motivo: String, volver: String)
+    case ventaCliente(venta: String, cliente: String)
+    case entrega(Entrega)
+    case caja(CajaMov)
+    case evidencia(Evidencia)
+    case evidenciaQuitar(id: String)
 }
 
 struct Pendiente: Codable, Identifiable, Hashable {
@@ -86,6 +96,7 @@ extension Store {
         case .chat(_, let texto): if let k = enviadosChat.lastIndex(where: { $0.texto == texto }) { enviadosChat.remove(at: k) }
         case .etapaNegocio: etapaLocal = nil
         case .planDia(let id, _, _): respuestasPlan[id] = nil
+        case .evidencia(let e): try? FileManager.default.removeItem(at: Evidencias.local(e.archivo))
         case .venta(let v): let ids = Set(v.partes.map(\.id)); ventasLocales.removeAll { ids.contains($0.id) }
         default: break
         }
@@ -177,11 +188,11 @@ struct ToastVista: View {
 
 /// A dónde lleva un aviso al tocarlo (Santi, 19/11: "que los avisos me lleven al lugar justo")
 enum Destino: Identifiable, Hashable {
-    case pedido(String), producto(String), chat(String), decidir, equipo, hoy, pedidos, ventas
+    case pedido(String), producto(String), chat(String), decidir, equipo, hoy, pedidos, ventas, clientes, control
     var id: String { "\(self)" }
     /// la pestaña donde cae
     var pestana: Int {
-        switch self { case .hoy: return 0; case .ventas: return 1; case .pedido, .pedidos: return 2; case .producto: return 3; case .decidir, .chat, .equipo: return 4 }
+        switch self { case .hoy: return 0; case .ventas, .clientes: return 1; case .pedido, .pedidos: return 2; case .producto: return 3; case .decidir, .chat, .equipo, .control: return 4 }
     }
     static func de(_ info: [String: String]) -> Destino {
         switch info["tipo"] ?? "" {
@@ -191,6 +202,8 @@ enum Destino: Identifiable, Hashable {
         case "mensaje": return info["agente"].map { .chat($0) } ?? .equipo
         case "ronda": return .equipo
         case "venta": return .ventas
+        case "cliente": return .clientes
+        case "semana": return .control
         default: return .hoy
         }
     }

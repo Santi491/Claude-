@@ -46,6 +46,7 @@ targets:
         UIUserInterfaceStyle: Automatic
         CADisableMinimumFrameDurationOnPhone: true
         NSSupportsLiveActivities: true
+        NSCameraUsageDescription: Para guardar fotos de productos y comprobantes.
         NSFaceIDUsageDescription: Para confirmar que eres tú antes de aprobar o rechazar.
         LSApplicationQueriesSchemes: [tg]
         UIBackgroundModes: [fetch]

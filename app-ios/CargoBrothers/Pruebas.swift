@@ -1,5 +1,6 @@
 #if DEBUG
 import Foundation
+import UIKit
 
 /// Autoprueba de lo que escribe la app, solo en el simulador y solo sobre una copia (-repos-carpeta … -autoprueba).
 /// Deja el resultado en <carpeta>/resultado.txt.
@@ -111,6 +112,65 @@ enum Pruebas {
         vale("pedido incompleto, sin duplicar", e == nil && pr.filter { $0["id"] == "rt1" }.count == 1 && (pe?["incidencia"] ?? "").components(separatedBy: "llegaron 3 de 4").count == 2, "\(e ?? "") \(pr) \(pe?["incidencia"] ?? "")")
         let p1 = (try? await GitHub.leer("pedidos.csv").0) ?? "", p2 = (try? await GitHub.leer("actividad.csv").0) ?? ""
         vale("el vendedor no sale en lo público", !p1.contains("Persona de prueba") && !p2.contains("Persona de prueba"))
+
+        // entrega 4: clientes, entregas, evidencias y caja
+        var pe1 = Persona(); pe1.id = "kt1"; pe1.nombre = "Persona de prueba"; pe1.contacto = "70000000"
+        var ng = Negociacion(); ng.id = "nt1"; ng.cliente = "kt1"; ng.producto = "RTX 4060 8GB"; ng.volver = "2027-01-01"
+        var o1 = OfertaDicha(); o1.id = "ot1"; o1.negociacion = "nt1"; o1.quien = "yo"; o1.monto = 4950
+        var o2 = o1; o2.id = "ot2"; o2.quien = "cliente"; o2.monto = 4700
+        e = await hacer(.negociacion(ng, [o1, o2], pe1)); _ = await hacer(.negociacion(ng, [o1, o2], pe1))
+        let nf = await filas("negociaciones.csv", .privado), of = await filas("ofertas.csv", .privado), kf = await filas("clientes.csv", .privado)
+        vale("negociación con persona nueva, sin duplicar", e == nil && nf.count == 1 && of.count == 2 && kf.count == 1 && kf[0]["nombre"] == "Persona de prueba", "\(e ?? "") \(nf.count) \(of.count) \(kf.count)")
+        pe1.nota = "Busca para jugar"; _ = await hacer(.persona(pe1))
+        vale("editar una persona no la duplica", await filas("clientes.csv", .privado).map { $0["nota"] ?? "" } == ["Busca para jugar"])
+        _ = await hacer(.negociacionEstado(id: "nt1", estado: "perdida", motivo: "Le pareció caro", volver: ""))
+        vale("no compró, con motivo", await filas("negociaciones.csv", .privado).first?["motivo"] == "Le pareció caro")
+        var vc = Venta(); vc.id = "t3"; vc.producto = "RTX 4060 8GB"; vc.precioBs = "4950"; vc.unidades = ["R3-1"]; vc.cliente = "kt1"; vc.negociacion = "nt1"; vc.nota = ""
+        var en = Entrega(); en.id = "et3"; en.para = "2027-01-02"; en.lugar = "Lugar de prueba"; vc.entrega = en
+        e = await hacer(.venta(vc)); _ = await hacer(.venta(vc))
+        let vcf = await filas("clientes-ventas.csv", .privado), ef = await filas("entregas.csv", .privado), ng2 = await filas("negociaciones.csv", .privado).first
+        vale("venta con cliente, entrega y negociación ganada, sin duplicar", e == nil && vcf.count == 1 && vcf[0]["cliente"] == "kt1" && ef.count == 1 && ef[0]["venta"] == "t3" && ng2?["estado"] == "ganada" && ng2?["venta"] == "t3", "\(e ?? "") \(vcf) \(ef) \(ng2 ?? [:])")
+        var en2 = Entrega(); en2.id = "et4"; en2.venta = "t3"; en2.estado = "entregada"; _ = await hacer(.entrega(en2))
+        vale("la última fila de la entrega manda", await filas("entregas.csv", .privado).last?["estado"] == "entregada")
+        // lo que está en la cola se ve igual que lo que después baja de GitHub
+        if let base0 = s.privado {
+            let cola0 = [Op.negociacion(ng, [o1, o2], pe1), .venta(vc), .entrega(en2)].map { Pendiente(op: $0, titulo: "", hoy: "2027-01-02", hora: "10:00", sello: "") }
+            let q = cola0.reduce(into: base0) { $0.aplicar($1) }
+            vale("se ve al instante", q.cliente(de: "t3")?["id"] == "kt1" && q.entrega(de: "t3")?["estado"] == "entregada" && q.negos.first?.estado == "ganada" && q.negos.first?.maximo == 4700, "\(q.negos.map(\.estado))")
+        }
+        let img = UIGraphicsImageRenderer(size: CGSize(width: 3000, height: 1500)).image { c in UIColor.red.setFill(); c.fill(CGRect(x: 0, y: 0, width: 3000, height: 1500)) }
+        if let j = Evidencias.achicar(img) {
+            vale("foto achicada", UIImage(data: j).map { max($0.size.width, $0.size.height) <= 1600 } == true)
+            var ev = Evidencia(); ev.id = "ft1"; ev.ref = "venta:t3"; ev.archivo = "evidencias/2027-01/ft1.jpg"; try? Evidencias.escribir(j, ev.archivo)
+            e = await hacer(.evidencia(ev)); _ = await hacer(.evidencia(ev))
+            let bajada = try? await GitHub.bajarArchivo(ev.archivo)
+            vale("evidencia subida, sin duplicar", e == nil && bajada == j, e ?? "")
+            _ = await hacer(.evidenciaQuitar(id: "ft1")); let x = await filas("evidencias.csv", .privado)
+            vale("evidencia quitada sin borrar la fila", x.count == 1 && x[0]["estado"] == "quitada")
+            try? FileManager.default.removeItem(at: Evidencias.local(ev.archivo)); ev.id = "ft2"; ev.archivo = "evidencias/2027-01/ft2.jpg"
+            vale("sin el archivo no queda una fila suelta", await hacer(.evidencia(ev)) != nil)
+            let quedaron = await filas("evidencias.csv", .privado).count; vale("y no la anota", quedaron == 1)
+        }
+        var cj = CajaMov(); cj.id = "xt1"; cj.quien = "Familiar"; cj.tipo = "recibio"; cj.monto = 500; _ = await hacer(.caja(cj)); _ = await hacer(.caja(cj))
+        cj.id = "xt2"; cj.tipo = "gasto"; cj.monto = 120; _ = await hacer(.caja(cj)); cj.id = "xt3"; cj.tipo = "devolvio"; cj.monto = 300; _ = await hacer(.caja(cj))
+        vale("caja por responsable", CajaResponsables.saldos(await filas("caja.csv", .privado)).first?.saldo == 80)
+        // nada de lo privado aparece en ningún archivo público
+        var filtrado: [String] = []
+        for a in (try? FileManager.default.contentsOfDirectory(atPath: raiz.appendingPathComponent("publico").path)) ?? [] where a.hasSuffix(".csv") {
+            let x = (try? await GitHub.leer(a).0) ?? ""; if ["Persona de prueba", "70000000", "Lugar de prueba"].contains(where: x.contains) { filtrado.append(a) }
+        }
+        vale("clientes, teléfonos y lugares: nada en lo público", filtrado.isEmpty, filtrado.joined(separator: ", "))
+
+        // entrega 5: semáforo, auditor e informe
+        vale("luces", Semaforo.liquidez(2000, 10000) == .verde && Semaforo.liquidez(999, 10000) == .rojo && Semaforo.rotacion(14) == .verde && Semaforo.rotacion(31) == .rojo && Semaforo.ganancia(14) == .ambar && Semaforo.inventario(0.1, fallas: 1) == .rojo)
+        vale("semáforo con los datos de hoy", Semaforo.senales(s).count == 5 && Semaforo.nota(Semaforo.senales(s)) != nil)
+        var pr1 = Privado(); pr1.cobros = [["venta": "a", "monto_bs": "900"]]; pr1.pagos = [["concepto": "Publicidad", "monto_bs": "70", "vence": "2026-12-01", "estado": "pendiente"]]; pr1.entregas = [["venta": "b", "estado": "entregada"]]; pr1.caja = [["quien": "Familiar", "tipo": "gasto", "monto_bs": "50"]]
+        func vr(_ id: String, _ est: String, _ cob: Double) -> VentaReg { var x = VentaReg(fecha: "2026-12-30", producto: "X", cantidad: 1, precio_bs: 1000, canal: "", pedido_id: "", estado: est); x.ref = id; x.cobrado_bs = cob; return x }
+        let ha = Auditor.privados(pr1, ventas: [vr("a", "vendida", 800), vr("b", "reservada", 0)]).map(\.titulo)
+        vale("auditor privado encuentra lo que no cuadra", ha.count == 5, "\(ha)")
+        vale("auditor privado: si todo cuadra, no dice nada", Auditor.privados(Privado(), ventas: [vr("a", "vendida", 1000)]).isEmpty)
+        vale("generaciones", Familia.de("Ryzen 7 7700X") == "Ryzen 7000" && Familia.de("Intel Core i5-14400F") == "Intel 14ª generación" && Familia.de("Corsair Vengeance RGB DDR5 32GB (2x16) 6000") == "RAM DDR5" && Familia.de("Intel Core Ultra 7 265K") == "Intel Core Ultra")
+        if let d = s.datos { vale("datos del auditor, lo no comprado y las temporadas", d.auditor != nil && (d.perdidas ?? []).count > 5 && (d.temporadas ?? []).count >= 3) }
 
         // dónde queda cada unidad
         if let d = s.datos, let ped = d.pedidos.first(where: { $0.id == "real-4" }) {

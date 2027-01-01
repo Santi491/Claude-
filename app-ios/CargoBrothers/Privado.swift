@@ -16,8 +16,10 @@ struct Privado: Codable {
     var garantias: [Fila]?
     var metas: [Fila]?
     var proveedores: [Fila]?
+    var clientes: [Fila]?, clientesVentas: [Fila]?, negociaciones: [Fila]?, ofertas: [Fila]?, entregas: [Fila]?, evidencias: [Fila]?, caja: [Fila]?
 
-    static let archivos = ["movimientos.csv", "cobros.csv", "por-cobrar.csv", "pagos.csv", "garantias.csv", "metas.csv", "proveedores.csv"]
+    static let archivos = ["movimientos.csv", "cobros.csv", "por-cobrar.csv", "pagos.csv", "garantias.csv", "metas.csv", "proveedores.csv",
+                           "clientes.csv", "clientes-ventas.csv", "negociaciones.csv", "ofertas.csv", "entregas.csv", "evidencias.csv", "caja.csv"]
     /// la última copia queda en el iPhone, cifrada mientras está bloqueado
     static var cache: URL {
         let c = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
@@ -28,19 +30,16 @@ struct Privado: Codable {
     static func filas(_ texto: String) throws -> [Fila] { let c = try CSV(texto); return c.registros.map { c.dic($0) } }
 
     static func bajar() async throws -> Privado {
-        async let m = GitHub.leer(archivos[0], en: .privado)
-        async let c = GitHub.leer(archivos[1], en: .privado)
-        async let q = GitHub.leer(archivos[2], en: .privado)
-        async let p = GitHub.leer(archivos[3], en: .privado)
-        async let g = GitHub.leer(archivos[4], en: .privado)
-        async let t = GitHub.leer(archivos[5], en: .privado)
-        async let v = GitHub.leer(archivos[6], en: .privado)
         async let u = try? GitHub.leer("copia-publica/ultima.txt", en: .privado)
+        let t = try await withThrowingTaskGroup(of: (String, [Fila]).self) { g in
+            for a in archivos { g.addTask { (a, try filas(try await GitHub.leer(a, en: .privado).0)) } }
+            return try await g.reduce(into: [String: [Fila]]()) { $0[$1.0] = $1.1 }
+        }
         var x = Privado()
-        x.movimientos = try filas(await m.0); x.cobros = try filas(await c.0)
-        x.porCobrar = try filas(await q.0); x.pagos = try filas(await p.0)
-        x.garantias = try filas(await g.0); x.metas = try filas(await t.0)
-        x.proveedores = try filas(await v.0)
+        x.movimientos = t["movimientos.csv"] ?? []; x.cobros = t["cobros.csv"] ?? []; x.porCobrar = t["por-cobrar.csv"] ?? []; x.pagos = t["pagos.csv"] ?? []
+        x.garantias = t["garantias.csv"]; x.metas = t["metas.csv"]; x.proveedores = t["proveedores.csv"]
+        x.clientes = t["clientes.csv"]; x.clientesVentas = t["clientes-ventas.csv"]; x.negociaciones = t["negociaciones.csv"]; x.ofertas = t["ofertas.csv"]
+        x.entregas = t["entregas.csv"]; x.evidencias = t["evidencias.csv"]; x.caja = t["caja.csv"]
         x.ultimaCopia = (await u)?.0.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
         return x
     }

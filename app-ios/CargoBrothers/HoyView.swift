@@ -2,7 +2,7 @@ import SwiftUI
 import Charts
 
 enum Hoja: String, Identifiable {
-    case pago, movida, compra, venta, etapa, calculadora, tarea, ajustes, prepararVenta, buscar
+    case interesado, pago, movida, compra, venta, etapa, calculadora, tarea, ajustes, prepararVenta, buscar
     var id: String { rawValue }
 }
 
@@ -21,6 +21,7 @@ struct HoyView: View {
                 TarjetaVencimientos()
                 if let v = store.vivo, !v.enCurso, let s = RondaFaltante.cual(d) { AvisoRonda(s: s) }
                 if let r = d.recomendaciones, !r.isEmpty { tarjetaGerente(r, cuando: d.recomendaciones_cuando ?? "") }
+                TarjetaSemaforo()
                 if let p = principal(d) { NavigationLink(value: p) { tarjetaPedido(p) }.buttonStyle(.plain) }
                 ForEach(d.plan_venta ?? []) { pv in
                     NavigationLink { PlanVentaDetalle(p: pv) } label: { TarjetaPlanVenta(p: pv) }.buttonStyle(.plain)
@@ -68,6 +69,7 @@ struct HoyView: View {
                 Button { hoja = .compra } label: { Label("Registrar compra", systemImage: "cart.badge.plus") }
                 Button { hoja = .venta } label: { Label("Registrar venta", systemImage: "banknote") }
                 Button { hoja = .pago } label: { Label("Pago o gasto", systemImage: "creditcard") }
+                Button { hoja = .interesado } label: { Label("Anotar un interesado", systemImage: "person.badge.plus") }
                 Divider()
                 Button { hoja = .etapa } label: { Label("Avisar cómo va un pedido", systemImage: "shippingbox") }
                 Button { hoja = .movida } label: { Label("Mover o revisar una unidad", systemImage: "arrow.left.arrow.right") }
@@ -82,6 +84,7 @@ struct HoyView: View {
                 switch h {
                 case .compra: CompraForm()
                 case .pago: PagoForm()
+                case .interesado: NegociacionForm()
                 case .movida: MovidaForm()
                 case .venta: VentaForm()
                 case .etapa: EtapaForm()

@@ -8,13 +8,14 @@ struct NegocioTab: View {
     @EnvironmentObject var store: Store
     @State private var vender = false
     @State private var pagar = false
+    @State private var interesado = false
     var body: some View {
         Pantalla(titulo: "Negocio") {
-            Secciones(tab: 1, nombres: ["Plata", "Ventas", "Anuncios", "Clientes", "Tiendas"], globos: [1: Vencimientos.vencidos(store)])
+            Secciones(tab: 1, nombres: ["Plata", "Ventas", "Anuncios", "Clientes", "Tiendas"], globos: [1: Vencimientos.todos(store).filter { $0.fecha <= G.hoy && $0.tipo == "venta" }.count, 3: Vencimientos.todos(store).filter { $0.fecha <= G.hoy && $0.tipo == "cliente" }.count])
             switch store.seccion[1] ?? 0 {
             case 1: VentasSeccion()
             case 2: AnunciosView()
-            case 3: ClientesView()
+            case 3: ClientesSeccion()
             case 4: TiendasView()
             default: NegocioView(incrustada: true)
             }
@@ -22,10 +23,12 @@ struct NegocioTab: View {
             Menu {
                 Button { vender = true } label: { Label("Registrar venta", systemImage: "banknote") }
                 Button { pagar = true } label: { Label("Pago o gasto", systemImage: "creditcard") }
+                Button { interesado = true } label: { Label("Anotar un interesado", systemImage: "person.badge.plus") }
             } label: { Image(systemName: "plus.circle.fill").font(.title3) }.accessibilityLabel("Registrar")
         }
         .sheet(isPresented: $vender) { NavigationStack { VentaForm() }.environmentObject(store).tint(Tema.bronce) }
         .sheet(isPresented: $pagar) { NavigationStack { PagoForm() }.environmentObject(store).tint(Tema.bronce) }
+        .sheet(isPresented: $interesado) { NavigationStack { NegociacionForm() }.environmentObject(store).tint(Tema.bronce) }
     }
 }
 
@@ -35,6 +38,14 @@ struct VentaForm: View {
     @Environment(\.dismiss) var cerrar
     /// si viene de la ficha de una unidad
     var unidad: String? = nil
+    /// si viene de una negociación que se cerró
+    var nego: Nego? = nil
+    @State private var persona = ""
+    @State private var nueva = Persona()
+    @State private var falta = false
+    @State private var conDia = true
+    @State private var entregar = Date()
+    @State private var lugar = ""
     @State private var v = Venta()
     @State private var pago = "todo"       // todo | parte | nada | reserva
     @State private var parte = ""
@@ -62,6 +73,14 @@ struct VentaForm: View {
         x.vence = pago != "todo" && conFecha && store.privadoListo ? F.bo("yyyy-MM-dd", vence) : ""
         if pago == "todo" || !store.privadoListo { x.quien = "" }
         x.fecha = F.bo("yyyy-MM-dd", dia)
+        if store.privadoListo {
+            x.cliente = persona == "nueva" ? nueva.id : persona
+            x.personaNueva = persona == "nueva" ? nueva : nil
+            x.negociacion = nego?.id ?? ""
+            if falta { var e = Entrega(); e.id = "e" + v.id; e.para = conDia ? F.bo("yyyy-MM-dd", entregar) : ""; e.lugar = lugar; x.entrega = e }
+            // si debe, es la misma persona: no hace falta escribirla dos veces
+            if pago != "todo", x.quien.isEmpty { x.quien = persona == "nueva" ? nueva.nombre : store.priv?.clientes?.first { $0["id"] == persona }?["nombre"] ?? "" }
+        }
         x.pedidoID = v.unidades.first.map(Unidades.pedido) ?? ""
         return x
     }
@@ -70,6 +89,7 @@ struct VentaForm: View {
         if x.producto.isEmpty || x.unidades.isEmpty { return "Elige qué vendiste." }
         guard let p = Accion.num(x.precioBs), p > 0 else { return "Falta el precio." }
         if pago == "parte" { guard let m = Accion.num(parte), m > 0, m < x.total else { return "Lo que te pagó tiene que ser menos que \(F.bs(x.total))." } }
+        if persona == "nueva", nueva.nombre.trimmingCharacters(in: .whitespaces).isEmpty { return "Falta el nombre de la persona." }
         if otro { guard let c = Accion.num(comision), c >= 0, c < x.total else { return "Revisa la comisión." } }
         return nil
     }
@@ -114,6 +134,13 @@ struct VentaForm: View {
                 Toggle("La vendió otra persona", isOn: $otro)
                 if otro { LabeledContent("Se queda con (Bs)") { TextField("50", text: $comision).keyboardType(.decimalPad).multilineTextAlignment(.trailing) } }
             }
+            if store.privadoListo {
+                Section {
+                    ElegirPersona(id: $persona, nueva: $nueva, vacio: "Sin anotar")
+                    Toggle("Falta entregársela", isOn: $falta)
+                    if falta { Toggle("Tiene fecha", isOn: $conDia); if conDia { DatePicker("Entregar el", selection: $entregar, displayedComponents: .date) }; TextField("Lugar (opcional)", text: $lugar) }
+                } header: { Text("Quién compró y la entrega · opcional") } footer: { Text("Queda solo en tu espacio privado.") }
+            }
             if !v.producto.isEmpty {
                 Section {
                     ForEach(delProducto) { u in
@@ -151,6 +178,13 @@ struct VentaForm: View {
         }
         .onAppear {
             guard v.producto.isEmpty else { return }
+            if let n = nego {
+                persona = n.f["cliente"] ?? ""
+                if let m = n.ofertas.last.flatMap({ Accion.num($0["monto_bs"] ?? "") }) { v.precioBs = Accion.n(m) }
+                v.canal = ["Marketplace": "Marketplace", "WhatsApp": "WhatsApp", "Grupo de clientes": "WhatsApp", "Conocido": "Conocido", "Tienda": "Tienda"][n.persona?["origen"] ?? ""] ?? "Otro"
+                if productos.contains(n.producto) { v.producto = n.producto; tomar(1) }
+                return
+            }
             if let c = unidad, let u = libres.first(where: { $0.codigo == c }) { v.producto = u.producto; v.unidades = [c]; v.ciudad = ciudadDe(u) }
             else if productos.count == 1 { v.producto = productos[0]; tomar(1) }
         }
@@ -212,6 +246,7 @@ struct VentasSeccion: View {
             AvisoPrivado()
             if !deben.isEmpty { Tarjeta(titulo: "Te deben", icono: "tray.and.arrow.down") { ForEach(deben) { v in enlace(v) { filaDeuda(v) } } } }
             if !reservas.isEmpty { Tarjeta(titulo: "Reservadas", icono: "bookmark") { ForEach(reservas) { v in enlace(v) { filaDeuda(v) } } } }
+            PorEntregar()
             if !pagar.isEmpty { Tarjeta(titulo: "Tienes que pagar", icono: "tray.and.arrow.up") { ForEach(pagar, id: \.self) { p in FilaPago(p: p) } } }
             Tarjeta(titulo: "Ventas", icono: "banknote") {
                 let l = vs.filter { $0.estado != "reservada" }.reversed()
@@ -353,7 +388,10 @@ struct VentaDetalle: View {
                         }
                     }
                     if !us.isEmpty { Tarjeta(titulo: "Unidades", icono: "shippingbox") { ForEach(us) { u in NavigationLink { UnidadFicha(codigo: u.codigo) } label: { FilaUnidad(u: u) }.buttonStyle(.plain) } } }
+                    TarjetaCliente(v: v)
+                    TarjetaEntrega(v: v)
                     TarjetaGarantia(v: v)
+                    TarjetaEvidencias(ref: "venta:\(ref)")
                     if v.estado == "vendida" { Button("La devolvió", role: .destructive) { pregunta = "devuelta" }.font(.subheadline).frame(maxWidth: .infinity) }
                 }.padding(16)
                 .sheet(item: Binding(get: { hoja.map { HojaV(id: $0) } }, set: { hoja = $0?.id })) { h in
@@ -489,10 +527,12 @@ enum Vencimientos {
         let n = G.dias(G.hoy, f)
         return n == 0 ? "vence hoy" : n == 1 ? "vence mañana" : n > 1 ? "vence el \(F.dia(f))" : n == -1 ? "venció ayer" : "venció hace \(-n) días"
     }
-    struct Uno { var clave: String; var fecha: String; var titulo: String; var cuerpo: String }
+    struct Uno { var clave: String; var fecha: String; var titulo: String; var cuerpo: String; var tipo = "venta" }
     @MainActor static func todos(_ s: Store) -> [Uno] {
-        guard let p = s.privado else { return [] }
+        guard let p = s.priv else { return [] }
         var out: [Uno] = []
+        for v in s.ventas where v.estado == "vendida" { if let e = p.entrega(de: v.id), e["estado"] != "entregada", let f = e["para"], !f.isEmpty { out.append(Uno(clave: "e" + v.id, fecha: f, titulo: "Hoy tienes una entrega", cuerpo: "Entregar \(G.corto(v.producto))")) } }
+        for n in p.negos where n.estado == "abierta" && !n.volver.isEmpty { out.append(Uno(clave: n.id, fecha: n.volver, titulo: "Hoy toca escribirle a un interesado", cuerpo: "Escribir al interesado en \(G.corto(n.producto))", tipo: "cliente")) }
         for v in s.ventas where v.falta > 0 || v.estado == "reservada" {
             guard let f = p.acuerdo(v.id)?["vence"], !f.isEmpty else { continue }
             out.append(Uno(clave: v.id, fecha: f, titulo: v.estado == "reservada" ? "Hoy recogen una reserva" : "Hoy te tienen que pagar", cuerpo: "\(G.corto(v.producto)) · \(F.bs(v.estado == "reservada" ? v.total : v.falta))"))
@@ -505,11 +545,15 @@ enum Vencimientos {
     /// un aviso a las 9:00 (hora de Bolivia) del día que vence; se rearman cada vez que llegan datos
     @MainActor static func programar(_ s: Store) async {
         let c = UNUserNotificationCenter.current(), l = todos(s).filter { $0.fecha >= G.hoy }
+        // informe semanal: todos los domingos a las 20:15, hora de Bolivia
+        let s0 = UNMutableNotificationContent(); s0.title = "Tu informe semanal está listo"; s0.body = "Cómo cerró la semana y qué atender."; s0.sound = .default; s0.userInfo = ["tipo": "semana"]
+        var dom = DateComponents(); dom.weekday = 1; dom.hour = 20; dom.minute = 15; dom.timeZone = TimeZone(identifier: "America/La_Paz")
+        try? await c.add(UNNotificationRequest(identifier: "semana", content: s0, trigger: UNCalendarNotificationTrigger(dateMatching: dom, repeats: true)))
         let viejas = await c.pendingNotificationRequests().map(\.identifier).filter { $0.hasPrefix("vence-") }
         c.removePendingNotificationRequests(withIdentifiers: viejas)
         for x in l.sorted(by: { $0.fecha < $1.fecha }).prefix(30) {
             guard let d = G.d(x.fecha)?.addingTimeInterval(9 * 3600), d > Date() else { continue }
-            let n = UNMutableNotificationContent(); n.title = x.titulo; n.body = x.cuerpo; n.sound = .default; n.userInfo = ["tipo": "venta"]
+            let n = UNMutableNotificationContent(); n.title = x.titulo; n.body = x.cuerpo; n.sound = .default; n.userInfo = ["tipo": x.tipo]
             var cal = Calendar(identifier: .gregorian); cal.timeZone = TimeZone(identifier: "America/La_Paz")!
             var comp = cal.dateComponents([.year, .month, .day, .hour, .minute], from: d); comp.timeZone = cal.timeZone
             try? await c.add(UNNotificationRequest(identifier: "vence-" + x.clave, content: n, trigger: UNCalendarNotificationTrigger(dateMatching: comp, repeats: false)))
@@ -523,12 +567,12 @@ struct TarjetaVencimientos: View {
     var body: some View {
         let l = Vencimientos.todos(store).filter { $0.fecha <= G.sumar(G.hoy, 1) }.sorted { $0.fecha < $1.fecha }
         if !l.isEmpty {
-            Button { store.destino = .ventas } label: {
-                Tarjeta(titulo: "Cobros y pagos", icono: "calendar.badge.clock") {
+            Button { store.destino = l.allSatisfy { $0.tipo == "cliente" } ? .clientes : .ventas } label: {
+                Tarjeta(titulo: "Para hoy y mañana", icono: "calendar.badge.clock") {
                     ForEach(l, id: \.clave) { x in
                         HStack {
                             Text(x.cuerpo).font(.subheadline.weight(.semibold)); Spacer()
-                            Text(Vencimientos.texto(x.fecha, sin: "")).font(.caption).foregroundStyle(x.fecha <= G.hoy ? Tema.rojo : Tema.ambar)
+                            Text(x.fecha == G.hoy ? "hoy" : x.fecha > G.hoy ? "mañana" : "era el \(F.dia(x.fecha))").font(.caption).foregroundStyle(x.fecha <= G.hoy ? Tema.rojo : Tema.ambar)
                         }
                     }
                 }

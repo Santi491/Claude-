@@ -38,6 +38,10 @@ struct Venta: Codable, Hashable {
     var vence = ""
     /// día de la venta (vacío = hoy)
     var fecha = ""
+    // entrega 4, todo para el espacio privado: quién compró, la entrega si falta y la negociación de donde salió
+    var cliente = "", negociacion = ""
+    var personaNueva: Persona?
+    var entrega: Entrega?
 
     init() {}
     /// las ventas que quedaron en la cola de una versión anterior no traen los campos nuevos
@@ -60,6 +64,10 @@ struct Venta: Codable, Hashable {
         quien = try c.decodeIfPresent(String.self, forKey: .quien) ?? ""
         vence = try c.decodeIfPresent(String.self, forKey: .vence) ?? ""
         fecha = try c.decodeIfPresent(String.self, forKey: .fecha) ?? ""
+        cliente = try c.decodeIfPresent(String.self, forKey: .cliente) ?? ""
+        negociacion = try c.decodeIfPresent(String.self, forKey: .negociacion) ?? ""
+        personaNueva = try c.decodeIfPresent(Persona.self, forKey: .personaNueva)
+        entrega = try c.decodeIfPresent(Entrega.self, forKey: .entrega)
     }
     var total: Double { (Accion.num(precioBs) ?? 0) * Double(cantidad) }
     /// lo que pagó el cliente hasta ahora
@@ -255,6 +263,30 @@ extension Store {
     /// la venta por su id, o por el número de fila si la anotó un agente sin id (las filas nunca se borran)
     static func esVenta(_ i: Int, _ d: [String: String], _ ref: String) -> Bool { ref.hasPrefix("fila-") ? "fila-\(i + 1)" == ref : d["id"] == ref }
 
+    /// agrega filas al repositorio privado, sin duplicar si es un reintento
+    func anotarPrivado(_ archivo: String, _ que: String, _ fs: [Fila]) async throws {
+        try await GitHub.modificar(archivo, en: .privado, mensaje: "App: \(que)") { t in try fs.reduce(t) { try Self.agregarUna($0, $1) } }
+    }
+    func anotarPersona(_ p: Persona, _ hoy: String, _ hora: String) async throws {
+        try await GitHub.modificar("clientes.csv", en: .privado, mensaje: "App: persona") { t in
+            let (n, k) = try CSV(t).cambiar(donde: { _, d in d["id"] == p.id }) { d in for (c, v) in p.fila(hoy, hora) where c != "fecha" && c != "hora" { d[c] = v } }
+            return k > 0 ? n : try CSV(t).agregar(p.fila(hoy, hora))
+        }
+    }
+    func anotarVentaCliente(_ venta: String, _ cliente: String, _ hoy: String, _ hora: String) async throws {
+        try await GitHub.modificar("clientes-ventas.csv", en: .privado, mensaje: "App: cliente de una venta") { t in
+            let csv = try CSV(t)
+            return csv.registros.map { csv.dic($0) }.last { $0["venta"] == venta }?["cliente"] == cliente ? t : csv.agregar(["fecha": hoy, "hora": hora, "venta": venta, "cliente": cliente])
+        }
+    }
+    func cambiarNegociacion(_ id: String, _ f: Fila) async throws {
+        try await GitHub.modificar("negociaciones.csv", en: .privado, mensaje: "App: negociación") { t in
+            let (n, k) = try CSV(t).cambiar(donde: { _, d in d["id"] == id }) { d in d.merge(f) { $1 } }
+            guard k > 0 else { throw GitHubError.datos("no encontré esa negociación") }
+            return n
+        }
+    }
+
     func anotarAcuerdo(ref: String, quien: String, vence: String, nota: String, _ hoy: String, _ hora: String) async throws {
         try await GitHub.modificar("por-cobrar.csv", en: .privado, mensaje: "App: por cobrar \(ref)") { t in
             let csv = try CSV(t)
@@ -306,6 +338,11 @@ extension Store {
             if !v.quien.isEmpty || !v.vence.isEmpty {
                 for p in v.partes where v.reservada || p.cobrado < precio * Double(p.cantidad) { try await anotarAcuerdo(ref: p.id, quien: v.quien, vence: v.vence, nota: "", hoy, hora) }
             }
+            if let p = v.personaNueva { try await anotarPersona(p, hoy, hora) }
+            for p in v.partes {
+                if !v.cliente.isEmpty { try await anotarVentaCliente(p.id, v.cliente, hoy, hora) }
+                if var e = v.entrega { e.venta = p.id; e.id += "-" + p.id; try await anotarPrivado("entregas.csv", "entrega", [e.fila(hoy, hora)]) }
+            }
             try await GitHub.modificar("ventas.csv", mensaje: "App: venta \(resumen)") { t in
                 let csv = try CSV(t)
                 if csv.registros.contains(where: { csv.dic($0)["id"] == v.id }) { return t }   // ya se había subido (reintento)
@@ -318,6 +355,7 @@ extension Store {
                 }
                 return s
             }
+            if !v.negociacion.isEmpty { try await cambiarNegociacion(v.negociacion, ["estado": "ganada", "venta": v.id, "cerrada": hoy, "volver": ""]) }
             try await actividad("venta registrada: \(resumen)", hoy, hora)
         case .cobro(let c):
             if c.privado {
@@ -436,6 +474,23 @@ extension Store {
                 }
                 try await actividad("revisó cómo llegó \(r.producto) (\(p)): \(i)", hoy, hora)
             }
+        // entrega 4: todo esto va solo al repositorio privado y no deja nota en la actividad pública
+        case .persona(let p): try await anotarPersona(p, hoy, hora)
+        case .negociacion(let n, let os, let p):
+            if let p { try await anotarPersona(p, hoy, hora) }
+            try await anotarPrivado("negociaciones.csv", "negociación", [n.fila(hoy, hora)])
+            if !os.isEmpty { try await anotarPrivado("ofertas.csv", "precio dicho", os.map { $0.fila(hoy, hora) }) }
+        case .ofertaDicha(let o): try await anotarPrivado("ofertas.csv", "precio dicho", [o.fila(hoy, hora)])
+        case .negociacionEstado(let id, let e, let m, let v): try await cambiarNegociacion(id, ["estado": e, "motivo": m, "volver": v, "cerrada": e == "abierta" ? "" : hoy])
+        case .ventaCliente(let v, let c): try await anotarVentaCliente(v, c, hoy, hora)
+        case .entrega(let e): try await anotarPrivado("entregas.csv", "entrega", [e.fila(hoy, hora)])
+        case .caja(let c): try await anotarPrivado("caja.csv", "caja", [c.fila(hoy, hora)])
+        case .evidencia(let e):
+            guard let d = try? Data(contentsOf: Evidencias.local(e.archivo)) else { throw GitHubError.datos("el archivo ya no está en el teléfono") }
+            try await GitHub.subirArchivo(e.archivo, d, mensaje: "App: evidencia")
+            try await anotarPrivado("evidencias.csv", "evidencia", [e.fila(hoy, hora)])
+        case .evidenciaQuitar(let id):
+            try await GitHub.modificar("evidencias.csv", en: .privado, mensaje: "App: evidencia quitada") { t in try CSV(t).cambiar(donde: { _, d in d["id"] == id }) { d in d["estado"] = "quitada" }.0 }
         case .meta(let m):
             try await GitHub.modificar("metas.csv", en: .privado, mensaje: "App: meta del mes") { t in try CSV(t).agregar(["fecha": hoy, "hora": hora, "meta_bs": Accion.n(m)]) }
         case .etapa(let ids, let archivo, let producto, let etapa):

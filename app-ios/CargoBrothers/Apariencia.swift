@@ -152,8 +152,10 @@ struct BuscadorView: View {
                 let cats = (d.catalogos ?? []).filter { hay($0.tienda) || hay($0.descripcion) }.prefix(10)
                 let notas = (d.libreta ?? []).filter { hay($0.resumen) }.prefix(10)
                 let chat = (d.chat ?? []).filter { hay($0.texto) }.suffix(10)
-                let total = prods.count + tiendas.count + agentes.count + decs.count + decididas.count + peds.count + docs.count + cats.count + notas.count + chat.count
+                let personas = (store.priv?.clientes ?? []).filter { hay($0["nombre"] ?? "") || hay($0["contacto"] ?? "") }
+                let total = personas.count + prods.count + tiendas.count + agentes.count + decs.count + decididas.count + peds.count + docs.count + cats.count + notas.count + chat.count
                 if total == 0 { Text("No encontré nada con «\(q)».").foregroundStyle(Tema.gris).listRowBackground(Tema.tarjeta) }
+                if !personas.isEmpty { Section("Personas") { ForEach(personas, id: \.self) { c in NavigationLink { PersonaFicha(id: c["id"] ?? "") } label: { fila("person", c["nombre"] ?? "", c["origen"] ?? "") } } } }
                 if !prods.isEmpty { Section("Productos") { ForEach(prods) { p in
                     NavigationLink(value: p) { fila("cpu", p.producto + (p.condicion == "usado" ? " (usado)" : ""), "\(p.recomendacion) · margen \(F.pct(p.margen))") } } } }
                 if !peds.isEmpty { Section("Pedidos") { ForEach(peds) { p in

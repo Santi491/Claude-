@@ -10,6 +10,7 @@
 		024D314FECBD41121D26B449 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C6273E57DB7F514097317CA /* App.swift */; };
 		02F77E61D618CA09CA539B82 /* Tocable.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2119375EA1812EAD54E5C13 /* Tocable.swift */; };
 		050F0AED04949A6C445E6F64 /* Widgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBF8BDB7D79BE27222FE55F7 /* Widgets.swift */; };
+		063539164107CEE0E890F528 /* Inteligencia.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4949C0D747098979CC2FB7F /* Inteligencia.swift */; };
 		0A7B89741B6B675668827CE1 /* Apariencia.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC9477CD72D4D139BF79BD62 /* Apariencia.swift */; };
 		16BFA7EA601E083AA56AFB6C /* Modelo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1229FF333DB2EDEE5619D0DE /* Modelo.swift */; };
 		1C6A428B8A439B80981DF850 /* cb-decision.caf in Resources */ = {isa = PBXBuildFile; fileRef = C1E7BC6E4A520F297C8E5938 /* cb-decision.caf */; };
@@ -46,6 +47,8 @@
 		80C8AEC7B553D3F114547562 /* Ventas.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7B5B004140B2F42F608431A /* Ventas.swift */; };
 		83596903A97FDAA983B3391A /* Detalle3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = F140A08282DA18EB225D290E /* Detalle3D.swift */; };
 		8D35708ACBED1341CFB5C3EC /* Calculo.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB1B336C54BCE76DE79D8F1C /* Calculo.swift */; };
+		8EDB1F9954BDFF8090325438 /* Evidencias.swift in Sources */ = {isa = PBXBuildFile; fileRef = B87F807F7AA2F66D1137CA5B /* Evidencias.swift */; };
+		915F9EC9169B1C68E75A1C13 /* Clientes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3858E88877E7641F37EBA2E /* Clientes.swift */; };
 		9BBC8A70982F2008C6D83632 /* Graficos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1530C2C90401CE13EDF4605D /* Graficos.swift */; };
 		9CF8A07AFE7F4448FA090B4C /* GitHub.swift in Sources */ = {isa = PBXBuildFile; fileRef = 853087D9A16FEB38BD9EA645 /* GitHub.swift */; };
 		A1DE442E5457C3A53A8D44C6 /* Cola.swift in Sources */ = {isa = PBXBuildFile; fileRef = 059EAF0FCF1D9A19B01C139F /* Cola.swift */; };
@@ -129,12 +132,15 @@
 		9C5D8357A645921BC6016B15 /* Calidad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Calidad.swift; sourceTree = "<group>"; };
 		9E830331EC6226C671A1BF66 /* Gym3D.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gym3D.swift; sourceTree = "<group>"; };
 		A331833B9E75180E015CF4FC /* Muebles3D.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Muebles3D.swift; sourceTree = "<group>"; };
+		A3858E88877E7641F37EBA2E /* Clientes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Clientes.swift; sourceTree = "<group>"; };
 		A94B2953F13E92D943008DFC /* Manejo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Manejo.swift; sourceTree = "<group>"; };
 		A959C99911657117CA0FBF04 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		AB966AC3E3A469EA59DF573A /* PreciosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreciosView.swift; sourceTree = "<group>"; };
 		AC7B9B7B601AF6355149CE55 /* cb-pedido.caf */ = {isa = PBXFileReference; path = "cb-pedido.caf"; sourceTree = "<group>"; };
 		B03F1620C032AB23EFC753E3 /* cb-gerente.caf */ = {isa = PBXFileReference; path = "cb-gerente.caf"; sourceTree = "<group>"; };
 		B1C6ECB443A010EBF412B184 /* cb-venta.caf */ = {isa = PBXFileReference; path = "cb-venta.caf"; sourceTree = "<group>"; };
+		B4949C0D747098979CC2FB7F /* Inteligencia.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Inteligencia.swift; sourceTree = "<group>"; };
+		B87F807F7AA2F66D1137CA5B /* Evidencias.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Evidencias.swift; sourceTree = "<group>"; };
 		BB04B8EF0EE76840DB01B130 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
 		BD5386486EB7CA0610B68F7C /* Compras.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Compras.swift; sourceTree = "<group>"; };
 		BEF81893D5F19E454303E8E1 /* Comportamiento.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Comportamiento.swift; sourceTree = "<group>"; };
@@ -218,6 +224,7 @@
 				C6AEA9DBDF1CBE0B8A546027 /* Bienvenida.swift */,
 				EB1B336C54BCE76DE79D8F1C /* Calculo.swift */,
 				9C5D8357A645921BC6016B15 /* Calidad.swift */,
+				A3858E88877E7641F37EBA2E /* Clientes.swift */,
 				059EAF0FCF1D9A19B01C139F /* Cola.swift */,
 				1258C8E2E618C28407F90222 /* Componentes.swift */,
 				BEF81893D5F19E454303E8E1 /* Comportamiento.swift */,
@@ -226,12 +233,14 @@
 				FB7C5D96174AE07BC40B1701 /* EquipoView.swift */,
 				F7A0FECBF01662CC6EDF71B7 /* EscritorioGerente.swift */,
 				F7BB5CBA231B921036CFF3DC /* Estadisticas.swift */,
+				B87F807F7AA2F66D1137CA5B /* Evidencias.swift */,
 				9178CBA57C8D6EBA5763BB7A /* Extras.swift */,
 				3F307845EB1BA3750F894444 /* Formularios.swift */,
 				853087D9A16FEB38BD9EA645 /* GitHub.swift */,
 				1530C2C90401CE13EDF4605D /* Graficos.swift */,
 				59127BEB2EE9C2570661CC34 /* HoyView.swift */,
 				A959C99911657117CA0FBF04 /* Info.plist */,
+				B4949C0D747098979CC2FB7F /* Inteligencia.swift */,
 				C4DAA0EED9D6D58B30A82C36 /* Inventario.swift */,
 				A94B2953F13E92D943008DFC /* Manejo.swift */,
 				48B7B393C9731DA7722949D9 /* Negocio.swift */,
@@ -412,6 +421,7 @@
 				E43B83A5093DFB7F370DBC57 /* Bienvenida.swift in Sources */,
 				8D35708ACBED1341CFB5C3EC /* Calculo.swift in Sources */,
 				CF94B714D369672CEE64E380 /* Calidad.swift in Sources */,
+				915F9EC9169B1C68E75A1C13 /* Clientes.swift in Sources */,
 				A1DE442E5457C3A53A8D44C6 /* Cola.swift in Sources */,
 				FFF7B80627D6AACA1617FECB /* Componentes.swift in Sources */,
 				CDB9FFD705AC5F63CB037211 /* Comportamiento.swift in Sources */,
@@ -421,12 +431,14 @@
 				E313BFAFC4093C679D95F4C5 /* EquipoView.swift in Sources */,
 				5003CC23E53403A2FFBDEEC2 /* EscritorioGerente.swift in Sources */,
 				C7A2622A21B7E28901DC77D7 /* Estadisticas.swift in Sources */,
+				8EDB1F9954BDFF8090325438 /* Evidencias.swift in Sources */,
 				36DCC1A5561A59AC5834F4E8 /* Extras.swift in Sources */,
 				65E0B88A311E66231F23F8BE /* Formularios.swift in Sources */,
 				9CF8A07AFE7F4448FA090B4C /* GitHub.swift in Sources */,
 				9BBC8A70982F2008C6D83632 /* Graficos.swift in Sources */,
 				799A2A972DB8EB97F9628117 /* Gym3D.swift in Sources */,
 				3D93E0F03A86622F2B3DF443 /* HoyView.swift in Sources */,
+				063539164107CEE0E890F528 /* Inteligencia.swift in Sources */,
 				F2E60A2A462845F9915F6282 /* Inventario.swift in Sources */,
 				459BA0C202AE10892C268E02 /* Manejo.swift in Sources */,
 				77DAC811BF99D96E1EBBC59A /* Modelo.swift in Sources */,

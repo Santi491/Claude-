@@ -118,6 +118,10 @@ struct Datos: Codable {
     var estadisticas: Estadisticas?
     var vendedores: [VendedoresDe]?
     var cambio_local: [CambioLocal]?
+    // inteligencia (entrega 5)
+    var auditor: [Hallazgo]?
+    var perdidas: [Perdida]?
+    var temporadas: [MesMov]?
 }
 
 struct CapitalItem: Codable, Hashable { var pedido: String; var producto: String; var unidades: Double; var bs: Double }
@@ -146,6 +150,9 @@ struct Oferta: Codable, Identifiable, Hashable { var precio: Double; var envio: 
 struct VendedoresDe: Codable, Identifiable, Hashable { var producto: String; var condicion: String; var cuando: String; var ofertas: [Oferta]; var id: String { producto + condicion } }
 struct TiendaCambio: Codable, Hashable { var tienda: String; var antes: Double; var ahora: Double }
 struct CambioLocal: Codable, Identifiable, Hashable { var producto: String; var pct: Double; var tiendas: Int; var antes: Double; var ahora: Double; var detalle: [TiendaCambio]; var id: String { producto } }
+struct Hallazgo: Codable, Identifiable, Hashable { var gravedad: String; var area: String; var titulo: String; var detalle: String; var quien: String; var id: String { area + titulo + detalle } }
+struct Perdida: Codable, Identifiable, Hashable { var producto: String; var costo: Double; var venta: Double; var ganancia: Double; var dias: Int; var desde: String; var hasta: String; var id: String { producto } }
+struct MesMov: Codable, Identifiable, Hashable { var mes: String; var dias: Int; var salieron: [String: Double]; var vendidas: Double; var id: String { mes } }
 struct Estadisticas: Codable { var capital: [CapDia]; var estimado: [EstPedido]; var respuestas: [SemanaResp] }
 struct PasoVenta: Codable, Hashable { var dia: Int; var titulo: String; var texto: String }
 struct PrecioPaso: Codable, Hashable { var fecha: String; var precio: Double; var accion: String }

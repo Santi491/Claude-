@@ -344,6 +344,7 @@ struct NegocioView: View {
                         NavigationLink { CierreMes() } label: { Label("Cierre del mes", systemImage: "doc.text").frame(maxWidth: .infinity).padding(.vertical, 5) }.buttonStyle(.bordered).tint(Tema.bronce)
                     }.font(.subheadline)
                     CajaProyectada()
+                    CajaResponsables()
                     if let c = d.capital, let p = c.proyeccion, !p.isEmpty { SiSeVendeTodo(c: c, items: p) }
                     dondeEsta(d)
                     if let c = d.capital, let s = d.estadisticas?.capital { CapitalEnElTiempo(s: s, base: c.base) }

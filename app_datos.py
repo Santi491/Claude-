@@ -232,6 +232,7 @@ def extras(D, caz):
         "clientes": clientes, "publicaciones": publicaciones, "tiendas": tiendas,
         "informes_nube": inf_nube, "catalogos": catalogos, "capturas": capturas[:30],
         "vendedores": vendedores(), "cambio_local": cambios_locales(vig),
+        "auditor": hallazgos(), "perdidas": perdidas(vig), "temporadas": temporadas(vig, ventas),
         "vigilar": vig, "historial": hist, "locales": locales, "whatsapp": whatsapp, "demanda": demanda,
         "documentos": docs[:40], "informes": informes[:30], "memoria": memoria, "chat": chat, "salud14": salud14,
         "finanzas_productos": fin_prod, "recomendaciones": rec, "recomendaciones_cuando": rec_cuando,
@@ -371,6 +372,55 @@ def cambios_locales(vig):
     filas = [f for f in leer_csv("precios-cochabamba.csv") if (f.get("precio_bs") or "").strip()]
     out = [{"producto": v["producto"]} | c for v in vig if (c := comparar.cambio_local(filas, v["producto"]))]
     return sorted(out, key=lambda x: x["pct"])
+
+
+def hallazgos():
+    """Modo auditor (auditor.py). Si falla, los datos salen igual."""
+    try:
+        import auditor
+        return auditor.revisar({k: v.get("piso") for k, v in PISOS.items()})
+    except Exception as e:   # noqa: BLE001
+        print("auditor.py falló:", e)
+        return None
+
+
+def temporadas(vig, ventas):
+    """Movimiento por mes (idea 24): anuncios que salieron de Marketplace por día revisado, por tipo de producto, y lo que vendimos."""
+    cat = {v["producto"]: v.get("cat") or "otros" for v in vig}
+    meses = {}
+    for f in leer_csv("demanda.csv"):
+        if f["producto"] in cat and f.get("fecha"):
+            m = meses.setdefault(f["fecha"][:7], {"dias": set(), "cat": {}})
+            m["dias"].add(f["fecha"])
+            m["cat"][cat[f["producto"]]] = m["cat"].get(cat[f["producto"]], 0) + (num(f.get("desaparecidos")) or 0)
+    return [{"mes": m, "dias": len(x["dias"]), "salieron": {c: n for c, n in sorted(x["cat"].items())},
+             "vendidas": sum(v["cantidad"] for v in ventas if v["estado"] == "vendida" and v["fecha"].startswith(m))}
+            for m, x in sorted(meses.items())][-24:]
+
+
+def perdidas(vig):
+    """Oportunidades perdidas (idea 23): lo que costaba traer cada producto hace 35 a 75 días (un pedido tarda 35) contra lo que se
+    vende hoy. Usa la mediana de esos días, no el día más barato: elegir el mejor día sabiendo el final sería trampa."""
+    import statistics
+    hoy = datetime.now(ZoneInfo("America/La_Paz")).date()
+    tc = sorted((f["fecha"], num(f["usado"])) for f in leer_csv("tipo-cambio.csv") if num(f.get("usado")))
+    comprados = {p["producto"] for p in leer_csv("pedidos.csv")}
+    por = {}
+    for f in leer_csv("precios-eeuu.csv"):
+        if f.get("tipo") == "real" and f["condicion"] == "nuevo" and num(f.get("precio_usd")):
+            d = (hoy - datetime.strptime(f["fecha"][:10], "%Y-%m-%d").date()).days
+            if 35 <= d <= 75:
+                por.setdefault(f["producto"], {})[f["fecha"]] = f
+    out = []
+    for v in vig:
+        fs = por.get(v["producto"], {})
+        if v["producto"] in comprados or not v.get("mediana_bs") or len(fs) < 5 or not tc:
+            continue
+        cs = [comparar.costo(f, v["peso_g"], 2, max([x for x in tc if x[0] <= d] or tc[:1])[1], comparar.A_TAX_DEF, 0)[0] for d, f in fs.items()]
+        c, venta = statistics.median(cs), comparar.precio_venta(v["mediana_bs"], v.get("venta_real_bs"))
+        out.append({"producto": v["producto"], "costo": round(c), "venta": venta, "ganancia": round(venta - c), "dias": len(fs),
+                    "desde": min(fs), "hasta": max(fs)})
+    return sorted(out, key=lambda x: -x["ganancia"])
 
 
 def estadisticas(pedidos, ventas, cap, hoy):
