@@ -1663,3 +1663,4 @@ fecha,hora,agente,texto
 2027-01-01,14:20,local,"Oficina: datos regenerados (generar.py); no publicada: verificar.py comun da ERROR en necesidades.csv línea 95 (7 columnas, faltan las 8 del encabezado). Lo corrige ebay o el Gerente"
 2027-01-01,14:22,gerente,"Fin de ronda 01/01: controlado (verificar sin errores; coma corregida en necesidades.csv), tarea para WhatsApp (2 tiendas sin contestar), necesidad por el cruce de tareas de las 13:48 y 3 recomendaciones; aviso de fin de ronda enviado"
 2027-01-01,14:22,local,"Oficina: datos y gráficos regenerados y publicados (versión 1798827755-9042, mismo URL); verificar.py comun y oficina sin ERROR"
+2027-01-01,14:24,local,Ronda de la mañana cerrada; la PC queda prendida (apagar_pc.ps1 no apaga fuera de su franja)
