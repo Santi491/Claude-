@@ -15,6 +15,8 @@ import sys
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
+import finanzas
+
 DIR = os.path.dirname(os.path.abspath(__file__))
 SALIDA = os.path.join(DIR, "app", "datos-app.json")
 sys.path.insert(0, DIR)
@@ -324,9 +326,7 @@ def capital(pedidos, ventas, productos=None, planes=None):
         for g in filas[idx + 1:]:
             if g.get("tipo") in ("aporte", "retiro"):
                 cuenta += (num(g.get("monto_bs")) or 0) * (1 if g["tipo"] == "aporte" else -1)
-    vendidas = {}
-    for v in vend:
-        vendidas[v["pedido_id"]] = vendidas.get(v["pedido_id"], 0) + v["cantidad"]
+    vendidas = finanzas.vendidas_por_pedido(leer_csv("pedidos.csv"), leer_csv("ventas.csv"))
     camino, stock = [], []
     for p in reales:
         q = p["cantidad"] - vendidas.get(p["id"], 0)

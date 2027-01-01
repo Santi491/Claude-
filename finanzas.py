@@ -55,11 +55,37 @@ def dolar(fecha, fx):
     return num(f["usado"]) if f else None
 
 
+def vendidas_por_pedido(pedidos, ventas):
+    """{id del pedido: unidades vendidas}. Un producto se puede vender antes de llegar a Cochabamba (01/01: un kit se vendió
+    en Santa Cruz), así que esa unidad sale de "en camino". Si la venta no dice el pedido, se descuenta del que ya llegó
+    y, si no alcanza, del que está en camino (el más viejo primero)."""
+    queda = {p["id"]: int(num(p.get("cantidad")) or 1) for p in pedidos}
+    out, sueltas = {}, []
+    for v in ventas:
+        if not (v.get("estado") or "vendida").lower().startswith("vendid"):
+            continue
+        n, pid = int(num(v.get("cantidad")) or 1), v.get("pedido_id")
+        if pid in queda:
+            k = min(n, queda[pid])
+            out[pid], queda[pid], n = out.get(pid, 0) + k, queda[pid] - k, n - k
+        if n:
+            sueltas.append((v["producto"], n))
+    for prod, n in sueltas:
+        cand = sorted((p for p in pedidos if p["producto"] == prod),
+                      key=lambda p: ((p.get("estado") or "").lower() not in EN_STOCK, p.get("fecha_compra", "")))
+        for p in cand:
+            k = min(n, queda[p["id"]])
+            if k:
+                out[p["id"]], queda[p["id"]], n = out.get(p["id"], 0) + k, queda[p["id"]] - k, n - k
+    return out
+
+
 def calcular():
     fx = sorted(leer("tipo-cambio.csv"), key=lambda f: f["fecha"])
     prod = {}
     sin_costo = []
     conj = {}   # paquete -> {"unidades", "costo_bs", "tc"} de nuestras unidades en compras conjuntas
+    ya_vendidas = vendidas_por_pedido(leer("pedidos.csv"), leer("ventas.csv"))
     for p in leer("pedidos.csv"):
         n = int(num(p.get("cantidad")) or 1)
         usd, env = num(p.get("precio_usd")), num(p.get("envio_usd"))
@@ -69,9 +95,9 @@ def calcular():
                                              "reservado": 0, "devuelto": 0, "cobrado_bs": 0.0, "comisiones_bs": 0.0})
         x["comprado"] += n
         if (p.get("estado") or "").lower() in EN_STOCK:
-            x["en_stock_bruto"] += n
+            x["en_stock_bruto"] += n - ya_vendidas.get(p["id"], 0)
         else:
-            x["en_camino"] += n
+            x["en_camino"] += n - ya_vendidas.get(p["id"], 0)
         if usd is not None and tc:
             x["costo_bs"] += (usd + (env or 0)) * tc * n   # usd y envío por unidad
             x["unidades_con_costo"] += n
@@ -102,7 +128,7 @@ def calcular():
     for x in prod.values():
         cu = x["costo_bs"] / x["unidades_con_costo"] if x["unidades_con_costo"] else None
         x["costo_unitario_bs"] = round(cu, 2) if cu else None
-        x["en_stock"] = max(0, x["en_stock_bruto"] - x["vendido"])
+        x["en_stock"] = max(0, x["en_stock_bruto"])   # ya sin las vendidas de cada pedido
         x["disponible"] = max(0, x["en_stock"] - x["reservado"])
         x["costo_vendido_bs"] = round(cu * x["vendido"], 2) if cu else None
         x["ganancia_bs"] = round(x["ventas_bs"] - x["costo_vendido_bs"] - x["comisiones_bs"], 2) if cu and x["vendido"] else None

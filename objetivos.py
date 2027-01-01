@@ -92,11 +92,14 @@ def etapa_auto():
             return int(float(x or 0))
         except ValueError:
             return 0
-    llegadas = sum(n(p.get("cantidad")) for p in ped if p.get("estado") in LLEGADOS)
-    vendidas = sum(n(v.get("cantidad")) for v in leer("ventas.csv") if (v.get("estado") or "vendida") in ("vendida", "reservada"))
-    if llegadas - vendidas > 0:
+    # por pedido (01/01): una unidad vendida estando en camino no descuenta de otro producto que sigue en stock
+    import finanzas
+    ventas = [{**v, "estado": "vendida"} if v.get("estado") == "reservada" else v for v in leer("ventas.csv")]
+    vendidas = finanzas.vendidas_por_pedido(ped, ventas)
+    quedan = lambda p: n(p.get("cantidad")) - vendidas.get(p["id"], 0) > 0
+    if any(p.get("estado") in LLEGADOS and quedan(p) for p in ped):
         return 3
-    if any(p.get("estado") in EN_CAMINO for p in ped):
+    if any(p.get("estado") in EN_CAMINO and quedan(p) for p in ped):
         return 2
     return 1
 
