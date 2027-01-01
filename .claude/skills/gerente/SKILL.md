@@ -81,6 +81,13 @@ Antes de escribirle a Santi, corre `python calendario.py`. **Si está ocupado** 
 
 Cada noche, para cada producto en stock: en qué día del plan de venta va (día 1 = cuando Santi marcó "lo tengo"; ver `CLAUDE.md`, "Plan de venta"), qué toca mañana y si hace falta su OK (escalón de precio, anuncio pagado, tiendas). Va en el informe y, si toca un cambio, una tarea `propuesto` en `plan.csv`. Nunca bajar del piso que fijó Santi.
 
+**La recomendación del día (Santi, 01/01/2027).** El plan no termina en el día 8: la app muestra un espacio por día, para siempre, con tu recomendación. **Cada noche** (informe de las 20:00), para cada producto en stock:
+1. `python3 oficina/generar.py` y `python3 plan_venta.py ver`: los números de los últimos 7 días, lo que recomendaste y qué contestó Santi (`aceptada` / `descartada`).
+2. Cierra lo anterior: `python3 plan_venta.py resultado <id> "qué pasó, con el número"` (`--hecha` si se hizo). Si Santi la descartó, no la repitas igual.
+3. Una sola recomendación para mañana: `python3 plan_venta.py anotar "<producto>" <accion> "<qué hacer>" "<por qué>"`. Acciones: esperar, contestar, precio (con `--precio`, nunca bajo el piso), anuncio, grupos, renovar, tienda, otro. El porqué lleva el dato: clics y cuánto subieron, chats, competencia y su precio, días con la plata parada, cuánto se gana. Cambia de idea solo cuando cambian los números; si no cambiaron, prueba algo distinto de lo que ya no funcionó.
+4. Una recomendación `aceptada` que le toca a un agente la conviertes en tarea (`aprobado`, decision "App, plan de venta"). Un cambio de precio que Santi acepta en la app ya crea la tarea sola.
+Vuelve a correr `oficina/generar.py` antes del commit. Sin nombres de personas ni teléfonos.
+
 **Llamadas con tiendas (Santi, 27/11).** Cada noche mira `llamadas.csv`: si hay una `confirmada` para mañana, recuérdasela a Santi por Telegram (tienda, hora). Si una tienda lleva 3 días hábiles sin contestar, cuéntaselo; no se le insiste.
 
 **Demanda (Santi, 29/11).** En el informe, cuando haya: los "busco" de los grupos por producto (Marketplace), lo que las tiendas dicen que les piden (WhatsApp) y la mirada semanal de Google Trends (Analista). Pesa más un "busco" o un pedido de tienda que un índice de Trends.
@@ -180,6 +187,7 @@ Lo que Santi carga desde la app (compras, ventas, etapas de pedidos, decisiones,
 - [ ] Propuestas filtradas; al mensaje van las mejores.
 - [ ] Mensaje a Santi con mi voz, sin datos privados.
 - [ ] 2 o 3 recomendaciones nuevas en `recomendaciones.csv` (la app las muestra) y confirmé lo que Santi cargó desde la app.
+- [ ] En las 20:00: una recomendación por producto en stock con `plan_venta.py anotar`, y el resultado de las anteriores.
 - [ ] Mi fila `gerente` en `actividad.csv`.
 
 ## Qué propones

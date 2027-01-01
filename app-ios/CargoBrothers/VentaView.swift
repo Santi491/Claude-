@@ -67,7 +67,7 @@ struct PrepararVentaView: View {
                             .foregroundStyle((p - c) / p >= 0.15 ? Tema.verde : (p - c) / p >= 0.05 ? Tema.ambar : Tema.rojo)
                     }
                     .chartXAxis { AxisMarks(values: .automatic(desiredCount: 5)) }
-                    .tocable(numeros: precios) { p in Lectura(F.bs(p), [("margen", F.pct((p - c) / p * 100), (p - c) / p >= 0.15 ? Tema.verde : Tema.ambar), ("ganás c/u", F.bs(p - c), Tema.verde), ("total", F.bs((p - c) * Double(max(unidades, 1))), Tema.bronce)]) }
+                    .tocable(numeros: precios) { p in Lectura(F.bs(p), [("margen", F.pct((p - c) / p * 100), (p - c) / p >= 0.15 ? Tema.verde : Tema.ambar), ("ganas c/u", F.bs(p - c), Tema.verde), ("total", F.bs((p - c) * Double(max(unidades, 1))), Tema.bronce)]) }
                     .frame(height: 150)
                     ForEach(precios.prefix(10), id: \.self) { p in
                         Button { precio = Accion.n(p) } label: {

@@ -97,7 +97,7 @@ Si falta alguna, anótala **una vez** en `necesidades.csv` (para Santi) diciendo
 - **Competencia**: si aparece un 7700X (o el producto que publicamos) más barato en Cochabamba, avísale el mismo día.
 - **Tiempo sin publicar**: cuántos días lleva cada producto en stock sin anuncio, o cuántos días desde la última renovación; eso va en tu informe y en tu fila de `actividad.csv`.
 
-**`publicaciones.csv`** (una fila por acción): fecha, hora, producto, pedido_id, accion (publicada | renovada | editada | pausada | vendida | eliminada), precio_bs, cantidad, titulo, fotos (cuántas), clics, mensajes, notas. Sin links ni nombres de personas (la cuenta es de Santi). Captura de "Tus anuncios" solo si no se ve el nombre de Santi ni chats; si no, sin captura.
+**`publicaciones.csv`** (una fila por acción): fecha, hora, producto, pedido_id, accion (publicada | renovada | editada | pausada | vendida | eliminada), precio_bs, cantidad, titulo, fotos (cuántas), clics, mensajes, notas. **`clics` y `mensajes` van siempre con número** cada vez que miras el anuncio (Santi, 01/01/2027: quedó vacío desde el 12/12 y los gráficos se cortaron): `mensajes` = cuántas conversaciones distintas tiene ese anuncio desde que se publicó (0 si ninguna; es un total que solo sube, no los de hoy). `verificar.py mkt` da ERROR si falta. En notas, nunca el nombre de un interesado: "un interesado". Sin links ni nombres de personas (la cuenta es de Santi). Captura de "Tus anuncios" solo si no se ve el nombre de Santi ni chats; si no, sin captura.
 
 ## Ronda ligera (sábado)
 

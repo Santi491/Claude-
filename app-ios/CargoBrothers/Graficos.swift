@@ -208,7 +208,7 @@ struct VentasDetalle: View {
                     }
                     Tarjeta(titulo: "Día por día", icono: "chart.bar.xaxis") {
                         GraficoVentas(d: d, producto: producto, alto: 260, sel: $sel)
-                        Text("Deslizá el dedo sobre el gráfico para ver cada día.").font(.caption).foregroundStyle(Tema.gris)
+                        Text("Desliza el dedo sobre el gráfico para ver cada día.").font(.caption).foregroundStyle(Tema.gris)
                     }
                     Tarjeta(titulo: "Cada venta", icono: "list.bullet") {
                         if vs.isEmpty { Text("Todavía no hay ventas. Se anotan con el + de Hoy → Registrar venta, o por Telegram.").font(.subheadline).foregroundStyle(Tema.gris) }
@@ -337,16 +337,29 @@ struct Anuncio: Identifiable, Hashable {
     var titulo: String { filas.last(where: { !$0.titulo.isEmpty })?.titulo ?? producto }
     var precio: Double? { filas.last(where: { !$0.precio_bs.isEmpty }).flatMap { G.n($0.precio_bs) } }
     var clics: Int { filas.compactMap { G.n($0.clics) }.max().map(Int.init) ?? 0 }
-    var mensajes: Int { filas.compactMap { G.n($0.mensajes) }.max().map(Int.init) ?? 0 }
-    var activo: Bool { !["vendida", "eliminada", "pausada"].contains(ultima.accion) }
+    /// lo último que mostró Facebook (a veces corrige para abajo)
+    var clicsHoy: Int { filas.last { !$0.clics.isEmpty }.flatMap { G.n($0.clics) }.map(Int.init) ?? 0 }
+    var mensajes: Int { mensajesVistos ?? 0 }
+    /// nil = nadie anotó cuántos chats tuvo
+    var mensajesVistos: Int? { filas.compactMap { G.n($0.mensajes) }.max().map(Int.init) }
+    /// desde cuándo no se anota el número de chats, si se siguió mirando el anuncio después
+    var mensajesHasta: String? {
+        guard activo, let u = filas.last(where: { !$0.mensajes.isEmpty })?.fecha, u < (filas.last { !$0.clics.isEmpty }?.fecha ?? "") else { return nil }
+        return u
+    }
+    var textoMensajes: String { mensajesVistos == nil ? "—" : mensajesHasta == nil ? "\(mensajes)" : "\(mensajes)+" }
+    var activo: Bool { !["vendida", "eliminada", "pausada", "borrador"].contains(ultima.accion) }
     var diasEnLinea: Int { max(G.dias(primera.fecha, activo ? G.hoy : ultima.fecha), 0) }
 }
 
 func anuncios(_ d: Datos) -> [Anuncio] {
-    let filas = (d.publicaciones ?? []).sorted { $0.fecha + $0.hora < $1.fecha + $1.hora }
+    // las "ofertas de la semana" son posts en grupos, no un anuncio con clics propios
+    let filas = (d.publicaciones ?? []).filter { !$0.producto.hasPrefix("ofertas de la semana") }.sorted { $0.fecha + $0.hora < $1.fecha + $1.hora }
     var out: [Anuncio] = []
     for f in filas {
-        if f.accion == "publicada" || !out.contains(where: { $0.producto == f.producto }) {
+        if f.accion == "publicada", let i = out.lastIndex(where: { $0.producto == f.producto && $0.filas.allSatisfy { $0.accion == "borrador" } }) {
+            out[i].filas = [f]   // el borrador ya se publicó: es el mismo anuncio
+        } else if f.accion == "publicada" || !out.contains(where: { $0.producto == f.producto }) {
             out.append(Anuncio(n: out.filter { $0.producto == f.producto }.count + 1, producto: f.producto, filas: [f]))
         } else if let i = (f.titulo.isEmpty ? nil : out.lastIndex(where: { $0.producto == f.producto && $0.filas.contains { $0.titulo == f.titulo } }))
                     ?? out.lastIndex(where: { $0.producto == f.producto && ($0.ultima.pedido_id ?? "") == (f.pedido_id ?? "") }) ?? out.lastIndex(where: { $0.producto == f.producto }) {
@@ -359,7 +372,8 @@ func anuncios(_ d: Datos) -> [Anuncio] {
 struct PuntoAnuncio: Identifiable { var fecha: Date; var clics: Double; var nuevos: Double; var id: Date { fecha } }
 func serieAnuncio(_ a: Anuncio) -> [PuntoAnuncio] {
     var porDia: [String: (Double, Double)] = [:]
-    for f in a.filas { porDia[f.fecha] = (max(porDia[f.fecha]?.0 ?? 0, G.n(f.clics) ?? 0), max(porDia[f.fecha]?.1 ?? 0, G.n(f.mensajes) ?? 0)) }
+    var msj = 0.0   // un día sin el dato repite el último: no es que los chats bajaron a cero
+    for f in a.filas { msj = max(msj, G.n(f.mensajes) ?? 0); guard let c = G.n(f.clics) else { continue }; porDia[f.fecha] = (max(porDia[f.fecha]?.0 ?? 0, c), msj) }
     var antes = 0.0
     return porDia.keys.sorted().compactMap { k in
         guard let f = G.d(k), let v = porDia[k] else { return nil }
@@ -386,7 +400,7 @@ struct GraficoAnuncio: View {
         .si(alto > 160) { $0.tocable(fechas: s.map(\.fecha)) { f in
             guard let k = s.firstIndex(where: { $0.fecha == f }) else { return nil }
             let x = s[k], antes = k > 0 ? s[k - 1].clics : 0
-            return Lectura(F.dia(G.s(f)), [("clics en total", "\(Int(x.clics))", Tema.bronce), ("clics ese día", "\(Int(x.clics - antes))", Tema.bronce.opacity(0.6)), ("mensajes nuevos", "\(Int(x.nuevos))", Tema.verde)])
+            return Lectura(F.dia(G.s(f)), [("clics en total", "\(Int(x.clics))", Tema.bronce), ("clics nuevos", x.clics >= antes ? "\(Int(x.clics - antes))" : "Facebook corrigió", Tema.bronce.opacity(0.6)), ("mensajes nuevos", "\(Int(x.nuevos))", Tema.verde)])
         } }
         .frame(height: alto)
     }
@@ -402,9 +416,11 @@ struct TarjetaAnuncio: View {
                 if let p = a.precio { Text(F.bs(p)).font(.title3.weight(.semibold).monospacedDigit()) }
             }
             HStack {
-                cifra("\(a.clics)", "clics"); cifra("\(a.mensajes)", "mensajes")
+                cifra("\(a.clics)", "clics"); cifra(a.textoMensajes, "mensajes")
                 cifra(a.clics > 0 ? F.pct(Double(a.mensajes) / Double(a.clics) * 100) : "—", "preguntan", Tema.verde); cifra("\(a.diasEnLinea)", "días")
             }
+            if a.clicsHoy < a.clics { Text("Hoy Facebook muestra \(a.clicsHoy) clics; \(a.clics) es lo más que mostró.").font(.caption).foregroundStyle(Tema.gris) }
+            if let u = a.mensajesHasta { Label("Los mensajes están contados hasta el \(F.dia(u)): desde ahí son más.", systemImage: "exclamationmark.circle").font(.caption).foregroundStyle(Tema.ambar) }
             if serieAnuncio(a).count > 1 { GraficoAnuncio(a: a) }
             Leyenda(items: [("clics acumulados", Tema.bronce), ("mensajes nuevos", Tema.verde)])
             PieGrafico(texto: a.titulo)
@@ -416,18 +432,13 @@ struct ResumenAnuncios: View {
     var lista: [Anuncio]
     var body: some View {
         Tarjeta(titulo: "Todos los anuncios", icono: "rectangle.stack") {
-            Chart {
-                ForEach(lista) { a in
-                    BarMark(x: .value("n", a.clics), y: .value("anuncio", "\(a.n) · \(G.corto(a.producto))")).foregroundStyle(by: .value("tipo", "clics")).position(by: .value("tipo", "clics"))
-                    BarMark(x: .value("n", a.mensajes), y: .value("anuncio", "\(a.n) · \(G.corto(a.producto))")).foregroundStyle(by: .value("tipo", "mensajes")).position(by: .value("tipo", "mensajes"))
-                }
+            let tope = Double(lista.map(\.clics).max() ?? 1)
+            ForEach(lista) { a in
+                BarraFila(nombre: lista.contains { $0.producto == a.producto && $0.id != a.id } ? "\(a.n) · \(G.corto(a.producto))" : G.corto(a.producto),
+                          partes: [(Double(a.clics), Tema.bronce, "\(a.clics) clics"), (Double(a.mensajes), Tema.verde, "\(a.textoMensajes) mens.")], tope: tope,
+                          nota: a.activo ? "en línea · \(a.diasEnLinea) días" : "\(a.ultima.accion) · \(a.diasEnLinea) días")
             }
-            .chartForegroundStyleScale(["clics": Tema.bronce, "mensajes": Tema.verde])
-            .chartLegend(position: .bottom)
-            .tocable(fila: { k in lista.first(where: { "\($0.n) · \(G.corto($0.producto))" == k }).map { a in
-                Lectura("Anuncio \(a.n) · \(a.producto)", [("clics", "\(a.clics)", Tema.bronce), ("mensajes", "\(a.mensajes)", Tema.verde), ("preguntan", a.clics > 0 ? F.pct(Double(a.mensajes) / Double(a.clics) * 100) : "—", Tema.verde), ("días en línea", "\(a.diasEnLinea)", Tema.gris)]) } })
-            .frame(height: CGFloat(max(lista.count, 2)) * 52 + 30)
-            Text("\(lista.filter(\.activo).count) en línea · \(lista.reduce(0) { $0 + $1.clics }) clics y \(lista.reduce(0) { $0 + $1.mensajes }) mensajes en total").font(.caption).foregroundStyle(Tema.gris)
+            Text("\(lista.filter(\.activo).count) en línea · \(lista.reduce(0) { $0 + $1.clics }) clics y \(lista.reduce(0) { $0 + $1.mensajes })\(lista.contains { $0.mensajesHasta != nil } ? " o más" : "") mensajes en total").font(.caption).foregroundStyle(Tema.gris)
         }
     }
 }
@@ -828,7 +839,7 @@ struct TarjetaEmbudo: View {
                 NavigationLink { EmbudoDetalle(paso: 11) } label: { Label("\(t.filter { $0.lista == true }.count) con lista pedida", systemImage: "list.bullet.rectangle") }
                 NavigationLink { EmbudoDetalle(paso: 12) } label: { Label("\(t.filter { $0.enviados == 0 }.count) sin escribir", systemImage: "bubble.left.and.exclamationmark.bubble.right") }
             }.font(.caption2).foregroundStyle(Tema.gris).buttonStyle(.plain)
-            NavigationLink { EmbudoDetalle(paso: 0) } label: { PieGrafico(texto: "Tocá un paso para ver las tiendas") }.buttonStyle(.plain)
+            NavigationLink { EmbudoDetalle(paso: 0) } label: { PieGrafico(texto: "Toca un paso para ver las tiendas") }.buttonStyle(.plain)
         }
     }
 }

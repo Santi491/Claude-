@@ -46,9 +46,9 @@ struct Bienvenida: View {
                 Text("Importación de componentes").font(.subheadline).foregroundStyle(Tema.bronce)
             }
             VStack(alignment: .leading, spacing: 16) {
-                fila("sparkles", "El equipo trabaja por vos", "El Gerente y 8 agentes buscan precios, hablan con tiendas y siguen tus pedidos.")
-                fila("checkmark.seal", "Vos decidís", "Aprobás, registrás compras y ventas, y le escribís a cada agente desde acá.")
-                fila("building.2", "La oficina en tu bolsillo", "Mirá al equipo en vivo en la oficina 3D.")
+                fila("sparkles", "El equipo trabaja por ti", "El Gerente y 8 agentes buscan precios, hablan con tiendas y siguen tus pedidos.")
+                fila("checkmark.seal", "Vos decides", "Aprobás, registrás compras y ventas, y le escribís a cada agente desde acá.")
+                fila("building.2", "La oficina en tu bolsillo", "Mira al equipo en vivo en la oficina 3D.")
             }
             .padding(.top, 10)
             Spacer()
@@ -62,7 +62,7 @@ struct Bienvenida: View {
             Spacer()
             Image(systemName: "key.horizontal.fill").font(.system(size: 40)).foregroundStyle(Tema.bronce)
             Text("Conectá la app con el equipo").font(.title.weight(.bold))
-            Text("Con la clave de GitHub, lo que hacés en la app (compras, ventas, decisiones, mensajes) les llega a los agentes al instante. Sin la clave, igual podés mirar todo.")
+            Text("Con la clave de GitHub, lo que haces en la app (compras, ventas, decisiones, mensajes) les llega a los agentes al instante. Sin la clave, igual puedes mirar todo.")
                 .foregroundStyle(Tema.gris)
             VStack(alignment: .leading, spacing: 8) {
                 Text("1. GitHub → Settings → Developer settings").font(.footnote)
@@ -71,7 +71,7 @@ struct Bienvenida: View {
             }
             .foregroundStyle(Tema.gris).padding(14).frame(maxWidth: .infinity, alignment: .leading)
             .background(Tema.tarjeta, in: RoundedRectangle(cornerRadius: 14))
-            SecureField("Pegá la clave (github_pat_…)", text: $clave)
+            SecureField("Pega la clave (github_pat_…)", text: $clave)
                 .textInputAutocapitalization(.never).autocorrectionDisabled()
                 .padding(14).background(Tema.tarjeta, in: RoundedRectangle(cornerRadius: 14))
             Label("Se guarda en el llavero del iPhone. Nunca sale del teléfono.", systemImage: "lock.fill")

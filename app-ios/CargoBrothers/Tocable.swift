@@ -1,7 +1,7 @@
 import SwiftUI
 import Charts
 
-// Santi 14/12: todos los gráficos se tocan. Apoyás el dedo, lo movés por las fechas (o las barras) y aparece una
+// Santi 14/12: todos los gráficos se tocan. Apoyas el dedo, lo mueves por las fechas (o las barras) y aparece una
 // burbuja con los datos en grande; la línea sigue al dedo y vibra suave en cada punto.
 
 struct Lectura {
@@ -95,7 +95,7 @@ struct TocableNumero: ViewModifier {
     }
 }
 
-/// barras horizontales con nombre en el eje Y: tocás una y se ve su dato arriba
+/// barras horizontales con nombre en el eje Y: tocas una y se ve su dato arriba
 struct TocableFila: ViewModifier {
     var lectura: (String) -> Lectura?
     @State private var sel: String?
@@ -103,7 +103,7 @@ struct TocableFila: ViewModifier {
     func body(content: Content) -> some View {
         VStack(alignment: .leading, spacing: 6) {
             if let s = sel ?? fijo, let l = lectura(s) { Burbuja(l: l).transition(.opacity) }
-            else { Text("Tocá una barra para ver sus números").font(.caption).foregroundStyle(Tema.gris) }
+            else { Text("Toca una barra para ver sus números").font(.caption).foregroundStyle(Tema.gris) }
             content.chartYSelection(value: $sel)
                 .onChange(of: sel) { _, n in if let n { fijo = n; UISelectionFeedbackGenerator().selectionChanged() } }
         }.animation(.snappy, value: sel ?? fijo)
@@ -119,7 +119,7 @@ extension View {
     func tocable(fila lectura: @escaping (String) -> Lectura?) -> some View { modifier(TocableFila(lectura: lectura)) }
 }
 
-/// para los gráficos de puntos (oportunidades): tocás cerca de un punto y lo elige
+/// para los gráficos de puntos (oportunidades): tocas cerca de un punto y lo elige
 struct TocablePunto<P: Identifiable>: ViewModifier {
     var puntos: [P]
     var xy: (P) -> (Double, Double)

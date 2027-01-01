@@ -35,7 +35,7 @@ enum GitHubError: LocalizedError {
         case .sinClave: return "Falta la clave de GitHub (Ajustes)."
         case .http(401, _), .http(403, _): return "GitHub no aceptó la clave: puede haber vencido o no tener permiso de escritura."
         case .http(404, _): return "No encontré el archivo, o la clave no tiene permiso para el espacio privado."
-        case .http(409, _), .http(422, _): return "GitHub estaba ocupado guardando otra cosa al mismo tiempo (una ronda). Probá de nuevo en un minuto."
+        case .http(409, _), .http(422, _): return "GitHub estaba ocupado guardando otra cosa al mismo tiempo (una ronda). Prueba de nuevo en un minuto."
         case .http(let c, let m): return "GitHub respondió \(c): \(m)"
         case .datos(let m): return m
         }

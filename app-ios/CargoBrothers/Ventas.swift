@@ -219,6 +219,7 @@ struct VentasSeccion: View {
                 ForEach(Array(todas ? Array(l) : Array(l.prefix(6)))) { v in enlace(v) { FilaVenta(v: v, ganancia: store.gananciaDe(v)) } }
                 if l.count > 6 { Button(todas ? "Ver menos" : "Ver las \(l.count)") { withAnimation { todas.toggle() } }.font(.subheadline.weight(.semibold)) }
             }
+            if let d = store.datos { Recorrido(d: d); EstimadoReal(d: d) }
             if !hechos.isEmpty { Tarjeta(titulo: "Gastos y pagos hechos", icono: "creditcard") { ForEach(hechos.suffix(8).reversed(), id: \.self) { p in FilaPago(p: p) } } }
         }
     }
@@ -352,6 +353,7 @@ struct VentaDetalle: View {
                         }
                     }
                     if !us.isEmpty { Tarjeta(titulo: "Unidades", icono: "shippingbox") { ForEach(us) { u in NavigationLink { UnidadFicha(codigo: u.codigo) } label: { FilaUnidad(u: u) }.buttonStyle(.plain) } } }
+                    TarjetaGarantia(v: v)
                     if v.estado == "vendida" { Button("La devolvió", role: .destructive) { pregunta = "devuelta" }.font(.subheadline).frame(maxWidth: .infinity) }
                 }.padding(16)
                 .sheet(item: Binding(get: { hoja.map { HojaV(id: $0) } }, set: { hoja = $0?.id })) { h in

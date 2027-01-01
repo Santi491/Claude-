@@ -188,7 +188,7 @@ struct AppGerente: View {
                             }
                         default:
                             let c = (d.chat ?? []).filter { $0.de == "gerente" || $0.para == "gerente" }.suffix(25)
-                            if c.isEmpty { Vacio(titulo: "Sin mensajes", texto: "Lo que el Gerente habla con el equipo y con vos aparece acá.", icono: "bubble.left.and.bubble.right") }
+                            if c.isEmpty { Vacio(titulo: "Sin mensajes", texto: "Lo que el Gerente habla con el equipo y contigo aparece acá.", icono: "bubble.left.and.bubble.right") }
                             ForEach(Array(c.reversed())) { m in
                                 VStack(alignment: .leading, spacing: 3) {
                                     Text("\(Equipo.nombre(m.de)) → \(Equipo.nombre(m.para)) · \(F.dia(m.fecha)) \(m.hora)").font(.caption2.weight(.semibold)).foregroundStyle(Tema.bronce)

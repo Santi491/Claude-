@@ -134,10 +134,11 @@ struct PreciosView: View {
             if tabla { TablaProductos() }
             else if let d = store.datos {
                 Picker("Filtro", selection: $filtro) {
-                    Text("Traer").tag("traer"); Text("Esperar").tag("esperar"); Text("Todos").tag("todos"); Text("Cazador").tag("cazador")
+                    Text("Traer").tag("traer"); Text("Esperar").tag("esperar"); Text("Todos").tag("todos"); Text("Cazador").tag("cazador"); Text("Gráficos").tag("graficos")
                 }
                 .pickerStyle(.segmented)
-                if filtro != "cazador" {
+                if filtro == "graficos" { GraficosMercado(d: d) }
+                else if filtro != "cazador" {
                     NavigationLink { OportunidadesDetalle() } label: { TarjetaOportunidades(d: d) }.buttonStyle(.plain)
                     NavigationLink { AbanicoDetalle() } label: { TarjetaAbanico(d: d) }.buttonStyle(.plain)
                 }
@@ -145,7 +146,7 @@ struct PreciosView: View {
                     ForEach(d.cazador.topes.filter { $0.tope_usd != nil }) { t in filaTope(t) }
                     Text("Sin tope: \(d.cazador.topes.filter { $0.tope_usd == nil }.map(\.producto).joined(separator: ", ")) (falta precio de Cochabamba).")
                         .font(.caption).foregroundStyle(Tema.gris)
-                } else {
+                } else if filtro != "graficos" {
                     let lista = d.productos.filter { filtro == "todos" || $0.recomendacion == filtro }
                     if lista.isEmpty { Text("Nada en esta lista hoy.").foregroundStyle(Tema.gris) }
                     ForEach(lista) { p in NavigationLink(value: p) { fila(p) }.buttonStyle(.plain) }

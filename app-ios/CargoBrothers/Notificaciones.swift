@@ -207,7 +207,7 @@ enum Avisador {
     }
 
     // ---------- Lo que dispara cada aviso: compara los datos nuevos con los últimos vistos ----------
-    static func revisar(_ d: Datos, avisar: Bool) async {
+    static func revisar(_ d: Datos, avisar: Bool, enCurso: Bool = false) async {
         let ud = UserDefaults.standard
         let primera = ud.object(forKey: "nov_ofertas") == nil
         let ofertas = Set(d.cazador.topes.filter(\.bajo_tope).map(\.producto))
@@ -224,12 +224,12 @@ enum Avisador {
         guard avisar, !primera else { return }
 
         // la ronda no arrancó (Santi 14/12): una sola vez por ronda y por día
-        if let s = RondaFaltante.cual(d) {
+        if !enCurso, let s = RondaFaltante.cual(d) {
             let clave = "nov_ronda_\(s.parte)_\(F.bo("yyyy-MM-dd"))"
             if !ud.bool(forKey: clave) {
                 ud.set(true, forKey: clave)
                 await mandar(.ronda, titulo: "La \(s.nombre.replacingOccurrences(of: "PC · ", with: "")) no arrancó",
-                             sub: "PC de la casa", cuerpo: "Puede que esté apagada o sin corriente. Abrí la app para prenderla por Telegram.",
+                             sub: "PC de la casa", cuerpo: "Puede que esté apagada o sin corriente. Abre la app para prenderla por Telegram.",
                              imagen: foto("gerente"))
             }
         }

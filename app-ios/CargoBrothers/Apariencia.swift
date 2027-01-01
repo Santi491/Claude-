@@ -57,7 +57,7 @@ struct AparienciaView: View {
                     }
                 }.padding(.vertical, 6)
                 propio(titulo: "Mi color", elegido: acento == "propio", color: colorA, hex: $hexA) { acento = "propio" }
-            } header: { Text("Color de acento") } footer: { Text("El de botones, etiquetas, gráficos y el foquito. El de la marca es Bronce. En «Mi color» elegís cualquiera o escribís su código (#C9A45C).") }
+            } header: { Text("Color de acento") } footer: { Text("El de botones, etiquetas, gráficos y el foquito. El de la marca es Bronce. En «Mi color» eliges cualquiera o escribís su código (#C9A45C).") }
             Section {
                 Picker("Fondo en modo noche", selection: $fondo) {
                     ForEach(Tema.fondos, id: \.0) { f in Text(f.1).tag(f.0) }

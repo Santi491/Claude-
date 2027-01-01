@@ -26,8 +26,8 @@ struct CargoBrothersApp: App {
             Novedades.programar()
             let t = Task {
                 let (d, ok) = await Fuente.cargar(token: Llavero.token)
-                if ok, let d { await Avisador.revisar(d, avisar: true) }
                 let v = await Fuente.vivo(token: Llavero.token)
+                if ok, let d { await Avisador.revisar(d, avisar: true, enCurso: v?.enCurso ?? false) }
                 let antes = UserDefaults.standard.data(forKey: "nov_vivo").flatMap { try? JSONDecoder().decode(Vivo.self, from: $0) }
                 if let v { await Avisador.ronda(antes: antes, ahora: v); UserDefaults.standard.set(try? JSONEncoder().encode(v), forKey: "nov_vivo") }
                 tarea.setTaskCompleted(success: ok)
@@ -77,6 +77,8 @@ final class Store: ObservableObject {
     @Published var ventasLocales: [VentaReg] = []
     /// cobros y cambios de estado recién guardados: se ven al instante, hasta que los datos los traen
     @Published var cambiosVenta: [CambioVenta] = []
+    /// lo que Santi acaba de contestar en el plan de venta, hasta que lleguen los datos
+    @Published var respuestasPlan: [String: String] = [:]
     /// la etapa que Santi acaba de elegir, hasta que lleguen los datos nuevos ("1"…"3" o "auto")
     @Published var etapaLocal: String?
     /// lo que se guardó desde este iPhone (para la pantalla de Sincronización): texto y fecha-hora de Bolivia

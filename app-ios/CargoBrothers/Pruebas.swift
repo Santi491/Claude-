@@ -64,6 +64,26 @@ enum Pruebas {
         _ = await hacer(.movida(m)); _ = await hacer(.movida(m))
         vale("movimiento de 2 unidades, sin duplicar", await filas("movimientos.csv", .privado).filter { ($0["id"] ?? "").hasPrefix("mt1") }.count == 2)
 
+        // entrega 2: plan de venta, garantías, meta y caja
+        e = await hacer(.planDia(id: "901", producto: "RTX 4060 8GB", estado: "aceptada")); _ = await hacer(.planDia(id: "901", producto: "RTX 4060 8GB", estado: "descartada"))
+        let pv = await filas("plan-venta.csv")
+        vale("recomendación aceptada, y la primera respuesta manda", e == nil && pv.first { $0["id"] == "901" }?["estado"] == "aceptada" && pv.first { $0["id"] == "902" }?["estado"] == "propuesta", "\(e ?? "") \(pv)")
+        vale("recomendación que no existe", await hacer(.planDia(id: "x", producto: "", estado: "aceptada")) != nil)
+        var ga = Garantia(); ga.id = "gt1"; ga.venta = "t1"; ga.hasta = "2027-04-02"
+        _ = await hacer(.garantia(ga)); _ = await hacer(.garantia(ga)); _ = await hacer(.garantiaEstado(id: "gt1", estado: "reclamo", nota: "")); _ = await hacer(.garantiaEstado(id: "gt1", estado: "reclamo", nota: ""))
+        let gf = await filas("garantias.csv", .privado).filter { $0["id"] == "gt1" }
+        vale("garantía con reclamo, sin duplicar", gf.count == 1 && gf[0]["estado"] == "reclamo" && (gf[0]["nota"] ?? "").components(separatedBy: "reclamo").count == 2, "\(gf)")
+        _ = await hacer(.meta(3000)); vale("meta", await filas("metas.csv", .privado).last?["meta_bs"] == "3000")
+        let mv = [CajaProyectada.Mov(dia: 3, bs: 500, que: ""), .init(dia: 10, bs: -200, que: "")]
+        vale("caja proyectada", CajaProyectada.saldo(1000, mv, 2) == 1000 && CajaProyectada.saldo(1000, mv, 7) == 1500 && CajaProyectada.saldo(1000, mv, 30) == 1300)
+        vale("lunes de la semana", G.lunes("2027-01-01") == "2026-12-28" && G.lunes("2026-12-28") == "2026-12-28" && G.lunes("2027-01-03") == "2026-12-28")
+        if let d = s.datos {
+            let an = anuncios(d)
+            vale("anuncios: sin borradores ni ofertas de la semana", an.count == 2 && an.filter(\.activo).count == 1, "\(an.map(\.id)) \(an.filter(\.activo).count)")
+            vale("capital: termina en el de hoy", d.estadisticas?.capital.last?.bs == d.capital?.hoy)
+            vale("plan: un espacio por día", (d.plan_venta ?? []).allSatisfy { $0.dias.count == $0.dia && $0.dias.first?.dia == $0.dia })
+        }
+
         // dónde queda cada unidad
         if let d = s.datos, let ped = d.pedidos.first(where: { $0.id == "real-4" }) {
             func sit(_ f: [Fila]) -> (EstadoUnidad, String) { Unidades.situacion(ped, f) }

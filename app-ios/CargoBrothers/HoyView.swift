@@ -19,7 +19,7 @@ struct HoyView: View {
                 NavigationLink { ScrollView { EquipoEnVivo().padding(16) }.background(Tema.fondo).navigationTitle("En vivo") } label: { LuzVivo() }.buttonStyle(.plain)
                 encabezado(d)
                 TarjetaVencimientos()
-                if let s = RondaFaltante.cual(d) { AvisoRonda(s: s) }
+                if let v = store.vivo, !v.enCurso, let s = RondaFaltante.cual(d) { AvisoRonda(s: s) }
                 if let r = d.recomendaciones, !r.isEmpty { tarjetaGerente(r, cuando: d.recomendaciones_cuando ?? "") }
                 if let p = principal(d) { NavigationLink(value: p) { tarjetaPedido(p) }.buttonStyle(.plain) }
                 ForEach(d.plan_venta ?? []) { pv in
@@ -110,7 +110,7 @@ struct HoyView: View {
                 VStack(alignment: .leading, spacing: 2) {
                     HStack(spacing: 6) {
                         Text("ETAPA \(n)").font(.caption.weight(.bold)).tracking(1.5).foregroundStyle(Tema.bronce)
-                        Text(fijada ? "· FIJADA POR VOS" : "· AUTOMÁTICA").font(.caption2.weight(.semibold)).tracking(1).foregroundStyle(Tema.gris)
+                        Text(fijada ? "· FIJADA POR TI" : "· AUTOMÁTICA").font(.caption2.weight(.semibold)).tracking(1).foregroundStyle(Tema.gris)
                     }
                     Text(Etapa.nombres[n] ?? d.etapa.nombre).font(.title3.weight(.semibold)).foregroundStyle(Tema.texto)
                 }
@@ -422,7 +422,7 @@ struct ElegirEtapa: View {
                 Section {
                     opcion("auto", "Automática", "Hoy da la etapa \(datos.auto ?? datos.numero ?? 1): \(Etapa.nombres[datos.auto ?? datos.numero ?? 1] ?? ""). Cambia sola cuando sale o llega un pedido y cuando se vende la última unidad.")
                 }
-                Section("O fijala vos") {
+                Section("O fíjala tú") {
                     ForEach(1...3, id: \.self) { n in opcion(String(n), "Etapa \(n) · \(Etapa.nombres[n]!)", Etapa.detalle[n]!) }
                 }
                 Section {

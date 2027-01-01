@@ -78,6 +78,10 @@ struct AnunciosView: View {
             } else if let d = store.datos {
                 let ans = anuncios(d)
                 if ans.count > 1 { ResumenAnuncios(lista: ans) }
+                DeClicsAVenta(d: d, l: ans)
+                ForEach(d.plan_venta ?? []) { p in
+                    if p.conClics.count > 2 { Tarjeta(titulo: "Clics y precio · \(G.corto(p.producto))", icono: "hand.tap") { GraficoClics(dias: p.conClics); Text("Clics nuevos entre una revisión y otra. Las líneas rojas son cambios de precio.").font(.caption).foregroundStyle(Tema.gris) } }
+                }
                 ForEach(ans.filter(\.activo) + ans.filter { !$0.activo }) { a in
                     NavigationLink { AnuncioDetalle(a: a) } label: { TarjetaAnuncio(a: a, varios: ans.contains { $0.producto == a.producto && $0.id != a.id }) }.buttonStyle(.plain)
                 }
@@ -90,7 +94,7 @@ struct AnunciosView: View {
     @ViewBuilder var competencia: some View {
         let prods = Set((store.datos?.finanzas_productos ?? []).map(\.producto) + (store.datos?.publicaciones ?? []).map(\.producto))
         if let d = store.datos {
-            ForEach(Array(prods).sorted(), id: \.self) { p in
+            ForEach(prods.filter { !$0.hasPrefix("ofertas de la semana") }.sorted(), id: \.self) { p in
                 NavigationLink { CompetenciaDetalle(producto: p) } label: { TarjetaCompetencia(d: d, producto: p) }.buttonStyle(.plain)
             }
         }

@@ -16,7 +16,7 @@ from zoneinfo import ZoneInfo
 
 DIR = os.path.dirname(os.path.abspath(__file__))
 ARCHIVOS = ["actividad.csv", "chat.csv", "mensajes.csv", "recomendaciones.csv", "publicaciones.csv", "necesidades.csv",
-            "ideas.csv", "memoria-gerente.csv", "seguimiento.csv", "catalogos.csv"]
+            "ideas.csv", "memoria-gerente.csv", "seguimiento.csv", "catalogos.csv", "plan-venta.csv"]
 FILA = re.compile(rb'^((?:[^,"\r\n]*,)?)(20\d\d-\d\d-\d\d),(\d\d:\d\d),')   # [id,]fecha,hora,
 MARGEN = timedelta(minutes=2)   # relojes apenas distintos entre la PC, la nube y la Raspberry
 

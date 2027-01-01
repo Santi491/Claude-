@@ -263,6 +263,10 @@ def gerente(R, ronda=False):
     (R.aviso if venc_p else R.ok)(f"tareas propuestas vencidas (cerrar o reprogramar): {', '.join(venc_p[-10:]) if venc_p else 'ninguna'}")
     sin_pp = [p["id"] for p in plan if (fecha(p.get("fecha_propuesta")) or date(2000, 1, 1)) >= date(2026, 10, 18) and (not p.get("prioridad") or not p.get("plazo"))]
     (R.aviso if sin_pp else R.ok)(f"tareas nuevas sin prioridad o plazo: {', '.join(sin_pp) if sin_pp else 'ninguna'}")
+    import plan_venta
+    _, pv = leer("plan-venta.csv")
+    mal = [f["id"] for f in pv if f["estado"] not in plan_venta.ESTADOS or f["accion"] not in plan_venta.ACCIONES]
+    (R.error if mal else R.ok)(f"plan-venta.csv: filas con estado o acción inválidos: {', '.join(mal) if mal else 'ninguna'}")
     _, chat = leer("chat.csv")
     sin_resp = [c for c in chat if c.get("para") in ("gerente", "santi") and c.get("estado") != "respondido"
                 and fecha(c.get("fecha")) and (HOY - fecha(c["fecha"])).days >= 1]
@@ -393,6 +397,11 @@ def mkt(R, ronda=False):
         for c in ("anuncios", "nuevos", "desaparecidos"):
             if d.get(c) and not d[c].isdigit():
                 R.error(f"demanda.csv línea {i}: {c} no es un número")
+    _, pub = leer("publicaciones.csv")
+    # el número de chats del anuncio (Santi 01/01/2027): quedó sin anotar desde el 12/12
+    sin = [f"{p['fecha']} {p['hora']} {p['producto']}" for p in pub if p["fecha"] >= "2027-01-02" and str(p.get("clics") or "").strip()
+           and not str(p.get("mensajes") or "").strip().isdigit()]
+    (R.error if sin else R.ok)(f"publicaciones.csv: anuncios con clics y sin el número de chats: {'; '.join(sin[-5:]) if sin else 'ninguno'}")
     if ronda:
         hoy = [d for d in de_hoy(dem)]
         (R.ok if hoy else R.aviso)(f"conteo de demanda de hoy: {len(hoy)} productos")

@@ -246,9 +246,9 @@ PISOS = {"RTX 4060 8GB": {"arranque": 5190, "piso": 4950}, "Ryzen 7 7700X": {"pi
 PASOS_VENTA = [
     (1, "Publicar", "Marketplace, al menos 10 grupos de Facebook de PC, el grupo de WhatsApp y el estado de André, al precio de arranque."),
     (2, "Revisar", "Pocos clics: más grupos de PC. Muchos clics y ningún mensaje: precio por 2 unidades y frases de confianza (sellado, entrega en mano)."),
-    (3, "Primer escalón", "Bajar el primer escalón de precio (lo aprobás vos) y proponer el anuncio pagado de USD 2 por día durante 3 días."),
-    (4, "Anuncio pagado", "Sigue el anuncio pagado (lo pagás vos; los agentes lo dejan listo)."),
-    (5, "Segundo escalón", "Segundo escalón de precio y oferta al por mayor a las tiendas que ya hablaron con vos."),
+    (3, "Primer escalón", "Bajar el primer escalón de precio (lo apruebas tú) y proponer el anuncio pagado de USD 2 por día durante 3 días."),
+    (4, "Anuncio pagado", "Sigue el anuncio pagado (lo pagas tú; los agentes lo dejan listo)."),
+    (5, "Segundo escalón", "Segundo escalón de precio y oferta al por mayor a las tiendas que ya hablaron contigo."),
     (6, "Piso y cierre", "Llegar al piso y cerrar: escribir a todos los que preguntaron, oferta con fecha límite, sumar pasta térmica o probarlo."),
     (7, "Cerrar", "Cerrar con la mejor oferta igual o mayor al piso, o con una tienda."),
     (8, "Renovar", "Renovar el anuncio (Facebook deja recién a los 7 días); lo que sobre va a una tienda o a consignación."),
@@ -278,9 +278,10 @@ def plan_venta(pedidos, ventas, publicaciones, hoy):
             if v and (not precios or precios[-1]["precio"] != v):
                 precios.append({"fecha": x["fecha"], "precio": v, "accion": x["accion"]})
         costo = [costo_pedido(p["id"]) for p in ped if costo_pedido(p["id"])]
+        diario = diario_venta(prod, dia1, hoy, pubs, [v for v in ventas if v["producto"] == prod])
         pisos = PISOS.get(prod, {})
         out.append({
-            "producto": prod, "dia1": dia1, "dia": dia, "stock": stock,
+            "producto": prod, "diario": diario, "dia1": dia1, "dia": dia, "stock": stock,
             "precio": precios[-1]["precio"] if precios else None, "precios": precios,
             "piso": pisos.get("piso"), "arranque": pisos.get("arranque") or (precios[0]["precio"] if precios else None),
             "costo": round(sum(costo) / len(costo)) if costo else None,
@@ -289,12 +290,129 @@ def plan_venta(pedidos, ventas, publicaciones, hoy):
     return out
 
 
+def _clave(prod):
+    """La palabra que identifica al producto en un texto: RTX 4060 8GB → 4060, Ryzen 7 7700X → 7700X, Corsair … 6000 → Corsair."""
+    if prod.startswith("Corsair"):
+        return "Corsair|DDR5|kits?"
+    if prod.startswith("RTX"):
+        return "RTX|" + prod.split()[1]
+    return next((w for w in prod.split() if len(w) >= 4 and any(c.isdigit() for c in w)), prod)
+
+
+def diario_venta(prod, dia1, hoy, pubs, ventas):
+    """Un espacio por día del plan (Santi 01/01/2027), del más nuevo al más viejo: lo que pasó y lo que recomendó el Gerente.
+    Desde el 01/01 la recomendación sale de plan-venta.csv; antes, de recomendaciones.csv (la última de ese día sobre el producto)."""
+    import re
+    pat = re.compile(r"\b(" + _clave(prod) + r")\b", re.I)
+    viejas, nuevas = {}, {}
+    for r in leer_csv("recomendaciones.csv"):
+        if pat.search(r["texto"]) and (r["fecha"], r.get("hora", "")) >= viejas.get(r["fecha"], ("", ""))[:2]:
+            if (r["fecha"], r.get("hora", "")) != viejas.get(r["fecha"], ("", ""))[:2]:   # la primera de la última tanda
+                viejas[r["fecha"]] = (r["fecha"], r.get("hora", ""), r)
+    for r in leer_csv("plan-venta.csv"):
+        if r["producto"] == prod:
+            nuevas[r["fecha"]] = r
+    out, antes, precio = [], None, None
+    d0, d1 = datetime.strptime(dia1, "%Y-%m-%d"), datetime.strptime(hoy, "%Y-%m-%d")
+    for k in range((d1 - d0).days + 1):
+        f = (d0 + timedelta(days=k)).strftime("%Y-%m-%d")
+        filas = [x for x in pubs if x["fecha"] == f]
+        clics = [int(v) for v in (num(x.get("clics")) for x in filas) if v is not None]
+        msj = [int(v) for v in (num(x.get("mensajes")) for x in filas) if v is not None]
+        hechos = []
+        for x in filas:
+            v = num(x.get("precio_bs"))
+            if x["accion"] == "publicada":
+                hechos.append(f"Publicada a Bs {v:g}" if v else "Publicada")
+            elif x["accion"] in ("renovada", "pausada", "eliminada"):
+                hechos.append("Se renovó el anuncio" if x["accion"] == "renovada" else "Anuncio " + x["accion"])
+            if v and precio and v != precio:
+                hechos.append(f"El precio pasó de Bs {precio:g} a Bs {v:g}")
+            precio = v or precio
+        c = clics[-1] if clics else None
+        for v in ventas:
+            if v["fecha"] == f and v["estado"] in ("vendida", "reservada"):
+                hechos.append(f"{v['estado'].capitalize()} {v['cantidad']:g} a Bs {v['precio_bs'] or 0:g}")
+        rec = None
+        if f in nuevas:
+            r = nuevas[f]
+            rec = {"id": r["id"], "texto": r["texto"], "por_que": r["por_que"], "accion": r["accion"], "precio": num(r["precio"]),
+                   "estado": r["estado"], "decision": r["decision"], "resultado": r["resultado"]}
+        elif f in viejas:
+            r = viejas[f][2]
+            rec = {"id": "", "texto": r["texto"], "por_que": r.get("por_que", ""), "accion": "", "precio": None, "estado": "", "decision": "", "resultado": ""}
+        out.append({"fecha": f, "dia": k + 1, "precio": precio, "clics": c, "clics_mas": c - antes if c is not None and antes is not None else None,
+                    "mensajes": msj[-1] if msj else None, "hechos": hechos, "rec": rec})
+        antes = c if c is not None else antes
+    return out[::-1]
+
+
+def estadisticas(pedidos, ventas, cap, hoy):
+    """Lo que no se puede calcular en el teléfono: capital día por día, lo que se esperaba ganar al comprar y respuestas por semana."""
+    import statistics
+    reales = {p["id"]: p for p in pedidos if not p["prueba"]}
+    # capital: se va hacia atrás desde hoy hasta el primer saldo anotado. Comprar no lo cambia (la plata pasa a producto);
+    # lo cambian la ganancia de cada venta, los gastos, lo que Santi pone o saca y las correcciones de un cuadre de caja.
+    serie = []
+    if cap and cap.get("cuenta_desde"):
+        filas = leer_csv("capital.csv")
+        idx = min(i for i, f in enumerate(filas) if f["tipo"] == "saldo_cuenta")
+        desde, ev = filas[idx]["fecha"], {}
+        for v in ventas:
+            p = reales.get(v["pedido_id"])
+            if v["estado"] == "vendida" and v["fecha"] >= desde and p and p["costo_unit_bs"]:
+                cob = v["cobrado_bs"] if v["cobrado_bs"] is not None else (v["precio_bs"] or 0) * v["cantidad"]
+                ev.setdefault(v["fecha"], []).append((cob - (v["comision_bs"] or 0) - p["costo_unit_bs"] * v["cantidad"], f"venta {v['producto']}"))
+        ult, movs = filas[idx], 0
+        for f in filas[idx + 1:]:
+            m = num(f.get("monto_bs")) or 0
+            if f["tipo"] == "saldo_cuenta":   # cuadre: lo que había de más o de menos contra lo que decía la cuenta
+                n = lambda x, c: num(x.get(c)) or 0
+                dice = n(ult, "monto_bs") + movs + n(f, "cobrado_bs") - n(ult, "cobrado_bs") - n(f, "costo_pedidos_bs") + n(ult, "costo_pedidos_bs")
+                if abs(m - dice) >= 1:
+                    ev.setdefault(f["fecha"], []).append((m - dice, "cuadre de caja"))
+                ult, movs = f, 0
+                continue
+            if f["tipo"] in ("aporte", "retiro", "gasto"):
+                movs += m if f["tipo"] == "aporte" else -m
+                ev.setdefault(f["fecha"], []).append((m if f["tipo"] == "aporte" else -m, f["tipo"]))
+        d, bs = datetime.strptime(hoy, "%Y-%m-%d"), cap["hoy"]
+        while d.strftime("%Y-%m-%d") >= desde:
+            f = d.strftime("%Y-%m-%d")
+            serie.append({"fecha": f, "bs": round(bs), "evento": ", ".join(t for _, t in ev.get(f, []))})
+            bs -= sum(x for x, _ in ev.get(f, []))
+            d -= timedelta(days=1)
+        serie.reverse()
+    # lo que se esperaba ganar: 5 % menos que la mediana local de los 30 días antes de comprar
+    pcb, est = leer_csv("precios-cochabamba.csv"), []
+    for p in reales.values():
+        ini = (datetime.strptime(p["fecha_compra"], "%Y-%m-%d") - timedelta(days=30)).strftime("%Y-%m-%d")
+        v = [num(x["precio_bs"]) for x in pcb if x["producto"] == p["producto"] and ini <= x["fecha"] <= p["fecha_compra"]
+             and num(x["precio_bs"]) and "no cuenta" not in (x.get("estado") or "") and "usado" not in (x.get("estado") or "").lower()]
+        est.append({"pedido": p["id"], "precios": len(v), "venta": round(statistics.median(v) * 0.95) if len(v) >= 2 else None})
+    sem = {}
+    for m in leer_csv("mensajes.csv"):
+        if m.get("canal") == "grupo" or m.get("tipo") == "automatica" or not m.get("fecha"):
+            continue
+        d = datetime.strptime(m["fecha"], "%Y-%m-%d")
+        s = sem.setdefault((d - timedelta(days=d.weekday())).strftime("%Y-%m-%d"), (set(), set()))
+        s[0 if m["direccion"] == "enviado" else 1].add(m["tienda"])
+    return {"capital": serie, "estimado": est,
+            "respuestas": [{"semana": k, "escritas": len(a), "contestaron": len(a & b)} for k, (a, b) in sorted(sem.items()) if a][-12:]}
+
+
 def pausa_de(pid):
     """Pausa abierta del pedido (pausas.csv, Santi 28/12): {desde, motivo} o None. Mientras dure, esos días no cuentan como demora."""
     for r in reversed(leer_csv("pausas.csv")):
         if r.get("pedido_id") == pid and r.get("desde") and not r.get("hasta"):
             return {"desde": r["desde"], "motivo": r.get("motivo", "")}
     return None
+
+
+def _reclamo(pid):
+    """Último día para reclamarle a eBay (solo si es una fecha: nunca texto de las notas)."""
+    f = next((r.get("reclamo_hasta") or "" for r in leer_csv("pedidos.csv") if r["id"] == pid), "")
+    return f if len(f) == 10 and f[:2] == "20" else ""
 
 
 _PED = None
@@ -380,7 +498,7 @@ def main():
             "fecha_compra": p.get("fecha_compra", ""), "actualizado": p.get("actualizado", ""),
             "tienda": p.get("tienda", ""), "courier": p.get("courier", ""),
             "costo_unit_bs": costo_pedido(p["id"]),
-            "pausa": pausa_de(p["id"]),
+            "pausa": pausa_de(p["id"]), "reclamo_hasta": _reclamo(p["id"]),
             "eventos": [{"fecha": e["fecha"], "hora": e.get("hora", ""), "lugar": e.get("lugar", ""),
                          "evento": e.get("evento", ""), "lat": num(e.get("lat")), "lon": num(e.get("lon"))}
                         for e in p.get("eventos", [])],
@@ -463,6 +581,7 @@ def main():
     out.update(extras(D, caz))
     out["plan_venta"] = plan_venta(pedidos, out.get("ventas") or [], out.get("publicaciones") or [], hoy.strftime("%Y-%m-%d"))
     out["capital"] = capital(pedidos, out.get("ventas") or [], productos, out["plan_venta"])
+    out["estadisticas"] = estadisticas(pedidos, out.get("ventas") or [], out["capital"], hoy.strftime("%Y-%m-%d"))
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)
     json.dump(out, open(SALIDA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # los mismos datos de los gráficos para la oficina web (oficina/graficos.js, Santi 20/11); ya pasaron el filtro de la app

@@ -115,6 +115,7 @@ struct Datos: Codable {
     // plan de venta del día (14/12)
     var plan_venta: [PlanVenta]?
     var capital: Capital?
+    var estadisticas: Estadisticas?
 }
 
 struct CapitalItem: Codable, Hashable { var pedido: String; var producto: String; var unidades: Double; var bs: Double }
@@ -131,11 +132,19 @@ struct Capital: Codable, Hashable {
     var invertido_acumulado: Double; var cobrado_acumulado: Double; var movimientos: [CapitalMov]
     var proyeccion: [Proyeccion]?
 }
+/// un día del plan: lo que pasó y lo que recomendó el Gerente (01/01/2027)
+struct RecPlan: Codable, Hashable { var id: String; var texto: String; var por_que: String; var accion: String; var precio: Double?; var estado: String; var decision: String; var resultado: String }
+struct DiaPlan: Codable, Identifiable, Hashable { var fecha: String; var dia: Int; var precio: Double?; var clics: Int?; var clics_mas: Int?; var mensajes: Int?; var hechos: [String]; var rec: RecPlan?; var id: String { fecha } }
+struct CapDia: Codable, Identifiable, Hashable { var fecha: String; var bs: Double; var evento: String; var id: String { fecha } }
+struct EstPedido: Codable, Hashable { var pedido: String; var precios: Int; var venta: Double? }
+struct SemanaResp: Codable, Identifiable, Hashable { var semana: String; var escritas: Int; var contestaron: Int; var id: String { semana } }
+struct Estadisticas: Codable { var capital: [CapDia]; var estimado: [EstPedido]; var respuestas: [SemanaResp] }
 struct PasoVenta: Codable, Hashable { var dia: Int; var titulo: String; var texto: String }
 struct PrecioPaso: Codable, Hashable { var fecha: String; var precio: Double; var accion: String }
 struct PlanVenta: Codable, Identifiable, Hashable {
     var producto: String; var dia1: String; var dia: Int; var stock: Int; var precio: Double?; var precios: [PrecioPaso]
     var piso: Double?; var arranque: Double?; var costo: Double?; var pasos: [PasoVenta]
+    var diario: [DiaPlan]?
     var id: String { producto }
 }
 
@@ -216,6 +225,8 @@ struct Pedido: Codable, Identifiable, Hashable {
     var courier: String?
     var prueba: Bool?
     var costo_unit_bs: Double?
+    /// último día para reclamarle a eBay
+    var reclamo_hasta: String?
     var esPrueba: Bool { prueba ?? id.hasPrefix("prueba") }
     var entregado: Bool { etapa >= etapas.count - 1 }
 }

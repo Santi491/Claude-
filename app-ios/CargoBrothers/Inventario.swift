@@ -46,8 +46,8 @@ struct InventarioTab: View {
     @State private var mover = false
     var body: some View {
         Pantalla(titulo: "Inventario") {
-            Secciones(tab: 2, nombres: ["Unidades", "Pedidos"])
-            if store.seccion[2] == 1 { PedidosLista() } else { UnidadesLista(mover: $mover) }
+            Secciones(tab: 2, nombres: ["Unidades", "Pedidos", "Garantías"])
+            if store.seccion[2] == 1 { PedidosLista() } else if store.seccion[2] == 2 { GarantiasLista() } else { UnidadesLista(mover: $mover) }
         } barra: {
             Button { mover = true } label: { Image(systemName: "arrow.left.arrow.right.circle") }.accessibilityLabel("Anotar un movimiento")
         }

@@ -119,6 +119,12 @@ struct Movida: Codable, Hashable {
     var de = "", a = "", responsable = "", costo = "", nota = ""
 }
 
+/// garantía que se le dio a un cliente por una venta (privado)
+struct Garantia: Codable, Hashable {
+    var id = "g" + F.bo("yyMMddHHmmss")
+    var venta = "", unidades = "", hasta = "", nota = ""
+}
+
 enum Accion {
     static func num(_ s: String) -> Double? { Double(s.replacingOccurrences(of: ",", with: ".").trimmingCharacters(in: .whitespaces)) }
     static func n(_ d: Double) -> String { d.rounded() == d ? String(Int(d)) : String(d) }
@@ -391,6 +397,31 @@ extension Store {
                 }
                 try await moverCuenta(id: m.id, monto: costo, concepto: "Transporte", hoy, hora)
             }
+        case .planDia(let id, let producto, let estado):
+            try await GitHub.modificar("plan-venta.csv", mensaje: "App: plan de venta \(estado)") { t in
+                let (n, k) = try CSV(t).cambiar(donde: { _, d in d["id"] == id }) { d in
+                    guard d["estado"] == "propuesta" else { return }   // ya contestada (reintento)
+                    d["estado"] = estado; d["decision"] = sello
+                }
+                guard k > 0 else { throw GitHubError.datos("no encontré esa recomendación") }
+                return n
+            }
+            try await actividad("plan de venta de \(producto): recomendación \(id) \(estado)", hoy, hora)
+        case .garantia(let g):
+            try await GitHub.modificar("garantias.csv", en: .privado, mensaje: "App: garantía") { t in
+                try Self.agregarUna(t, ["id": g.id, "fecha": hoy, "hora": hora, "venta": g.venta, "unidades": g.unidades, "hasta": g.hasta, "estado": "vigente", "nota": g.nota])
+            }
+        case .garantiaEstado(let id, let estado, let nota):
+            try await GitHub.modificar("garantias.csv", en: .privado, mensaje: "App: garantía \(estado)") { t in
+                let (n, k) = try CSV(t).cambiar(donde: { _, d in d["id"] == id }) { d in
+                    guard d["estado"] != estado else { return }
+                    d["estado"] = estado; d["nota"] = ((d["nota"] ?? "") + " \(F.dia(hoy)): \(estado)\(nota.isEmpty ? "" : " (\(nota))").").trimmingCharacters(in: .whitespaces)
+                }
+                guard k > 0 else { throw GitHubError.datos("no encontré esa garantía") }
+                return n
+            }
+        case .meta(let m):
+            try await GitHub.modificar("metas.csv", en: .privado, mensaje: "App: meta del mes") { t in try CSV(t).agregar(["fecha": hoy, "hora": hora, "meta_bs": Accion.n(m)]) }
         case .etapa(let ids, let archivo, let producto, let etapa):
             let evento: String = ["en camino a Cochabamba": "Llegó a Santa Cruz (aviso de Santi en la app); sigue a Cochabamba",
                                   "en Cochabamba": "Llegó a Cochabamba (aviso de Santi en la app)",
@@ -470,7 +501,7 @@ extension Store {
                 let csv = try CSV(t)
                 let pref = hoy.replacingOccurrences(of: "-", with: "") + "-"
                 let k = csv.registros.compactMap { r -> Int? in let id = csv.dic(r)["id"] ?? ""; return id.hasPrefix(pref) ? Int(id.dropFirst(pref.count)) : nil }.max() ?? 0
-                let texto = nombre.map { "Pasé el negocio a la etapa \(valor) (\($0)) desde la app. Ajustá el foco del equipo a esa etapa." }
+                let texto = nombre.map { "Pasé el negocio a la etapa \(valor) (\($0)) desde la app. Ajusta el foco del equipo a esa etapa." }
                     ?? "Volví la etapa a automática desde la app (la decide la regla de los pedidos)."
                 return csv.agregar(["id": pref + String(k + 1), "fecha": hoy, "hora": hora, "de": "santi", "para": "gerente",
                                     "texto": texto, "ref": "", "estado": "nuevo", "respuesta_a": ""])

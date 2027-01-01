@@ -23,6 +23,11 @@ enum Op: Codable, Hashable {
     case pago(Pago)
     case pagoEstado(id: String, concepto: String, monto: Double, estado: String, cuenta: Bool)
     case movida(Movida)
+    // entrega 2 (01/01/2027)
+    case planDia(id: String, producto: String, estado: String)
+    case garantia(Garantia)
+    case garantiaEstado(id: String, estado: String, nota: String)
+    case meta(Double)
 }
 
 struct Pendiente: Codable, Identifiable, Hashable {
@@ -53,6 +58,7 @@ extension Store {
         case .venta(let v): ventasLocales += v.registros(hoy)
         case .cobro(let c):
             if let v = ventas.first(where: { $0.id == c.ref }) { cambiosVenta.append(CambioVenta(id: p.id, ref: c.ref, cobrado: min(v.total, v.total - v.falta + c.monto))) }
+        case .planDia(let id, _, let e): respuestasPlan[id] = e
         case .ventaEstado(let ref, _, let e, let pagado): cambiosVenta.append(CambioVenta(id: p.id, ref: ref, cobrado: e == "vendida" ? pagado : nil, estado: e))
         default: break
         }
@@ -77,6 +83,7 @@ extension Store {
         case .decision(let d, _): enviadas[d.id] = nil; UserDefaults.standard.set(enviadas, forKey: "enviadas")
         case .chat(_, let texto): if let k = enviadosChat.lastIndex(where: { $0.texto == texto }) { enviadosChat.remove(at: k) }
         case .etapaNegocio: etapaLocal = nil
+        case .planDia(let id, _, _): respuestasPlan[id] = nil
         case .venta(let v): let ids = Set(v.partes.map(\.id)); ventasLocales.removeAll { ids.contains($0.id) }
         default: break
         }
