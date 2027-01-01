@@ -84,6 +84,34 @@ enum Pruebas {
             vale("plan: un espacio por día", (d.plan_venta ?? []).allSatisfy { $0.dias.count == $0.dia && $0.dias.first?.dia == $0.dia })
         }
 
+        // entrega 3: compras
+        if let d = s.datos, let k = d.constantes, let tc = d.dolar.usado {
+            let malos = (d.vigilar ?? []).filter { v in Decidir3.maximo(peso: v.peso_g, cant: 2, tc: tc, mediana: v.mediana_bs, real: v.venta_real_bs, k: k).map { abs($0 - (v.tope_usd ?? -1)) > 1 } ?? (v.tope_usd != nil) }
+            vale("máximo a pagar = tope del cazador", malos.isEmpty, malos.map { "\($0.producto) \($0.tope_usd ?? 0) vs \(Decidir3.maximo(peso: $0.peso_g, cant: 2, tc: tc, mediana: $0.mediana_bs, real: $0.venta_real_bs, k: k) ?? 0)" }.joined(separator: "; "))
+            let cs = [Simulador.Cand(producto: "A", peso: 350, precios: [200, 200, 230], venta: 3300, ventaPeor: 2950), .init(producto: "B", peso: 200, precios: [400, 410], venta: 5850, ventaPeor: 5300), .init(producto: "C", peso: 100, precios: [90, 90, 90], venta: 1400, ventaPeor: 1250)]
+            for (plata, cuidar) in [(6000.0, false), (9000, false), (14000, false), (9000, true)] {
+                // fuerza bruta: todas las cantidades por los dos couriers
+                var fb: Simulador.Plan?
+                for a in 0...3 { for b in 0...2 { for c in 0...3 { for m in 0..<8 {
+                    let ls = [("A", a), ("B", b), ("C", c)].enumerated().filter { $0.element.1 > 0 }.map { Simulador.Linea(producto: $0.element.0, cant: $0.element.1, porB: m & (1 << $0.offset) != 0) }
+                    if let p = Simulador.medir(ls, cs, tc: tc, k: k), p.costo <= plata, (cuidar ? p.peor : p.ganancia) > (fb.map { cuidar ? $0.peor : $0.ganancia } ?? 0) { fb = p }
+                } } } }
+                let r = Simulador.mejor(cs, plata: plata, tope: 3, cuidar: cuidar, tc: tc, k: k)
+                let x = r.map { cuidar ? $0.peor : $0.ganancia } ?? 0, y = fb.map { cuidar ? $0.peor : $0.ganancia } ?? 0
+                vale("simulador con Bs \(Int(plata))\(cuidar ? " seguro" : "")", (r?.costo ?? 0) <= plata && x >= y * 0.97 && x <= y + 0.5, "\(x) vs \(y)")
+            }
+            let t0 = Date(); let real = Simulador.mejor(Simulador.candidatos(d), plata: 20000, tope: 5, cuidar: false, tc: tc, k: k)
+            vale("simulador con los productos de hoy", real != nil && real!.costo <= 20000, "\(String(describing: real))")
+            l.append("     (simulador: \(Int(Date().timeIntervalSince(t0) * 1000)) ms; \(real?.lineas.map { "\($0.cant) \(G.corto($0.producto))" }.joined(separator: " + ") ?? "") deja \(Int(real?.ganancia ?? 0)))")
+            vale("vendedores", (d.vendedores ?? []).count > 20)
+        }
+        var rv = Revision(); rv.id = "rt1"; rv.pedidos = ["real-1", "real-2"]; rv.producto = "Ryzen 7 7700X"; rv.vendedor = "Persona de prueba"; rv.pedidas = 4; rv.llegaron = 3
+        e = await hacer(.revision(rv)); _ = await hacer(.revision(rv))
+        let pr = await filas("proveedores.csv", .privado), pe = await filas("pedidos.csv").first { $0["id"] == "real-1" }
+        vale("pedido incompleto, sin duplicar", e == nil && pr.filter { $0["id"] == "rt1" }.count == 1 && (pe?["incidencia"] ?? "").components(separatedBy: "llegaron 3 de 4").count == 2, "\(e ?? "") \(pr) \(pe?["incidencia"] ?? "")")
+        let p1 = (try? await GitHub.leer("pedidos.csv").0) ?? "", p2 = (try? await GitHub.leer("actividad.csv").0) ?? ""
+        vale("el vendedor no sale en lo público", !p1.contains("Persona de prueba") && !p2.contains("Persona de prueba"))
+
         // dónde queda cada unidad
         if let d = s.datos, let ped = d.pedidos.first(where: { $0.id == "real-4" }) {
             func sit(_ f: [Fila]) -> (EstadoUnidad, String) { Unidades.situacion(ped, f) }

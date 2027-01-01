@@ -9,6 +9,7 @@ Avisa cuando:
   1. el precio real de eBay de un producto (nuevo o usado, con envío en EE.UU.) bajó 10 % o más respecto del día anterior con dato;
   2. un producto pasa a convenir: margen ≥ 15 % sobre el mejor precio de Cochabamba (pedido de 2 unidades, courier más barato,
      mismos supuestos que comparar.py);
+  4. el precio de Cochabamba de un producto bajó 7 % o más en las tiendas que ya seguíamos (comparar.cambio_local; idea 21 de Santi);
   3. el dólar USDT usado en los cálculos se movió 1 % o más respecto del día anterior.
 Cada alerta se manda una sola vez: `alertas-estado.json` guarda lo ya avisado (lo comparten la nube y las rondas locales por git).
 Se corre después de comparar.py en la revisión de la nube (7:52) y al final de cada ronda local.
@@ -26,7 +27,7 @@ import comparar as C
 
 DIR = os.path.dirname(os.path.abspath(__file__))
 ESTADO = os.path.join(DIR, "alertas-estado.json")
-BAJA, DOLAR = 0.10, 0.01
+BAJA, DOLAR, BAJA_LOCAL = 0.10, 0.01, 7
 
 
 def num(v):
@@ -46,6 +47,12 @@ def revisar():
     nuevas, conviene = [], {}
     for v in vig:
         prod, peso = v["producto"], num(v["peso_g_con_caja"]) or 350
+        loc_c = C.cambio_local(cbba, prod)
+        # una sola vez por mes y producto: el cambio se mide contra las 6 semanas anteriores y seguiría saliendo cada día
+        clave = f"local|{prod}|{datetime.now(TZ):%Y-%m}"
+        if loc_c and loc_c["pct"] <= -BAJA_LOCAL and clave not in avisados:
+            nuevas.append((clave, f"📉 {prod} está bajando en Cochabamba: {loc_c['pct']:.0f} % en {loc_c['tiendas']} tiendas "
+                                  f"(de Bs {C.bs(loc_c['antes'])} a Bs {C.bs(loc_c['ahora'])}). Ojo antes de traerlo"))
         for cond in ("nuevo", "usado"):
             reales = [f for f in eeuu if f["producto"] == prod and f["condicion"] == cond and f["tipo"] == "real" and num(f["precio_usd"])]
             por_dia = {}

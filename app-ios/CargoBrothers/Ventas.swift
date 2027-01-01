@@ -219,7 +219,7 @@ struct VentasSeccion: View {
                 ForEach(Array(todas ? Array(l) : Array(l.prefix(6)))) { v in enlace(v) { FilaVenta(v: v, ganancia: store.gananciaDe(v)) } }
                 if l.count > 6 { Button(todas ? "Ver menos" : "Ver las \(l.count)") { withAnimation { todas.toggle() } }.font(.subheadline.weight(.semibold)) }
             }
-            if let d = store.datos { Recorrido(d: d); EstimadoReal(d: d) }
+            if let d = store.datos { Recorrido(d: d); CompararCompras(d: d); EstimadoReal(d: d) }
             if !hechos.isEmpty { Tarjeta(titulo: "Gastos y pagos hechos", icono: "creditcard") { ForEach(hechos.suffix(8).reversed(), id: \.self) { p in FilaPago(p: p) } } }
         }
     }

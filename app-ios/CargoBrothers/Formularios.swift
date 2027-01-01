@@ -25,7 +25,8 @@ func productosConocidos(_ d: Datos?) -> [String] {
 struct CompraForm: View {
     @EnvironmentObject var store: Store
     @Environment(\.dismiss) var cerrar
-    @State private var c = Compra()
+    @State private var c: Compra
+    init(_ inicial: Compra = Compra()) { _c = State(initialValue: inicial) }
     @State private var otro = ""
     @State private var confirmar = false
 

@@ -116,6 +116,8 @@ struct Datos: Codable {
     var plan_venta: [PlanVenta]?
     var capital: Capital?
     var estadisticas: Estadisticas?
+    var vendedores: [VendedoresDe]?
+    var cambio_local: [CambioLocal]?
 }
 
 struct CapitalItem: Codable, Hashable { var pedido: String; var producto: String; var unidades: Double; var bs: Double }
@@ -138,6 +140,12 @@ struct DiaPlan: Codable, Identifiable, Hashable { var fecha: String; var dia: In
 struct CapDia: Codable, Identifiable, Hashable { var fecha: String; var bs: Double; var evento: String; var id: String { fecha } }
 struct EstPedido: Codable, Hashable { var pedido: String; var precios: Int; var venta: Double? }
 struct SemanaResp: Codable, Identifiable, Hashable { var semana: String; var escritas: Int; var contestaron: Int; var id: String { semana } }
+/// vendedores de eBay de un producto (foto del día) y cómo se movió el precio de acá (entrega 3)
+struct Oferta: Codable, Identifiable, Hashable { var precio: Double; var envio: Double?; var vendedor: String; var pct: Double; var votos: Int; var devolucion: Int?; var stock: Int?; var llega: String; var titulo: String; var link: String; var veces: Int
+    var id: String { link }; var total: Double { precio + (envio ?? 0) } }
+struct VendedoresDe: Codable, Identifiable, Hashable { var producto: String; var condicion: String; var cuando: String; var ofertas: [Oferta]; var id: String { producto + condicion } }
+struct TiendaCambio: Codable, Hashable { var tienda: String; var antes: Double; var ahora: Double }
+struct CambioLocal: Codable, Identifiable, Hashable { var producto: String; var pct: Double; var tiendas: Int; var antes: Double; var ahora: Double; var detalle: [TiendaCambio]; var id: String { producto } }
 struct Estadisticas: Codable { var capital: [CapDia]; var estimado: [EstPedido]; var respuestas: [SemanaResp] }
 struct PasoVenta: Codable, Hashable { var dia: Int; var titulo: String; var texto: String }
 struct PrecioPaso: Codable, Hashable { var fecha: String; var precio: Double; var accion: String }

@@ -231,6 +231,7 @@ def extras(D, caz):
         "decididas": decididas[:120], "libreta": libreta, "movimientos": movimientos, "tabla": tabla, "sincronizacion": sinc,
         "clientes": clientes, "publicaciones": publicaciones, "tiendas": tiendas,
         "informes_nube": inf_nube, "catalogos": catalogos, "capturas": capturas[:30],
+        "vendedores": vendedores(), "cambio_local": cambios_locales(vig),
         "vigilar": vig, "historial": hist, "locales": locales, "whatsapp": whatsapp, "demanda": demanda,
         "documentos": docs[:40], "informes": informes[:30], "memoria": memoria, "chat": chat, "salud14": salud14,
         "finanzas_productos": fin_prod, "recomendaciones": rec, "recomendaciones_cuando": rec_cuando,
@@ -345,6 +346,31 @@ def diario_venta(prod, dia1, hoy, pubs, ventas):
                     "mensajes": msj[-1] if msj else None, "hechos": hechos, "rec": rec})
         antes = c if c is not None else antes
     return out[::-1]
+
+
+def vendedores():
+    """Comparador de vendedores (idea 19): la foto del día de vendedores.json y cuántos días cada uno fue el más barato."""
+    import re
+    ruta = os.path.join(DIR, "vendedores.json")
+    try:
+        todo = json.load(open(ruta, encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    dias = {}
+    for f in leer_csv("precios-eeuu.csv"):
+        m = re.search(r"vendedor ([^\s;,]+) [\d.]+%", f.get("fuente") or "")
+        if m:
+            dias.setdefault((f["producto"], m.group(1)), set()).add(f["fecha"])
+    return [{"producto": p, "condicion": c, "cuando": x["cuando"],
+             "ofertas": [o | {"veces": len(dias.get((p, o["vendedor"]), ()))} for o in x["ofertas"]]}
+            for p, cs in todo.items() for c, x in cs.items() if x.get("ofertas")]
+
+
+def cambios_locales(vig):
+    """Cómo se movió el precio de acá, tienda por tienda (idea 21). Solo los que tienen 2 tiendas para comparar."""
+    filas = [f for f in leer_csv("precios-cochabamba.csv") if (f.get("precio_bs") or "").strip()]
+    out = [{"producto": v["producto"]} | c for v in vig if (c := comparar.cambio_local(filas, v["producto"]))]
+    return sorted(out, key=lambda x: x["pct"])
 
 
 def estadisticas(pedidos, ventas, cap, hoy):

@@ -15,8 +15,9 @@ struct Privado: Codable {
     // opcionales: la copia guardada por la versión anterior no los trae
     var garantias: [Fila]?
     var metas: [Fila]?
+    var proveedores: [Fila]?
 
-    static let archivos = ["movimientos.csv", "cobros.csv", "por-cobrar.csv", "pagos.csv", "garantias.csv", "metas.csv"]
+    static let archivos = ["movimientos.csv", "cobros.csv", "por-cobrar.csv", "pagos.csv", "garantias.csv", "metas.csv", "proveedores.csv"]
     /// la última copia queda en el iPhone, cifrada mientras está bloqueado
     static var cache: URL {
         let c = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
@@ -33,11 +34,13 @@ struct Privado: Codable {
         async let p = GitHub.leer(archivos[3], en: .privado)
         async let g = GitHub.leer(archivos[4], en: .privado)
         async let t = GitHub.leer(archivos[5], en: .privado)
+        async let v = GitHub.leer(archivos[6], en: .privado)
         async let u = try? GitHub.leer("copia-publica/ultima.txt", en: .privado)
         var x = Privado()
         x.movimientos = try filas(await m.0); x.cobros = try filas(await c.0)
         x.porCobrar = try filas(await q.0); x.pagos = try filas(await p.0)
         x.garantias = try filas(await g.0); x.metas = try filas(await t.0)
+        x.proveedores = try filas(await v.0)
         x.ultimaCopia = (await u)?.0.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
         return x
     }

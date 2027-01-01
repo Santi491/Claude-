@@ -420,6 +420,22 @@ extension Store {
                 guard k > 0 else { throw GitHubError.datos("no encontré esa garantía") }
                 return n
             }
+        case .revision(let r):
+            try await GitHub.modificar("proveedores.csv", en: .privado, mensaje: "App: cómo llegó") { t in
+                try Self.agregarUna(t, ["id": r.id, "fecha": hoy, "hora": hora, "pedidos": r.pedidos.joined(separator: " "), "vendedor": r.vendedor,
+                                        "pedidas": String(r.pedidas), "llegaron": String(r.llegaron), "estado": r.estado, "nota": r.nota])
+            }
+            if let i = r.incidencia, let p = r.pedidos.first {
+                try await GitHub.modificar("pedidos.csv", mensaje: "App: incidencia en \(p)") { t in
+                    let (n, k) = try CSV(t).cambiar(donde: { _, d in d["id"] == p }) { d in
+                        let antes = d["incidencia"] ?? ""
+                        if !antes.contains(i) { d["incidencia"] = antes.isEmpty ? i : "\(antes); \(i)" }
+                    }
+                    guard k > 0 else { throw GitHubError.datos("no encontré el pedido \(p)") }
+                    return n
+                }
+                try await actividad("revisó cómo llegó \(r.producto) (\(p)): \(i)", hoy, hora)
+            }
         case .meta(let m):
             try await GitHub.modificar("metas.csv", en: .privado, mensaje: "App: meta del mes") { t in try CSV(t).agregar(["fecha": hoy, "hora": hora, "meta_bs": Accion.n(m)]) }
         case .etapa(let ids, let archivo, let producto, let etapa):

@@ -8,6 +8,7 @@ Si no están, las lee de ~/.ebay-claves (lo crea configurar-ebay.sh; queda fuera
     python3 ebay.py --vigilar                         # todos los de vigilar.csv
     python3 ebay.py --vigilar --condicion usado --json
     python3 ebay.py --vigilar --guardar               # además agrega el más barato a precios-eeuu.csv
+    python3 ebay.py --vendedores                      # refresca vendedores.json (comparador de la app)
     python3 ebay.py --revisar                         # ¿los anuncios de hoy siguen a la venta? (en cada ronda)
 
 Stock (Santi, 10/11): la oficina muestra solo lo que se puede comprar hoy. Antes de guardar un anuncio se le pregunta
@@ -219,6 +220,60 @@ def primer_disponible(tok, items):
     return mejor, fuera
 
 
+def ficha(tok, it):
+    """Lo que decide entre un vendedor y otro: envío real a Miami, devoluciones, unidades y cuándo llega. None si ya no se vende."""
+    m = re.search(r"/itm/(\d+)", it["link"] or "")
+    if not m:
+        return None
+    req = urllib.request.Request(f"{ITEM_URL}?legacy_item_id={m.group(1)}", headers={
+        "Authorization": f"Bearer {tok}", "X-EBAY-C-MARKETPLACE-ID": "EBAY_US",
+        "X-EBAY-C-ENDUSERCTX": f"contextualLocation=country%3DUS%2Czip%3D{ZIP_ENVIO}"})
+    d = {}
+    for _ in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                d = json.load(r)
+            break
+        except (OSError, http.client.HTTPException, ValueError):
+            continue
+    disp = (d.get("estimatedAvailabilities") or [{}])[0]
+    stock = disp.get("estimatedAvailableQuantity")
+    if disp.get("estimatedAvailabilityStatus") == "OUT_OF_STOCK" or stock == 0:
+        return None
+    con_costo = [o for o in d.get("shippingOptions") or [] if (o.get("shippingCost") or {}).get("value") is not None]
+    barato = min(con_costo, key=lambda o: float(o["shippingCost"]["value"]), default=None)
+    envio = float(barato["shippingCost"]["value"]) if barato else it["envio_usd"]
+    dev = d.get("returnTerms") or {}
+    dias = None if "returnsAccepted" not in dev else int((dev.get("returnPeriod") or {}).get("value") or 30) if dev["returnsAccepted"] else 0
+    return {"precio": it["precio_usd"], "envio": envio, "vendedor": it["vendedor"], "pct": it["feedback_pct"], "votos": it["feedback_score"],
+            "devolucion": dias, "stock": stock, "llega": ((barato or {}).get("maxEstimatedDeliveryDate") or "")[:10],
+            "titulo": it["titulo"][:90], "link": it["link"]}
+
+
+def guardar_vendedores(tok, resultados, condicion, top=5):
+    """vendedores.json: los 5 vendedores más baratos de hoy por producto, uno por vendedor (comparador de la app, Santi 01/01/2027).
+    Es la foto del día, no un historial: el historial de precios sigue en precios-eeuu.csv."""
+    from concurrent.futures import ThreadPoolExecutor
+    ruta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "vendedores.json")
+    try:
+        todo = json.load(open(ruta, encoding="utf-8"))
+    except (OSError, ValueError):
+        todo = {}
+    with ThreadPoolExecutor(6) as ex:
+        espera = {}
+        for nombre, items in resultados.items():
+            uno = {}
+            for it in items:
+                uno.setdefault(it["vendedor"], it)
+            espera[nombre] = [ex.submit(ficha, tok, it) for it in list(uno.values())[:top + 3]]
+        for nombre, fs in espera.items():
+            fichas = [f for f in (x.result() for x in fs) if f]
+            fichas.sort(key=lambda f: f["precio"] + (f["envio"] or 0))
+            todo.setdefault(nombre, {})[condicion] = {"cuando": datetime.datetime.now(TZ).strftime("%Y-%m-%d %H:%M"), "ofertas": fichas[:top]}
+    with open(ruta, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(todo, f, ensure_ascii=False, indent=1)
+
+
 def fila(hoy, nombre, condicion, it):
     return [hoy, nombre, condicion, f"{it['precio_usd']:.2f}", f"{it['envio_usd'] or 0:.2f}", "real",
             f"eBay API; vendedor {it['vendedor']} {it['feedback_pct']}%; {it['titulo'][:60]}"
@@ -283,12 +338,13 @@ def main():
     ap.add_argument("--top", type=int, default=3)
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--guardar", action="store_true", help="agregar el más barato de cada producto a precios-eeuu.csv")
+    ap.add_argument("--vendedores", action="store_true", help="solo refrescar vendedores.json, sin anotar precios")
     ap.add_argument("--revisar", action="store_true", help="¿los anuncios guardados hoy siguen a la venta? (en cada ronda)")
     a = ap.parse_args()
-    if not a.consulta and not a.vigilar and not a.revisar:
+    if not (a.consulta or a.vigilar or a.revisar or a.vendedores):
         ap.error("pasa una consulta, --vigilar o --revisar")
 
-    if a.vigilar or a.revisar:
+    if a.vigilar or a.revisar or a.vendedores:
         ruta = os.path.join(os.path.dirname(os.path.abspath(__file__)), "vigilar.csv")
         with open(ruta, encoding="utf-8") as f:
             productos = [(r["producto"], r["busqueda_ebay"]) for r in csv.DictReader(f)]
@@ -300,6 +356,14 @@ def main():
         revisar(tok, productos)
         return
     resultados = {nombre: buscar(tok, q, a.condicion) for nombre, q in productos}
+    if a.vendedores or (a.guardar and a.vigilar):
+        try:
+            guardar_vendedores(tok, resultados, a.condicion)
+        except Exception as e:  # noqa: BLE001  el comparador es un extra: nunca puede frenar los precios del día
+            print(f"vendedores.json no se pudo actualizar ({e.__class__.__name__})")
+        if a.vendedores:
+            print(f"vendedores.json ({a.condicion}): {sum(1 for v in resultados.values() if v)} productos")
+            return
     if a.guardar:
         # solo se guarda un anuncio que sigue a la venta con stock (Santi, 10/11)
         elegidos = {}

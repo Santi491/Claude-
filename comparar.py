@@ -126,6 +126,33 @@ def venta_real(producto, dias=90):
     return None if not p else p[len(p) // 2] if len(p) % 2 else (p[len(p) // 2 - 1] + p[len(p) // 2]) / 2
 
 
+def cambio_local(filas, producto, hoy=None, dias=14):
+    """Cómo se movió el precio de Cochabamba: {"pct", "tiendas", "antes", "ahora", "detalle"} o None si no alcanza.
+    Compara cada tienda CONSIGO MISMA (su último precio de las 2 últimas semanas contra el que tenía en las 6 anteriores), porque
+    la mediana general también se mueve cuando aparece una tienda más cara o más barata. Hacen falta 2 tiendas (Santi 01/01/2027, idea 21)."""
+    hoy = hoy or datetime.now(ZoneInfo("America/La_Paz")).date()
+    por = {}
+    for f in locales(filas, producto):
+        est = (f.get("estado") or "").lower()
+        try:
+            p, d = float(f["precio_bs"]), (hoy - date.fromisoformat(f["fecha"][:10])).days
+        except (TypeError, ValueError):
+            continue
+        # un mayorista, un usado o un anuncio suelto de Marketplace no dicen si la MISMA cosa bajó
+        if d < 0 or d > dias + 42 or any(x in est for x in ("usado", "agotado", "viejo")) or "marketplace" in (f.get("fuente") or "").lower() \
+                or re.search(r"mayor|docena|por cantidad", f.get("condiciones") or "", re.I):
+            continue
+        t = (f.get("fuente") or "").split("(")[0].strip()
+        por.setdefault(t, {}).setdefault("ahora" if d <= dias else "antes", []).append((f["fecha"], p))
+    det = [(t, max(x["antes"])[1], max(x["ahora"])[1]) for t, x in por.items() if "antes" in x and "ahora" in x]
+    if len(det) < 2:
+        return None
+    med = lambda v: (sorted(v)[(len(v) - 1) // 2] + sorted(v)[len(v) // 2]) / 2
+    return {"pct": round((med([b / a for _, a, b in det]) - 1) * 100, 1) + 0.0, "tiendas": len(det),
+            "antes": round(med([a for _, a, _ in det])), "ahora": round(med([b for _, _, b in det])),
+            "detalle": [{"tienda": t, "antes": a, "ahora": b} for t, a, b in sorted(det, key=lambda x: x[2] / x[1])]}
+
+
 def precio_venta(mediana, real=None, lx=1.0):
     """Precio de venta de los cálculos: 5 % debajo de la mediana local, y nunca más que lo que ya conseguimos nosotros."""
     return math.floor(min(mediana * 0.95, real or float("inf")) * lx / 10) * 10

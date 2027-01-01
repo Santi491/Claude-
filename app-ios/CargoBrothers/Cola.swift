@@ -28,6 +28,8 @@ enum Op: Codable, Hashable {
     case garantia(Garantia)
     case garantiaEstado(id: String, estado: String, nota: String)
     case meta(Double)
+    // entrega 3
+    case revision(Revision)
 }
 
 struct Pendiente: Codable, Identifiable, Hashable {

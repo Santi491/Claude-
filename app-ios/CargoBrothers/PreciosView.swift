@@ -133,12 +133,26 @@ struct PreciosView: View {
         Pantalla(titulo: tabla ? "Tabla de precios" : "Mercado") {
             if tabla { TablaProductos() }
             else if let d = store.datos {
+                Secciones(tab: 3, nombres: ["Qué traer", "¿Lo compro?", "Vendedores", "Simulador", "Gráficos"])
+                switch store.seccion[3] ?? 0 {
+                case 1: LoCompro(incrustada: true)
+                case 2: Vendedores()
+                case 3: SimuladorView(); Reposicion()
+                case 4: PrecioDeAca(d: d); GraficosMercado(d: d)
+                default: queTraer(d)
+                }
+            }
+        } barra: {
+            Button { withAnimation { tabla.toggle() } } label: { Image(systemName: tabla ? "rectangle.grid.1x2" : "tablecells") }
+        }
+    }
+
+    @ViewBuilder func queTraer(_ d: Datos) -> some View {
                 Picker("Filtro", selection: $filtro) {
-                    Text("Traer").tag("traer"); Text("Esperar").tag("esperar"); Text("Todos").tag("todos"); Text("Cazador").tag("cazador"); Text("Gráficos").tag("graficos")
+                    Text("Traer").tag("traer"); Text("Esperar").tag("esperar"); Text("Todos").tag("todos"); Text("Cazador").tag("cazador")
                 }
                 .pickerStyle(.segmented)
-                if filtro == "graficos" { GraficosMercado(d: d) }
-                else if filtro != "cazador" {
+                if filtro != "cazador" {
                     NavigationLink { OportunidadesDetalle() } label: { TarjetaOportunidades(d: d) }.buttonStyle(.plain)
                     NavigationLink { AbanicoDetalle() } label: { TarjetaAbanico(d: d) }.buttonStyle(.plain)
                 }
@@ -146,15 +160,11 @@ struct PreciosView: View {
                     ForEach(d.cazador.topes.filter { $0.tope_usd != nil }) { t in filaTope(t) }
                     Text("Sin tope: \(d.cazador.topes.filter { $0.tope_usd == nil }.map(\.producto).joined(separator: ", ")) (falta precio de Cochabamba).")
                         .font(.caption).foregroundStyle(Tema.gris)
-                } else if filtro != "graficos" {
+                } else {
                     let lista = d.productos.filter { filtro == "todos" || $0.recomendacion == filtro }
                     if lista.isEmpty { Text("Nada en esta lista hoy.").foregroundStyle(Tema.gris) }
                     ForEach(lista) { p in NavigationLink(value: p) { fila(p) }.buttonStyle(.plain) }
                 }
-            }
-        } barra: {
-            Button { withAnimation { tabla.toggle() } } label: { Image(systemName: tabla ? "rectangle.grid.1x2" : "tablecells") }
-        }
     }
 
     func fila(_ p: Producto) -> some View {
@@ -212,6 +222,10 @@ struct ProductoDetalle: View {
                     Divider().overlay(Tema.linea)
                     fila("Margen", F.pct(p.margen), Tema.color(recomendacion: p.recomendacion))
                     fila("Peor caso", F.pct(p.peor))
+                }
+                if p.condicion == "nuevo" {
+                    NavigationLink { LoCompro(producto: p.producto, usd: p.ebay_usd, link: p.link) } label: { Label("¿Lo compro? Probar precio y cantidad", systemImage: "cart.badge.questionmark").frame(maxWidth: .infinity).padding(.vertical, 6) }
+                        .buttonStyle(.borderedProminent).tint(Tema.bronce).foregroundStyle(Tema.sobreAcento)
                 }
                 if let h = store.datos?.historial?[p.producto], h.count > 1 { GraficoPrecio(h: h, tc: store.datos?.dolar.usado ?? 12) }
                 if let u = URL(string: p.link), !p.link.isEmpty {

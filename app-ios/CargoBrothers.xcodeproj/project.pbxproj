@@ -25,6 +25,7 @@
 		3AA15763FD404AEEBB843717 /* Relojes3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89CFD7DD7762AC6F754BBFEC /* Relojes3D.swift */; };
 		3B28B35A80139004BFDCD06D /* OficinaView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BA99B998CF8A3ED19B22031 /* OficinaView.swift */; };
 		3D93E0F03A86622F2B3DF443 /* HoyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59127BEB2EE9C2570661CC34 /* HoyView.swift */; };
+		3F58D255E9B2B6C36564C8B8 /* Compras.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD5386486EB7CA0610B68F7C /* Compras.swift */; };
 		459BA0C202AE10892C268E02 /* Manejo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A94B2953F13E92D943008DFC /* Manejo.swift */; };
 		4D4A0D8B97BEEB7532E7E987 /* Personas in Resources */ = {isa = PBXBuildFile; fileRef = 40EEC2FF5696537514E3132D /* Personas */; };
 		5003CC23E53403A2FFBDEEC2 /* EscritorioGerente.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7A0FECBF01662CC6EDF71B7 /* EscritorioGerente.swift */; };
@@ -135,6 +136,7 @@
 		B03F1620C032AB23EFC753E3 /* cb-gerente.caf */ = {isa = PBXFileReference; path = "cb-gerente.caf"; sourceTree = "<group>"; };
 		B1C6ECB443A010EBF412B184 /* cb-venta.caf */ = {isa = PBXFileReference; path = "cb-venta.caf"; sourceTree = "<group>"; };
 		BB04B8EF0EE76840DB01B130 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		BD5386486EB7CA0610B68F7C /* Compras.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Compras.swift; sourceTree = "<group>"; };
 		BEF81893D5F19E454303E8E1 /* Comportamiento.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Comportamiento.swift; sourceTree = "<group>"; };
 		C1E7BC6E4A520F297C8E5938 /* cb-decision.caf */ = {isa = PBXFileReference; path = "cb-decision.caf"; sourceTree = "<group>"; };
 		C2119375EA1812EAD54E5C13 /* Tocable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tocable.swift; sourceTree = "<group>"; };
@@ -219,6 +221,7 @@
 				059EAF0FCF1D9A19B01C139F /* Cola.swift */,
 				1258C8E2E618C28407F90222 /* Componentes.swift */,
 				BEF81893D5F19E454303E8E1 /* Comportamiento.swift */,
+				BD5386486EB7CA0610B68F7C /* Compras.swift */,
 				F1972F47C18837AD9A732BF5 /* DecidirView.swift */,
 				FB7C5D96174AE07BC40B1701 /* EquipoView.swift */,
 				F7A0FECBF01662CC6EDF71B7 /* EscritorioGerente.swift */,
@@ -412,6 +415,7 @@
 				A1DE442E5457C3A53A8D44C6 /* Cola.swift in Sources */,
 				FFF7B80627D6AACA1617FECB /* Componentes.swift in Sources */,
 				CDB9FFD705AC5F63CB037211 /* Comportamiento.swift in Sources */,
+				3F58D255E9B2B6C36564C8B8 /* Compras.swift in Sources */,
 				2B5AFF8346100FC0FA1A7AE1 /* DecidirView.swift in Sources */,
 				83596903A97FDAA983B3391A /* Detalle3D.swift in Sources */,
 				E313BFAFC4093C679D95F4C5 /* EquipoView.swift in Sources */,
