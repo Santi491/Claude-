@@ -55,7 +55,7 @@ extension String { func ifVacio(_ otro: String) -> String { isEmpty ? otro : sel
 enum EstadoPrivado: Equatable { case sinClave, sinPermiso, listo, sinConexion }
 
 extension Store {
-    var privadoListo: Bool { privado != nil && estadoPrivado != .sinPermiso && estadoPrivado != .sinClave }
+    var privadoListo: Bool { practicando || privado != nil && estadoPrivado != .sinPermiso && estadoPrivado != .sinClave }
 
     /// prueba la clave en los dos repositorios y lo dice en una frase
     func probarClave() async -> String {
@@ -203,7 +203,7 @@ extension Store {
     /// las ventas de los datos más las recién guardadas
     var ventas: [VentaReg] {
         let l = datos?.ventas ?? [], ids = Set(l.map(\.id))
-        return (l + ventasLocales.filter { !ids.contains($0.id) }).map { v in
+        return (l + ventasLocales.filter { !ids.contains($0.id) } + practicaVentas).map { v in
             cambiosVenta.filter { $0.ref == v.id }.reduce(v) { $1.aplicar($0) }
         }
     }

@@ -95,7 +95,7 @@ struct LoCompro: View {
 
     var contenido: some View {
         VStack(spacing: 14) {
-            if let c = calculo { resultado(c) }
+            if let c = calculo { resultado(c).objetivo("locompro-r") }
             else { Tarjeta { Label("Elige el producto y pon el precio de eBay: te digo si conviene y hasta cuánto pagar.", systemImage: "cart.badge.questionmark").font(.subheadline).foregroundStyle(Tema.gris) } }
             datos
             if let c = calculo, let d = store.datos { detalle(c, d) }
@@ -129,7 +129,7 @@ struct LoCompro: View {
                 }.tint(Tema.bronce)
             }
             if producto.isEmpty { campo("Se vende acá a (Bs)", $mediana, "0"); campo("Peso con caja (g)", $peso, "350") }
-            campo("Precio en eBay (USD)", $usd, "0"); campo("Envío en EE.UU. (USD)", $envio, "0")
+            campo("Precio en eBay (USD)", $usd, "0").objetivo("compro-precio", valor: usd); campo("Envío en EE.UU. (USD)", $envio, "0")
             Stepper("Unidades: \(cant)", value: $cant, in: 1...20)
             campo("Dólar USDT (Bs)", $tc, "0")
         }.font(.subheadline)
@@ -408,7 +408,7 @@ struct SimuladorView: View {
             VStack(spacing: 14) {
                 Tarjeta(titulo: "Con cuánta plata", icono: "banknote") {
                     HStack(alignment: .firstTextBaseline) { Text(F.bs(plata)).font(.system(size: 30, weight: .semibold, design: .rounded).monospacedDigit()); Spacer(); Button("Mi cuenta") { plata = (cuenta / 100).rounded(.down) * 100 }.font(.subheadline) }
-                    Slider(value: $plata, in: 1000...30000, step: 100).tint(Tema.bronce)
+                    Slider(value: $plata, in: 1000...30000, step: 100).tint(Tema.bronce).objetivo("sim-plata", valor: plata == 0 ? "" : "\(plata)")
                     Stepper("Máximo \(tope) de cada producto", value: $tope, in: 1...10).font(.subheadline)
                     Toggle("Buscar lo más seguro (mirando el peor caso)", isOn: $cuidar).font(.subheadline).tint(Tema.bronce)
                 }.paseo("simulador")
@@ -416,7 +416,7 @@ struct SimuladorView: View {
                     if let p = plan { resultado(p, cs) }
                     else if pensando { ProgressView().frame(maxWidth: .infinity) }
                     else { Text("Con esa plata, hoy no hay nada que deje ganancia\(cuidar ? " en el peor caso" : "").").font(.subheadline).foregroundStyle(Tema.gris) }
-                }
+                }.objetivo("sim-r")
                 comparar(cs, tc, k)
                 Text("Precios de eBay de hoy, contando cuántas unidades tiene cada vendedor, y venta al precio de los cálculos. No dice cuánto tarda en venderse: pocas unidades de varios productos suelen salir más rápido que muchas de uno.").font(.caption).foregroundStyle(Tema.gris)
             }

@@ -79,6 +79,7 @@ extension GitHub {
 
 extension Store {
     func agregarEvidencia(_ d: Data, ext: String, tipo: String, ref: String) -> Bool {
+        if practicando { aviso = "No se guardó: estás en práctica. Sal de la guía para agregar archivos."; return false }
         guard d.count <= Evidencias.topeMB * 1_000_000 else { aviso = "No se puede guardar: pesa \(d.count / 1_000_000) MB y el máximo es \(Evidencias.topeMB)."; return false }
         var e = Evidencia(); e.id = "f" + F.bo("yyMMddHHmmss") + String(UUID().uuidString.prefix(4)).lowercased()
         e.ref = ref; e.tipo = tipo; e.archivo = "evidencias/\(F.bo("yyyy-MM"))/\(e.id).\(ext)"

@@ -56,7 +56,7 @@ struct Pantalla<C: View, B: View>: View {
                         contenido
                     }
                 }
-                .padding(.horizontal, 16).padding(.bottom, store.paseo == nil ? 24 : 300)
+                .padding(.horizontal, 16).padding(.bottom, store.paseo == nil && !store.practicando ? 24 : 300)
             }
             .sigueElPaseo(px, store)
             }
@@ -69,7 +69,7 @@ struct Pantalla<C: View, B: View>: View {
             .navigationBarTitleDisplayMode(inline ? .inline : .large)
             .toolbar { ToolbarItemGroup(placement: .topBarTrailing) { barra } }
             .toolbarBackground(Tema.fondo, for: .navigationBar)
-        }
+        }.id(store.raiz)
     }
 }
 

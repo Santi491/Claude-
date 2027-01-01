@@ -63,6 +63,7 @@ extension Store {
     static let segundosDeshacer: Double = 5
 
     func encolar(_ op: Op, titulo: String) {
+        guard !practicando else { return }
         let p = Pendiente(op: op, titulo: titulo, hoy: hoy, hora: hora, sello: sello)
         cola.append(p); guardarCola()
         Huella.anotar(op, id: p.id)

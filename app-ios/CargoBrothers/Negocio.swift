@@ -87,7 +87,7 @@ struct PlanVentaDetalle: View {
     @State private var enviado = false
 
     var body: some View {
-        ScrollView {
+        ScrollGuiado {
             VStack(alignment: .leading, spacing: 14) {
                 Tarjeta(titulo: p.producto, icono: "flag.checkered") {
                     HStack { cifra("Día \(p.dia)", "del plan"); cifra(F.bs(p.precio), "precio de hoy"); cifra("\(p.stock)", p.stock == 1 ? "unidad" : "unidades") }
@@ -97,13 +97,13 @@ struct PlanVentaDetalle: View {
                         cifra(F.bs(p.piso), "piso", Tema.rojo)
                     }
                     Text("Día 1 = \(F.dia(p.dia1)), cuando lo publicamos.").font(.caption).foregroundStyle(Tema.gris)
-                }
+                }.objetivo("plan-detalle")
                 if let v = p.vigente, let r = v.rec { Tarjeta { RecomendacionPlan(p: p, d: v, r: r) } }
                 else { Tarjeta { Label("El Gerente deja la recomendación de cada día a las 20:00.", systemImage: "moon.stars").font(.subheadline).foregroundStyle(Tema.gris) } }
                 if !p.fueraDelPlan { pasos }
                 decisiones
                 ComparaSalidas(p: p)
-                DiarioPlan(p: p)
+                DiarioPlan(p: p).objetivo("plan-diario")
                 if p.conClics.count > 2 {
                     Tarjeta(titulo: "¿Bajar el precio trajo gente?", icono: "hand.tap") {
                         GraficoClics(dias: p.conClics)

@@ -112,11 +112,11 @@ struct VentaForm: View {
                 Picker("Producto", selection: $v.producto) {
                     Text("Elegir…").tag("")
                     ForEach(productos, id: \.self) { p in Text("\(p) · quedan \(libres.filter { $0.producto == p }.count)").tag(p) }
-                }
+                }.objetivo("venta-producto", valor: v.producto)
                 if delProducto.count > 1 {
                     Stepper("Cantidad: \(v.unidades.count)", value: Binding(get: { v.unidades.count }, set: { n in tomar(n) }), in: 1...delProducto.count)
                 }
-                LabeledContent("Precio c/u (Bs)") { TextField("0", text: $v.precioBs).keyboardType(.decimalPad).multilineTextAlignment(.trailing).accessibilityIdentifier("precio") }
+                LabeledContent("Precio c/u (Bs)") { TextField("0", text: $v.precioBs).keyboardType(.decimalPad).multilineTextAlignment(.trailing).accessibilityIdentifier("precio") }.objetivo("venta-precio", valor: v.precioBs)
                 Picker("Canal", selection: $v.canal) { ForEach(["Marketplace", "WhatsApp", "Tienda", "Conocido", "Otro"], id: \.self) { Text($0).tag($0) } }
             }
             Section("El pago") {
@@ -251,7 +251,7 @@ struct VentasSeccion: View {
             Tarjeta(titulo: "Ventas", icono: "banknote") {
                 let l = vs.filter { $0.estado != "reservada" }.reversed()
                 if l.isEmpty { Text("Todavía no hay ventas.").font(.subheadline).foregroundStyle(Tema.gris) }
-                ForEach(Array(todas ? Array(l) : Array(l.prefix(6)))) { v in enlace(v) { FilaVenta(v: v, ganancia: store.gananciaDe(v)) } }
+                ForEach(Array(todas ? Array(l) : Array(l.prefix(6)))) { v in enlace(v) { FilaVenta(v: v, ganancia: store.gananciaDe(v)) }.objetivo(v.id == l.first?.id ? "venta-primera" : "venta-" + v.id) }
                 if l.count > 6 { Button(todas ? "Ver menos" : "Ver las \(l.count)") { withAnimation { todas.toggle() } }.font(.subheadline.weight(.semibold)) }
             }
             if let d = store.datos { Recorrido(d: d); CompararCompras(d: d); EstimadoReal(d: d) }
@@ -345,11 +345,12 @@ struct VentaDetalle: View {
     @State private var pregunta: String?
 
     var body: some View {
-        ScrollView {
+        ScrollGuiado {
             if let v = store.ventas.first(where: { $0.id == ref }) {
                 let a = store.privado?.acuerdo(ref), us = store.unidades.filter { $0.venta?.id == ref }
                 let cobros = (store.privado?.cobros ?? []).filter { $0["venta"] == ref }
                 VStack(alignment: .leading, spacing: 14) {
+                    Color.clear.frame(height: 1).objetivo("venta-detalle").padding(.bottom, -15)
                     Tarjeta {
                         HStack { Text("\(Int(v.cantidad)) × \(v.producto)").font(.title3.weight(.semibold)); Spacer(); Chip(texto: v.estado, color: v.estado == "vendida" ? Tema.verde : v.estado == "reservada" ? Tema.bronce : Tema.gris) }
                         Text("\(F.dia(v.fecha)) · \(v.canal)\((v.ciudad ?? "").isEmpty ? "" : " · \(v.ciudad!)")").font(.caption).foregroundStyle(Tema.gris)
@@ -389,9 +390,9 @@ struct VentaDetalle: View {
                     }
                     if !us.isEmpty { Tarjeta(titulo: "Unidades", icono: "shippingbox") { ForEach(us) { u in NavigationLink { UnidadFicha(codigo: u.codigo) } label: { FilaUnidad(u: u) }.buttonStyle(.plain) } } }
                     TarjetaCliente(v: v)
-                    TarjetaEntrega(v: v)
+                    TarjetaEntrega(v: v).objetivo("venta-entrega")
                     TarjetaGarantia(v: v)
-                    TarjetaEvidencias(ref: "venta:\(ref)")
+                    TarjetaEvidencias(ref: "venta:\(ref)").objetivo("venta-fotos")
                     if v.estado == "vendida" { Button("La devolvió", role: .destructive) { pregunta = "devuelta" }.font(.subheadline).frame(maxWidth: .infinity) }
                 }.padding(16)
                 .sheet(item: Binding(get: { hoja.map { HojaV(id: $0) } }, set: { hoja = $0?.id })) { h in
@@ -544,6 +545,7 @@ enum Vencimientos {
 
     /// un aviso a las 9:00 (hora de Bolivia) del día que vence; se rearman cada vez que llegan datos
     @MainActor static func programar(_ s: Store) async {
+        guard !s.practicando else { return }
         let c = UNUserNotificationCenter.current(), l = todos(s).filter { $0.fecha >= G.hoy }
         // informe semanal: todos los domingos a las 20:15, hora de Bolivia
         let s0 = UNMutableNotificationContent(); s0.title = "Tu informe semanal está listo"; s0.body = "Cómo cerró la semana y qué atender."; s0.sound = .default; s0.userInfo = ["tipo": "semana"]

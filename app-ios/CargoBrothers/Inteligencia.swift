@@ -107,7 +107,7 @@ struct SemaforoDetalle: View {
                             VStack(alignment: .leading, spacing: 2) { Text(x.nombre).font(.subheadline.weight(.semibold)); Text(x.texto).font(.footnote).foregroundStyle(Tema.gris).multilineTextAlignment(.leading); if abierta == x.id, !x.regla.isEmpty { Text(x.regla).font(.caption).foregroundStyle(Tema.bronce) } }
                             Spacer(minLength: 0)
                         }.padding(.vertical, 3).contentShape(Rectangle())
-                    }.buttonStyle(.plain)
+                    }.buttonStyle(.plain).objetivo(x.id == l.first?.id ? "luz" : "luz-" + x.id, valor: abierta ?? "-")
                 }
                 Text("Cada luz vale 100, 50 o 0, y la nota es el promedio. Toca una para ver su regla.").font(.caption).foregroundStyle(Tema.gris)
             }
@@ -267,7 +267,7 @@ struct InformeSemanal: View {
                     Text(x.unidades == 0 && y.unidades == 0 ? "Sin ventas esta semana ni la anterior." : abs(dif) < 1 ? "Igual que la semana anterior." : "\(F.bs(abs(dif))) \(dif > 0 ? "más" : "menos") que la semana anterior.").font(.subheadline)
                     if let c = x.capital { HStack { Text("Capital al cierre").foregroundStyle(Tema.gris); Spacer(); Text(F.bs(c)).monospacedDigit() }.font(.subheadline) }
                     ForEach(x.ventas) { v in NavigationLink { VentaDetalle(ref: v.id) } label: { FilaVenta(v: v, ganancia: store.gananciaDe(v)) }.buttonStyle(.plain) }
-                }
+                }.objetivo("semana-detalle")
                 Tarjeta(titulo: "Clientes y tiendas", icono: "person.2") {
                     HStack { cifra("\(x.interesados)", "interesados"); cifra("\(x.escritas)", "tiendas escritas"); cifra("\(x.contestaron)", "contestaron") }
                 }

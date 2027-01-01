@@ -77,6 +77,12 @@ final class Store: ObservableObject {
     @Published var verNovedades = ProcessInfo.processInfo.arguments.contains("-novedades")
     @Published var paseo: Int?
     var vistaAntes: String?
+    @Published var pestana = 0
+    /// al cambiar, las pantallas vuelven al principio (Guia.swift)
+    @Published var raiz = 0
+    /// lo que se «guarda» en el modo práctica: solo en memoria, hasta que termina la lección
+    @Published var practicaPriv: [Pendiente] = []
+    @Published var practicaVentas: [VentaReg] = []
     /// ventas recién guardadas que todavía no llegaron en los datos: así la misma unidad no se ofrece dos veces
     @Published var ventasLocales: [VentaReg] = []
     /// cobros y cambios de estado recién guardados: se ven al instante, hasta que los datos los traen
@@ -165,6 +171,7 @@ final class Store: ObservableObject {
     var botUsuario: String { (Bundle.main.object(forInfoDictionaryKey: "BotUsuario") as? String) ?? "" }
 
     func decidir(_ d: Decision, accion: String) async {
+        if practicando { aviso = "No se guardó: estás en práctica. Sal de la guía para decidir de verdad."; return }
         guard await confirmarIdentidad(motivo: "Confirmar: \(accion) \(d.tipo) \(d.ref)") else { return }
         if hayClave { await decidirDirecto(d, accion: accion); return }
         let texto = "app: \(accion) \(d.tipo) \(d.ref)"
@@ -245,14 +252,13 @@ enum Novedades {
 
 struct RaizView: View {
     @EnvironmentObject var store: Store
-    @State private var pestana = 0
     @State private var hoja: Destino?
     // la bienvenida sale una sola vez, la primera vez que se abre la app (Santi la aprobó el 19/11)
     @AppStorage("bienvenida_vista") private var bienvenidaVista = false
     @AppStorage("novedades_vista") private var novedadesVista = 0
     @State private var verBienvenida = ProcessInfo.processInfo.arguments.contains("-bienvenida")
     var body: some View {
-        TabView(selection: $pestana) {
+        TabView(selection: $store.pestana) {
             HoyView().tabItem { Label("Hoy", systemImage: "house") }.tag(0)
             NegocioTab().tabItem { Label("Negocio", systemImage: "banknote") }.tag(1)
             InventarioTab().tabItem { Label("Inventario", systemImage: "shippingbox") }.tag(2)
@@ -263,7 +269,7 @@ struct RaizView: View {
         // aviso tocado: la pestaña que corresponde y, si es un pedido, un producto o un chat, se abre directo
         .onReceive(store.$destino) { d in   // también si el aviso llegó antes de que se dibujara la pantalla
             guard let d else { return }
-            pestana = d.pestana
+            store.pestana = d.pestana
             switch d {
             case .pedido, .producto, .chat: hoja = d
             case .decidir: store.seccion[4] = 1
@@ -278,7 +284,7 @@ struct RaizView: View {
         }
         .onChange(of: store.paseo) { _, _ in
             guard let p = store.parada else { return }
-            withAnimation(.smooth) { pestana = p.tab; if let s = p.seccion { store.seccion[p.tab] = s } }
+            withAnimation(.smooth) { store.pestana = p.tab; if let s = p.seccion { store.seccion[p.tab] = s } }
         }
         .sheet(item: $hoja) { HojaDestino(destino: $0).environmentObject(store) }
         .overlay(alignment: .bottom) {
@@ -300,6 +306,9 @@ struct RaizView: View {
         .animation(.spring(duration: 0.35), value: store.toast)
         .environment(\.locale, Locale(identifier: "es_BO"))   // fechas de los gráficos en castellano
         .onAppear { Novedades.pedirPermiso() }
+        #if DEBUG
+        .task { if let k = UserDefaults.standard.string(forKey: "guia").flatMap(Int.init) { try? await Task.sleep(for: .seconds(4)); Guia.shared.empezar(k) } }
+        #endif
         #if DEBUG
         // para revisar el recorrido en el simulador: avanza solo cada 4 segundos
         .task { if ProcessInfo.processInfo.arguments.contains("-paseo-auto") { try? await Task.sleep(for: .seconds(5)); for n in UserDefaults.standard.integer(forKey: "paseo-desde")...Parada.todas.count { store.empezarPaseo(n); try? await Task.sleep(for: .seconds(4)) } } }

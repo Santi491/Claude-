@@ -1,10 +1,10 @@
 import SwiftUI
 
-// La gran actualización (Santi, 01/01/2027): al abrir la app, una presentación animada de todo lo nuevo y un recorrido en vivo
+// La gran actualización (Santi, 01/01/2027): al abrir la app, una presentación animada de todo lo nuevo el índice que lleva a cada tarjeta
 // por las pantallas de verdad. Sale una sola vez por versión; se repite desde Ajustes → «Ver la gran actualización».
 // Próxima actualización grande: subir `version` y cambiar las láminas y las paradas.
 
-enum GranActualizacion { static let version = 2 }
+enum GranActualizacion { static let version = 3 }
 
 // =====================================================================
 // El recorrido: cada parada es una tarjeta real de la app
@@ -61,7 +61,7 @@ private struct Foco: ViewModifier {
     @State private var late = false
     func body(content: Content) -> some View {
         let on = store.parada?.ancla == clave
-        content.id("paseo-" + clave).overlay {
+        content.objetivo(clave).overlay {
             if on {
                 RoundedRectangle(cornerRadius: 18, style: .continuous).stroke(Tema.bronce, lineWidth: late ? 3.5 : 1.5)
                     .shadow(color: Tema.bronce.opacity(late ? 0.8 : 0.2), radius: late ? 12 : 3)
@@ -76,7 +76,14 @@ extension View {
     func paseo(_ clave: String) -> some View { modifier(Foco(clave: clave)) }
     /// dentro de un ScrollViewReader: sigue al recorrido
     func sigueElPaseo(_ px: ScrollViewProxy, _ store: Store) -> some View {
-        task(id: store.paseo) {
+        modifier(SigueElPaseo(px: px))
+    }
+}
+private struct SigueElPaseo: ViewModifier {
+    let px: ScrollViewProxy
+    @EnvironmentObject var store: Store
+    func body(content: Content) -> some View {
+        content.task(id: "\(store.paseo ?? -1)") {
             guard let a = store.parada?.ancla else { return }
             // espera a que la sección se dibuje; si los datos tardan en dibujarse, lo intenta otra vez
             for ms in [450, 700] {
@@ -118,7 +125,7 @@ struct GuiaPaseo: View {
                     } else {
                         VStack(spacing: 8) {
                             Text("Ya la conoces toda").font(.title3.weight(.semibold))
-                            Text("Puedes repetirlo cuando quieras en Ajustes → «Ver la gran actualización».").font(.subheadline).foregroundStyle(Tema.gris).multilineTextAlignment(.center)
+                            Text("Puedes repetirlo cuando quieras en Ajustes → «Aprende a usarla».").font(.subheadline).foregroundStyle(Tema.gris).multilineTextAlignment(.center)
                             Button { store.terminarPaseo(); store.destino = .hoy } label: { Text("Empezar a usarla").font(.headline).frame(maxWidth: .infinity).padding(.vertical, 12).background(Tema.bronce, in: Capsule()).foregroundStyle(Tema.sobreAcento) }.buttonStyle(.plain)
                         }.frame(maxWidth: .infinity)
                     }
@@ -197,12 +204,12 @@ struct GranActualizacionView: View {
 
     @ViewBuilder var pie: some View {
         if pagina == ultima {
-            boton("Recorrer la app en vivo", "play.fill") { cerrar(); store.empezarPaseo(0) }
+            boton(Guia.hechas.isEmpty ? "Enséñame a usarla" : "Seguir aprendiendo", "hand.tap.fill") { cerrar(); Guia.shared.empezar(Guia.siguiente) }
         } else {
             HStack(spacing: 10) {
                 if let l = Self.laminas.first(where: { $0.id == pagina }) {
-                    Button { cerrar(); store.empezarPaseo(Parada.numero(l.ancla)) } label: {
-                        Label("Verlo en vivo", systemImage: "eye").font(.headline).frame(maxWidth: .infinity).padding(.vertical, 15)
+                    Button { cerrar(); Guia.shared.empezar(l.id - 1) } label: {
+                        Label("Probarlo", systemImage: "hand.tap").font(.headline).frame(maxWidth: .infinity).padding(.vertical, 15)
                             .background(Tema.bronce.opacity(0.16), in: Capsule()).foregroundStyle(Tema.bronce)
                     }.buttonStyle(.plain).transition(.move(edge: .leading).combined(with: .opacity))
                 }

@@ -329,6 +329,8 @@ final class DelegadoAvisos: NSObject, UNUserNotificationCenterDelegate {
         let accion = r.actionIdentifier
         let texto = (r as? UNTextInputNotificationResponse)?.userText
         Task { @MainActor in
+            // una respuesta a un aviso va de verdad: primero sale de la práctica
+            if Guia.shared.activa { Guia.shared.salir() }
             switch accion {
             case "EBAY":
                 if let s = info["url"], let u = URL(string: s) { await UIApplication.shared.open(u) }

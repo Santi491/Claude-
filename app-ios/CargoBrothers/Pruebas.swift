@@ -193,6 +193,26 @@ enum Pruebas {
         let k = CambioVenta(id: UUID(), ref: "z", cobrado: 700)
         vale("cobro al instante", k.aplicar(base).falta == 300 && k.aplicar(k.aplicar(base)).falta == 300)
         vale("el precio real manda", Calculo.venta(mediana: 7460, real: 5850) == 5850 && Calculo.venta(mediana: 3000, real: 5850) == 2850 && Calculo.venta(mediana: 7460) == 7080)
+        // la guía: en modo práctica se ve en la app, pero no se guarda, no se encola y no se sube nada
+        func todo() -> [String: Date] {
+            var m: [String: Date] = [:]
+            for c in ["publico", "privado"] { let d = raiz.appendingPathComponent(c); for f in (FileManager.default.enumerator(at: d, includingPropertiesForKeys: [.contentModificationDateKey])?.allObjects as? [URL]) ?? [] { m[f.path] = (try? f.resourceValues(forKeys: [.contentModificationDateKey]))?.contentModificationDate } }
+            return m
+        }
+        let fotoAntes = todo(), colaAntes = s.cola.count, ventasAntes = s.ventas.count, persAntes = s.priv?.clientes?.count ?? 0
+        Guia.shared.empezar(1)
+        var vp = Venta(); vp.producto = "RTX 4060 8GB"; vp.precioBs = "5000"
+        let vpOk = await s.registrarVenta(vp)
+        var pp = Persona(); pp.nombre = "Persona de práctica"; _ = s.guardar("persona", .persona(pp))
+        vale("práctica: la venta y la persona se ven", vpOk && s.ventas.count == ventasAntes + 1 && s.priv?.clientes?.count == persAntes + 1)
+        let chatNo = await s.escribir(a: "gerente", "hola")
+        vale("práctica: lo demás avisa y no se guarda", !s.guardar("x", .ventaEstado(ref: "v3", producto: "", estado: "devuelta", pagado: nil)) && !s.agregarEvidencia(Data([1]), ext: "jpg", tipo: "foto", ref: "venta:v3") && !chatNo)
+        s.encolar(.persona(pp), titulo: "directo")
+        try? await Task.sleep(for: .seconds(1))
+        vale("práctica: nada en la cola ni en los archivos", s.cola.count == colaAntes && todo() == fotoAntes)
+        Guia.shared.salir()
+        vale("práctica: al salir, todo queda como estaba", !s.practicando && s.ventas.count == ventasAntes && (s.priv?.clientes?.count ?? 0) == persAntes)
+        vale("lecciones completas", Leccion.todas.enumerated().allSatisfy { $0.offset == $0.element.id && !$0.element.pasos.isEmpty })
         try? l.joined(separator: "\n").write(to: raiz.appendingPathComponent("resultado.txt"), atomically: true, encoding: .utf8)
     }
 }

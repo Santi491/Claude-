@@ -4,7 +4,9 @@ import SwiftUI
 struct Secciones: View {
     var tab: Int
     var nombres: [String]
-    var globos: [Int: Int] = [:]
+    var globos: [Int: Int]
+    @ObservedObject private var guia = Guia.shared
+    init(tab: Int, nombres: [String], globos: [Int: Int] = [:]) { self.tab = tab; self.nombres = nombres; self.globos = globos }
     @EnvironmentObject var store: Store
     var body: some View {
         ScrollViewReader { px in
@@ -20,11 +22,12 @@ struct Secciones: View {
                             .font(.subheadline.weight(.semibold)).padding(.horizontal, 14).padding(.vertical, 9)
                             .background(on ? Tema.bronce : Tema.tarjeta, in: Capsule()).foregroundStyle(on ? Tema.sobreAcento : Tema.texto)
                             .overlay(Capsule().stroke(Tema.linea))
-                        }.buttonStyle(.plain).id(i).accessibilityAddTraits(on ? .isSelected : [])
+                        }.buttonStyle(.plain).objetivo("sec-\(tab)-\(i)", id: false).id(i).accessibilityAddTraits(on ? .isSelected : [])
                     }
                 }.padding(.vertical, 2)
             }
             .onAppear { px.scrollTo(store.seccion[tab] ?? 0) }
+            .task(id: "\(guia.leccion ?? -1)-\(guia.n)") { if case .seccion(tab, let j)? = guia.paso?.donde { withAnimation { px.scrollTo(j) } } }
             .onChange(of: store.seccion[tab]) { _, v in withAnimation { px.scrollTo(v ?? 0) } }
         }
     }

@@ -201,7 +201,7 @@ struct CajaProyectada: View {
                 .tocable(numeros: s.map { Double($0.d) }) { n in Lectura(Int(n) == 0 ? "Hoy" : F.dia(G.sumar(G.hoy, Int(n))), [("en la cuenta", F.bs(Self.saldo(cuenta, l, Int(n))), Tema.bronce)] + l.filter { $0.dia == Int(n) }.map { ($0.que, G.signo($0.bs), $0.bs >= 0 ? Tema.verde : Tema.rojo) }) }
                 .frame(height: 150)
                 if piso > 0 {
-                    Toggle("Contar la venta de lo que queda, a tu piso (\(F.bs(piso)))", isOn: $vender.animation()).font(.subheadline).tint(Tema.bronce)
+                    Toggle("Contar la venta de lo que queda, a tu piso (\(F.bs(piso)))", isOn: $vender.animation()).font(.subheadline).tint(Tema.bronce).objetivo("caja-switch", valor: "\(vender)")
                     if vender { HStack { Text("en \(Int(dias)) días").font(.caption.monospacedDigit()).foregroundStyle(Tema.gris); Slider(value: $dias, in: 1...30, step: 1).tint(Tema.bronce) } }
                 }
                 if con.isEmpty { Text("Todavía no hay cobros ni pagos con fecha: la línea se mueve cuando los anotes.").font(.caption).foregroundStyle(Tema.gris) }

@@ -87,7 +87,7 @@ struct Nego: Identifiable {
 
 extension Store {
     /// lo privado con lo que todavía está en la cola
-    var priv: Privado? { privado.map { p in cola.reduce(into: p) { $0.aplicar($1) } } }
+    var priv: Privado? { (privado ?? (practicando ? Privado() : nil)).map { p in (cola + practicaPriv).reduce(into: p) { $0.aplicar($1) } } }
     var negos: [Nego] { priv?.negos ?? [] }
     /// lo que costó la unidad que se vendería ahora
     func costoActual(_ producto: String) -> Double? { unidades.filter { $0.producto == producto && $0.vendible }.sorted { $0.estado == .disponible && $1.estado != .disponible }.first?.costo }
@@ -106,7 +106,7 @@ extension Privado {
 struct ClientesSeccion: View {
     @AppStorage("clientes_vista") private var vista = "tiendas"
     var body: some View {
-        Picker("", selection: $vista) { Text("Personas").tag("personas"); Text("Tiendas").tag("tiendas") }.pickerStyle(.segmented)
+        Picker("", selection: $vista) { Text("Personas").tag("personas"); Text("Tiendas").tag("tiendas") }.pickerStyle(.segmented).objetivo("cli-vista", valor: vista)
         if vista == "tiendas" { ClientesView() } else { PersonasView() }
     }
 }
@@ -124,12 +124,12 @@ struct PersonasView: View {
                 let compraron = Set((p.clientesVentas ?? []).compactMap { $0["cliente"] })
                 Tarjeta {
                     HStack { cifra("\(ps.count)", "personas"); cifra("\(abiertas.count)", "negociando", abiertas.isEmpty ? Tema.texto : Tema.ambar); cifra("\(ps.filter { compraron.contains($0["id"] ?? "") }.count)", "compraron", Tema.verde) }
-                    Button { nueva = true } label: { Label("Anotar un interesado", systemImage: "person.badge.plus").frame(maxWidth: .infinity).padding(.vertical, 5) }.buttonStyle(.borderedProminent).tint(Tema.bronce).foregroundStyle(Tema.sobreAcento)
+                    Button { nueva = true } label: { Label("Anotar un interesado", systemImage: "person.badge.plus").frame(maxWidth: .infinity).padding(.vertical, 5) }.buttonStyle(.borderedProminent).tint(Tema.bronce).foregroundStyle(Tema.sobreAcento).objetivo("cli-anotar")
                     Label("Solo tú ves esto: está en tu espacio privado.", systemImage: "lock").font(.caption).foregroundStyle(Tema.gris)
                 }.paseo("personas")
                 if !hoy.isEmpty { Tarjeta(titulo: "Hoy toca escribirles", icono: "bell") { ForEach(hoy) { fila($0) } } }
                 let resto = abiertas.filter { !$0.toca }
-                if !resto.isEmpty { Tarjeta(titulo: "Negociando", icono: "bubble.left.and.bubble.right") { ForEach(resto) { fila($0) } } }
+                if !resto.isEmpty { Tarjeta(titulo: "Negociando", icono: "bubble.left.and.bubble.right") { ForEach(resto) { n in fila(n).objetivo(n.id == resto.first?.id ? "nego-primera" : "nego-" + n.id) } } }
                 LoQueOfrecen(ns: ns)
                 if !perdidas.isEmpty {
                     Tarjeta(titulo: "No compraron", icono: "person.fill.xmark") {
@@ -248,7 +248,7 @@ struct PersonaFicha: View {
 struct CamposPersona: View {
     @Binding var p: Persona
     var body: some View {
-        TextField("Nombre", text: $p.nombre).textContentType(.name)
+        TextField("Nombre", text: $p.nombre).textContentType(.name).objetivo("persona-nombre", valor: p.nombre)
         TextField("Teléfono o contacto (opcional)", text: $p.contacto)
         Picker("De dónde viene", selection: $p.origen) { ForEach(Persona.origenes, id: \.self) { Text($0).tag($0) } }
         Picker("Ciudad", selection: $p.ciudad) { ForEach(Unidades.ciudades, id: \.self) { Text($0).tag($0) } }
@@ -310,9 +310,9 @@ struct NegociacionForm: View {
                     Text("Elegir…").tag("")
                     ForEach(stock, id: \.self) { Text($0).tag($0) }
                     ForEach((store.datos?.vigilar ?? []).map(\.producto).filter { !stock.contains($0) }, id: \.self) { Text("\($0) (por pedido)").tag($0) }
-                }
+                }.objetivo("nego-producto", valor: n.producto)
                 LabeledContent("Le dijiste (Bs)") { TextField("0", text: $mio).keyboardType(.decimalPad).multilineTextAlignment(.trailing) }
-                LabeledContent("Te ofrece (Bs)") { TextField("0", text: $ofrece).keyboardType(.decimalPad).multilineTextAlignment(.trailing) }
+                LabeledContent("Te ofrece (Bs)") { TextField("0", text: $ofrece).keyboardType(.decimalPad).multilineTextAlignment(.trailing) }.objetivo("nego-ofrece", valor: ofrece)
                 CuantoDeja(producto: n.producto, precio: Accion.num(ofrece))
             }
             Section { Toggle("Recordarme escribirle", isOn: $conFecha); if conFecha { DatePicker("El", selection: $dia, in: Date()..., displayedComponents: .date) }; TextField("Nota (opcional)", text: $n.nota, axis: .vertical) }
@@ -367,7 +367,7 @@ struct NegociacionDetalle: View {
                         if n.estado == "perdida" { Text("No compró: \((n.f["motivo"] ?? "").lowercased())").font(.subheadline) }
                         if !(n.f["nota"] ?? "").isEmpty { Text(n.f["nota"]!).font(.subheadline) }
                         if n.estado != "ganada" { HStack { Text(n.volver.isEmpty ? "Sin recordatorio" : n.toca ? "Hoy toca escribirle" : "Escribirle el \(F.dia(n.volver))").font(.caption).foregroundStyle(n.toca ? Tema.rojo : Tema.gris); Spacer(); Button("Cambiar fecha") { fecha = true }.font(.caption.weight(.semibold)) } }
-                    }
+                    }.objetivo("nego-detalle")
                     if n.estado == "abierta" {
                         Button { oferta = true } label: { Label("Anotar un precio nuevo", systemImage: "plus.bubble").frame(maxWidth: .infinity).padding(.vertical, 6) }.buttonStyle(.borderedProminent).tint(Tema.bronce).foregroundStyle(Tema.sobreAcento)
                         HStack {

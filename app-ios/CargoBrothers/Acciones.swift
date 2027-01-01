@@ -147,6 +147,7 @@ extension Store {
     /// Pone una acción en la cola (Cola.swift): se confirma al instante con "Deshacer" por 5 segundos y después se sube;
     /// sin señal queda guardada en el teléfono y se sube sola al volver. `trabajo` es la acción en sí (ver `ejecutar`).
     func guardar(_ titulo: String, _ op: Op) -> Bool {
+        if practicando { return practicar(titulo, op) }   // la guía: nada se guarda ni se sube
         guard hayClave else { aviso = "Primero pega la clave de GitHub en Ajustes (el engranaje de Hoy)."; return false }
         encolar(op, titulo: titulo)
         return true
