@@ -338,13 +338,13 @@ struct NegocioView: View {
             if let d = store.datos {
                 VStack(alignment: .leading, spacing: 14) {
                     resumen(d)
-                    TarjetaMeta()
+                    TarjetaMeta().paseo("meta")
                     HStack(spacing: 10) {
                         Button { cuadrar = true } label: { Label("Cuadrar la caja", systemImage: "checkmark.rectangle.stack").frame(maxWidth: .infinity).padding(.vertical, 5) }.buttonStyle(.bordered).tint(Tema.bronce)
                         NavigationLink { CierreMes() } label: { Label("Cierre del mes", systemImage: "doc.text").frame(maxWidth: .infinity).padding(.vertical, 5) }.buttonStyle(.bordered).tint(Tema.bronce)
                     }.font(.subheadline)
-                    CajaProyectada()
-                    CajaResponsables()
+                    CajaProyectada().paseo("caja")
+                    CajaResponsables().paseo("manos")
                     if let c = d.capital, let p = c.proyeccion, !p.isEmpty { SiSeVendeTodo(c: c, items: p) }
                     dondeEsta(d)
                     if let c = d.capital, let s = d.estadisticas?.capital { CapitalEnElTiempo(s: s, base: c.base) }

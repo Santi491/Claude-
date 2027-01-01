@@ -242,7 +242,7 @@ struct VentasSeccion: View {
                     cifra(F.bs(suma(pagar)), "por pagar", pagar.isEmpty ? Tema.texto : Tema.rojo)
                     cifra(F.bs(suma(gastos)), "gastos del mes")
                 }
-            }
+            }.paseo("ventas")
             AvisoPrivado()
             if !deben.isEmpty { Tarjeta(titulo: "Te deben", icono: "tray.and.arrow.down") { ForEach(deben) { v in enlace(v) { filaDeuda(v) } } } }
             if !reservas.isEmpty { Tarjeta(titulo: "Reservadas", icono: "bookmark") { ForEach(reservas) { v in enlace(v) { filaDeuda(v) } } } }

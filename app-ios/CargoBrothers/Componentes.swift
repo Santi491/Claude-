@@ -33,6 +33,7 @@ struct Pantalla<C: View, B: View>: View {
     }
     var body: some View {
         NavigationStack {
+            ScrollViewReader { px in
             ScrollView {
                 VStack(spacing: 14) {
                     if !store.enLinea, let d = store.datos {
@@ -55,7 +56,9 @@ struct Pantalla<C: View, B: View>: View {
                         contenido
                     }
                 }
-                .padding(.horizontal, 16).padding(.bottom, 24)
+                .padding(.horizontal, 16).padding(.bottom, store.paseo == nil ? 24 : 300)
+            }
+            .sigueElPaseo(px, store)
             }
             .background(Tema.fondo)
             .scrollContentBackground(.hidden)

@@ -135,10 +135,10 @@ struct PreciosView: View {
             else if let d = store.datos {
                 Secciones(tab: 3, nombres: ["Qué traer", "¿Lo compro?", "Vendedores", "Simulador", "Gráficos"])
                 switch store.seccion[3] ?? 0 {
-                case 1: LoCompro(incrustada: true)
+                case 1: LoCompro(incrustada: true).paseo("locompro")
                 case 2: Vendedores()
                 case 3: SimuladorView(); Reposicion()
-                case 4: PrecioDeAca(d: d); GraficosMercado(d: d); Generaciones(d: d); Perdidas(l: d.perdidas ?? []); Temporadas(l: d.temporadas ?? []); DemandaPorCiudad(d: d)
+                case 4: PrecioDeAca(d: d); GraficosMercado(d: d); Generaciones(d: d).paseo("generaciones"); Perdidas(l: d.perdidas ?? []); Temporadas(l: d.temporadas ?? []); DemandaPorCiudad(d: d)
                 default: queTraer(d)
                 }
             }

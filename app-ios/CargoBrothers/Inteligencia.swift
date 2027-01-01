@@ -83,8 +83,8 @@ struct ControlView: View {
         Pantalla(titulo: "Control") {
             EquipoTab.secciones(store)
             SemaforoDetalle()
-            AuditorTarjeta()
-            NavigationLink { InformeSemanal() } label: { Tarjeta { HStack { Image(systemName: "doc.text.magnifyingglass").font(.title2).foregroundStyle(Tema.bronce); VStack(alignment: .leading, spacing: 2) { Text("Informe semanal").font(.headline); Text("Ventas, ganancia, capital y problemas de cada semana").font(.caption).foregroundStyle(Tema.gris) }; Spacer(); Image(systemName: "chevron.right").foregroundStyle(Tema.gris) } } }.buttonStyle(.plain)
+            AuditorTarjeta().paseo("auditor")
+            NavigationLink { InformeSemanal() } label: { Tarjeta { HStack { Image(systemName: "doc.text.magnifyingglass").font(.title2).foregroundStyle(Tema.bronce); VStack(alignment: .leading, spacing: 2) { Text("Informe semanal").font(.headline); Text("Ventas, ganancia, capital y problemas de cada semana").font(.caption).foregroundStyle(Tema.gris) }; Spacer(); Image(systemName: "chevron.right").foregroundStyle(Tema.gris) } } }.buttonStyle(.plain).paseo("semanal")
             if let d = store.datos { Predicciones(d: d) }
             DecisionesResultado()
         }

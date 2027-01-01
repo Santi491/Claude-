@@ -73,6 +73,10 @@ final class Store: ObservableObject {
     @Published var estadoPrivado: EstadoPrivado = .listo
     /// la sección abierta en las pestañas Negocio, Inventario y Equipo (un aviso o un botón puede llevar a una)
     @Published var seccion: [Int: Int] = [:]
+    /// la gran actualización (GranActualizacion.swift): la presentación y en qué parada va el recorrido en vivo
+    @Published var verNovedades = ProcessInfo.processInfo.arguments.contains("-novedades")
+    @Published var paseo: Int?
+    var vistaAntes: String?
     /// ventas recién guardadas que todavía no llegaron en los datos: así la misma unidad no se ofrece dos veces
     @Published var ventasLocales: [VentaReg] = []
     /// cobros y cambios de estado recién guardados: se ven al instante, hasta que los datos los traen
@@ -245,6 +249,7 @@ struct RaizView: View {
     @State private var hoja: Destino?
     // la bienvenida sale una sola vez, la primera vez que se abre la app (Santi la aprobó el 19/11)
     @AppStorage("bienvenida_vista") private var bienvenidaVista = false
+    @AppStorage("novedades_vista") private var novedadesVista = 0
     @State private var verBienvenida = ProcessInfo.processInfo.arguments.contains("-bienvenida")
     var body: some View {
         TabView(selection: $pestana) {
@@ -271,6 +276,10 @@ struct RaizView: View {
             }
             store.destino = nil
         }
+        .onChange(of: store.paseo) { _, _ in
+            guard let p = store.parada else { return }
+            withAnimation(.smooth) { pestana = p.tab; if let s = p.seccion { store.seccion[p.tab] = s } }
+        }
         .sheet(item: $hoja) { HojaDestino(destino: $0).environmentObject(store) }
         .overlay(alignment: .bottom) {
             if let t = store.toast {
@@ -280,11 +289,21 @@ struct RaizView: View {
             }
         }
         .onChange(of: store.aviso) { _, a in if let a { store.mostrar(Toast(texto: a, tipo: a.hasPrefix("No ") || a.hasPrefix("Falta") ? .error : .info)); store.aviso = nil } }
+        .overlay(alignment: .bottom) { GuiaPaseo() }
+        .overlay {
+            if store.verNovedades || (bienvenidaVista && !verBienvenida && novedadesVista < GranActualizacion.version) {
+                GranActualizacionView { withAnimation(.easeInOut(duration: 0.45)) { store.verNovedades = false; novedadesVista = GranActualizacion.version } }.transition(.opacity.combined(with: .scale(scale: 1.06)))
+            }
+        }
         .overlay { if store.bloqueada { Bloqueo() } }
         .overlay { if verBienvenida || !bienvenidaVista { Bienvenida { withAnimation { verBienvenida = false; bienvenidaVista = true } }.environmentObject(store).transition(.opacity) } }
         .animation(.spring(duration: 0.35), value: store.toast)
         .environment(\.locale, Locale(identifier: "es_BO"))   // fechas de los gráficos en castellano
         .onAppear { Novedades.pedirPermiso() }
+        #if DEBUG
+        // para revisar el recorrido en el simulador: avanza solo cada 4 segundos
+        .task { if ProcessInfo.processInfo.arguments.contains("-paseo-auto") { try? await Task.sleep(for: .seconds(5)); for n in UserDefaults.standard.integer(forKey: "paseo-desde")...Parada.todas.count { store.empezarPaseo(n); try? await Task.sleep(for: .seconds(4)) } } }
+        #endif
     }
 }
 

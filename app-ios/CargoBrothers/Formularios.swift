@@ -187,6 +187,7 @@ struct TareaForm: View {
 // ---------- Ajustes ----------
 struct AjustesView: View {
     @EnvironmentObject var store: Store
+    @Environment(\.dismiss) private var cerrar
     @State private var clave = ""
     @State private var estado: String?
     @State private var probando = false
@@ -214,6 +215,7 @@ struct AjustesView: View {
             } header: { Text("Clave de GitHub") } footer: {
                 Text("Créala en GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens: solo los repos Claude- y cargo-privado, permiso Contents en Read and write, vence en 1 año. Si pierdes el celular, bórrala en GitHub y deja de servir al instante.")
             }
+            Section { Button { cerrar(); store.verNovedades = true } label: { Label("Ver la gran actualización", systemImage: "sparkles") } } footer: { Text("Lo nuevo de la app, con el recorrido en vivo por cada pantalla.") }
             Section("Apariencia") {
                 NavigationLink { AparienciaView() } label: { Label("Modo, colores y fondo", systemImage: "paintpalette") }
             }

@@ -661,7 +661,7 @@ struct GarantiasLista: View {
                 }
             }
             Text("Antes de ese día hay que probar lo que llegó: después eBay no devuelve la plata.").font(.caption).foregroundStyle(Tema.gris)
-        }
+        }.paseo("garantias")
         AvisoPrivado()
         if store.privadoListo {
             Tarjeta(titulo: "Garantías que diste", icono: "checkmark.shield") {

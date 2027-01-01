@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		024D314FECBD41121D26B449 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C6273E57DB7F514097317CA /* App.swift */; };
 		02F77E61D618CA09CA539B82 /* Tocable.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2119375EA1812EAD54E5C13 /* Tocable.swift */; };
+		034A80315CC40D033242F222 /* GranActualizacion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FB0B05C290E9E2DE4F16019 /* GranActualizacion.swift */; };
 		050F0AED04949A6C445E6F64 /* Widgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBF8BDB7D79BE27222FE55F7 /* Widgets.swift */; };
 		063539164107CEE0E890F528 /* Inteligencia.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4949C0D747098979CC2FB7F /* Inteligencia.swift */; };
 		0A7B89741B6B675668827CE1 /* Apariencia.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC9477CD72D4D139BF79BD62 /* Apariencia.swift */; };
@@ -124,6 +125,7 @@
 		638EF099DB456882B60C2333 /* Oficina3D */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Oficina3D; path = CargoBrothers/Oficina3D; sourceTree = SOURCE_ROOT; };
 		6B85EC49E114571E35BAB5B5 /* PedidosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PedidosView.swift; sourceTree = "<group>"; };
 		7D03DF6ACA1FC4F697264724 /* Notificaciones.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notificaciones.swift; sourceTree = "<group>"; };
+		7FB0B05C290E9E2DE4F16019 /* GranActualizacion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GranActualizacion.swift; sourceTree = "<group>"; };
 		853087D9A16FEB38BD9EA645 /* GitHub.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitHub.swift; sourceTree = "<group>"; };
 		89CFD7DD7762AC6F754BBFEC /* Relojes3D.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Relojes3D.swift; sourceTree = "<group>"; };
 		8FE87379E0E0F3E844DEF2A4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -238,6 +240,7 @@
 				3F307845EB1BA3750F894444 /* Formularios.swift */,
 				853087D9A16FEB38BD9EA645 /* GitHub.swift */,
 				1530C2C90401CE13EDF4605D /* Graficos.swift */,
+				7FB0B05C290E9E2DE4F16019 /* GranActualizacion.swift */,
 				59127BEB2EE9C2570661CC34 /* HoyView.swift */,
 				A959C99911657117CA0FBF04 /* Info.plist */,
 				B4949C0D747098979CC2FB7F /* Inteligencia.swift */,
@@ -436,6 +439,7 @@
 				65E0B88A311E66231F23F8BE /* Formularios.swift in Sources */,
 				9CF8A07AFE7F4448FA090B4C /* GitHub.swift in Sources */,
 				9BBC8A70982F2008C6D83632 /* Graficos.swift in Sources */,
+				034A80315CC40D033242F222 /* GranActualizacion.swift in Sources */,
 				799A2A972DB8EB97F9628117 /* Gym3D.swift in Sources */,
 				3D93E0F03A86622F2B3DF443 /* HoyView.swift in Sources */,
 				063539164107CEE0E890F528 /* Inteligencia.swift in Sources */,

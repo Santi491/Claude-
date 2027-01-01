@@ -77,7 +77,7 @@ struct UnidadesLista: View {
                         HStack { Image(systemName: "mappin.circle.fill").foregroundStyle(Tema.bronce); Text(l.prefix(1).uppercased() + l.dropFirst()).font(.subheadline); Spacer(); Text("\(x.count)").font(.subheadline.monospacedDigit().weight(.semibold)) }
                     }
                 }
-            }
+            }.paseo("unidades")
             AvisoPrivado()
             ScrollView(.horizontal, showsIndicators: false) {
                 HStack {

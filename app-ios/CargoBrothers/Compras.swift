@@ -250,7 +250,7 @@ struct Vendedores: View {
                     HStack { Text("Producto"); Spacer(); Picker("Producto", selection: $producto) { ForEach(Array(Set(todos.map(\.producto))).sorted(), id: \.self) { Text($0).tag($0) } }.tint(Tema.bronce) }
                     Picker("", selection: $cond) { Text("Nuevo").tag("nuevo"); Text("Usado").tag("usado") }.pickerStyle(.segmented)
                     Stepper("Quiero \(cant)", value: $cant, in: 1...20)
-                }.font(.subheadline)
+                }.font(.subheadline).paseo("vendedores")
                 lista
             }
         }.onAppear { if producto.isEmpty { producto = store.datos?.productos.first { p in p.condicion == "nuevo" && todos.contains { $0.producto == p.producto } }?.producto ?? todos.first?.producto ?? "" } }
@@ -411,7 +411,7 @@ struct SimuladorView: View {
                     Slider(value: $plata, in: 1000...30000, step: 100).tint(Tema.bronce)
                     Stepper("Máximo \(tope) de cada producto", value: $tope, in: 1...10).font(.subheadline)
                     Toggle("Buscar lo más seguro (mirando el peor caso)", isOn: $cuidar).font(.subheadline).tint(Tema.bronce)
-                }
+                }.paseo("simulador")
                 Tarjeta(titulo: cuidar ? "Lo más seguro" : "Lo que más deja", icono: "sparkles") {
                     if let p = plan { resultado(p, cs) }
                     else if pensando { ProgressView().frame(maxWidth: .infinity) }
@@ -630,7 +630,7 @@ struct ProveedoresLista: View {
                         HStack { VStack(alignment: .leading, spacing: 2) { Text("\(c.unidades) × \(G.corto(c.producto))").font(.subheadline.weight(.semibold)); Text("comprado el \(F.dia(c.fecha))").font(.caption).foregroundStyle(Tema.gris) }; Spacer(); Button("Revisar") { revisar = c }.buttonStyle(.bordered).tint(Tema.bronce) }
                     }
                     Text("Con eso sale el puntaje de cada proveedor.").font(.caption).foregroundStyle(Tema.gris)
-                }
+                }.paseo("proveedores")
             }
             if ps.isEmpty { Tarjeta { Text("Aquí aparecen cuando registres una compra.").font(.subheadline).foregroundStyle(Tema.gris) } }
             ForEach(ps) { p in

@@ -21,10 +21,10 @@ struct HoyView: View {
                 TarjetaVencimientos()
                 if let v = store.vivo, !v.enCurso, let s = RondaFaltante.cual(d) { AvisoRonda(s: s) }
                 if let r = d.recomendaciones, !r.isEmpty { tarjetaGerente(r, cuando: d.recomendaciones_cuando ?? "") }
-                TarjetaSemaforo()
+                TarjetaSemaforo().paseo("semaforo")
                 if let p = principal(d) { NavigationLink(value: p) { tarjetaPedido(p) }.buttonStyle(.plain) }
                 ForEach(d.plan_venta ?? []) { pv in
-                    NavigationLink { PlanVentaDetalle(p: pv) } label: { TarjetaPlanVenta(p: pv) }.buttonStyle(.plain)
+                    NavigationLink { PlanVentaDetalle(p: pv) } label: { TarjetaPlanVenta(p: pv) }.buttonStyle(.plain).paseo(pv.id == d.plan_venta?.first?.id ? "plan" : "plan-" + pv.producto)
                 }
                 if let p = principal(d), p.etapa >= 5, !p.entregado || (d.finanzas.unidades_en_stock ?? 0) > 0 {
                     Button { hoja = .prepararVenta } label: {

@@ -126,7 +126,7 @@ struct PersonasView: View {
                     HStack { cifra("\(ps.count)", "personas"); cifra("\(abiertas.count)", "negociando", abiertas.isEmpty ? Tema.texto : Tema.ambar); cifra("\(ps.filter { compraron.contains($0["id"] ?? "") }.count)", "compraron", Tema.verde) }
                     Button { nueva = true } label: { Label("Anotar un interesado", systemImage: "person.badge.plus").frame(maxWidth: .infinity).padding(.vertical, 5) }.buttonStyle(.borderedProminent).tint(Tema.bronce).foregroundStyle(Tema.sobreAcento)
                     Label("Solo tú ves esto: está en tu espacio privado.", systemImage: "lock").font(.caption).foregroundStyle(Tema.gris)
-                }
+                }.paseo("personas")
                 if !hoy.isEmpty { Tarjeta(titulo: "Hoy toca escribirles", icono: "bell") { ForEach(hoy) { fila($0) } } }
                 let resto = abiertas.filter { !$0.toca }
                 if !resto.isEmpty { Tarjeta(titulo: "Negociando", icono: "bubble.left.and.bubble.right") { ForEach(resto) { fila($0) } } }
