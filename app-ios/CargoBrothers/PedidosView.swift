@@ -209,6 +209,7 @@ struct PedidoDetalle: View {
                     }
                     if pedido.eventos.isEmpty { Text("Sin movimientos todavía.").foregroundStyle(Tema.gris) }
                 }
+                AccionesPedido(p: store.datos?.pedidos.first { $0.id == pedido.id } ?? pedido)
                 if !pedido.esPrueba { TarjetaEvidencias(ref: "pedido:\(pedido.id)") }
             }
             .padding(16)

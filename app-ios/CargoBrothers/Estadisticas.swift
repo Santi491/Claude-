@@ -62,10 +62,10 @@ struct CuentaMes {
 
 extension Store {
     /// la meta del mes: la del teléfono, o la del espacio privado si es otro teléfono
-    var meta: Double? { let l = UserDefaults.standard.double(forKey: "meta_mes"); return l > 0 ? l : privado?.metas?.last.flatMap { Accion.num($0["meta_bs"] ?? "") } }
+    var meta: Double? { let l = UserDefaults.standard.double(forKey: "meta_mes"); return l > 0 ? l : privado?.metas?.last.flatMap { Accion.num($0["meta_bs"] ?? "") }.flatMap { $0 > 0 ? $0 : nil } }
     func ponerMeta(_ m: Double) {
         UserDefaults.standard.set(m, forKey: "meta_mes"); objectWillChange.send()
-        if privadoListo { _ = guardar("meta del mes: \(F.bs(m))", .meta(m)) }
+        if privadoListo { _ = guardar(m > 0 ? "meta del mes: \(F.bs(m))" : "sin meta", .meta(m)) }
     }
     /// meses con movimiento, del más nuevo al más viejo
     var mesesConDatos: [String] { Array(Set(ventas.map { String($0.fecha.prefix(7)) } + [String(G.hoy.prefix(7))])).sorted(by: >) }
@@ -95,6 +95,7 @@ struct TarjetaMeta: View {
         .alert("Meta del mes (Bs)", isPresented: $editar) {
             TextField("0", text: $texto).keyboardType(.numberPad)
             Button("Guardar") { if let m = Accion.num(texto), m > 0 { store.ponerMeta(m) } }
+            if store.meta != nil { Button("Quitar la meta", role: .destructive) { store.ponerMeta(0) } }
             Button("Cancelar", role: .cancel) { }
         } message: { Text("Ganancia limpia: lo que queda después del costo, las comisiones y los gastos.") }
     }
@@ -643,13 +644,13 @@ struct QuePasoConLoPropuesto: View {
 // =====================================================================
 struct GarantiasLista: View {
     @EnvironmentObject var store: Store
-    struct Reclamo: Identifiable { var producto: String; var hasta: String; var n: Int; var id: String { producto + hasta } }
+    struct Reclamo: Identifiable { var producto: String; var hasta: String; var n: Int; var ps: [Pedido]; var id: String { producto + hasta } }
     var reclamos: [Reclamo] {
         let g = Dictionary(grouping: (store.datos?.reales ?? []).filter { !($0.reclamo_hasta ?? "").isEmpty }) { $0.producto + "|" + $0.reclamo_hasta! }
-        return g.values.map { Reclamo(producto: $0[0].producto, hasta: $0[0].reclamo_hasta!, n: $0.reduce(0) { $0 + $1.cantidad }) }.sorted { $0.hasta > $1.hasta }
+        return g.values.map { Reclamo(producto: $0[0].producto, hasta: $0[0].reclamo_hasta!, n: $0.reduce(0) { $0 + $1.cantidad }, ps: $0) }.sorted { $0.hasta > $1.hasta }
     }
     var body: some View {
-        let fallas = store.unidades.filter { $0.estado == .fallada }, gs = (store.privado?.garantias ?? []).sorted { ($0["hasta"] ?? "") < ($1["hasta"] ?? "") }
+        let fallas = store.unidades.filter { $0.estado == .fallada }, gs = (store.priv?.garantias ?? []).sorted { ($0["hasta"] ?? "") < ($1["hasta"] ?? "") }
         if !fallas.isEmpty { Tarjeta(titulo: "Con falla", icono: "exclamationmark.triangle") { ForEach(fallas) { u in NavigationLink { UnidadFicha(codigo: u.codigo) } label: { FilaUnidad(u: u) }.buttonStyle(.plain) } } }
         Tarjeta(titulo: "Reclamos a eBay", icono: "shield.lefthalf.filled") {
             if reclamos.isEmpty { Text("Ninguna compra tiene plazo de reclamo anotado.").font(.subheadline).foregroundStyle(Tema.gris) }
@@ -659,6 +660,7 @@ struct GarantiasLista: View {
                     VStack(alignment: .leading, spacing: 2) { Text("\(r.n) × \(G.corto(r.producto))").font(.subheadline.weight(.semibold)); Text("hasta el \(F.dia(r.hasta))").font(.caption).foregroundStyle(Tema.gris) }
                     Spacer(); Chip(texto: q < 0 ? "venció" : q == 0 ? "vence hoy" : "quedan \(q) días", color: q < 0 ? Tema.gris : q <= 10 ? Tema.rojo : Tema.verde)
                 }
+                if q >= 0 { BotonesProbado(ps: r.ps) }
             }
             Text("Antes de ese día hay que probar lo que llegó: después eBay no devuelve la plata.").font(.caption).foregroundStyle(Tema.gris)
         }.paseo("garantias")
@@ -692,13 +694,15 @@ struct TarjetaGarantia: View {
     @State private var poner = false
     var body: some View {
         if v.estado == "vendida" {
-            let g = store.privado?.garantias?.last { $0["venta"] == v.id }
+            let g = store.priv?.garantias?.last { $0["venta"] == v.id }
             Tarjeta(titulo: "Garantía", icono: "checkmark.shield") {
                 if !store.privadoListo { Text("Activa el espacio privado para anotar garantías.").font(.footnote).foregroundStyle(Tema.gris) }
                 else if let g {
                     FilaGarantia(g: g, nombre: G.corto(v.producto))
                     if g["estado"] == "vigente" { Button("El cliente reclamó") { cambiar(g, "reclamo") }.font(.subheadline.weight(.semibold)) }
                     if g["estado"] == "reclamo" { Button("Ya se resolvió") { cambiar(g, "resuelta") }.font(.subheadline.weight(.semibold)) }
+                    if g["estado"] == "resuelta" { Button("Volvió a reclamar") { cambiar(g, "reclamo") }.font(.subheadline.weight(.semibold)) }
+                    Button("Quitar esta garantía", role: .destructive) { store.quitar("garantias.csv", g["id"] ?? "", "una garantía") }.font(.footnote)
                 } else {
                     Text("Esta venta no tiene garantía anotada.").font(.subheadline).foregroundStyle(Tema.gris)
                     Button("Poner garantía") { poner = true }.font(.subheadline.weight(.semibold))

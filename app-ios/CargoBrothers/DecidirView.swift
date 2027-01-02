@@ -37,11 +37,31 @@ struct DecidirView: View {
                             }
                             Text(x.titulo).font(.subheadline).lineLimit(3)
                             Text("\(nombre(x.agente))\(x.decision.isEmpty ? "" : " · \(x.decision)")").font(.caption).foregroundStyle(Tema.gris).lineLimit(2)
+                            if let m = store.marcas["dec-" + x.id] { Text("Ahora: \(m)").font(.caption.weight(.semibold)).foregroundStyle(Tema.verde) }
+                            else { HStack(spacing: 16) { ForEach(opciones(x), id: \.1) { t, e in Button(t) { cambiar(x, e) } } }.font(.caption.weight(.semibold)).buttonStyle(.borderless) }
                         }
                     }
                 }
             }
         }
+    }
+
+    /// lo decidido se puede cerrar o cambiar
+    func opciones(_ x: Decidida) -> [(String, String)] {
+        switch (x.tipo, x.estado) {
+        case ("plan", "aprobado"): return [("Ya está hecha", "hecho"), ("Cancelarla", "rechazado")]
+        case ("plan", "rechazado"): return [("Mejor sí: aprobarla", "aprobado")]
+        case ("idea", "aprobada"): return [("Ya está hecha", "hecha"), ("Mejor no", "rechazada")]
+        case ("idea", "rechazada"): return [("Mejor sí: aprobarla", "aprobada")]
+        case ("necesidad", _): return [("No estaba resuelta", "abierta")]
+        default: return []
+        }
+    }
+    func cambiar(_ x: Decidida, _ e: String) {
+        let nec = x.tipo == "necesidad"
+        let c = Correccion(archivo: x.tipo == "plan" ? "plan.csv" : nec ? "necesidades.csv" : "ideas.csv", privado: false, clave: x.tipo == "plan" ? "id" : "#", valor: x.ref, si: ["estado": x.estado],
+                           cambios: nec ? ["estado": e, "resuelto": ""] : ["estado": e, "decision": store.sello], mensaje: "\(x.tipo) \(x.ref) \(e)", actividad: "\(x.tipo) \(x.ref): ahora \(e)", marca: "dec-" + x.id)
+        _ = store.guardar("\(etiqueta(x.tipo).lowercased()) \(x.ref): \(e)", .corregir(c))
     }
 
     func tarjeta(_ x: Decision) -> some View {

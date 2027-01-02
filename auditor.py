@@ -111,7 +111,9 @@ def pedidos(A, P, hoy):
         if est not in EN_COCHABAMBA and p["id"] not in pausa and act and (hoy - act).days > 7:
             A("media", "Pedidos", "Un pedido lleva más de una semana sin novedades", f"{nombre}: última revisión el {dm(p['actualizado'])}", "pedidos")
         r = dia(p.get("reclamo_hasta"))
-        if r and 0 <= (r - hoy).days <= 10 and est != "entregado":
+        notas = p.get("notas") or ""
+        probado = notas.rfind("Probado: está bien") > notas.rfind("Sin probar todavía")   # lo marca Santi en la app
+        if r and 0 <= (r - hoy).days <= 10 and est != "entregado" and not probado:
             n = (r - hoy).days
             A("alta", "Pedidos", "El plazo para reclamarle a eBay se acaba", f"{nombre}: " + (f"quedan {n} días" if n > 1 else "queda 1 día" if n else "es hoy")
               + f" (hasta el {r:%d/%m}) y todavía no lo probaste", "santi")
@@ -205,7 +207,7 @@ def revisar(pisos=None):
     if pisos is None:
         import app_datos
         pisos = {k: v.get("piso") for k, v in app_datos.PISOS.items()}
-    P = [p for p in leer("pedidos.csv") if p["id"].startswith("real-")]
+    P = [p for p in leer("pedidos.csv") if p["id"].startswith("real-") and (p.get("estado") or "").lower() != "cancelado"]
     compradas, salidas = ventas(A, leer("ventas.csv"), P, pisos)
     pedidos(A, P, hoy)
     anuncios(A, P, compradas, salidas)

@@ -105,6 +105,8 @@ struct Datos: Codable {
     var catalogos: [Catalogo]?
     var capturas: [Captura]?
     var decididas: [Decidida]?
+    var cancelados: [Cancelado]?
+    struct Cancelado: Codable, Hashable, Identifiable { var id: String; var producto: String; var cantidad: Int; var fecha: String; var antes: String }
     var libreta: [NotaLibreta]?
     var movimientos: [Movimiento]?
     var tabla: [FilaTabla]?
@@ -242,6 +244,9 @@ struct Pedido: Codable, Identifiable, Hashable {
     var costo_unit_bs: Double?
     /// último día para reclamarle a eBay
     var reclamo_hasta: String?
+    /// lo que se puede corregir desde la app (01/01/2027)
+    var usd: Double?, envio_usd: Double?, tc: Double?, incidencia: String?, probado: Bool?, pausa: Pausa?
+    struct Pausa: Codable, Hashable { var desde: String; var motivo: String }
     var esPrueba: Bool { prueba ?? id.hasPrefix("prueba") }
     var entregado: Bool { etapa >= etapas.count - 1 }
 }

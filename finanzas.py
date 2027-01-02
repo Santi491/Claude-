@@ -85,8 +85,9 @@ def calcular():
     prod = {}
     sin_costo = []
     conj = {}   # paquete -> {"unidades", "costo_bs", "tc"} de nuestras unidades en compras conjuntas
-    ya_vendidas = vendidas_por_pedido(leer("pedidos.csv"), leer("ventas.csv"))
-    for p in leer("pedidos.csv"):
+    pedidos = [p for p in leer("pedidos.csv") if (p.get("estado") or "").lower() != "cancelado"]   # cancelada: no cuenta para nada
+    ya_vendidas = vendidas_por_pedido(pedidos, leer("ventas.csv"))
+    for p in pedidos:
         n = int(num(p.get("cantidad")) or 1)
         usd, env = num(p.get("precio_usd")), num(p.get("envio_usd"))
         tc = num(p.get("tc")) or dolar(p.get("fecha_compra"), fx)   # tc = dólar real de la compra (20/10); si no, el del día

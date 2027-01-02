@@ -19,6 +19,7 @@ struct HoyView: View {
                 NavigationLink { ScrollView { EquipoEnVivo().padding(16) }.background(Tema.fondo).navigationTitle("En vivo") } label: { LuzVivo() }.buttonStyle(.plain)
                 encabezado(d)
                 TarjetaVencimientos()
+                TarjetaAbierto().paseo("abierto")
                 if let v = store.vivo, !v.enCurso, let s = RondaFaltante.cual(d) { AvisoRonda(s: s) }
                 if let r = d.recomendaciones, !r.isEmpty { tarjetaGerente(r, cuando: d.recomendaciones_cuando ?? "") }
                 TarjetaSemaforo().paseo("semaforo")

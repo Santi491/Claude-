@@ -185,10 +185,13 @@ def main():
             return []
         out = []
         for f in leer(nombre):
+            if (f.get("estado") or "").lower() == "cancelado":   # Santi la canceló desde la app: no se muestra ni cuenta
+                continue
             d = {k: f.get(k, "") for k in ("id", "fecha_compra", "tienda", "producto", "cantidad", "courier", "origen", "destino",
                                             "destino_lat", "destino_lon", "estado", "eta", "actualizado", "foto")}
             d["prueba"] = prueba
-            d["eventos"] = [{k: e[k] for k in ("fecha", "hora", "lugar", "lat", "lon", "evento")} for e in seg if e["id"] == f.get("id")]
+            d["eventos"] = [{k: e[k] for k in ("fecha", "hora", "lugar", "lat", "lon", "evento")} for e in seg if e["id"] == f.get("id")
+                            and not (e.get("evento") or "").startswith("Anulado")]   # aviso de más, corregido desde la app
             out.append(d)
         return out
     pedidos = lista_pedidos("pedidos.csv", False) + lista_pedidos("pedidos-prueba.csv", True)
@@ -254,7 +257,7 @@ def main():
                 ["Catálogos leídos", sum(c.get("fecha", "") >= _dias[0] for c in (leer("catalogos.csv") if existe("catalogos.csv") else []))]],
         "ebay": [["Precios reales", len(_ee)], ["Días con precios", len({x["fecha"] for x in _ee})]],
         "ana": [["Precios locales nuevos", len(_loc)], ["Productos con precio firme", _obj.medidas(_hoy.isoformat())["ana_firmes"]]],
-        "pedidos": [["Pedidos en camino", sum(p.get("estado") not in ("entregado", "") for p in leer("pedidos.csv"))]],
+        "pedidos": [["Pedidos en camino", sum(p.get("estado") not in ("entregado", "cancelado", "") for p in leer("pedidos.csv"))]],
         "fin": [["Ventas", sum(v.get("fecha", "") >= _dias[0] for v in (leer("ventas.csv") if existe("ventas.csv") else []))]],
         "dem": [["Días con conteo", len({d["fecha"] for d in (leer("demanda.csv") if existe("demanda.csv") else []) if d.get("fecha", "") >= _dias[0]})]],
     }

@@ -176,6 +176,54 @@ enum Pruebas {
         vale("generaciones", Familia.de("Ryzen 7 7700X") == "Ryzen 7000" && Familia.de("Intel Core i5-14400F") == "Intel 14ª generación" && Familia.de("Corsair Vengeance RGB DDR5 32GB (2x16) 6000") == "RAM DDR5" && Familia.de("Intel Core Ultra 7 265K") == "Intel Core Ultra")
         if let d = s.datos { vale("datos del auditor, lo no comprado y las temporadas", d.auditor != nil && (d.perdidas ?? []).count > 5 && (d.temporadas ?? []).count >= 3) }
 
+        // cerrar, corregir y anular (01/01/2027)
+        func corr(_ a: String, _ v: String, _ c: [String: String], clave: String = "id", privado: Bool = true, si: [String: String] = [:], nota: String = "", col: String = "nota") -> Op { .corregir(Correccion(archivo: a, privado: privado, clave: clave, valor: v, si: si, cambios: c, nota: nota, columnaNota: col)) }
+        func venta(_ id: String) async -> Fila { await filas("ventas.csv").last { $0["id"] == id } ?? [:] }
+        let fuera = ["estado": "quitada"]
+        e = await hacer(corr("caja.csv", "xt3", fuera)); let e3 = await hacer(corr("caja.csv", "xt3", fuera))
+        let cjv = await filas("caja.csv", .privado)
+        vale("quitar un movimiento de caja: queda en el archivo y deja de contar", e == nil && e3 == nil && cjv.contains { $0["id"] == "xt3" } && CajaResponsables.saldos(cjv.filter { $0["estado"] != "quitada" }).first?.saldo == 380, "\(e ?? "") \(e3 ?? "") \(cjv)")
+        cj.id = "xt4"; cj.tipo = "devolvio"; cj.monto = 380; _ = await hacer(.caja(cj))
+        let baj = try? await Privado.bajar()
+        vale("me devolvió todo: queda a mano, y lo quitado no se baja", CajaResponsables.saldos(baj?.caja ?? []).first?.saldo == 0 && baj?.caja?.count == 3, "\(baj?.caja ?? [])")
+        vale("corregir algo que no existe avisa", await hacer(corr("caja.csv", "nada", fuera)) != nil)
+        e = await hacer(.cobroAnular(id: "ct1", ref: "t1-2", producto: "X", monto: 300)); _ = await hacer(.cobroAnular(id: "ct1", ref: "t1-2", producto: "X", monto: 300))
+        let t12 = await venta("t1-2"); vale("cobro anulado una sola vez", e == nil && t12["cobrado_bs"] == "500", "\(e ?? "") \(t12)")
+        vale("y se quita de la lista de cobros", await filas("cobros.csv", .privado).last { $0["id"] == "ct1" }?["estado"] == "quitada")
+        e = await hacer(.ventaEditar(ref: "t3", producto: "X", cambios: ["precio_bs": "4900", "ciudad": "La Paz"])); _ = await hacer(.ventaEditar(ref: "t3", producto: "X", cambios: ["precio_bs": "4900", "ciudad": "La Paz"]))
+        var vt = await venta("t3")
+        vale("corregir el precio de una venta pagada: sigue pagada, una sola nota", e == nil && vt["precio_bs"] == "4900" && vt["cobrado_bs"] == "4900" && vt["ciudad"] == "La Paz" && (vt["notas"] ?? "").components(separatedBy: "Corregida").count == 2, "\(e ?? "") \(vt)")
+        _ = await hacer(.ventaEditar(ref: "t1-2", producto: "X", cambios: ["precio_bs": "500"]))
+        vt = await venta("t1-2"); vale("perdonar lo que falta", vt["precio_bs"] == "500" && vt["cobrado_bs"] == "500")
+        _ = await hacer(.ventaEstado(ref: "t3", producto: "X", estado: "devuelta", pagado: nil)); _ = await hacer(.ventaEstado(ref: "t3", producto: "X", estado: "vendida", pagado: nil))
+        vt = await venta("t3"); vale("deshacer una devolución", vt["estado"] == "vendida" && vt["cobrado_bs"] == "4900")
+        var g2 = Pago(); g2.id = "pt9"; g2.concepto = "Publicidad"; g2.monto = "70"; _ = await hacer(.pago(g2))
+        func neto() async -> Double { await filas("capital.csv").filter { ($0["nota"] ?? "").contains("#pt9") }.reduce(0) { $0 + (Accion.num($1["monto_bs"] ?? "") ?? 0) } }
+        let n1 = await neto(); _ = await hacer(.pagoEstado(id: "pt9", concepto: "Publicidad", monto: 70, estado: "pendiente", cuenta: true)); _ = await hacer(.pagoEstado(id: "pt9", concepto: "Publicidad", monto: 70, estado: "pendiente", cuenta: true))
+        let n2 = await neto(); _ = await hacer(.pagoEstado(id: "pt9", concepto: "Publicidad", monto: 70, estado: "pagado", cuenta: true)); _ = await hacer(.pagoEstado(id: "pt9", concepto: "Publicidad", monto: 70, estado: "pagado", cuenta: true)); let n3 = await neto()
+        vale("pagado, por pagar y pagado de nuevo: la cuenta cuadra", n1 == 70 && n2 == 0 && n3 == 70, "\(n1) \(n2) \(n3)")
+        for (a, i) in [("garantias.csv", "gt1"), ("ofertas.csv", "ot2"), ("negociaciones.csv", "nt1"), ("clientes.csv", "kt1"), ("movimientos.csv", "mt1-R4-2")] { e = await hacer(corr(a, i, fuera)); let fq = await filas(a, .privado); vale("quitar de \(a)", e == nil && fq.first { $0["id"] == i }?["estado"] == "quitada", e ?? "") }
+        rv.id = "rt2"; rv.llegaron = 4; rv.antes = "llegaron 3 de 4"; e = await hacer(.revision(rv))
+        func pedido(_ id: String) async -> Fila { await filas("pedidos.csv").first { $0["id"] == id } ?? [:] }
+        func evs() async -> [String] { await filas("seguimiento.csv").filter { $0["id"] == "real-4" && ($0["fuente"] ?? "").hasPrefix("Santi (app)") && $0["fecha"] == "2027-01-02" }.map { $0["evento"] ?? "" } }
+        let p1i = await pedido("real-1"); vale("corregir cómo llegó: se cierra el problema", e == nil && p1i["incidencia"] == "", e ?? "")
+        let et0 = await pedido("real-4")["estado"] ?? ""
+        _ = await hacer(.etapa(ids: ["real-4"], archivo: "pedidos.csv", producto: "X", etapa: "en Cochabamba")); let ev1 = await evs()
+        e = await hacer(.etapa(ids: ["real-4"], archivo: "pedidos.csv", producto: "X", etapa: "en camino a Cochabamba")); let ev2 = await evs(), et1 = await pedido("real-4")["estado"]
+        vale("la etapa vuelve atrás y el aviso de más deja de contar", e == nil && et0 == "en camino a Cochabamba" && et1 == et0 && ev1.count == 1 && ev2.count == 1 && ev2[0].hasPrefix("Anulado"), "\(e ?? "") \(ev1) \(ev2)")
+        e = await hacer(.pausa(pedidos: ["real-4"], producto: "X", abrir: false)); let pz = await filas("pausas.csv"); vale("terminar la pausa", e == nil && pz.last { $0["pedido_id"] == "real-4" }?["hasta"] == "2027-01-02")
+        _ = await hacer(.pausa(pedidos: ["real-4"], producto: "X", abrir: true)); _ = await hacer(.pausa(pedidos: ["real-4"], producto: "X", abrir: true))
+        vale("poner en pausa, sin duplicar", await filas("pausas.csv").filter { $0["pedido_id"] == "real-4" && ($0["hasta"] ?? "").isEmpty }.count == 1)
+        e = await hacer(corr("pedidos.csv", "real-4", ["estado": "cancelado"], privado: false, nota: "Compra cancelada; estaba: en camino a Cochabamba (x).", col: "notas"))
+        let pc = await pedido("real-4"); vale("compra cancelada, con su nota", e == nil && pc["estado"] == "cancelado" && (pc["notas"] ?? "").contains("Compra cancelada; estaba"), e ?? "")
+        vale("si ya cambió, no lo pisa", await hacer(corr("pedidos.csv", "real-4", ["tc": "1"], privado: false, si: ["estado": "comprado"])) != nil)
+        let ideas0 = await filas("ideas.csv"), ix = (ideas0.firstIndex { $0["estado"] == "aprobada" } ?? 0) + 1
+        e = await hacer(corr("ideas.csv", String(ix), ["estado": "hecha"], clave: "#", privado: false, si: ["estado": "aprobada"])); let ideas1 = await filas("ideas.csv")
+        vale("idea marcada hecha: solo esa fila", e == nil && zip(ideas0, ideas1).filter { $0 != $1 }.count == 1 && ideas1[ix - 1]["estado"] == "hecha" && ideas0.count == ideas1.count, e ?? "")
+        var loc = VentaReg(fecha: "2027-01-02", producto: "X", cantidad: 1, precio_bs: 1000, canal: "", pedido_id: "", estado: "vendida"); loc.cobrado_bs = 1000
+        vale("corrección de una venta al instante", CambioVenta(id: UUID(), ref: "z", editar: ["precio_bs": "900"]).aplicar(loc).cobrado_bs == 900 && CambioVenta(id: UUID(), ref: "z", cobrado: 400, exacto: true).aplicar(loc).falta == 600)
+        vale("lo abierto no repite nada", { let l = Abierto.todos(s).map(\.id); return Set(l).count == l.count }())
+
         // dónde queda cada unidad
         if let d = s.datos, let ped = d.pedidos.first(where: { $0.id == "real-4" }) {
             func sit(_ f: [Fila]) -> (EstadoUnidad, String) { Unidades.situacion(ped, f) }

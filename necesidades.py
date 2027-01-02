@@ -62,7 +62,7 @@ def calcular():
     sin_ebay = [p for p in productos if p not in eeuu or eeuu[p] < HOY - timedelta(days=2)]
 
     dolar = max([fecha(r.get("fecha")) for r in leer("tipo-cambio.csv") if fecha(r.get("fecha"))] or [None])
-    pedidos_quietos = [r for r in leer("pedidos.csv") if r.get("estado") not in ("entregado", "")
+    pedidos_quietos = [r for r in leer("pedidos.csv") if r.get("estado") not in ("entregado", "cancelado", "")
                        and (fecha(r.get("actualizado")) or HOY) < HOY - timedelta(days=2)]
 
     ideas = [{"id": i, "agente": r.get("agente"), "idea": r.get("idea")}

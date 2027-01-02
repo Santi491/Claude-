@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 21:12",
+ "generado": "2027-01-01 21:34",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -308,6 +308,11 @@
    "costo_unit_bs": 2700.0,
    "pausa": null,
    "reclamo_hasta": "2026-11-26",
+   "usd": 227.2727,
+   "envio_usd": 0.0,
+   "tc": 11.88,
+   "incidencia": "",
+   "probado": false,
    "eventos": [
     {
      "fecha": "2026-10-25",
@@ -382,6 +387,11 @@
    "costo_unit_bs": 2520.0,
    "pausa": null,
    "reclamo_hasta": "2026-11-26",
+   "usd": 212.1212,
+   "envio_usd": 0.0,
+   "tc": 11.88,
+   "incidencia": "",
+   "probado": false,
    "eventos": [
     {
      "fecha": "2026-10-25",
@@ -456,6 +466,11 @@
    "costo_unit_bs": 4550.0,
    "pausa": null,
    "reclamo_hasta": "",
+   "usd": 377.90698,
+   "envio_usd": 0.0,
+   "tc": 12.04,
+   "incidencia": "",
+   "probado": false,
    "eventos": [
     {
      "fecha": "2026-11-29",
@@ -493,6 +508,11 @@
     "motivo": "Santi de viaje: el paquete espera en Santa Cruz; estos días no cuentan como demora hasta que Santi avise"
    },
    "reclamo_hasta": "2027-01-09",
+   "usd": 400.0,
+   "envio_usd": 11.38728,
+   "tc": 12.11,
+   "incidencia": "",
+   "probado": false,
    "eventos": [
     {
      "fecha": "2026-12-10",
@@ -551,6 +571,11 @@
    "costo_unit_bs": null,
    "pausa": null,
    "reclamo_hasta": "",
+   "usd": null,
+   "envio_usd": null,
+   "tc": null,
+   "incidencia": "",
+   "probado": false,
    "eventos": [
     {
      "fecha": "2026-10-11",
@@ -673,6 +698,11 @@
    "costo_unit_bs": null,
    "pausa": null,
    "reclamo_hasta": "",
+   "usd": null,
+   "envio_usd": null,
+   "tc": null,
+   "incidencia": "",
+   "probado": false,
    "eventos": [
     {
      "fecha": "2026-10-10",
@@ -755,6 +785,11 @@
    "costo_unit_bs": null,
    "pausa": null,
    "reclamo_hasta": "",
+   "usd": null,
+   "envio_usd": null,
+   "tc": null,
+   "incidencia": "",
+   "probado": false,
    "eventos": [
     {
      "fecha": "2026-10-09",
@@ -829,6 +864,11 @@
    "costo_unit_bs": null,
    "pausa": null,
    "reclamo_hasta": "",
+   "usd": null,
+   "envio_usd": 30.0,
+   "tc": null,
+   "incidencia": "",
+   "probado": false,
    "eventos": [
     {
      "fecha": "2026-10-19",
@@ -2401,7 +2441,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 21,
+   "acciones": 23,
    "serie": [
     2,
     1,
@@ -2409,10 +2449,10 @@
     0,
     0,
     3,
-    12
+    14
    ],
-   "ultima": "Plata corregida (Santi): las RAM quedan al dólar 12,11 como estaba; capital base Bs 20.088, disponible Bs 6.397",
-   "cuando": "2027-01-01 21:12"
+   "ultima": "App de iPhone (Santi): todo lo que se anota se puede cerrar, corregir o anular, y la nueva pantalla Lo que tienes abierto junta lo que falta cobrar, pagar, entregar, devolver o resolver",
+   "cuando": "2027-01-01 21:34"
   },
   {
    "agente": "wa",
@@ -13338,6 +13378,16 @@
    "vence": "",
    "estado": "abierta",
    "cerrado": ""
+  },
+  {
+   "id": "175",
+   "fecha": "2027-01-01",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "Desde la app Santi puede cerrar, corregir o anular todo lo que anota: cancelar una compra (estado cancelado), volver una etapa atrás, poner y terminar pausas, marcar que ya probó un pedido, cerrar o cancelar tareas e ideas ya decididas y cerrar notas de tu libreta. Respeta el último estado; no lo reabras.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
@@ -17635,7 +17685,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2027-01-01 14:22",
   "armado_por": "una ronda o sesión",
-  "armado": "2027-01-01 21:12"
+  "armado": "2027-01-01 21:34"
  },
  "clientes": [
   {
@@ -43566,6 +43616,13 @@
    "resumen": "Corrige la nota 173 (Santi 01/01): las RAM van al dólar 12,11 (Bs 14.532), capital base Bs 20.088, disponible Bs 6.397; kit a costo Bs 4.982 c/u.",
    "vence": "",
    "fecha": "2027-01-01"
+  },
+  {
+   "id": "175",
+   "tipo": "dato",
+   "resumen": "Desde la app Santi puede cerrar, corregir o anular todo lo que anota: cancelar una compra (estado cancelado), volver una etapa atrás, poner y terminar pausas, marcar que ya probó un pedido, cerrar o cancelar tareas e ideas ya decididas y cerrar notas de tu libreta. Respeta el último estado; no lo reabras.",
+   "vence": "",
+   "fecha": "2027-01-01"
   }
  ],
  "chat": [
@@ -45623,6 +45680,7 @@
    ]
   }
  ],
+ "cancelados": [],
  "capital": {
   "base": 20088,
   "cuenta": 6397,

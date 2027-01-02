@@ -491,6 +491,24 @@ def _reclamo(pid):
     return f if len(f) == 10 and f[:2] == "20" else ""
 
 
+def _crudo(pid):
+    """Lo que Santi puede corregir de una compra desde la app: números tal como están anotados, problema abierto y si ya lo probó."""
+    r = next((x for x in leer_csv("pedidos.csv") + leer_csv("pedidos-prueba.csv") if x["id"] == pid), {})
+    notas = r.get("notas") or ""
+    return {"usd": num(r.get("precio_usd")), "envio_usd": num(r.get("envio_usd")), "tc": num(r.get("tc")), "incidencia": (r.get("incidencia") or "")[:200],
+            "probado": notas.rfind("Probado: está bien") > notas.rfind("Sin probar todavía")}
+
+
+def cancelados():
+    """Compras canceladas, para recuperarlas si fue un error."""
+    out = []
+    for r in leer_csv("pedidos.csv"):
+        if (r.get("estado") or "").lower() == "cancelado":
+            antes = (r.get("notas") or "").rpartition("Compra cancelada; estaba: ")[2].split(" (")[0]
+            out.append({"id": r["id"], "producto": r["producto"], "cantidad": int(num(r.get("cantidad")) or 1), "fecha": r["fecha_compra"], "antes": antes if antes in ETAPAS else "comprado"})
+    return out
+
+
 _PED = None
 
 
@@ -524,7 +542,7 @@ def capital(pedidos, ventas, productos=None, planes=None):
         for g in filas[idx + 1:]:
             if g.get("tipo") in ("aporte", "retiro", "gasto"):   # gasto: baja la cuenta, no el capital base (01/01/2027)
                 cuenta += (num(g.get("monto_bs")) or 0) * (1 if g["tipo"] == "aporte" else -1)
-    vendidas = finanzas.vendidas_por_pedido(leer_csv("pedidos.csv"), leer_csv("ventas.csv"))
+    vendidas = finanzas.vendidas_por_pedido([p for p in leer_csv("pedidos.csv") if p.get("estado") != "cancelado"], leer_csv("ventas.csv"))
     camino, stock = [], []
     for p in reales:
         q = p["cantidad"] - vendidas.get(p["id"], 0)
@@ -577,7 +595,7 @@ def main():
             "fecha_compra": p.get("fecha_compra", ""), "actualizado": p.get("actualizado", ""),
             "tienda": p.get("tienda", ""), "courier": p.get("courier", ""),
             "costo_unit_bs": costo_pedido(p["id"]),
-            "pausa": pausa_de(p["id"]), "reclamo_hasta": _reclamo(p["id"]),
+            "pausa": pausa_de(p["id"]), "reclamo_hasta": _reclamo(p["id"]), **_crudo(p["id"]),
             "eventos": [{"fecha": e["fecha"], "hora": e.get("hora", ""), "lugar": e.get("lugar", ""),
                          "evento": e.get("evento", ""), "lat": num(e.get("lat")), "lon": num(e.get("lon"))}
                         for e in p.get("eventos", [])],
@@ -659,6 +677,7 @@ def main():
     }
     out.update(extras(D, caz))
     out["plan_venta"] = plan_venta(pedidos, out.get("ventas") or [], out.get("publicaciones") or [], hoy.strftime("%Y-%m-%d"))
+    out["cancelados"] = cancelados()
     out["capital"] = capital(pedidos, out.get("ventas") or [], productos, out["plan_venta"])
     out["estadisticas"] = estadisticas(pedidos, out.get("ventas") or [], out["capital"], hoy.strftime("%Y-%m-%d"))
     os.makedirs(os.path.dirname(SALIDA), exist_ok=True)

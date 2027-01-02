@@ -80,6 +80,9 @@ struct LibretaView: View {
         (store.datos?.libreta ?? []).filter { verCerradas ? $0.estado != "abierta" : $0.estado == "abierta" }
             .sorted { (Int($0.id) ?? 0) > (Int($1.id) ?? 0) }
     }
+    func nota(_ n: NotaLibreta, _ e: String) {
+        _ = store.guardar("nota #\(n.id): \(e)", .corregir(Correccion(archivo: "memoria-gerente.csv", privado: false, valor: n.id, cambios: ["estado": e, "cerrado": e == "abierta" ? "" : F.bo("dd/MM HH:mm") + ": Santi, desde la app"], mensaje: "nota \(n.id) \(e)", actividad: "nota #\(n.id) de la libreta: \(e)", marca: "lib-" + n.id)))
+    }
     var body: some View {
         Tarjeta(titulo: "Su libreta", icono: "book.closed") {
             HStack {
@@ -100,6 +103,9 @@ struct LibretaView: View {
                     Text(n.resumen).font(.footnote)
                     if !n.vence.isEmpty { Text("vence \(F.dia(n.vence))").font(.caption2).foregroundStyle(n.vence < F.bo("yyyy-MM-dd") && n.estado == "abierta" ? Tema.rojo : Tema.gris) }
                     if !n.cerrado.isEmpty { Text("\(n.estado) · \(n.cerrado)").font(.caption2).foregroundStyle(Tema.gris) }
+                    if let e = store.marcas["lib-" + n.id] { Text(e == "abierta" ? "abierta de nuevo" : "marcada: \(e)").font(.caption2).foregroundStyle(Tema.verde) }
+                    else if n.estado == "abierta" { HStack(spacing: 16) { Button("Ya está") { nota(n, "cumplida") }; Button("Ya no hace falta") { nota(n, "descartada") }.foregroundStyle(Tema.gris) }.font(.caption.weight(.semibold)).buttonStyle(.borderless) }
+                    else { Button("Abrir de nuevo") { nota(n, "abierta") }.font(.caption.weight(.semibold)).buttonStyle(.borderless) }
                 }
                 .padding(.vertical, 4)
                 Divider().overlay(Tema.linea)

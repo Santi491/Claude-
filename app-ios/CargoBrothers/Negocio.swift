@@ -823,6 +823,10 @@ struct InvertidoDetalle: View {
                                         Text("\(F.dia(m.fecha)) \(m.hora)\(m.nota.isEmpty ? "" : " · " + (m.nota.components(separatedBy: " #").first ?? m.nota))").font(.caption).foregroundStyle(Tema.gris)
                                     }
                                     Spacer(); Text(F.bs(m.bs)).font(.subheadline.monospacedDigit()).foregroundStyle(m.tipo == "retiro" || (m.tipo == "gasto" && (m.bs ?? 0) > 0) ? Tema.rojo : Tema.texto)
+                                    let marca = "Anula lo del \(F.dia(m.fecha)) \(m.hora)"
+                                    if ["aporte", "retiro"].contains(m.tipo), !m.nota.hasPrefix("Capital base"), !m.nota.hasPrefix("Anula"), !c.movimientos.contains(where: { $0.nota == marca }) {
+                                        MenuFila { Button("Anular (fue un error)", role: .destructive) { _ = store.guardar("anulado: \(F.bs(m.bs))", .capital(tipo: m.tipo == "aporte" ? "retiro" : "aporte", monto: m.bs ?? 0, nota: marca, costo: 0, cobrado: 0)) } }
+                                    }
                                 }
                             }
                         }

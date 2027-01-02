@@ -50,7 +50,7 @@ def medidas(hoy):
     def fuentes(p):
         return {x["fuente"] for x in loc if x["producto"] == p and x["fecha"] >= h14 and "no cuenta" not in x.get("estado", "")}
     ult = max((x["fecha"] for x in ee if x.get("tipo") == "real"), default="")
-    act = [p for p in leer("pedidos.csv") + leer("pedidos-prueba.csv") if p.get("guia") and p.get("estado") not in ("entregado",)]
+    act = [p for p in leer("pedidos.csv") + leer("pedidos-prueba.csv") if p.get("guia") and p.get("estado") not in ("entregado", "cancelado")]
     dia = (datetime.fromisoformat(hoy) - timedelta(days=1)).date().isoformat()
     return {
         "wa_contactadas": len({m["tienda"] for m in msj if m["direccion"] == "enviado"}),

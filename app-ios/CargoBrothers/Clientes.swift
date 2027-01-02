@@ -30,7 +30,7 @@ struct Entrega: Codable, Hashable {
     static let nombres = ["pendiente": "Falta entregar", "preparada": "Preparada", "enviada": "En camino al cliente", "entregada": "Entregada", "problema": "Con problema"]
     func fila(_ hoy: String, _ hora: String) -> Fila { ["id": id, "fecha": hoy, "hora": hora, "venta": venta, "estado": estado, "para": para, "lugar": lugar, "nota": nota] }
 }
-struct CajaMov: Codable, Hashable {
+struct CajaMov: Codable, Hashable, Identifiable {
     var id = "x" + F.bo("yyMMddHHmmss")
     var quien = "", tipo = "recibio", nota = ""
     var monto = 0.0
@@ -64,11 +64,38 @@ extension Privado {
                 if var e = v.entrega { e.venta = q.id; e.id += "-" + q.id; poner(&entregas, e.fila(p.hoy, p.hora)) }
             }
             if !v.negociacion.isEmpty { poner(&negociaciones, ["id": v.negociacion, "estado": "ganada", "venta": v.id, "cerrada": p.hoy, "volver": ""]) }
+        // dinero, garantías y unidades
+        case .acuerdo(let r, let q, let v, let n): porCobrar.append(["fecha": p.hoy, "hora": p.hora, "venta": r, "quien": q, "vence": v, "nota": n])
+        case .cobro(let c): if c.privado, !cobros.contains(where: { $0["id"] == c.id }) { cobros.append(["id": c.id, "fecha": p.hoy, "hora": p.hora, "venta": c.ref, "monto_bs": Accion.n(c.monto), "medio": c.medio, "nota": c.nota]) }
+        case .cobroAnular(let id, _, _, _): cobros.removeAll { $0["id"] == id }
+        case .pago(let x): if !pagos.contains(where: { $0["id"] == x.id }) { pagos.append(x.fila(p.hoy, p.hora)) }
+        case .pagoEstado(let id, _, _, let e, _): if let i = pagos.firstIndex(where: { $0["id"] == id }) { pagos[i]["estado"] = e; pagos[i]["pagado"] = e == "pagado" ? p.hoy : e == "pendiente" ? "" : pagos[i]["pagado"] }
+        case .garantia(let g): poner(&garantias, ["id": g.id, "fecha": p.hoy, "hora": p.hora, "venta": g.venta, "unidades": g.unidades, "hasta": g.hasta, "estado": "vigente", "nota": g.nota])
+        case .garantiaEstado(let id, let e, _): poner(&garantias, ["id": id, "estado": e])
+        case .movida(let m): for u in m.unidades where !movimientos.contains(where: { $0["id"] == "\(m.id)-\(u)" }) { movimientos.append(["id": "\(m.id)-\(u)", "fecha": p.hoy, "hora": p.hora, "unidad": u, "tipo": m.tipo, "de": m.de, "a": m.a, "responsable": m.responsable, "nota": m.nota]) }
+        case .corregir(let c) where c.privado: corregir(c)
+        default: break
+        }
+    }
+    mutating func corregir(_ c: Correccion) {
+        func f(_ l: inout [Fila]) { l = l.compactMap { d in var d = d; if c.toca(d) { c.aplicar(&d) }; return d["estado"] == Correccion.quitada ? nil : d } }
+        func g(_ l: inout [Fila]?) { var x = l ?? []; f(&x); l = x }
+        switch c.archivo {
+        case "pagos.csv": f(&pagos)
+        case "movimientos.csv": f(&movimientos)
+        case "cobros.csv": f(&cobros)
+        case "garantias.csv": g(&garantias)
+        case "clientes.csv": g(&clientes)
+        case "negociaciones.csv": g(&negociaciones)
+        case "ofertas.csv": g(&ofertas)
+        case "entregas.csv": g(&entregas)
+        case "caja.csv": g(&caja)
         default: break
         }
     }
     func cliente(de venta: String) -> Fila? { clientesVentas?.last { $0["venta"] == venta }.flatMap { x in clientes?.first { $0["id"] == x["cliente"] } } }
-    func entrega(de venta: String) -> Fila? { entregas?.last { $0["venta"] == venta } }
+    /// «no hace falta» = se quitó el seguimiento de la entrega
+    func entrega(de venta: String) -> Fila? { entregas?.last { $0["venta"] == venta }.flatMap { $0["estado"] == "no hace falta" ? nil : $0 } }
 }
 
 /// una negociación con sus precios en orden
@@ -212,6 +239,8 @@ struct PersonaFicha: View {
     @EnvironmentObject var store: Store
     @State private var editar = false
     @State private var negociar = false
+    @State private var quitar = false
+    @Environment(\.dismiss) private var cerrar
     static func digitos(_ s: String) -> String? { let d = s.filter(\.isNumber); return d.count == 8 ? "591" + d : d.count >= 10 ? d : nil }
     var body: some View {
         ScrollView {
@@ -242,7 +271,13 @@ struct PersonaFicha: View {
             } else { Vacio(titulo: "No encontré a esta persona", texto: "Puede que los datos todavía no se hayan actualizado.", icono: "person") }
         }
         .background(Tema.fondo).navigationTitle("Persona").navigationBarTitleDisplayMode(.inline)
-        .toolbar { ToolbarItem(placement: .topBarTrailing) { Button("Editar") { editar = true } } }
+        .toolbar { ToolbarItem(placement: .topBarTrailing) { Menu { Button("Editar") { editar = true }; Button("Quitar a esta persona", role: .destructive) { quitar = true } } label: { Image(systemName: "ellipsis.circle") }.accessibilityLabel("Opciones") } }
+        .confirmationDialog("¿Quitar a esta persona?", isPresented: $quitar, titleVisibility: .visible) {
+            Button("Sí, quitarla", role: .destructive) {
+                let n = (store.priv?.negociaciones ?? []).contains { $0["cliente"] == id }
+                if store.quitar("clientes.csv", id, "una persona") { if n { store.quitar("negociaciones.csv", id, "sus negociaciones", clave: "cliente") }; cerrar() }
+            }
+        } message: { Text("También se quitan sus negociaciones. Las ventas que le hiciste quedan, sin su nombre.") }
     }
 }
 
@@ -354,6 +389,7 @@ struct NegociacionDetalle: View {
     @State private var vender = false
     @State private var perder = false
     @State private var fecha = false
+    @Environment(\.dismiss) private var cerrar
     static let motivos = ["Le pareció caro", "Compró en otro lado", "Dejó de contestar", "Buscaba otra cosa", "Otro motivo"]
     var body: some View {
         ScrollView {
@@ -376,7 +412,9 @@ struct NegociacionDetalle: View {
                             Button { perder = true } label: { Text("No compró").frame(maxWidth: .infinity).padding(.vertical, 6) }.buttonStyle(.bordered).tint(Tema.rojo)
                         }
                     } else if n.estado == "perdida" {
-                        Button { estado(n, "abierta", "") } label: { Text("Volvió a preguntar").frame(maxWidth: .infinity).padding(.vertical, 6) }.buttonStyle(.bordered).tint(Tema.bronce)
+                        Button { estado(n, "abierta", "") } label: { Text("Volvió a preguntar (abrirla de nuevo)").frame(maxWidth: .infinity).padding(.vertical, 6) }.buttonStyle(.bordered).tint(Tema.bronce)
+                    } else if n.estado == "ganada" {
+                        Button { estado(n, "abierta", "") } label: { Text("La venta no se hizo: abrirla de nuevo").frame(maxWidth: .infinity).padding(.vertical, 6) }.buttonStyle(.bordered).tint(Tema.bronce)
                     }
                     Tarjeta(titulo: "Lo que se dijeron", icono: "text.bubble") {
                         if n.ofertas.isEmpty { Text("Todavía no hablaron de precio.").font(.subheadline).foregroundStyle(Tema.gris) }
@@ -389,6 +427,7 @@ struct NegociacionDetalle: View {
                                     if !(o["nota"] ?? "").isEmpty { Text(o["nota"]!).font(.caption) }
                                     Text("\(yo ? "tú" : "ofreció") · \(F.dia(o["fecha"] ?? "")) \(o["hora"] ?? "")").font(.caption2).foregroundStyle(Tema.gris)
                                 }.padding(10).background((yo ? Tema.bronce : Tema.gris).opacity(0.16), in: RoundedRectangle(cornerRadius: 14))
+                                MenuFila { Button("Quitar este precio (fue un error)", role: .destructive) { store.quitar("ofertas.csv", o["id"] ?? "", "un precio") } }
                                 if !yo { Spacer(minLength: 50) }
                             }
                         }
@@ -402,6 +441,7 @@ struct NegociacionDetalle: View {
             } else { Vacio(titulo: "No encontré esta negociación", texto: "Puede que los datos todavía no se hayan actualizado.", icono: "bubble.left") }
         }
         .background(Tema.fondo).navigationTitle("Negociación").navigationBarTitleDisplayMode(.inline)
+        .toolbar { ToolbarItem(placement: .topBarTrailing) { Menu { Button("Quitar (fue un error)", role: .destructive) { if store.quitar("negociaciones.csv", id, "una negociación") { cerrar() } } } label: { Image(systemName: "ellipsis.circle") }.accessibilityLabel("Opciones") } }
     }
     func estado(_ n: Nego, _ e: String, _ m: String, _ v: String? = nil) { _ = store.guardar(e == n.estado ? "recordatorio de una negociación" : "negociación \(e)", .negociacionEstado(id: n.id, estado: e, motivo: m, volver: v ?? n.volver)) }
 }
@@ -450,7 +490,8 @@ struct TarjetaCliente: View {
     var body: some View {
         if store.privadoListo {
             Tarjeta(titulo: "Cliente", icono: "person") {
-                if let c = store.priv?.cliente(de: v.id) { NavigationLink { PersonaFicha(id: c["id"] ?? "") } label: { FilaPersona(c: c) }.buttonStyle(.plain) }
+                if let c = store.priv?.cliente(de: v.id) { HStack { NavigationLink { PersonaFicha(id: c["id"] ?? "") } label: { FilaPersona(c: c) }.buttonStyle(.plain)
+                    MenuFila { Button("Cambiar") { elegir = true }; Button("Quitar de esta venta", role: .destructive) { _ = store.guardar("cliente quitado de la venta", .ventaCliente(venta: v.id, cliente: "")) } } } }
                 else { HStack { Text("Sin anotar").font(.subheadline).foregroundStyle(Tema.gris); Spacer(); Button("Elegir") { elegir = true }.font(.subheadline.weight(.semibold)) } }
             }.sheet(isPresented: $elegir) { NavigationStack { ClienteDeVenta(v: v) }.environmentObject(store).tint(Tema.bronce) }
         }
@@ -478,7 +519,7 @@ struct TarjetaEntrega: View {
     @State private var detalle = false
     var body: some View {
         if store.privadoListo, v.estado == "vendida" || v.estado == "reservada" {
-            let pasos = (store.priv?.entregas ?? []).filter { $0["venta"] == v.id }, u = pasos.last, e = u?["estado"] ?? ""
+            let pasos = (store.priv?.entregas ?? []).filter { $0["venta"] == v.id }, u = pasos.last.flatMap { $0["estado"] == "no hace falta" ? nil : $0 }, e = u?["estado"] ?? ""
             Tarjeta(titulo: "Entrega", icono: "shippingbox.and.arrow.backward") {
                 if let u {
                     let i = Entrega.estados.firstIndex(of: e) ?? Entrega.estados.firstIndex(of: pasos.dropLast().last { Entrega.estados.contains($0["estado"] ?? "") }?["estado"] ?? "") ?? 0
@@ -493,9 +534,10 @@ struct TarjetaEntrega: View {
                                 if e != "preparada" { Button("Está preparada") { mover(u, "preparada") } }
                                 if e != "enviada" { Button("Va en camino") { mover(u, "enviada") } }
                                 Button("Fecha, lugar o problema…") { detalle = true }
+                                Button("No hace falta entregarla", role: .destructive) { mover(u, "no hace falta") }
                             } label: { Text("Otro paso").frame(maxWidth: .infinity).padding(.vertical, 3) }.buttonStyle(.bordered).tint(Tema.bronce)
                         }.font(.subheadline)
-                    }
+                    } else { Button("Todavía no se la entregué") { mover(u, "pendiente") }.font(.subheadline) }
                     if pasos.count > 1 { Text(pasos.map { "\(Entrega.nombres[$0["estado"] ?? ""] ?? "") \(F.dia($0["fecha"] ?? ""))" }.joined(separator: " → ")).font(.caption2).foregroundStyle(Tema.gris) }
                 } else {
                     HStack { Text("Sin seguimiento").font(.subheadline).foregroundStyle(Tema.gris); Spacer(); Button("Falta entregarla") { detalle = true }.font(.subheadline.weight(.semibold)) }
@@ -557,13 +599,9 @@ struct CajaResponsables: View {
             let l = Self.saldos(store.priv?.caja ?? [])
             Tarjeta(titulo: "Plata en manos de otros", icono: "person.badge.key") {
                 if l.isEmpty { Text("Si alguien cobra por ti o le das plata para el negocio, anótalo acá y ves cuánto te debe entregar.").font(.subheadline).foregroundStyle(Tema.gris) }
-                ForEach(l, id: \.quien) { x in
-                    DisclosureGroup {
-                        ForEach(x.movs.reversed(), id: \.self) { m in
-                            HStack { VStack(alignment: .leading, spacing: 1) { Text(CajaMov.tipos.first { $0.0 == m["tipo"] }?.1 ?? ""); Text([F.dia(m["fecha"] ?? ""), m["nota"] ?? ""].filter { !$0.isEmpty }.joined(separator: " · ")).foregroundStyle(Tema.gris) }; Spacer(); Text(G.signo(CajaMov.signo(m["tipo"] ?? "") * (Accion.num(m["monto_bs"] ?? "") ?? 0))).monospacedDigit() }.font(.caption)
-                        }
-                    } label: { HStack { Text(x.quien).font(.subheadline.weight(.semibold)).foregroundStyle(Tema.texto); Spacer(); Text(abs(x.saldo) < 1 ? "a mano" : x.saldo > 0 ? "tiene \(F.bs(x.saldo))" : "le debes \(F.bs(-x.saldo))").font(.subheadline.monospacedDigit()).foregroundStyle(abs(x.saldo) < 1 ? Tema.verde : Tema.ambar) } }.tint(Tema.gris)
-                }
+                let vivas = l.filter { abs($0.saldo) >= 1 }, cerradas = l.filter { abs($0.saldo) < 1 }
+                ForEach(vivas, id: \.quien) { x in FilaManos(quien: x.quien, saldo: x.saldo, movs: x.movs); Divider().overlay(Tema.linea) }
+                if !cerradas.isEmpty { DisclosureGroup("Ya cerradas (\(cerradas.count))") { ForEach(cerradas, id: \.quien) { x in FilaManos(quien: x.quien, saldo: x.saldo, movs: x.movs) } }.font(.subheadline).tint(Tema.gris) }
                 Button("Anotar un movimiento") { anotar = true }.font(.subheadline.weight(.semibold))
                 Text("Es un control aparte: no cambia tu cuenta ni la ganancia.").font(.caption).foregroundStyle(Tema.gris)
             }.sheet(isPresented: $anotar) { NavigationStack { CajaForm(conocidos: l.map(\.quien)) }.environmentObject(store).tint(Tema.bronce) }
@@ -572,6 +610,7 @@ struct CajaResponsables: View {
 }
 struct CajaForm: View {
     var conocidos: [String]
+    var inicial: CajaMov? = nil
     @EnvironmentObject var store: Store
     @Environment(\.dismiss) var cerrar
     @State private var c = CajaMov()
@@ -585,6 +624,7 @@ struct CajaForm: View {
             TextField("Nota (opcional)", text: $c.nota)
         } footer: { Text("Si lo que gastó es un gasto del negocio, anótalo también en «Pago o gasto» para que baje de la cuenta.") } }
         .navigationTitle("Plata en manos de otros").navigationBarTitleDisplayMode(.inline)
+        .onAppear { if let i = inicial, c.quien.isEmpty { c = i } }
         .toolbar { BotonCerrar(); ToolbarItem(placement: .topBarTrailing) { Button("Guardar") { var x = c; x.quien = c.quien.trimmingCharacters(in: .whitespaces); x.monto = Accion.num(monto) ?? 0; if store.guardar("caja: \(F.bs(x.monto))", .caja(x)) { cerrar() } }.disabled(c.quien.trimmingCharacters(in: .whitespaces).isEmpty || (Accion.num(monto) ?? 0) <= 0) } }
     }
 }

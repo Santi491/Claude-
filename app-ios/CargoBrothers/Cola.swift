@@ -42,6 +42,11 @@ enum Op: Codable, Hashable {
     case cuentas([LugarPlata])
     case evidencia(Evidencia)
     case evidenciaQuitar(id: String)
+    // cerrar, corregir y anular (Santi, 01/01/2027)
+    case corregir(Correccion)
+    case cobroAnular(id: String, ref: String, producto: String, monto: Double)
+    case ventaEditar(ref: String, producto: String, cambios: [String: String])
+    case pausa(pedidos: [String], producto: String, abrir: Bool)
 }
 
 struct Pendiente: Codable, Identifiable, Hashable {
@@ -74,6 +79,10 @@ extension Store {
         case .cobro(let c):
             if let v = ventas.first(where: { $0.id == c.ref }) { cambiosVenta.append(CambioVenta(id: p.id, ref: c.ref, cobrado: min(v.total, v.total - v.falta + c.monto))) }
         case .planDia(let id, _, let e): respuestasPlan[id] = e
+        case .corregir(let c): if let m = c.marca { marcas[m] = c.cambios["estado"] ?? c.cambios["incidencia"] ?? "hecho" }
+        case .cobroAnular(_, let ref, _, let m):
+            if let v = ventas.first(where: { $0.id == ref }) { cambiosVenta.append(CambioVenta(id: p.id, ref: ref, cobrado: max(0, v.total - v.falta - m), exacto: true)) }
+        case .ventaEditar(let ref, _, let c): cambiosVenta.append(CambioVenta(id: p.id, ref: ref, editar: c))
         case .ventaEstado(let ref, _, let e, let pagado): cambiosVenta.append(CambioVenta(id: p.id, ref: ref, cobrado: e == "vendida" ? pagado : nil, estado: e))
         default: break
         }
@@ -99,6 +108,7 @@ extension Store {
         case .chat(_, let texto): if let k = enviadosChat.lastIndex(where: { $0.texto == texto }) { enviadosChat.remove(at: k) }
         case .etapaNegocio: etapaLocal = nil
         case .planDia(let id, _, _): respuestasPlan[id] = nil
+        case .corregir(let c): if let m = c.marca { marcas[m] = nil }
         case .evidencia(let e): try? FileManager.default.removeItem(at: Evidencias.local(e.archivo))
         case .venta(let v): let ids = Set(v.partes.map(\.id)); ventasLocales.removeAll { ids.contains($0.id) }
         default: break

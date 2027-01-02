@@ -199,6 +199,14 @@ struct CSV {
         Dictionary(uniqueKeysWithValues: encabezado.enumerated().map { ($0.element, $0.offset < r.campos.count ? r.campos[$0.offset] : "") })
     }
 
+    /// el mismo archivo con una columna más al final del encabezado (las filas viejas la leen vacía)
+    func conColumna(_ c: String) throws -> CSV {
+        guard !encabezado.contains(c) else { return self }
+        var t = texto
+        t.insert(contentsOf: "," + c, at: t.firstIndex { $0 == "\n" || $0 == "\r\n" } ?? t.endIndex)
+        return try CSV(t)
+    }
+
     /// agrega una fila al final, sin tocar el resto del archivo
     func agregar(_ valores: [String: String]) -> String {
         var t = texto

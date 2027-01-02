@@ -89,6 +89,9 @@ final class Store: ObservableObject {
     @Published var cambiosVenta: [CambioVenta] = []
     /// lo que Santi acaba de contestar en el plan de venta, hasta que lleguen los datos
     @Published var respuestasPlan: [String: String] = [:]
+    /// lo público recién corregido (tarea, nota, problema de un pedido): se ve al instante, hasta que llegan los datos
+    @Published var marcas: [String: String] = [:] { didSet { marcasDesde = Date() } }
+    var marcasDesde = Date()
     /// la etapa que Santi acaba de elegir, hasta que lleguen los datos nuevos ("1"…"3" o "auto")
     @Published var etapaLocal: String?
     /// lo que se guardó desde este iPhone (para la pantalla de Sincronización): texto y fecha-hora de Bolivia

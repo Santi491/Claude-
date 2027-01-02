@@ -336,7 +336,7 @@ extension Store {
     func practicar(_ titulo: String, _ op: Op) -> Bool {
         switch op {
         case .venta(let v): practicaVentas += v.registros(hoy); practicaPriv.append(Pendiente(op: op, titulo: titulo, hoy: hoy, hora: hora, sello: ""))
-        case .persona, .negociacion, .ofertaDicha, .negociacionEstado, .ventaCliente, .entrega, .caja: practicaPriv.append(Pendiente(op: op, titulo: titulo, hoy: hoy, hora: hora, sello: ""))
+        case .persona, .negociacion, .ofertaDicha, .negociacionEstado, .ventaCliente, .entrega, .caja, .cuentas: practicaPriv.append(Pendiente(op: op, titulo: titulo, hoy: hoy, hora: hora, sello: ""))
         default: aviso = "No se guardó: estás en práctica. Sal de la guía para hacerlo de verdad."; return false
         }
         mostrar(Toast(texto: "Práctica: así se guardaría. No se subió nada.", tipo: .ok)); Guia.shared.practicaGuardada()

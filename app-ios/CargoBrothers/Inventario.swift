@@ -50,7 +50,7 @@ struct InventarioTab: View {
     var body: some View {
         Pantalla(titulo: "Inventario") {
             Secciones(tab: 2, nombres: ["Unidades", "Pedidos", "Garantías", "Proveedores"])
-            if store.seccion[2] == 1 { PedidosLista() } else if store.seccion[2] == 2 { GarantiasLista() } else if store.seccion[2] == 3 { ProveedoresLista() } else { UnidadesLista(mover: $mover) }
+            if store.seccion[2] == 1 { PedidosLista(); ComprasCanceladas() } else if store.seccion[2] == 2 { GarantiasLista() } else if store.seccion[2] == 3 { ProveedoresLista() } else { UnidadesLista(mover: $mover) }
         } barra: {
             Button { mover = true } label: { Image(systemName: "arrow.left.arrow.right.circle") }.accessibilityLabel("Anotar un movimiento")
         }
@@ -135,7 +135,7 @@ struct UnidadFicha: View {
     @State private var mover = false
     @State private var vender = false
 
-    struct Hito: Identifiable { var cuando: String; var titulo: String; var detalle: String; var icono: String; var color: Color; let id = UUID() }
+    struct Hito: Identifiable { var cuando: String; var titulo: String; var detalle: String; var icono: String; var color: Color; var mov = ""; let id = UUID() }
     func hitos(_ u: Unidad) -> [Hito] {
         var h = [Hito(cuando: u.pedido.fecha_compra, titulo: "Compra", detalle: "\(F.bs(u.costo)) · pedido \(u.pedido.id)", icono: "cart", color: Tema.ambar)]
         h += u.pedido.eventos.map { Hito(cuando: "\($0.fecha) \($0.hora)", titulo: $0.lugar, detalle: $0.evento, icono: "shippingbox", color: Tema.bronce) }
@@ -143,7 +143,7 @@ struct UnidadFicha: View {
             let t = ["recibida": "Recibida en \(m["a"] ?? "")", "traslado": "Sale de \(m["de"] ?? "") a \(m["a"] ?? "")", "falla": "Con falla", "reparada": "Ya está bien", "nota": "Nota"][m["tipo"] ?? ""] ?? (m["tipo"] ?? "")
             let costo = Accion.num(m["costo_bs"] ?? "")
             let d = [m["responsable"] ?? "", costo.map { F.bs($0) } ?? "", m["nota"] ?? ""].filter { !$0.isEmpty }.joined(separator: " · ")
-            return Hito(cuando: "\(m["fecha"] ?? "") \(m["hora"] ?? "")", titulo: t, detalle: d, icono: m["tipo"] == "falla" ? "exclamationmark.triangle" : "arrow.left.arrow.right", color: m["tipo"] == "falla" ? Tema.rojo : Tema.bronce)
+            return Hito(cuando: "\(m["fecha"] ?? "") \(m["hora"] ?? "")", titulo: t, detalle: d, icono: m["tipo"] == "falla" ? "exclamationmark.triangle" : "arrow.left.arrow.right", color: m["tipo"] == "falla" ? Tema.rojo : Tema.bronce, mov: m["id"] ?? "")
         }
         if let v = u.venta { h.append(Hito(cuando: v.fecha + " 99", titulo: v.estado == "vendida" ? "Vendida" : "Reservada", detalle: "\(F.bs(v.precio_bs)) por \(v.canal)", icono: "banknote", color: Tema.verde)) }
         return h.sorted { $0.cuando < $1.cuando }
@@ -171,6 +171,10 @@ struct UnidadFicha: View {
                             Button { mover = true } label: { Label("Anotar algo", systemImage: "square.and.pencil").frame(maxWidth: .infinity).padding(.vertical, 6) }.buttonStyle(.bordered).tint(Tema.bronce)
                         }
                     }
+                    if u.estado == .fallada { Button { store.anotarUnidad(u, "reparada") } label: { Label("Ya está bien", systemImage: "checkmark").frame(maxWidth: .infinity).padding(.vertical, 6) }.buttonStyle(.borderedProminent).tint(Tema.verde) }
+                    if u.estado == .camino, u.movs.last(where: { ["traslado", "recibida"].contains($0["tipo"] ?? "") })?["tipo"] == "traslado" {
+                        Button { store.anotarUnidad(u, "recibida") } label: { Label("Ya llegó", systemImage: "checkmark").frame(maxWidth: .infinity).padding(.vertical, 6) }.buttonStyle(.borderedProminent).tint(Tema.verde)
+                    }
                     if let v = u.venta {
                         NavigationLink { VentaDetalle(ref: v.id) } label: { Tarjeta { HStack { Label("Ver la venta", systemImage: "doc.text").font(.subheadline.weight(.semibold)); Spacer(); Image(systemName: "chevron.right").foregroundStyle(Tema.gris) } } }.buttonStyle(.plain)
                     }
@@ -183,8 +187,10 @@ struct UnidadFicha: View {
                                     HStack(alignment: .top) { Text(x.titulo).font(.subheadline.weight(.semibold)); Spacer(); Text(F.dia(x.cuando)).font(.caption).foregroundStyle(Tema.gris) }
                                     if !x.detalle.isEmpty { Text(x.detalle).font(.caption).foregroundStyle(Tema.gris) }
                                 }
+                                if !x.mov.isEmpty { MenuFila { Button("Quitar (fue un error)", role: .destructive) { store.quitar("movimientos.csv", x.mov, "un movimiento de \(codigo)") } } }
                             }.padding(.vertical, 2)
                         }
+                        if u.movs.contains(where: { (Accion.num($0["costo_bs"] ?? "") ?? 0) > 0 }) { Text("Si quitas un traslado que costó plata, anula también el gasto en Negocio → Ventas.").font(.caption).foregroundStyle(Tema.gris) }
                     }
                 }.padding(16)
                 .sheet(isPresented: $mover) { NavigationStack { MovidaForm(inicial: [codigo]) }.environmentObject(store).tint(Tema.bronce) }

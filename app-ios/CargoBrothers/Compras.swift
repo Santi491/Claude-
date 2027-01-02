@@ -578,6 +578,8 @@ struct Revision: Codable, Hashable {
     var pedidos: [String] = []
     var producto = "", vendedor = "", nota = ""
     var pedidas = 1, llegaron = 1
+    /// al corregir: el problema que se había anotado antes
+    var antes: String?
     var estado = "bien"          // bien | distinto | falla
     var incidencia: String? {
         var l: [String] = []
@@ -645,6 +647,7 @@ struct ProveedoresLista: View {
                         NavigationLink { CompraDetalle(c: c) } label: {
                             HStack { VStack(alignment: .leading, spacing: 1) { Text("\(c.unidades) × \(G.corto(c.producto)) · \(F.dia(c.fecha))").font(.subheadline); Text(estado(c, r)).font(.caption).foregroundStyle(r.map { $0["estado"] == "bien" && $0["pedidas"] == $0["llegaron"] } ?? true ? Tema.gris : Tema.rojo) }; Spacer(); Image(systemName: "chevron.right").font(.caption).foregroundStyle(Tema.gris) }.contentShape(Rectangle())
                         }.buttonStyle(.plain)
+                        if r != nil { Button("Corregir cómo llegó") { revisar = c }.font(.caption.weight(.semibold)) }
                     }
                 }
             }
@@ -678,6 +681,9 @@ struct RevisionForm: View {
         }
         .navigationTitle("¿Cómo llegó?").navigationBarTitleDisplayMode(.inline)
         .toolbar { BotonCerrar(); ToolbarItem(placement: .topBarTrailing) { Button("Guardar") { if store.guardar("cómo llegó: \(G.corto(c.producto))", .revision(r)) { cerrar() } } } }
-        .onAppear { if r.pedidos.isEmpty { r.pedidos = c.pedidos.map(\.id); r.producto = c.producto; r.pedidas = c.unidades; r.llegaron = c.unidades; r.vendedor = c.pedidos.first?.tienda ?? "" } }
+        .onAppear { if r.pedidos.isEmpty { r.pedidos = c.pedidos.map(\.id); r.producto = c.producto; r.pedidas = c.unidades; r.llegaron = c.unidades; r.vendedor = c.pedidos.first?.tienda ?? ""
+            if let a = store.privado?.proveedores?.last(where: { f in let ids = (f["pedidos"] ?? "").split(separator: " ").map(String.init); return c.pedidos.contains { ids.contains($0.id) } }) {
+                r.llegaron = Int(a["llegaron"] ?? "") ?? r.llegaron; r.estado = (a["estado"] ?? "").ifVacio("bien"); r.vendedor = (a["vendedor"] ?? "").ifVacio(r.vendedor); r.nota = a["nota"] ?? ""; r.antes = r.incidencia
+            } } }
     }
 }

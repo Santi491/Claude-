@@ -54,6 +54,8 @@ struct RecomendacionPlan: View {
                     Button { _ = store.guardar("recomendación: ahora no", .planDia(id: r.id, producto: p.producto, estado: "descartada")) } label: { Text("Ahora no").frame(maxWidth: .infinity) }
                         .buttonStyle(.bordered).tint(Tema.gris)
                 }
+                if !r.id.isEmpty && e == "aceptada" { Button { responder("hecha") } label: { Text("Ya lo hice").frame(maxWidth: .infinity) }.buttonStyle(.borderedProminent).tint(Tema.verde) }
+                if !r.id.isEmpty && ["aceptada", "descartada"].contains(e) && r.resultado.isEmpty { Button { cambiarIdea(e) } label: { Text("Cambié de idea").frame(maxWidth: .infinity) }.buttonStyle(.bordered).tint(Tema.gris) }
                 Button { preguntar = true } label: { Text("Preguntar").frame(maxWidth: .infinity) }.buttonStyle(.bordered).tint(Tema.bronce)
             }.font(.subheadline)
         }
@@ -62,6 +64,14 @@ struct RecomendacionPlan: View {
             Button("Cancelar", role: .cancel) { }
         } message: { Text("Marketplace edita el anuncio y el grupo de WhatsApp en la próxima ronda.") }
         .sheet(isPresented: $preguntar) { NavigationStack { PreguntarGerente(tema: "\(G.corto(p.producto)), día \(d.dia): «\(r.texto)»") }.environmentObject(store).tint(Tema.bronce).presentationDetents([.medium]) }
+    }
+    func responder(_ e: String) {
+        if store.guardar("recomendación: \(e)", .corregir(Correccion(archivo: "plan-venta.csv", privado: false, valor: r.id, cambios: ["estado": e, "decision": e == "propuesta" ? "" : store.sello], mensaje: "plan de venta \(e)", actividad: "plan de venta de \(p.producto): recomendación \(r.id) \(e)"))) { store.respuestasPlan[r.id] = e }
+    }
+    func cambiarIdea(_ e: String) {
+        responder(e == "aceptada" ? "descartada" : "propuesta")
+        // si ya la había aceptado, el equipo pudo empezar: se avisa
+        if e == "aceptada" { Task { _ = await store.escribir(a: "gerente", "Cambié de idea con el plan de venta de \(p.producto): no hagas «\(r.texto)». Si ya se hizo, dime y vemos.") } }
     }
     static func chip(_ e: String) -> (String, Color)? {
         switch e {

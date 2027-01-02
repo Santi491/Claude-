@@ -234,7 +234,7 @@ struct VentasSeccion: View {
         if store.datos != nil {
             let vs = store.ventas, deben = vs.filter { $0.falta > 0 }.sorted { fecha($0) < fecha($1) }
             let reservas = vs.filter { $0.estado == "reservada" }
-            let pagar = store.privado?.pendientes ?? [], hechos = store.privado?.hechos ?? []
+            let pagar = store.priv?.pendientes ?? [], hechos = store.priv?.hechos ?? []
             let mes = F.bo("yyyy-MM"), gastos = hechos.filter { ($0["pagado"] ?? "").hasPrefix(mes) }
             Tarjeta {
                 HStack {
@@ -256,13 +256,15 @@ struct VentasSeccion: View {
             }
             if let d = store.datos { Recorrido(d: d); CompararCompras(d: d); EstimadoReal(d: d) }
             if !hechos.isEmpty { Tarjeta(titulo: "Gastos y pagos hechos", icono: "creditcard") { ForEach(hechos.suffix(8).reversed(), id: \.self) { p in FilaPago(p: p) } } }
+            let anulados = (store.priv?.pagos ?? []).filter { $0["estado"] == "anulado" }
+            if !anulados.isEmpty { Tarjeta { DisclosureGroup("Pagos anulados (\(anulados.count))") { ForEach(anulados.suffix(10).reversed(), id: \.self) { p in FilaPago(p: p) } }.font(.subheadline).tint(Tema.gris) } }
         }
     }
     func suma(_ l: [Fila]) -> Double { l.reduce(0) { $0 + (Accion.num($1["monto_bs"] ?? "") ?? 0) } }
-    func fecha(_ v: VentaReg) -> String { (store.privado?.acuerdo(v.id)?["vence"] ?? "").ifVacio("9999" + v.fecha) }
+    func fecha(_ v: VentaReg) -> String { (store.priv?.acuerdo(v.id)?["vence"] ?? "").ifVacio("9999" + v.fecha) }
     func enlace<C: View>(_ v: VentaReg, @ViewBuilder _ c: () -> C) -> some View { NavigationLink { VentaDetalle(ref: v.id) } label: { c() }.buttonStyle(.plain) }
     func filaDeuda(_ v: VentaReg) -> some View {
-        let a = store.privado?.acuerdo(v.id), ven = a?["vence"] ?? ""
+        let a = store.priv?.acuerdo(v.id), ven = a?["vence"] ?? ""
         return HStack {
             VStack(alignment: .leading, spacing: 2) {
                 Text((a?["quien"] ?? "").ifVacio("\(Int(v.cantidad)) × \(G.corto(v.producto))")).font(.subheadline.weight(.semibold))
@@ -310,6 +312,7 @@ struct FilaPago: View {
     var p: Fila
     @EnvironmentObject var store: Store
     @State private var preguntar = false
+    @State private var cambiar = false
     var pendiente: Bool { p["estado"] == "pendiente" }
     var body: some View {
         let ven = p["vence"] ?? "", monto = Accion.num(p["monto_bs"] ?? "") ?? 0
@@ -329,11 +332,16 @@ struct FilaPago: View {
             let cuenta = p["cuenta"] == "sí", id = p["id"] ?? "", c = p["concepto"] ?? ""
             if pendiente {
                 Button("Ya lo pagué") { _ = store.guardar("pagado: \(c) \(F.bs(monto))", .pagoEstado(id: id, concepto: c, monto: monto, estado: "pagado", cuenta: cuenta)) }
+                Button("Cambiar el monto o la fecha") { cambiar = true }
                 Button("Ya no hay que pagarlo", role: .destructive) { _ = store.guardar("anulado: \(c)", .pagoEstado(id: id, concepto: c, monto: monto, estado: "anulado", cuenta: false)) }
+            } else if p["estado"] == "anulado" {
+                Button("Recuperarlo: tengo que pagarlo") { _ = store.guardar("por pagar: \(c)", .pagoEstado(id: id, concepto: c, monto: monto, estado: "pendiente", cuenta: false)) }
             } else {
+                Button("Todavía no lo pagué") { _ = store.guardar("vuelve a estar por pagar: \(c)", .pagoEstado(id: id, concepto: c, monto: monto, estado: "pendiente", cuenta: cuenta)) }
                 Button("Anularlo (fue un error)", role: .destructive) { _ = store.guardar("anulado: \(c) \(F.bs(monto))", .pagoEstado(id: id, concepto: c, monto: monto, estado: "anulado", cuenta: cuenta)) }
             }
-        } message: { Text(pendiente ? (p["cuenta"] == "sí" ? "Al marcarlo pagado se descuenta de la cuenta." : "No se descuenta de la cuenta: ya está en el costo del pedido.") : "Si se anula, la plata vuelve a la cuenta.") }
+        } message: { Text(pendiente ? (p["cuenta"] == "sí" ? "Al marcarlo pagado se descuenta de la cuenta." : "No se descuenta de la cuenta: ya está en el costo del pedido.") : p["estado"] == "anulado" ? "Está anulado: no cuenta." : p["cuenta"] == "sí" ? "Con cualquiera de las dos, la plata vuelve a la cuenta." : "No cambia la cuenta: ya está en el costo del pedido.") }
+        .sheet(isPresented: $cambiar) { NavigationStack { PagoCorregir(p: p) }.environmentObject(store).tint(Tema.bronce).presentationDetents([.medium, .large]) }
     }
 }
 
@@ -347,8 +355,8 @@ struct VentaDetalle: View {
     var body: some View {
         ScrollGuiado {
             if let v = store.ventas.first(where: { $0.id == ref }) {
-                let a = store.privado?.acuerdo(ref), us = store.unidades.filter { $0.venta?.id == ref }
-                let cobros = (store.privado?.cobros ?? []).filter { $0["venta"] == ref }
+                let a = store.priv?.acuerdo(ref), us = store.unidades.filter { $0.venta?.id == ref }
+                let cobros = (store.priv?.cobros ?? []).filter { $0["venta"] == ref }
                 VStack(alignment: .leading, spacing: 14) {
                     Color.clear.frame(height: 1).objetivo("venta-detalle").padding(.bottom, -15)
                     Tarjeta {
@@ -384,7 +392,8 @@ struct VentaDetalle: View {
                         Tarjeta(titulo: "Cobros", icono: "list.bullet") {
                             ForEach(cobros.reversed(), id: \.self) { c in
                                 HStack { VStack(alignment: .leading, spacing: 1) { Text(c["medio"] ?? "").font(.subheadline); Text("\(F.dia(c["fecha"] ?? "")) \(c["hora"] ?? "")\((c["nota"] ?? "").isEmpty ? "" : " · " + c["nota"]!)").font(.caption).foregroundStyle(Tema.gris) }
-                                    Spacer(); Text(F.bs(Accion.num(c["monto_bs"] ?? ""))).font(.subheadline.monospacedDigit()).foregroundStyle(Tema.verde) }
+                                    Spacer(); Text(F.bs(Accion.num(c["monto_bs"] ?? ""))).font(.subheadline.monospacedDigit()).foregroundStyle(Tema.verde)
+                                    MenuFila { Button("Anular este cobro", role: .destructive) { _ = store.guardar("cobro anulado: \(F.bs(Accion.num(c["monto_bs"] ?? "")))", .cobroAnular(id: c["id"] ?? "", ref: ref, producto: v.producto, monto: Accion.num(c["monto_bs"] ?? "") ?? 0)) } } }
                             }
                         }
                     }
@@ -393,19 +402,31 @@ struct VentaDetalle: View {
                     TarjetaEntrega(v: v).objetivo("venta-entrega")
                     TarjetaGarantia(v: v)
                     TarjetaEvidencias(ref: "venta:\(ref)").objetivo("venta-fotos")
-                    if v.estado == "vendida" { Button("La devolvió", role: .destructive) { pregunta = "devuelta" }.font(.subheadline).frame(maxWidth: .infinity) }
+                    Tarjeta(titulo: "Corregir esta venta", icono: "pencil") {
+                        Button("Corregir precio, comisión, canal, ciudad o día") { hoja = "corregir" }
+                        if v.falta > 0 && v.total - v.falta > 0 { Button("Le perdoné lo que faltaba") { pregunta = "perdonar" } }
+                        if v.estado == "vendida" { Button("La devolvió", role: .destructive) { pregunta = "devuelta" }; Button("No se vendió (la anoté por error)", role: .destructive) { pregunta = "error" } }
+                        if v.estado == "devuelta" || v.estado == "cancelada" {
+                            if store.sePuedeReponer(v) { Button("Me equivoqué: sí se vendió") { cambiar(v, "vendida", nil) }; if v.estado == "cancelada" { Button("Sigue reservada") { cambiar(v, "reservada", nil) } } }
+                            else { Text("No se puede volver a poner: esa unidad ya salió en otra venta.").font(.caption).foregroundStyle(Tema.gris) }
+                        }
+                    }.font(.subheadline).tint(Tema.bronce)
                 }.padding(16)
                 .sheet(item: Binding(get: { hoja.map { HojaV(id: $0) } }, set: { hoja = $0?.id })) { h in
-                    NavigationStack { if h.id == "cobro" { CobroForm(v: v) } else { AcuerdoForm(v: v, quien: a?["quien"] ?? "", vence: a?["vence"] ?? "") } }
+                    NavigationStack { if h.id == "cobro" { CobroForm(v: v) } else if h.id == "corregir" { VentaCorregir(v: v) } else { AcuerdoForm(v: v, quien: a?["quien"] ?? "", vence: a?["vence"] ?? "") } }
                         .environmentObject(store).tint(Tema.bronce).presentationDetents([.medium, .large])
                 }
-                .alert(pregunta == "vendida" ? "¿Te pagó todo?" : pregunta == "cancelada" ? "¿La reserva se cayó?" : "¿La devolvió?", isPresented: Binding(get: { pregunta != nil }, set: { if !$0 { pregunta = nil } })) {
+                .alert(pregunta == "vendida" ? "¿Te pagó todo?" : pregunta == "cancelada" ? "¿La reserva se cayó?" : pregunta == "perdonar" ? "¿Perdonar \(F.bs(v.falta))?" : pregunta == "error" ? "¿Nunca se vendió?" : "¿La devolvió?", isPresented: Binding(get: { pregunta != nil }, set: { if !$0 { pregunta = nil } })) {
                     if pregunta == "vendida" {
                         Button("Sí, pagó \(F.bs(v.total))") { cambiar(v, "vendida", v.total) }
                         Button("Todavía debe") { cambiar(v, "vendida", 0) }
+                    } else if pregunta == "perdonar" {
+                        Button("Sí, queda pagada") { _ = store.guardar("venta cerrada en \(F.bs(v.total - v.falta))", .ventaEditar(ref: ref, producto: v.producto, cambios: ["precio_bs": Accion.n(((v.total - v.falta) / max(v.cantidad, 1) * 100).rounded() / 100)])) }
+                    } else if pregunta == "error" {
+                        Button("Sí, quitar la venta", role: .destructive) { cambiar(v, "cancelada", nil) }
                     } else { Button(pregunta == "cancelada" ? "Sí, liberar la unidad" : "Sí, vuelve al stock", role: .destructive) { [p = pregunta] in cambiar(v, p ?? "", nil) } }
                     Button("Volver", role: .cancel) { }
-                } message: { Text(pregunta == "vendida" ? "Si te pagó una parte, elige «Todavía debe» y después anota el cobro." : pregunta == "devuelta" ? "La venta deja de contar, la plata sale de la cuenta y la unidad vuelve a estar disponible." : "La unidad vuelve a estar disponible.") }
+                } message: { Text(pregunta == "vendida" ? "Si te pagó una parte, elige «Todavía debe» y después anota el cobro." : pregunta == "perdonar" ? "El precio de la venta baja a lo que ya te pagó, y tu ganancia también." : pregunta == "devuelta" || pregunta == "error" ? "La venta deja de contar, la plata sale de la cuenta y la unidad vuelve a estar disponible." : "La unidad vuelve a estar disponible.") }
             } else { Vacio(titulo: "No encontré esa venta", texto: "Puede que los datos todavía no se hayan actualizado.", icono: "banknote") }
         }
         .background(Tema.fondo).navigationTitle("Venta").navigationBarTitleDisplayMode(.inline)

@@ -34,7 +34,8 @@ struct Privado: Codable {
         async let u = try? GitHub.leer("copia-publica/ultima.txt", en: .privado)
         let t = try await withThrowingTaskGroup(of: (String, [Fila]).self) { g in
             for a in archivos { g.addTask { (a, try filas(try await GitHub.leer(a, en: .privado).0)) } }
-            return try await g.reduce(into: [String: [Fila]]()) { $0[$1.0] = $1.1 }
+            // lo que se quitó queda en el archivo, marcado, pero no se muestra ni cuenta
+            return try await g.reduce(into: [String: [Fila]]()) { $0[$1.0] = $1.1.filter { $0["estado"] != Correccion.quitada } }
         }
         var x = Privado()
         x.movimientos = t["movimientos.csv"] ?? []; x.cobros = t["cobros.csv"] ?? []; x.porCobrar = t["por-cobrar.csv"] ?? []; x.pagos = t["pagos.csv"] ?? []
@@ -192,11 +193,33 @@ struct CambioVenta: Hashable {
     var cobrado: Double?
     var estado: String?
     var cuando = Date()
+    /// true = lo cobrado queda exactamente así (al anular un cobro baja)
+    var exacto = false
+    /// columnas corregidas de la venta
+    var editar: [String: String]?
     func aplicar(_ v: VentaReg) -> VentaReg {
         var x = v
         if let estado { x.estado = estado }
-        if let cobrado { x.cobrado_bs = max(x.cobrado_bs ?? x.total, cobrado) }
+        if let cobrado { x.cobrado_bs = exacto ? cobrado : max(x.cobrado_bs ?? x.total, cobrado) }
+        if let editar {
+            let cob = CambioVenta.cobradoTras(total: x.total, cobrado: x.cobrado_bs ?? x.total, precio: editar["precio_bs"].flatMap(Accion.num), cantidad: x.cantidad, nuevo: editar["cobrado_bs"].flatMap(Accion.num))
+            if let p = editar["precio_bs"].flatMap(Accion.num) { x.precio_bs = p }
+            if let c = editar["comision_bs"].flatMap(Accion.num) { x.comision_bs = c }
+            if let c = editar["canal"] { x.canal = c }
+            if let c = editar["ciudad"] { x.ciudad = c }
+            if let f = editar["fecha"] { x.fecha = f }
+            x.cobrado_bs = cob
+        }
         return x
+    }
+}
+
+extension CambioVenta {
+    /// al cambiar el precio: si ya estaba pagada, sigue pagada; si debía, lo que pagó queda igual (nunca más que el total)
+    static func cobradoTras(total: Double, cobrado: Double, precio: Double?, cantidad: Double, nuevo: Double?) -> Double {
+        let t = (precio.map { $0 * max(cantidad, 1) }) ?? total
+        if let nuevo { return min(nuevo, t) }
+        return cobrado >= total - 0.01 ? t : min(cobrado, t)
     }
 }
 
@@ -210,6 +233,7 @@ extension Store {
     }
     /// lo que ya vino en los datos deja de ser local (o a los 15 minutos, si los datos dicen otra cosa)
     func limpiarLocales(_ d: Datos) {
+        if cola.isEmpty, Date().timeIntervalSince(marcasDesde) > 300 { marcas = [:] }
         let porRef = Dictionary((d.ventas ?? []).map { ($0.id, $0) }, uniquingKeysWith: { a, _ in a })
         ventasLocales.removeAll { porRef[$0.id] != nil }
         cambiosVenta.removeAll { c in
@@ -217,7 +241,7 @@ extension Store {
             return Date().timeIntervalSince(c.cuando) > 900 && enLinea && !cola.contains { $0.id == c.id }
         }
     }
-    var unidades: [Unidad] { datos.map { Unidades.armar($0, privado, ventas: ventas) } ?? [] }
+    var unidades: [Unidad] { datos.map { Unidades.armar($0, priv, ventas: ventas) } ?? [] }
 }
 
 // =====================================================================

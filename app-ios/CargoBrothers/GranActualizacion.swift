@@ -21,6 +21,7 @@ struct Parada: Identifiable {
     static let todas: [Parada] = [
         .init(tab: 0, seccion: nil, ancla: "semaforo", icono: "heart.text.square", titulo: "El semáforo", texto: "La salud del negocio en un número del 0 al 100. Tócalo para ver por qué."),
         .init(tab: 0, seccion: nil, ancla: "plan", icono: "flag.checkered", titulo: "Plan de venta", texto: "Un espacio por día hasta vender. Cada noche el Gerente te deja una recomendación y tú contestas acá."),
+        .init(tab: 0, seccion: nil, ancla: "abierto", icono: "tray.full", titulo: "Lo que tienes abierto", texto: "Todo lo que falta cobrar, pagar, entregar, devolver o resolver, con su botón para cerrarlo."),
         .init(tab: 1, seccion: 0, ancla: "lugares", icono: "mappin.and.ellipse", titulo: "¿Dónde está tu plata?", texto: "En qué banco o billetera está cada boliviano, para que no se te olvide."),
         .init(tab: 1, seccion: 0, ancla: "meta", icono: "target", titulo: "Tu meta del mes", texto: "Pon cuánto quieres ganar y te dice cuántas unidades te faltan. Abajo están «Cuadrar la caja» y «Cierre del mes»."),
         .init(tab: 1, seccion: 0, ancla: "caja", icono: "calendar.badge.clock", titulo: "La caja que viene", texto: "Cuánta plata vas a tener en 7, 15 y 30 días, contando lo que te deben y lo que debes."),

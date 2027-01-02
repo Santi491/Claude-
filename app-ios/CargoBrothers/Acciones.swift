@@ -112,6 +112,10 @@ struct Pago: Codable, Hashable {
     var concepto = "Transporte"
     var aQuien = "", monto = "", vence = "", nota = ""
     var pagado = true
+    func fila(_ hoy: String, _ hora: String) -> Fila {
+        ["id": id, "fecha": hoy, "hora": hora, "tipo": pagado ? "gasto" : "por pagar", "concepto": concepto, "a_quien": aQuien, "monto_bs": Accion.n(Accion.num(monto) ?? 0), "vence": vence,
+         "estado": pagado ? "pagado" : "pendiente", "pagado": pagado ? hoy : "", "cuenta": cuenta ? "sí" : "no", "nota": nota]
+    }
     /// se descuenta de la cuenta del negocio (no, si ya está dentro del costo de un pedido)
     var cuenta = true
     static let conceptos = ["Transporte", "Publicidad", "Plan de Claude", "Courier de un pedido", "Compra de producto", "Herramientas", "Otro"]
@@ -295,18 +299,25 @@ extension Store {
             return csv.agregar(["fecha": hoy, "hora": hora, "venta": ref, "quien": quien, "vence": vence, "nota": nota])
         }
     }
+    /// si ese pago está hoy descontado de la cuenta (se puede pagar, anular y volver a pagar)
+    static func descontado(_ t: String, _ id: String) -> Bool { t.components(separatedBy: "#\(id) pagado").count > t.components(separatedBy: "#\(id) anulado").count }
     /// baja la cuenta del negocio (capital.csv es público: solo el concepto, nunca a quién)
     func moverCuenta(id: String, monto: Double, concepto: String, _ hoy: String, _ hora: String) async throws {
         try await GitHub.modificar("capital.csv", mensaje: "App: gasto (\(concepto))") { t in
-            t.contains("#\(id) pagado") ? t : try CSV(t).agregar(["fecha": hoy, "hora": hora, "tipo": "gasto", "monto_bs": Accion.n(monto), "nota": "\(concepto) #\(id) pagado"])
+            Self.descontado(t, id) ? t : try CSV(t).agregar(["fecha": hoy, "hora": hora, "tipo": "gasto", "monto_bs": Accion.n(monto), "nota": "\(concepto) #\(id) pagado"])
         }
     }
     func devolverCuenta(id: String, monto: Double, concepto: String, _ hoy: String, _ hora: String) async throws {
         try await GitHub.modificar("capital.csv", mensaje: "App: gasto anulado (\(concepto))") { t in
-            guard t.contains("#\(id) pagado"), !t.contains("#\(id) anulado") else { return t }
+            guard Self.descontado(t, id) else { return t }
             return try CSV(t).agregar(["fecha": hoy, "hora": hora, "tipo": "gasto", "monto_bs": Accion.n(-monto), "nota": "\(concepto) #\(id) anulado"])
         }
     }
+
+    static let ordenEtapas = ["comprado", "enviado", "en bodega del courier", "en camino a Santa Cruz", "en camino a Cochabamba", "en Cochabamba", "entregado"]
+    static let avisos = ["en camino a Cochabamba": "Llegó a Santa Cruz (aviso de Santi en la app); sigue a Cochabamba",
+                         "en Cochabamba": "Llegó a Cochabamba (aviso de Santi en la app)", "entregado": "Santi lo recogió (aviso en la app)"]
+    static func sinIncidencia(_ t: String, _ quitar: String?) -> String { t.components(separatedBy: "; ").filter { !$0.isEmpty && $0 != quitar }.joined(separator: "; ") }
 
     // ---------- lo que de verdad se escribe en GitHub (lo corre la cola, con la fecha y hora de cuando Santi lo hizo) ----------
     func ejecutar(_ op: Op, hoy: String, hora: String, sello: String) async throws {
@@ -400,9 +411,7 @@ extension Store {
         case .pago(let p):
             let monto = Accion.num(p.monto) ?? 0
             try await GitHub.modificar("pagos.csv", en: .privado, mensaje: "App: \(p.pagado ? "gasto" : "por pagar") \(p.concepto)") { t in
-                try Self.agregarUna(t, ["id": p.id, "fecha": hoy, "hora": hora, "tipo": p.pagado ? "gasto" : "por pagar", "concepto": p.concepto, "a_quien": p.aQuien,
-                                        "monto_bs": Accion.n(monto), "vence": p.vence, "estado": p.pagado ? "pagado" : "pendiente", "pagado": p.pagado ? hoy : "",
-                                        "cuenta": p.cuenta ? "sí" : "no", "nota": p.nota])
+                try Self.agregarUna(t, p.fila(hoy, hora))
             }
             if p.pagado && p.cuenta { try await moverCuenta(id: p.id, monto: monto, concepto: p.concepto, hoy, hora) }
         case .pagoEstado(let id, let concepto, let monto, let estado, let cuenta):
@@ -411,14 +420,14 @@ extension Store {
                 let (n, k) = try CSV(t).cambiar(donde: { _, d in d["id"] == id }) { d in
                     antes = d["estado"] ?? ""
                     d["estado"] = estado
-                    if estado == "pagado" { d["pagado"] = hoy } else if antes == "pagado" { d["nota"] = (d["nota"] ?? "") + " Anulado el \(F.dia(hoy))." }
+                    if estado == "pagado" { d["pagado"] = hoy } else if estado == "pendiente" { d["pagado"] = "" } else if antes == "pagado" { d["nota"] = (d["nota"] ?? "") + " Anulado el \(F.dia(hoy))." }
                 }
                 guard k > 0 else { throw GitHubError.datos("no encontré ese pago") }
                 return n
             }
             if cuenta && estado == "pagado" { try await moverCuenta(id: id, monto: monto, concepto: concepto, hoy, hora) }
             // anular algo que ya se había descontado: la plata vuelve a la cuenta (no se borra la fila)
-            if cuenta && estado == "anulado" { try await devolverCuenta(id: id, monto: monto, concepto: concepto, hoy, hora) }
+            if cuenta && (estado == "anulado" || estado == "pendiente") { try await devolverCuenta(id: id, monto: monto, concepto: concepto, hoy, hora) }
         case .movida(let m):
             let costo = Accion.num(m.costo) ?? 0
             try await GitHub.modificar("movimientos.csv", en: .privado, mensaje: "App: \(m.tipo) \(m.unidades.joined(separator: " "))") { t in
@@ -467,13 +476,19 @@ extension Store {
             if let i = r.incidencia, let p = r.pedidos.first {
                 try await GitHub.modificar("pedidos.csv", mensaje: "App: incidencia en \(p)") { t in
                     let (n, k) = try CSV(t).cambiar(donde: { _, d in d["id"] == p }) { d in
-                        let antes = d["incidencia"] ?? ""
+                        let antes = Self.sinIncidencia(d["incidencia"] ?? "", r.antes)
+                        d["incidencia"] = antes
                         if !antes.contains(i) { d["incidencia"] = antes.isEmpty ? i : "\(antes); \(i)" }
                     }
                     guard k > 0 else { throw GitHubError.datos("no encontré el pedido \(p)") }
                     return n
                 }
                 try await actividad("revisó cómo llegó \(r.producto) (\(p)): \(i)", hoy, hora)
+            } else if let a = r.antes, let p = r.pedidos.first {   // se corrigió: llegó todo bien
+                try await GitHub.modificar("pedidos.csv", mensaje: "App: corrige cómo llegó \(p)") { t in
+                    try CSV(t).cambiar(donde: { _, d in d["id"] == p && (d["incidencia"] ?? "").contains(a) }) { d in d["incidencia"] = Self.sinIncidencia(d["incidencia"] ?? "", a) }.0
+                }
+                try await actividad("corrigió cómo llegó \(r.producto) (\(p)): todo bien", hoy, hora)
             }
         // entrega 4: todo esto va solo al repositorio privado y no deja nota en la actividad pública
         case .persona(let p): try await anotarPersona(p, hoy, hora)
@@ -493,21 +508,70 @@ extension Store {
             try await anotarPrivado("evidencias.csv", "evidencia", [e.fila(hoy, hora)])
         case .evidenciaQuitar(let id):
             try await GitHub.modificar("evidencias.csv", en: .privado, mensaje: "App: evidencia quitada") { t in try CSV(t).cambiar(donde: { _, d in d["id"] == id }) { d in d["estado"] = "quitada" }.0 }
+        case .corregir(let c):
+            try await GitHub.modificar(c.archivo, en: c.privado ? .privado : .publico, mensaje: "App: \(c.mensaje)") { t in try c.en(t) }
+            if !c.actividad.isEmpty { try await actividad(c.actividad, hoy, hora) }
+        case .cobroAnular(let id, let ref, let producto, let monto):
+            try await GitHub.modificar("ventas.csv", mensaje: "App: cobro anulado") { t in
+                let (n, k) = try CSV(t).cambiar(donde: { i, d in Self.esVenta(i, d, ref) }) { d in
+                    guard !(d["notas"] ?? "").contains("#\(id) anulado") else { return }
+                    let total = (Accion.num(d["precio_bs"] ?? "") ?? 0) * (Accion.num(d["cantidad"] ?? "") ?? 1)
+                    d["cobrado_bs"] = Accion.n(max(0, (Accion.num(d["cobrado_bs"] ?? "") ?? total) - monto))
+                    d["notas"] = (d["notas"] ?? "") + " Cobro de Bs \(Accion.n(monto)) #\(id) anulado el \(F.dia(hoy))"
+                }
+                guard k > 0 else { throw GitHubError.datos("no encontré esa venta") }
+                return n
+            }
+            let q = Correccion(archivo: "cobros.csv", valor: id, cambios: ["estado": Correccion.quitada], mensaje: "cobro anulado")
+            try await GitHub.modificar("cobros.csv", en: .privado, mensaje: "App: cobro anulado") { t in try q.en(t) }
+            try await actividad("anuló un cobro de Bs \(Accion.n(monto)) de una venta de \(producto)", hoy, hora)
+        case .ventaEditar(let ref, let producto, let cambios):
+            try await GitHub.modificar("ventas.csv", mensaje: "App: venta corregida") { t in
+                let (n, k) = try CSV(t).cambiar(donde: { i, d in Self.esVenta(i, d, ref) }) { d in
+                    let dif = cambios.filter { (d[$0.key] ?? "") != $0.value && (Accion.num(d[$0.key] ?? "") == nil || Accion.num(d[$0.key] ?? "") != Accion.num($0.value)) }
+                    guard !dif.isEmpty else { return }   // ya estaba (reintento)
+                    let cant = Accion.num(d["cantidad"] ?? "") ?? 1, total = (Accion.num(d["precio_bs"] ?? "") ?? 0) * cant
+                    let cob = CambioVenta.cobradoTras(total: total, cobrado: Accion.num(d["cobrado_bs"] ?? "") ?? total, precio: cambios["precio_bs"].flatMap(Accion.num), cantidad: cant, nuevo: cambios["cobrado_bs"].flatMap(Accion.num))
+                    d["notas"] = (d["notas"] ?? "") + " Corregida el \(F.dia(hoy)): " + dif.keys.sorted().map { "\($0.replacingOccurrences(of: "_bs", with: "")) \((d[$0] ?? "").ifVacio("vacío")) → \(cambios[$0] ?? "")" }.joined(separator: ", ") + "."
+                    d.merge(cambios) { $1 }
+                    if d["estado"] != "reservada" { d["cobrado_bs"] = Accion.n((cob * 100).rounded() / 100) }
+                }
+                guard k > 0 else { throw GitHubError.datos("no encontré esa venta") }
+                return n
+            }
+            try await actividad("corrigió una venta de \(producto)", hoy, hora)
+        case .pausa(let ids, let producto, let abrir):
+            try await GitHub.modificar("pausas.csv", mensaje: "App: \(abrir ? "pausa" : "fin de la pausa")") { t in
+                let csv = try CSV(t)
+                if !abrir { return csv.cambiar(donde: { _, d in ids.contains(d["pedido_id"] ?? "") && (d["hasta"] ?? "").isEmpty }) { d in d["hasta"] = hoy }.0 }
+                let ya = Set(csv.registros.map { csv.dic($0) }.filter { ($0["hasta"] ?? "").isEmpty }.compactMap { $0["pedido_id"] })
+                return try ids.filter { !ya.contains($0) }.reduce(t) { try CSV($0).agregar(["pedido_id": $1, "desde": hoy, "hasta": "", "motivo": "Santi lo puso en pausa desde la app"]) }
+            }
+            try await actividad(abrir ? "puso en pausa \(producto): el paquete espera" : "terminó la pausa de \(producto): sigue su camino", hoy, hora)
         case .meta(let m):
             try await GitHub.modificar("metas.csv", en: .privado, mensaje: "App: meta del mes") { t in try CSV(t).agregar(["fecha": hoy, "hora": hora, "meta_bs": Accion.n(m)]) }
         case .etapa(let ids, let archivo, let producto, let etapa):
-            let evento: String = ["en camino a Cochabamba": "Llegó a Santa Cruz (aviso de Santi en la app); sigue a Cochabamba",
-                                  "en Cochabamba": "Llegó a Cochabamba (aviso de Santi en la app)",
-                                  "entregado": "Santi lo recogió (aviso en la app)"][etapa] ?? "Etapa: \(etapa) (aviso de Santi en la app)"
+            let evento: String = Self.avisos[etapa] ?? "Etapa: \(etapa) (aviso de Santi en la app)"
+            var atras = false   // se había avisado de más: vuelve a una etapa anterior
             try await GitHub.modificar(archivo, mensaje: "App: \(ids.joined(separator: ", ")) \(etapa)") { t in
                 let (nuevo, n) = try CSV(t).cambiar(donde: { _, d in ids.contains(d["id"] ?? "") }) { d in
+                    if let a = Self.ordenEtapas.firstIndex(of: d["estado"] ?? ""), let b = Self.ordenEtapas.firstIndex(of: etapa), b < a { atras = true }
                     d["estado"] = etapa; d["actualizado"] = "\(hoy) \(hora)"
                     d["notas"] = (d["notas"] ?? "") + " \(sello.replacingOccurrences(of: "App ", with: "")) Santi avisó desde la app: \(etapa)."
                 }
                 guard n > 0 else { throw GitHubError.datos("no encontré el pedido en \(archivo)") }
                 return nuevo
             }
-            if let (lugar, lat, lon) = Store.ciudades[etapa] {
+            if atras {
+                // los avisos de más quedan en el archivo, marcados: dejan de contar en el mapa y en los días de viaje
+                let n = Self.ordenEtapas.firstIndex(of: etapa) ?? 0
+                try await GitHub.modificar("seguimiento.csv", mensaje: "App: corrige la etapa") { t in
+                    try CSV(t).cambiar(donde: { _, d in
+                        ids.contains(d["id"] ?? "") && (d["fuente"] ?? "").hasPrefix("Santi (app)") && !(d["evento"] ?? "").hasPrefix("Anulado")
+                            && Self.ordenEtapas.enumerated().contains { $0.offset > n && Self.avisos[$0.element] == d["evento"] }
+                    }) { d in d["evento"] = "Anulado: " + (d["evento"] ?? "") }.0
+                }
+            } else if let (lugar, lat, lon) = Store.ciudades[etapa] {
                 try await GitHub.modificar("seguimiento.csv", mensaje: "App: seguimiento \(etapa)") { t in
                     var csv = try CSV(t)
                     for id in ids {
