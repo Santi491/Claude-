@@ -172,7 +172,7 @@ final class Red {
 
 /// la confirmación de abajo: corta, con "Deshacer" y una barrita que se vacía en 5 segundos
 struct ToastVista: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     let t: Toast
     @State private var resta: CGFloat = 1
     var body: some View {
@@ -225,7 +225,7 @@ enum Destino: Identifiable, Hashable {
 /// la hoja que se abre encima de la pestaña: el pedido, el producto o el chat del aviso
 struct HojaDestino: View {
     let destino: Destino
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) private var cerrar
     var body: some View {
         NavigationStack {

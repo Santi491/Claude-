@@ -4,7 +4,7 @@ import Charts
 /// Para fijar el precio de venta en un par de minutos: costo real, lo que sugiere el Analista, la competencia y
 /// cuánto queda a cada precio. "Fijar precio" le encarga a Marketplace publicar (con las fotos de Santi de la PC).
 struct PrepararVentaView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var producto = ""
     @State private var precio = ""
@@ -34,13 +34,13 @@ struct PrepararVentaView: View {
                     ForEach(store.datos?.finanzas_productos ?? []) { Text($0.producto).tag($0.producto) }
                     ForEach((store.datos?.vigilar ?? []).filter { v in !(store.datos?.finanzas_productos ?? []).contains { $0.producto == v.producto } }) { Text($0.producto).tag($0.producto) }
                 }
-                if let c = costo { fila("Nuestro costo por unidad", F.bs(c)) }
+                if let c = costo { fila("Nuestro costo por unidad", Tapa.bs(c)) }
                 if unidades > 0 { fila("Unidades para vender", "\(unidades)") }
             }
             if let a = ana {
                 Section("Lo que dice el Analista") {
-                    fila("Precio sugerido", F.bs(a.sugerido_bs))
-                    fila("Mejor precio en Cochabamba", F.bs(a.local_bs))
+                    fila("Precio sugerido", Tapa.bs(a.sugerido_bs))
+                    fila("Mejor precio en Cochabamba", Tapa.bs(a.local_bs))
                     Text(a.por_que).font(.footnote).foregroundStyle(Tema.gris)
                 }
             }
@@ -56,7 +56,7 @@ struct PrepararVentaView: View {
                             Text("\(F.dia(l.fecha)) · \(l.estado.replacingOccurrences(of: "no cuenta: ", with: ""))").font(.caption2).foregroundStyle(Tema.gris).lineLimit(1)
                         }
                         Spacer()
-                        Text(F.bs(l.bs)).monospacedDigit().foregroundStyle(l.cuenta ? Tema.texto : Tema.gris)
+                        Text(Tapa.bs(l.bs)).monospacedDigit().foregroundStyle(l.cuenta ? Tema.texto : Tema.gris)
                     }
                 }
             }
@@ -67,15 +67,15 @@ struct PrepararVentaView: View {
                             .foregroundStyle((p - c) / p >= 0.15 ? Tema.verde : (p - c) / p >= 0.05 ? Tema.ambar : Tema.rojo)
                     }
                     .chartXAxis { AxisMarks(values: .automatic(desiredCount: 5)) }
-                    .tocable(numeros: precios) { p in Lectura(F.bs(p), [("margen", F.pct((p - c) / p * 100), (p - c) / p >= 0.15 ? Tema.verde : Tema.ambar), ("ganas c/u", F.bs(p - c), Tema.verde), ("total", F.bs((p - c) * Double(max(unidades, 1))), Tema.bronce)]) }
+                    .tocable(numeros: precios) { p in Lectura(Tapa.bs(p), [("margen", Tapa.pct((p - c) / p * 100), (p - c) / p >= 0.15 ? Tema.verde : Tema.ambar), ("ganas c/u", Tapa.bs(p - c), Tema.verde), ("total", Tapa.bs((p - c) * Double(max(unidades, 1))), Tema.bronce)]) }
                     .frame(height: 150)
                     ForEach(precios.prefix(10), id: \.self) { p in
                         Button { precio = Accion.n(p) } label: {
                             HStack {
-                                Text(F.bs(p)).monospacedDigit()
+                                Text(Tapa.bs(p)).monospacedDigit()
                                 Spacer()
-                                Text(F.pct((p - c) / p * 100)).monospacedDigit().foregroundStyle((p - c) / p >= 0.15 ? Tema.verde : Tema.ambar)
-                                Text("\(F.bs(p - c)) c/u · \(F.bs((p - c) * Double(max(unidades, 1)))) total").font(.caption).foregroundStyle(Tema.gris).monospacedDigit()
+                                Text(Tapa.pct((p - c) / p * 100)).monospacedDigit().foregroundStyle((p - c) / p >= 0.15 ? Tema.verde : Tema.ambar)
+                                Text("\(Tapa.bs(p - c)) c/u · \(Tapa.bs((p - c) * Double(max(unidades, 1)))) total").font(.caption).foregroundStyle(Tema.gris).monospacedDigit()
                             }
                         }.tint(Tema.texto)
                     }

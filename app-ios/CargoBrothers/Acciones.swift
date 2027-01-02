@@ -143,7 +143,7 @@ enum Accion {
 }
 
 extension Store {
-    var hayClave: Bool { GitHub.pruebas != nil || Llavero.token?.isEmpty == false }
+    var hayClave: Bool { _ = pulso; return GitHub.pruebas != nil || Llavero.token?.isEmpty == false }
     var sello: String { "App \(F.bo("dd/MM HH:mm"))" }
     var hoy: String { F.bo("yyyy-MM-dd") }
     var hora: String { F.bo("HH:mm") }

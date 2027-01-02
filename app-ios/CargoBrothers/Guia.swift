@@ -124,7 +124,7 @@ extension View {
 /// un ScrollView que baja solo hasta lo que la guía señala
 struct ScrollGuiado<C: View>: View {
     @ViewBuilder var c: C
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View { ScrollViewReader { px in ScrollView { c }.sigueElPaseo(px, store) } }
 }
 
@@ -162,7 +162,7 @@ struct ScrollGuiado<C: View>: View {
         if store.vistaAntes == nil { store.vistaAntes = UserDefaults.standard.string(forKey: "clientes_vista") ?? "tiendas" }
         UserDefaults.standard.set("tiendas", forKey: "clientes_vista")
         store.pestana = 0; store.seccion = k == 2 ? [1: 1] : [:]
-        n = 0; leccion = k
+        n = 0; leccion = k; store.pulso += 1
         mostrarVentana(); arrancar()
     }
     /// sale de la práctica: cierra lo que esté abierto ANTES de volver a guardar de verdad
@@ -171,7 +171,7 @@ struct ScrollGuiado<C: View>: View {
         limpiarPantalla()
         if let v = store.vistaAntes { UserDefaults.standard.set(v, forKey: "clientes_vista"); store.vistaAntes = nil }
         store.seccion = [:]; store.pestana = 0
-        leccion = nil; n = 0
+        leccion = nil; n = 0; store.pulso += 1
         ventana?.isHidden = true; ventana = nil
     }
     private func limpiarPantalla() {
@@ -317,7 +317,7 @@ struct ScrollGuiado<C: View>: View {
     private func mostrarVentana() {
         guard ventana == nil, let e = UIApplication.shared.connectedScenes.compactMap({ $0 as? UIWindowScene }).first else { return }
         let w = VentanaGuia(windowScene: e); w.windowLevel = .normal + 1; w.backgroundColor = .clear
-        let h = UIHostingController(rootView: GuiaCapa().environmentObject(store)); h.view.backgroundColor = .clear; w.rootViewController = h
+        let h = UIHostingController(rootView: GuiaCapa().environment(store)); h.view.backgroundColor = .clear; w.rootViewController = h
         w.isHidden = false; ventana = w; Tema.aplicarModo()
     }
 }
@@ -331,7 +331,7 @@ final class VentanaGuia: UIWindow {
 
 // ---------- modo práctica: nada sale del teléfono ----------
 extension Store {
-    var practicando: Bool { Guia.shared.activa }
+    var practicando: Bool { _ = pulso; return Guia.shared.activa }
     /// guarda de mentira: se ve en la app mientras dura la lección y desaparece al terminar
     func practicar(_ titulo: String, _ op: Op) -> Bool {
         switch op {
@@ -350,7 +350,7 @@ extension Store {
 struct GuiaCapa: View {
     @ObservedObject private var g = Guia.shared
     @ObservedObject private var vivo = Guia.shared.vivo
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         GeometryReader { geo in
             let alto = geo.size.height, m = vivo.marco, luz = m?.insetBy(dx: -7, dy: -7)
@@ -493,7 +493,7 @@ private struct Hablando: View {
 
 /// Ajustes → Aprende a usarla
 struct LeccionesView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         let h = Guia.hechas
         List {

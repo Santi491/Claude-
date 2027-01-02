@@ -1,5 +1,6 @@
 import SwiftUI
 import Charts
+import Metal
 
 struct Tarjeta<C: View>: View {
     var titulo: String? = nil
@@ -22,12 +23,32 @@ struct Tarjeta<C: View>: View {
     }
 }
 
+/// la columna de una pestaña: dibuja lo que se ve y prepara lo demás al acercarse.
+/// En el recorrido y en la guía va entera, porque hay que poder señalar cualquier tarjeta.
+private struct ColumnaViva<C: View>: View {
+    @ViewBuilder var c: C
+    @Environment(Store.self) var store
+    var body: some View {
+        if store.paseo != nil || store.practicando { VStack(spacing: 14) { c } }
+        else { LazyVStack(spacing: 14) { c }.environment(\.sueltas, true) }
+    }
+}
+extension EnvironmentValues { @Entry var sueltas = false }
+/// las tarjetas de una sección: sueltas dentro de una pestaña (cada una se dibuja cuando toca), en columna en otro lado
+struct Sueltas<C: View>: View {
+    var junto: CGFloat = 14
+    var lado = HorizontalAlignment.center
+    @ViewBuilder var c: C
+    @Environment(\.sueltas) private var sueltas
+    var body: some View { if sueltas { c } else { VStack(alignment: lado, spacing: junto) { c } } }
+}
+
 struct Pantalla<C: View, B: View>: View {
     var titulo: String
     var contenido: C
     var barra: B
     var inline = false
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     init(titulo: String, inline: Bool = false, @ViewBuilder contenido: () -> C, @ViewBuilder barra: () -> B) {
         self.titulo = titulo; self.inline = inline; self.contenido = contenido(); self.barra = barra()
     }
@@ -35,7 +56,7 @@ struct Pantalla<C: View, B: View>: View {
         NavigationStack {
             ScrollViewReader { px in
             ScrollView {
-                VStack(spacing: 14) {
+                ColumnaViva {
                     if !store.enLinea, let d = store.datos {
                         Label("Sin conexión · datos de \(F.dia(d.generado)) \(d.generado.suffix(5))", systemImage: "wifi.slash")
                             .font(.footnote.weight(.medium)).foregroundStyle(Tema.ambar).frame(maxWidth: .infinity, alignment: .leading)
@@ -143,5 +164,31 @@ struct Vacio: View {
             }
         }
         .padding(24).frame(maxWidth: .infinity)
+    }
+}
+
+// =====================================================================
+// Preparar las pestañas mientras se abre la app: la primera vez que iPhone dibuja un gráfico o una tarjeta tarda más.
+// Se arman fuera de la pantalla, de a una y con pausas, mientras pasa el Face ID; no guardan ni piden nada.
+// =====================================================================
+@MainActor enum Precalentar {
+    private static var hecho = false
+    static func todo(_ store: Store) async {
+        guard !hecho, store.datos != nil else { return }
+        hecho = true
+        Task.detached(priority: .utility) { _ = MTLCreateSystemDefaultDevice() }
+        let vistas: [(Int, AnyView)] = [(1, AnyView(NegocioTab())), (3, AnyView(PreciosView())), (4, AnyView(EquipoTab())), (2, AnyView(InventarioTab()))]
+        for (i, v) in vistas {
+            try? await Task.sleep(for: .milliseconds(180))
+            // si Santi ya está en otra pestaña o en una lección, no hace falta
+            if store.pestana == i || store.practicando || store.paseo != nil { continue }
+            guard let e = UIApplication.shared.connectedScenes.compactMap({ $0 as? UIWindowScene }).first else { return }
+            // una ventana detrás de la app, que no se ve ni recibe toques
+            let w = UIWindow(windowScene: e); w.windowLevel = .normal - 1; w.isUserInteractionEnabled = false; w.accessibilityElementsHidden = true
+            w.rootViewController = UIHostingController(rootView: v.environment(store).tint(Tema.bronce))
+            w.isHidden = false; w.layoutIfNeeded()
+            try? await Task.sleep(for: .milliseconds(60))
+            w.isHidden = true; w.rootViewController = nil
+        }
     }
 }

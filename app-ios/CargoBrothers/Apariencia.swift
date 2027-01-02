@@ -126,7 +126,7 @@ struct AparienciaView: View {
 
 // ---------- Buscador general: productos, tiendas, clientes, agentes, decisiones, pedidos y documentos ----------
 struct BuscadorView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var q = ""
     @FocusState private var foco: Bool

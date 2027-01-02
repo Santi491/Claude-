@@ -5,7 +5,7 @@ import UserNotifications
 // Pestaña Negocio: la plata, las ventas con sus cobros y pagos, los anuncios, los clientes y las tiendas
 // =====================================================================
 struct NegocioTab: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var vender = false
     @State private var pagar = false
     @State private var interesado = false
@@ -20,21 +20,22 @@ struct NegocioTab: View {
             default: NegocioView(incrustada: true)
             }
         } barra: {
+            BotonOjo()
             Menu {
                 Button { vender = true } label: { Label("Registrar venta", systemImage: "banknote") }
                 Button { pagar = true } label: { Label("Pago o gasto", systemImage: "creditcard") }
                 Button { interesado = true } label: { Label("Anotar un interesado", systemImage: "person.badge.plus") }
             } label: { Image(systemName: "plus.circle.fill").font(.title3) }.accessibilityLabel("Registrar")
         }
-        .sheet(isPresented: $vender) { NavigationStack { VentaForm() }.environmentObject(store).tint(Tema.bronce) }
-        .sheet(isPresented: $pagar) { NavigationStack { PagoForm() }.environmentObject(store).tint(Tema.bronce) }
-        .sheet(isPresented: $interesado) { NavigationStack { NegociacionForm() }.environmentObject(store).tint(Tema.bronce) }
+        .sheet(isPresented: $vender) { NavigationStack { VentaForm() }.environment(store).tint(Tema.bronce) }
+        .sheet(isPresented: $pagar) { NavigationStack { PagoForm() }.environment(store).tint(Tema.bronce) }
+        .sheet(isPresented: $interesado) { NavigationStack { NegociacionForm() }.environment(store).tint(Tema.bronce) }
     }
 }
 
 // ---------- Registrar venta: producto, precio y canal; lo demás se completa solo ----------
 struct VentaForm: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     /// si viene de la ficha de una unidad
     var unidad: String? = nil
@@ -160,11 +161,11 @@ struct VentaForm: View {
             if let g = ganancia {
                 Section("Resultado") {
                     let x = final, n = Double(max(x.unidades.count, 1))
-                    fila("Ganancia limpia", F.bs(g), g >= 0 ? Tema.verde : Tema.rojo)
-                    if n > 1 { fila("Por unidad", F.bs(g / n), Tema.gris) }
-                    fila("Margen", F.pct(g / max(x.total, 1) * 100), Tema.gris)
-                    if !x.reservada { fila("Entra a la cuenta", F.bs(x.cobradoBs - x.comision), Tema.gris) }
-                    if !x.reservada && x.total - x.cobradoBs > 0 { fila("Queda por cobrar", F.bs(x.total - x.cobradoBs), Tema.ambar) }
+                    fila("Ganancia limpia", Tapa.bs(g), g >= 0 ? Tema.verde : Tema.rojo)
+                    if n > 1 { fila("Por unidad", Tapa.bs(g / n), Tema.gris) }
+                    fila("Margen", Tapa.pct(g / max(x.total, 1) * 100), Tema.gris)
+                    if !x.reservada { fila("Entra a la cuenta", Tapa.bs(x.cobradoBs - x.comision), Tema.gris) }
+                    if !x.reservada && x.total - x.cobradoBs > 0 { fila("Queda por cobrar", Tapa.bs(x.total - x.cobradoBs), Tema.ambar) }
                     if let p = piso, let pr = Accion.num(v.precioBs), pr < p { Label("Está por debajo de tu piso (\(F.bs(p))).", systemImage: "exclamationmark.triangle").font(.footnote).foregroundStyle(Tema.ambar) }
                 }
             }
@@ -228,7 +229,7 @@ struct VentaForm: View {
 // Sección Ventas: por cobrar, reservas, por pagar, gastos y todas las ventas
 // =====================================================================
 struct VentasSeccion: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var todas = false
     var body: some View {
         if store.datos != nil {
@@ -238,9 +239,9 @@ struct VentasSeccion: View {
             let mes = F.bo("yyyy-MM"), gastos = hechos.filter { ($0["pagado"] ?? "").hasPrefix(mes) }
             Tarjeta {
                 HStack {
-                    cifra(F.bs(deben.reduce(0) { $0 + $1.falta }), "por cobrar", deben.isEmpty ? Tema.texto : Tema.ambar)
-                    cifra(F.bs(suma(pagar)), "por pagar", pagar.isEmpty ? Tema.texto : Tema.rojo)
-                    cifra(F.bs(suma(gastos)), "gastos del mes")
+                    cifra(Tapa.bs(deben.reduce(0) { $0 + $1.falta }), "por cobrar", deben.isEmpty ? Tema.texto : Tema.ambar)
+                    cifra(Tapa.bs(suma(pagar)), "por pagar", pagar.isEmpty ? Tema.texto : Tema.rojo)
+                    cifra(Tapa.bs(suma(gastos)), "gastos del mes")
                 }
             }.paseo("ventas")
             AvisoPrivado()
@@ -272,7 +273,7 @@ struct VentasSeccion: View {
                     .font(.caption).foregroundStyle(!ven.isEmpty && ven < G.hoy ? Tema.rojo : Tema.gris)
             }
             Spacer()
-            Text(F.bs(v.estado == "reservada" ? v.total : v.falta)).font(.subheadline.monospacedDigit().weight(.semibold)).foregroundStyle(Tema.ambar)
+            Text(Tapa.bs(v.estado == "reservada" ? v.total : v.falta)).font(.subheadline.monospacedDigit().weight(.semibold)).foregroundStyle(Tema.ambar)
             Image(systemName: "chevron.right").font(.caption).foregroundStyle(Tema.gris)
         }.padding(.vertical, 3).contentShape(Rectangle())
     }
@@ -299,8 +300,8 @@ struct FilaVenta: View {
             }
             Spacer()
             VStack(alignment: .trailing, spacing: 2) {
-                Text(F.bs(v.total)).font(.subheadline.monospacedDigit())
-                if let g = ganancia { Text("\(g >= 0 ? "+" : "−")\(F.bs(abs(g)))").font(.caption.monospacedDigit().weight(.semibold)).foregroundStyle(g >= 0 ? Tema.verde : Tema.rojo) }
+                Text(Tapa.bs(v.total)).font(.subheadline.monospacedDigit())
+                if let g = ganancia { Text("\(g >= 0 ? "+" : "−")\(Tapa.bs(abs(g)))").font(.caption.monospacedDigit().weight(.semibold)).foregroundStyle(g >= 0 ? Tema.verde : Tema.rojo) }
                 else if v.estado != "vendida" { Text(v.estado).font(.caption).foregroundStyle(Tema.gris) }
             }
             Image(systemName: "chevron.right").font(.caption).foregroundStyle(Tema.gris)
@@ -310,7 +311,7 @@ struct FilaVenta: View {
 
 struct FilaPago: View {
     var p: Fila
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var preguntar = false
     @State private var cambiar = false
     var pendiente: Bool { p["estado"] == "pendiente" }
@@ -324,11 +325,11 @@ struct FilaPago: View {
                         .font(.caption).foregroundStyle(pendiente && !ven.isEmpty && ven < G.hoy ? Tema.rojo : Tema.gris).lineLimit(2).multilineTextAlignment(.leading)
                 }
                 Spacer()
-                Text(F.bs(monto)).font(.subheadline.monospacedDigit().weight(.semibold))
+                Text(Tapa.bs(monto)).font(.subheadline.monospacedDigit().weight(.semibold))
                 Image(systemName: "ellipsis").font(.caption).foregroundStyle(Tema.gris)
             }.padding(.vertical, 3).contentShape(Rectangle())
         }.buttonStyle(.plain)
-        .confirmationDialog("\(p["concepto"] ?? "") · \(F.bs(monto))", isPresented: $preguntar, titleVisibility: .visible) {
+        .confirmationDialog("\(p["concepto"] ?? "") · \(Tapa.bs(monto))", isPresented: $preguntar, titleVisibility: .visible) {
             let cuenta = p["cuenta"] == "sí", id = p["id"] ?? "", c = p["concepto"] ?? ""
             if pendiente {
                 Button("Ya lo pagué") { _ = store.guardar("pagado: \(c) \(F.bs(monto))", .pagoEstado(id: id, concepto: c, monto: monto, estado: "pagado", cuenta: cuenta)) }
@@ -341,14 +342,14 @@ struct FilaPago: View {
                 Button("Anularlo (fue un error)", role: .destructive) { _ = store.guardar("anulado: \(c) \(F.bs(monto))", .pagoEstado(id: id, concepto: c, monto: monto, estado: "anulado", cuenta: cuenta)) }
             }
         } message: { Text(pendiente ? (p["cuenta"] == "sí" ? "Al marcarlo pagado se descuenta de la cuenta." : "No se descuenta de la cuenta: ya está en el costo del pedido.") : p["estado"] == "anulado" ? "Está anulado: no cuenta." : p["cuenta"] == "sí" ? "Con cualquiera de las dos, la plata vuelve a la cuenta." : "No cambia la cuenta: ya está en el costo del pedido.") }
-        .sheet(isPresented: $cambiar) { NavigationStack { PagoCorregir(p: p) }.environmentObject(store).tint(Tema.bronce).presentationDetents([.medium, .large]) }
+        .sheet(isPresented: $cambiar) { NavigationStack { PagoCorregir(p: p).pideOjo() }.environment(store).tint(Tema.bronce).presentationDetents([.medium, .large]) }
     }
 }
 
 // ---------- Una venta: cobros, quién debe, reserva y devolución ----------
 struct VentaDetalle: View {
     var ref: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var hoja: String?
     @State private var pregunta: String?
 
@@ -363,11 +364,11 @@ struct VentaDetalle: View {
                         HStack { Text("\(Int(v.cantidad)) × \(v.producto)").font(.title3.weight(.semibold)); Spacer(); Chip(texto: v.estado, color: v.estado == "vendida" ? Tema.verde : v.estado == "reservada" ? Tema.bronce : Tema.gris) }
                         Text("\(F.dia(v.fecha)) · \(v.canal)\((v.ciudad ?? "").isEmpty ? "" : " · \(v.ciudad!)")").font(.caption).foregroundStyle(Tema.gris)
                         Divider().overlay(Tema.linea)
-                        fila("Precio", "\(F.bs(v.precio_bs)) c/u · \(F.bs(v.total))")
-                        if v.estado == "vendida" { fila("Te pagó", F.bs(v.total - v.falta)) }
-                        if (v.comision_bs ?? 0) > 0 { fila("Comisión", "−\(F.bs(v.comision_bs))") }
-                        if let g = store.gananciaDe(v) { fila("Ganancia limpia", F.bs(g), g >= 0 ? Tema.verde : Tema.rojo) }
-                        if v.falta > 0 { fila("Falta cobrar", F.bs(v.falta), Tema.ambar); ProgressView(value: v.total - v.falta, total: max(v.total, 1)).tint(Tema.verde) }
+                        fila("Precio", "\(Tapa.bs(v.precio_bs)) c/u · \(Tapa.bs(v.total))")
+                        if v.estado == "vendida" { fila("Te pagó", Tapa.bs(v.total - v.falta)) }
+                        if (v.comision_bs ?? 0) > 0 { fila("Comisión", "−\(Tapa.bs(v.comision_bs))") }
+                        if let g = store.gananciaDe(v) { fila("Ganancia limpia", Tapa.bs(g), g >= 0 ? Tema.verde : Tema.rojo) }
+                        if v.falta > 0 { fila("Falta cobrar", Tapa.bs(v.falta), Tema.ambar); ProgressView(value: v.total - v.falta, total: max(v.total, 1)).tint(Tema.verde) }
                     }
                     if v.falta > 0 {
                         Button { hoja = "cobro" } label: { Label("Anotar un cobro", systemImage: "banknote").frame(maxWidth: .infinity).padding(.vertical, 6) }
@@ -392,7 +393,7 @@ struct VentaDetalle: View {
                         Tarjeta(titulo: "Cobros", icono: "list.bullet") {
                             ForEach(cobros.reversed(), id: \.self) { c in
                                 HStack { VStack(alignment: .leading, spacing: 1) { Text(c["medio"] ?? "").font(.subheadline); Text("\(F.dia(c["fecha"] ?? "")) \(c["hora"] ?? "")\((c["nota"] ?? "").isEmpty ? "" : " · " + c["nota"]!)").font(.caption).foregroundStyle(Tema.gris) }
-                                    Spacer(); Text(F.bs(Accion.num(c["monto_bs"] ?? ""))).font(.subheadline.monospacedDigit()).foregroundStyle(Tema.verde)
+                                    Spacer(); Text(Tapa.bs(Accion.num(c["monto_bs"] ?? ""))).font(.subheadline.monospacedDigit()).foregroundStyle(Tema.verde)
                                     MenuFila { Button("Anular este cobro", role: .destructive) { _ = store.guardar("cobro anulado: \(F.bs(Accion.num(c["monto_bs"] ?? "")))", .cobroAnular(id: c["id"] ?? "", ref: ref, producto: v.producto, monto: Accion.num(c["monto_bs"] ?? "") ?? 0)) } } }
                             }
                         }
@@ -413,12 +414,12 @@ struct VentaDetalle: View {
                     }.font(.subheadline).tint(Tema.bronce)
                 }.padding(16)
                 .sheet(item: Binding(get: { hoja.map { HojaV(id: $0) } }, set: { hoja = $0?.id })) { h in
-                    NavigationStack { if h.id == "cobro" { CobroForm(v: v) } else if h.id == "corregir" { VentaCorregir(v: v) } else { AcuerdoForm(v: v, quien: a?["quien"] ?? "", vence: a?["vence"] ?? "") } }
-                        .environmentObject(store).tint(Tema.bronce).presentationDetents([.medium, .large])
+                    NavigationStack { if h.id == "cobro" { CobroForm(v: v).pideOjo() } else if h.id == "corregir" { VentaCorregir(v: v).pideOjo() } else { AcuerdoForm(v: v, quien: a?["quien"] ?? "", vence: a?["vence"] ?? "") } }
+                        .environment(store).tint(Tema.bronce).presentationDetents([.medium, .large])
                 }
-                .alert(pregunta == "vendida" ? "¿Te pagó todo?" : pregunta == "cancelada" ? "¿La reserva se cayó?" : pregunta == "perdonar" ? "¿Perdonar \(F.bs(v.falta))?" : pregunta == "error" ? "¿Nunca se vendió?" : "¿La devolvió?", isPresented: Binding(get: { pregunta != nil }, set: { if !$0 { pregunta = nil } })) {
+                .alert(pregunta == "vendida" ? "¿Te pagó todo?" : pregunta == "cancelada" ? "¿La reserva se cayó?" : pregunta == "perdonar" ? "¿Perdonar \(Tapa.bs(v.falta))?" : pregunta == "error" ? "¿Nunca se vendió?" : "¿La devolvió?", isPresented: Binding(get: { pregunta != nil }, set: { if !$0 { pregunta = nil } })) {
                     if pregunta == "vendida" {
-                        Button("Sí, pagó \(F.bs(v.total))") { cambiar(v, "vendida", v.total) }
+                        Button("Sí, pagó \(Tapa.bs(v.total))") { cambiar(v, "vendida", v.total) }
                         Button("Todavía debe") { cambiar(v, "vendida", 0) }
                     } else if pregunta == "perdonar" {
                         Button("Sí, queda pagada") { _ = store.guardar("venta cerrada en \(F.bs(v.total - v.falta))", .ventaEditar(ref: ref, producto: v.producto, cambios: ["precio_bs": Accion.n(((v.total - v.falta) / max(v.cantidad, 1) * 100).rounded() / 100)])) }
@@ -443,7 +444,7 @@ struct VentaDetalle: View {
 
 struct CobroForm: View {
     var v: VentaReg
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var c = Cobro()
     @State private var monto = ""
@@ -454,12 +455,12 @@ struct CobroForm: View {
         Form {
             Section {
                 LabeledContent("Monto (Bs)") { TextField("0", text: $monto).keyboardType(.decimalPad).multilineTextAlignment(.trailing) }
-                Button("Todo lo que falta: \(F.bs(v.falta))") { monto = Accion.n(v.falta) }
+                Button("Todo lo que falta: \(Tapa.bs(v.falta))") { monto = Accion.n(v.falta) }
                 Picker("Cómo pagó", selection: $c.medio) { ForEach(["QR", "Efectivo", "Transferencia", "USDT"], id: \.self) { Text($0).tag($0) } }
                 if store.privadoListo { TextField("Nota (opcional)", text: $c.nota) }
             } footer: {
-                if final.monto > v.falta + 0.01 { Text("Es más de lo que falta (\(F.bs(v.falta))).").foregroundStyle(Tema.rojo) }
-                else if vale { Text("Después de este pago faltan \(F.bs(v.falta - final.monto)).") }
+                if final.monto > v.falta + 0.01 { Text("Es más de lo que falta (\(Tapa.bs(v.falta))).").foregroundStyle(Tema.rojo) }
+                else if vale { Text("Después de este pago faltan \(Tapa.bs(v.falta - final.monto)).") }
             }
             if vale, let r = store.parecida(.cobro(final)) { Section { Label(r, systemImage: "doc.on.doc").font(.footnote).foregroundStyle(Tema.ambar) } }
         }
@@ -476,7 +477,7 @@ struct AcuerdoForm: View {
     var v: VentaReg
     @State var quien: String
     var vence: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var conFecha = false
     @State private var dia = Date().addingTimeInterval(7 * 86400)
@@ -497,7 +498,7 @@ struct AcuerdoForm: View {
 
 // ---------- Pago o gasto ----------
 struct PagoForm: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var p = Pago()
     @State private var otro = ""
@@ -557,9 +558,9 @@ enum Vencimientos {
         for n in p.negos where n.estado == "abierta" && !n.volver.isEmpty { out.append(Uno(clave: n.id, fecha: n.volver, titulo: "Hoy toca escribirle a un interesado", cuerpo: "Escribir al interesado en \(G.corto(n.producto))", tipo: "cliente")) }
         for v in s.ventas where v.falta > 0 || v.estado == "reservada" {
             guard let f = p.acuerdo(v.id)?["vence"], !f.isEmpty else { continue }
-            out.append(Uno(clave: v.id, fecha: f, titulo: v.estado == "reservada" ? "Hoy recogen una reserva" : "Hoy te tienen que pagar", cuerpo: "\(G.corto(v.producto)) · \(F.bs(v.estado == "reservada" ? v.total : v.falta))"))
+            out.append(Uno(clave: v.id, fecha: f, titulo: v.estado == "reservada" ? "Hoy recogen una reserva" : "Hoy te tienen que pagar", cuerpo: "\(G.corto(v.producto)) · \(Tapa.bs(v.estado == "reservada" ? v.total : v.falta))"))
         }
-        for x in p.pendientes { if let f = x["vence"], !f.isEmpty { out.append(Uno(clave: x["id"] ?? f, fecha: f, titulo: "Hoy vence un pago", cuerpo: "\(x["concepto"] ?? "") · \(F.bs(Accion.num(x["monto_bs"] ?? "")))")) } }
+        for x in p.pendientes { if let f = x["vence"], !f.isEmpty { out.append(Uno(clave: x["id"] ?? f, fecha: f, titulo: "Hoy vence un pago", cuerpo: "\(x["concepto"] ?? "") · \(Tapa.bs(Accion.num(x["monto_bs"] ?? "")))")) } }
         return out
     }
     @MainActor static func vencidos(_ s: Store) -> Int { todos(s).filter { $0.fecha <= G.hoy }.count }
@@ -586,7 +587,7 @@ enum Vencimientos {
 
 /// en Hoy: lo que vence hoy o ya venció
 struct TarjetaVencimientos: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         let l = Vencimientos.todos(store).filter { $0.fecha <= G.sumar(G.hoy, 1) }.sorted { $0.fecha < $1.fecha }
         if !l.isEmpty {
@@ -608,7 +609,7 @@ struct TarjetaVencimientos: View {
 // Copias y cambios (ideas 27 y 29)
 // =====================================================================
 struct CopiasView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var cambios: [GitHub.Cambio] = []
     @State private var error: String?
     @State private var cargando = false

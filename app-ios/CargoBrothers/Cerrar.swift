@@ -67,7 +67,7 @@ struct MenuFila<C: View>: View {
 // ---------- plata en manos de otros: devolver, cobrar una parte, anular ----------
 struct FilaManos: View {
     var quien: String; var saldo: Double; var movs: [Fila]
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var abierto = false
     @State private var hoja: CajaMov?
     var cero: Bool { abs(saldo) < 1 }
@@ -77,7 +77,7 @@ struct FilaManos: View {
             Button { withAnimation(.snappy) { abierto.toggle() } } label: {
                 HStack {
                     Text(quien).font(.subheadline.weight(.semibold)).foregroundStyle(Tema.texto); Spacer()
-                    Text(cero ? "a mano" : saldo > 0 ? "tiene \(F.bs(saldo))" : "le debes \(F.bs(-saldo))").font(.subheadline.monospacedDigit()).foregroundStyle(cero ? Tema.verde : Tema.ambar)
+                    Text(cero ? "a mano" : saldo > 0 ? "tiene \(Tapa.bs(saldo))" : "le debes \(Tapa.bs(-saldo))").font(.subheadline.monospacedDigit()).foregroundStyle(cero ? Tema.verde : Tema.ambar)
                     Image(systemName: abierto ? "chevron.up" : "chevron.down").font(.caption).foregroundStyle(Tema.gris)
                 }.contentShape(Rectangle())
             }.buttonStyle(.plain)
@@ -98,13 +98,13 @@ struct FilaManos: View {
                 ForEach(movs.reversed(), id: \.self) { m in
                     HStack {
                         VStack(alignment: .leading, spacing: 1) { Text(CajaMov.tipos.first { $0.0 == m["tipo"] }?.1 ?? ""); Text([F.dia(m["fecha"] ?? ""), m["nota"] ?? ""].filter { !$0.isEmpty }.joined(separator: " · ")).foregroundStyle(Tema.gris) }
-                        Spacer(); Text(G.signo(CajaMov.signo(m["tipo"] ?? "") * (Accion.num(m["monto_bs"] ?? "") ?? 0))).monospacedDigit()
+                        Spacer(); Text(Tapa.signo(CajaMov.signo(m["tipo"] ?? "") * (Accion.num(m["monto_bs"] ?? "") ?? 0))).monospacedDigit()
                         MenuFila { Button("Quitar (fue un error)", role: .destructive) { store.quitar("caja.csv", m["id"] ?? "", "un movimiento de \(quien)") } }
                     }.font(.caption)
                 }
             }
         }
-        .sheet(item: $hoja) { m in NavigationStack { CajaForm(conocidos: [], inicial: m) }.environmentObject(store).tint(Tema.bronce) }
+        .sheet(item: $hoja) { m in NavigationStack { CajaForm(conocidos: [], inicial: m) }.environment(store).tint(Tema.bronce) }
     }
     func abrir(_ t: String) { var m = CajaMov(); m.quien = quien; m.tipo = t; hoja = m }
 }
@@ -112,7 +112,7 @@ struct FilaManos: View {
 // ---------- corregir una venta ----------
 struct VentaCorregir: View {
     var v: VentaReg
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var precio = ""
     @State private var comision = ""
@@ -150,7 +150,7 @@ struct VentaCorregir: View {
 // ---------- corregir algo por pagar ----------
 struct PagoCorregir: View {
     var p: Fila
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var monto = ""
     @State private var quien = ""
@@ -175,7 +175,7 @@ struct PagoCorregir: View {
 // ---------- una compra: corregirla, cancelarla, pausarla, problemas y prueba ----------
 struct CompraCorregir: View {
     var p: Pedido
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var precio = ""
     @State private var envio = ""
@@ -218,7 +218,7 @@ struct CompraCorregir: View {
 
 struct AccionesPedido: View {
     var p: Pedido
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var hoja: String?
     @State private var cancelar = false
     struct H: Identifiable { var id: String }
@@ -245,7 +245,7 @@ struct AccionesPedido: View {
                 else if us.allSatisfy({ $0.venta == nil }) { boton("La compra se canceló o te devolvieron la plata", "xmark.circle", Tema.rojo) { cancelar = true } }
             }
         }
-        .sheet(item: Binding(get: { hoja.map { H(id: $0) } }, set: { hoja = $0?.id })) { h in NavigationStack { if h.id == "compra" { CompraCorregir(p: p) } else { EtapaCorregir(p: p) } }.environmentObject(store).tint(Tema.bronce) }
+        .sheet(item: Binding(get: { hoja.map { H(id: $0) } }, set: { hoja = $0?.id })) { h in NavigationStack { if h.id == "compra" { CompraCorregir(p: p).pideOjo() } else { EtapaCorregir(p: p) } }.environment(store).tint(Tema.bronce) }
         .alert("¿Cancelar esta compra?", isPresented: $cancelar) {
             Button("Sí, se canceló", role: .destructive) { Task {
                 guard await store.confirmarIdentidad(motivo: "Cancelar la compra") else { return }
@@ -262,7 +262,7 @@ struct AccionesPedido: View {
 /// el plazo de eBay de un pedido: probado, reclamo abierto o todavía nada
 struct TarjetaProbado: View {
     var p: Pedido; var hasta: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         let q = G.dias(G.hoy, hasta), ok = store.probado(p)
         if ok || q >= 0 {
@@ -275,7 +275,7 @@ struct TarjetaProbado: View {
 }
 struct BotonesProbado: View {
     var ps: [Pedido]
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         let ok = ps.allSatisfy { store.probado($0) }
         HStack {
@@ -294,7 +294,7 @@ struct BotonesProbado: View {
 
 struct EtapaCorregir: View {
     var p: Pedido
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var todo = true
     var body: some View {
@@ -311,7 +311,7 @@ struct EtapaCorregir: View {
 
 /// las compras que se cancelaron, para recuperarlas si fue un error
 struct ComprasCanceladas: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         let l = (store.datos?.cancelados ?? []).filter { store.marcas["canc-" + $0.id] == nil }
         if !l.isEmpty { Tarjeta(titulo: "Compras canceladas", icono: "xmark.circle") { ForEach(l) { c in
@@ -336,16 +336,16 @@ struct Abierto: Identifiable {
         let p = s.priv
         for v in s.ventas {
             let n = p?.cliente(de: v.id)?["nombre"] ?? p?.acuerdo(v.id)?["quien"] ?? "", que = "\(Int(v.cantidad)) × \(G.corto(v.producto))"
-            if v.falta > 0 { l.append(.init(id: "d" + v.id, grupo: "Te deben", icono: "tray.and.arrow.down", titulo: n.ifVacio(que), detalle: F.bs(v.falta), fecha: p?.acuerdo(v.id)?["vence"] ?? "", destino: .venta(v.id), boton: "Ya pagó") {
+            if v.falta > 0 { l.append(.init(id: "d" + v.id, grupo: "Te deben", icono: "tray.and.arrow.down", titulo: n.ifVacio(que), detalle: Tapa.bs(v.falta), fecha: p?.acuerdo(v.id)?["vence"] ?? "", destino: .venta(v.id), boton: "Ya pagó") {
                 var c = Cobro(); c.ref = v.id; c.producto = v.producto; c.monto = v.falta; c.privado = s.privadoListo; c.medio = "Sin anotar"; _ = s.registrarCobro(c) }) }
-            if v.estado == "reservada" { l.append(.init(id: "r" + v.id, grupo: "Reservadas", icono: "bookmark", titulo: n.ifVacio(que), detalle: F.bs(v.total), fecha: p?.acuerdo(v.id)?["vence"] ?? "", destino: .venta(v.id))) }
+            if v.estado == "reservada" { l.append(.init(id: "r" + v.id, grupo: "Reservadas", icono: "bookmark", titulo: n.ifVacio(que), detalle: Tapa.bs(v.total), fecha: p?.acuerdo(v.id)?["vence"] ?? "", destino: .venta(v.id))) }
             if ["vendida", "reservada"].contains(v.estado), let e = p?.entrega(de: v.id), e["estado"] != "entregada" { l.append(.init(id: "e" + v.id, grupo: "Por entregar", icono: "shippingbox.and.arrow.backward", titulo: n.ifVacio(que), detalle: Entrega.nombres[e["estado"] ?? ""] ?? "", fecha: e["para"] ?? "", destino: .venta(v.id), boton: "Entregado") {
                 var x = Entrega(); x.venta = v.id; x.estado = "entregada"; x.para = e["para"] ?? ""; x.lugar = e["lugar"] ?? ""; _ = s.guardar("entrega: entregada", .entrega(x)) }) }
         }
         for x in p?.pendientes ?? [] { let m = Accion.num(x["monto_bs"] ?? "") ?? 0, c = x["concepto"] ?? ""
-            l.append(.init(id: "p" + (x["id"] ?? ""), grupo: "Tienes que pagar", icono: "tray.and.arrow.up", titulo: c, detalle: F.bs(m), fecha: x["vence"] ?? "", boton: "Ya pagué") { _ = s.guardar("pagado: \(c) \(F.bs(m))", .pagoEstado(id: x["id"] ?? "", concepto: c, monto: m, estado: "pagado", cuenta: x["cuenta"] == "sí")) }) }
+            l.append(.init(id: "p" + (x["id"] ?? ""), grupo: "Tienes que pagar", icono: "tray.and.arrow.up", titulo: c, detalle: Tapa.bs(m), fecha: x["vence"] ?? "", boton: "Ya pagué") { _ = s.guardar("pagado: \(c) \(F.bs(m))", .pagoEstado(id: x["id"] ?? "", concepto: c, monto: m, estado: "pagado", cuenta: x["cuenta"] == "sí")) }) }
         for c in CajaResponsables.saldos(p?.caja ?? []) where abs(c.saldo) >= 1 {
-            l.append(.init(id: "c" + c.quien, grupo: "Plata en manos de otros", icono: "person.badge.key", titulo: c.quien, detalle: c.saldo > 0 ? "tiene \(F.bs(c.saldo))" : "le debes \(F.bs(-c.saldo))", destino: .manos, boton: c.saldo > 0 ? "Me devolvió" : "Le pagué", confirma: c.saldo > 0 ? "Me devolvió todo" : "Ya le pagué") {
+            l.append(.init(id: "c" + c.quien, grupo: "Plata en manos de otros", icono: "person.badge.key", titulo: c.quien, detalle: c.saldo > 0 ? "tiene \(Tapa.bs(c.saldo))" : "le debes \(Tapa.bs(-c.saldo))", destino: .manos, boton: c.saldo > 0 ? "Me devolvió" : "Le pagué", confirma: c.saldo > 0 ? "Me devolvió todo" : "Ya le pagué") {
                 var m = CajaMov(); m.quien = c.quien; m.tipo = c.saldo > 0 ? "devolvio" : "recibio"; m.monto = (abs(c.saldo) * 100).rounded() / 100; m.nota = c.saldo > 0 ? "Devolvió todo" : "Le pagué lo que puso de más"; _ = s.guardar("\(c.quien): cuenta cerrada", .caja(m)) }) }
         for n in p?.negos ?? [] where n.estado == "abierta" { l.append(.init(id: n.id, grupo: "Negociando", icono: "bubble.left.and.bubble.right", titulo: n.nombre, detalle: G.corto(n.producto), fecha: n.volver, destino: .nego(n.id))) }
         for u in s.unidades where u.venta == nil {
@@ -374,7 +374,7 @@ extension Store {
 
 /// en Hoy: cuántas cosas están abiertas
 struct TarjetaAbierto: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         let l = Abierto.todos(store), tarde = l.filter { !$0.fecha.isEmpty && $0.fecha < G.hoy }.count
         if !l.isEmpty {
@@ -390,7 +390,7 @@ struct TarjetaAbierto: View {
 }
 
 struct AbiertoView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var preguntar: Abierto?
     var body: some View {
         let l = Abierto.todos(store)

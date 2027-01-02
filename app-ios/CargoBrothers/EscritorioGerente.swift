@@ -4,7 +4,7 @@ import SwiftUI
 /// barra de tareas con Inicio, buscador, apps abiertas y reloj; ventanas que se mueven, minimizan, maximizan y cierran),
 /// pero nativo y con la terminación de Apple: vidrio esmerilado, íconos SF, sombras suaves y animaciones con resorte.
 struct EscritorioGerente: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) private var apagar
 
     struct AppDef: Identifiable { let id: String; let nombre: String; let icono: String; let color: Color }
@@ -117,13 +117,13 @@ struct EscritorioGerente: View {
                     }
                     widget("Últimos mensajes", "bubble.left.fill") {
                         ForEach(Array((d.chat ?? []).suffix(3).reversed())) { m in
-                            Text("\(Text(Equipo.nombre(m.de)).bold()) → \(Equipo.nombre(m.para)): \(m.texto)").lineLimit(2)
+                            Text("\(Text(Equipo.nombre(m.de)).bold()) → \(Equipo.nombre(m.para)): \(Tapa.t(m.texto))").lineLimit(2)
                         }
                     }
                     widget("Libreta del Gerente", "book.closed.fill") {
                         let l = (d.libreta ?? []).filter { $0.estado == "abierta" }.prefix(3)
                         if l.isEmpty { Text("Sin notas abiertas.").foregroundStyle(.secondary) }
-                        ForEach(Array(l)) { n in Text("• \(n.resumen)").lineLimit(2) }
+                        ForEach(Array(l)) { n in Text("• \(Tapa.t(n.resumen))").lineLimit(2) }
                     }
                     widget("Cola de tareas", "list.bullet.rectangle.fill") {
                         Text("\(d.decidir.filter { store.enviadas[$0.id] == nil }.count) esperan tu OK · \(d.objetivos.filter(\.vencido).count) objetivos vencidos")

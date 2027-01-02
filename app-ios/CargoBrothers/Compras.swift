@@ -59,7 +59,7 @@ enum Decidir3 {
 // =====================================================================
 struct LoCompro: View {
     var incrustada = false
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var producto: String
     @State private var usd: String
     @State private var envio: String
@@ -105,8 +105,8 @@ struct LoCompro: View {
             if producto.isEmpty, usd.isEmpty, let p = mejorDeHoy { producto = p.producto; poner(p.producto) }
         }
         .toolbar { ToolbarItemGroup(placement: .keyboard) { Spacer(); Button("Listo") { foco = false } } }
-        .sheet(isPresented: $registrar) { NavigationStack { CompraForm(inicial) }.environmentObject(store).tint(Tema.bronce) }
-        .sheet(isPresented: $preguntar) { NavigationStack { PreguntarAnalista(tema: tema) }.environmentObject(store).tint(Tema.bronce).presentationDetents([.medium]) }
+        .sheet(isPresented: $registrar) { NavigationStack { CompraForm(inicial) }.environment(store).tint(Tema.bronce) }
+        .sheet(isPresented: $preguntar) { NavigationStack { PreguntarAnalista(tema: tema) }.environment(store).tint(Tema.bronce).presentationDetents([.medium]) }
     }
     var mejorDeHoy: Producto? { store.datos?.productos.first { $0.condicion == "nuevo" && $0.ebay_usd != nil } }
     static func dec(_ v: Double) -> String { String(format: "%.2f", v).replacingOccurrences(of: ".", with: ",") }
@@ -173,7 +173,7 @@ struct LoCompro: View {
             fila("Puesto en Cochabamba", "\(F.bs(c.costoBs)) c/u"); fila("Courier", "\(F.usd(c.courierUSD)) c/u · \(c.via)")
             if let v = c.ventaBs { fila(vig?.venta_real_bs == nil ? "Venta (5 % bajo la mediana)" : "Venta (según lo que ya vendiste)", F.bs(v)); fila("Ganancia de las \(cant)", F.bs((c.gananciaUnidad ?? 0) * Double(cant)), (c.gananciaUnidad ?? 0) >= 0 ? Tema.verde : Tema.rojo) }
             fila("Necesitas", F.bs(total))
-            if let q = d.capital?.cuenta { fila(q >= total ? "Te quedaría en la cuenta" : "Te falta", F.bs(abs(q - total)), q >= total ? Tema.texto : Tema.rojo) }
+            if let q = d.capital?.cuenta { fila(q >= total ? "Te quedaría en la cuenta" : "Te falta", Tapa.bs(abs(q - total)), q >= total ? Tema.texto : Tema.rojo) }
         }
         let av = avisos(c, d)
         if !av.isEmpty { Tarjeta(titulo: "Antes de decidir", icono: "exclamationmark.bubble") { ForEach(av, id: \.self) { a in HStack(alignment: .top, spacing: 8) { Circle().fill(Tema.ambar).frame(width: 6, height: 6).padding(.top, 7); Text(a).font(.subheadline).fixedSize(horizontal: false, vertical: true) } } } }
@@ -210,7 +210,7 @@ struct LoCompro: View {
 
 struct PreguntarAnalista: View {
     var tema: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var texto = "¿Conviene? Revisa el precio de acá y si algo no cuadra."
     var body: some View {
@@ -235,7 +235,7 @@ extension Oferta {
 }
 
 struct Vendedores: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var producto: String
     @State private var cond = "nuevo"
     @State private var cant = 2
@@ -296,7 +296,7 @@ struct Vendedores: View {
             HStack {
                 Text("\(F.pct(o.pct)) buenos · \(o.votos.formatted(.number.locale(Locale(identifier: "es_BO")))) votos").font(.caption).foregroundStyle(Tema.gris)
                 Spacer()
-                Text("puesto \(F.bs(c.costoBs))" + (c.gananciaUnidad.map { " · \(G.signo($0))" } ?? "")).font(.caption.weight(.semibold).monospacedDigit()).foregroundStyle((c.gananciaUnidad ?? 0) >= 0 ? Tema.texto : Tema.rojo)
+                Text("puesto \(F.bs(c.costoBs))" + (c.gananciaUnidad.map { " · \(Tapa.signo($0))" } ?? "")).font(.caption.weight(.semibold).monospacedDigit()).foregroundStyle((c.gananciaUnidad ?? 0) >= 0 ? Tema.texto : Tema.rojo)
             }
             if o.veces > 1 { Text("Fue el más barato \(o.veces) días de los que buscamos.").font(.caption).foregroundStyle(Tema.gris) }
         }
@@ -393,7 +393,7 @@ enum Simulador {
 }
 
 struct SimuladorView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var plata = 0.0
     @State private var tope = 3
     @State private var cuidar = false
@@ -451,8 +451,8 @@ struct SimuladorView: View {
     }
     func numeros(_ p: Simulador.Plan) -> some View {
         VStack(spacing: 8) {
-            HStack { cifra(F.bs(p.costo), "pones"); cifra(G.signo(p.ganancia), "ganarías", p.ganancia >= 0 ? Tema.verde : Tema.rojo); cifra(F.pct(p.ganancia / max(p.costo, 1) * 100), "sobre lo que pones") }
-            HStack { cifra(G.signo(p.peor), "peor caso", p.peor >= 0 ? Tema.texto : Tema.rojo); cifra("\(p.unidades)", "por vender"); cifra(G.signo(p.ganancia / Double(max(p.unidades, 1))), "por unidad") }
+            HStack { cifra(F.bs(p.costo), "pones"); cifra(Tapa.signo(p.ganancia), "ganarías", p.ganancia >= 0 ? Tema.verde : Tema.rojo); cifra(F.pct(p.ganancia / max(p.costo, 1) * 100), "sobre lo que pones") }
+            HStack { cifra(Tapa.signo(p.peor), "peor caso", p.peor >= 0 ? Tema.texto : Tema.rojo); cifra("\(p.unidades)", "por vender"); cifra(Tapa.signo(p.ganancia / Double(max(p.unidades, 1))), "por unidad") }
         }
     }
 
@@ -465,7 +465,7 @@ struct SimuladorView: View {
                 let m = x.ganancia >= y.ganancia
                 Label("La \(m ? "A" : "B") deja \(F.bs(abs(x.ganancia - y.ganancia))) más" + (abs(x.costo - y.costo) < 1 ? "." : (x.costo > y.costo) == m ? ", pero necesita \(F.bs(abs(x.costo - y.costo))) más." : " y necesita \(F.bs(abs(x.costo - y.costo))) menos."), systemImage: "trophy").font(.subheadline.weight(.semibold)).foregroundStyle(Tema.bronce)
                 let rx = x.ganancia / max(x.costo, 1), ry = y.ganancia / max(y.costo, 1)
-                Text("Por cada Bs 100 que pones: A deja \(G.signo(rx * 100)), B deja \(G.signo(ry * 100)).").font(.caption).foregroundStyle(Tema.gris)
+                Text("Por cada Bs 100 que pones: A deja \(Tapa.signo(rx * 100)), B deja \(Tapa.signo(ry * 100)).").font(.caption).foregroundStyle(Tema.gris)
             }
         }
     }
@@ -489,7 +489,7 @@ struct SimuladorView: View {
 // Reposición, comparación entre compras y precio de acá
 // =====================================================================
 struct Reposicion: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     static let minimo = 20, viaje = 35   // el primer pedido tardó 35 días
     var body: some View {
         if let d = store.datos {
@@ -526,7 +526,7 @@ struct CompararCompras: View {
         guard let g = c.ganancia else { return nil }
         switch por { case "pct": return c.pct; case "mes": return g / Double(c.dias) * 30; case "dias": return Double(c.dias); default: return g / Double(max(c.nVendidas, 1)) }
     }
-    func texto(_ v: Double) -> String { por == "pct" ? F.pct(v) : por == "dias" ? "\(Int(v)) días" : F.bs(v) }
+    func texto(_ v: Double) -> String { por == "pct" ? Tapa.pct(v) : por == "dias" ? "\(Int(v)) días" : Tapa.bs(v) }
     var body: some View {
         let cs = d.compras.compactMap { c in valor(c).map { (c, $0) } }.sorted { por == "dias" ? $0.1 < $1.1 : $0.1 > $1.1 }
         if cs.count > 1 {
@@ -619,7 +619,7 @@ struct Proveedor: Identifiable {
 }
 
 struct ProveedoresLista: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var revisar: Lote?
     var body: some View {
         let ps = Proveedor.lista(store)
@@ -642,7 +642,7 @@ struct ProveedoresLista: View {
                         if let n = p.puntaje { Text("\(n)").font(.title2.weight(.semibold).monospacedDigit()).foregroundStyle(n >= 80 ? Tema.verde : n >= 50 ? Tema.ambar : Tema.rojo) + Text(" /100").font(.caption).foregroundStyle(Tema.gris) }
                         else { Chip(texto: "sin puntaje", color: Tema.gris) }
                     }
-                    HStack { cifra(F.bs(p.gastado), "le compraste"); cifra("\(p.unidades)", "unidades"); cifra(p.ganancia.map { F.bs($0) } ?? "—", "te dejó", p.ganancia.map { $0 >= 0 ? Tema.verde : Tema.rojo } ?? Tema.gris) }
+                    HStack { cifra(Tapa.bs(p.gastado), "le compraste"); cifra("\(p.unidades)", "unidades"); cifra(p.ganancia.map { Tapa.bs($0) } ?? "—", "te dejó", p.ganancia.map { $0 >= 0 ? Tema.verde : Tema.rojo } ?? Tema.gris) }
                     ForEach(p.compras, id: \.0.id) { c, r in
                         NavigationLink { CompraDetalle(c: c) } label: {
                             HStack { VStack(alignment: .leading, spacing: 1) { Text("\(c.unidades) × \(G.corto(c.producto)) · \(F.dia(c.fecha))").font(.subheadline); Text(estado(c, r)).font(.caption).foregroundStyle(r.map { $0["estado"] == "bien" && $0["pedidas"] == $0["llegaron"] } ?? true ? Tema.gris : Tema.rojo) }; Spacer(); Image(systemName: "chevron.right").font(.caption).foregroundStyle(Tema.gris) }.contentShape(Rectangle())
@@ -653,7 +653,7 @@ struct ProveedoresLista: View {
             }
             Text("Puntaje: si llegó completo (40), si llegó bien (40) y si fue rápido (20; menos de 30 días desde la compra). Con una o dos compras es solo una primera impresión.").font(.caption).foregroundStyle(Tema.gris)
         }
-        .sheet(item: $revisar) { c in NavigationStack { RevisionForm(c: c) }.environmentObject(store).tint(Tema.bronce) }
+        .sheet(item: $revisar) { c in NavigationStack { RevisionForm(c: c) }.environment(store).tint(Tema.bronce) }
     }
     func estado(_ c: Lote, _ r: Fila?) -> String {
         guard let r else { return c.enCamino ? "en camino hace \(G.dias(c.fecha, G.hoy)) días" : "falta decir cómo llegó" }
@@ -664,7 +664,7 @@ struct ProveedoresLista: View {
 
 struct RevisionForm: View {
     var c: Lote
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var r = Revision()
     var body: some View {

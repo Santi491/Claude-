@@ -28,7 +28,7 @@ struct RecomendacionPlan: View {
     var p: PlanVenta
     var d: DiaPlan
     var r: RecPlan
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var confirmar = false
     @State private var preguntar = false
 
@@ -44,8 +44,8 @@ struct RecomendacionPlan: View {
                 Spacer()
                 if let (t, c) = Self.chip(e) { Chip(texto: t, color: c) }
             }
-            Text(r.texto).font(.headline).fixedSize(horizontal: false, vertical: true)
-            if !r.por_que.isEmpty { Text("Por qué: \(r.por_que)").font(.footnote).foregroundStyle(Tema.gris).fixedSize(horizontal: false, vertical: true) }
+            Text(Tapa.t(r.texto)).font(.headline).fixedSize(horizontal: false, vertical: true)
+            if !r.por_que.isEmpty { Text("Por qué: \(Tapa.t(r.por_que))").font(.footnote).foregroundStyle(Tema.gris).fixedSize(horizontal: false, vertical: true) }
             if !r.resultado.isEmpty { Label(r.resultado, systemImage: "flag.checkered").font(.footnote).foregroundStyle(Tema.verde) }
             HStack {
                 if !r.id.isEmpty && e == "propuesta" {
@@ -59,11 +59,11 @@ struct RecomendacionPlan: View {
                 Button { preguntar = true } label: { Text("Preguntar").frame(maxWidth: .infinity) }.buttonStyle(.bordered).tint(Tema.bronce)
             }.font(.subheadline)
         }
-        .confirmationDialog("¿Cambiar el precio a \(F.bs(r.precio))?", isPresented: $confirmar, titleVisibility: .visible) {
+        .confirmationDialog("¿Cambiar el precio a \(Tapa.bs(r.precio))?", isPresented: $confirmar, titleVisibility: .visible) {
             Button("Sí, cambiarlo") { Task { await store.aceptarPlan(p, r) } }
             Button("Cancelar", role: .cancel) { }
         } message: { Text("Marketplace edita el anuncio y el grupo de WhatsApp en la próxima ronda.") }
-        .sheet(isPresented: $preguntar) { NavigationStack { PreguntarGerente(tema: "\(G.corto(p.producto)), día \(d.dia): «\(r.texto)»") }.environmentObject(store).tint(Tema.bronce).presentationDetents([.medium]) }
+        .sheet(isPresented: $preguntar) { NavigationStack { PreguntarGerente(tema: "\(G.corto(p.producto)), día \(d.dia): «\(r.texto)»") }.environment(store).tint(Tema.bronce).presentationDetents([.medium]) }
     }
     func responder(_ e: String) {
         if store.guardar("recomendación: \(e)", .corregir(Correccion(archivo: "plan-venta.csv", privado: false, valor: r.id, cambios: ["estado": e, "decision": e == "propuesta" ? "" : store.sello], mensaje: "plan de venta \(e)", actividad: "plan de venta de \(p.producto): recomendación \(r.id) \(e)"))) { store.respuestasPlan[r.id] = e }
@@ -85,7 +85,7 @@ struct RecomendacionPlan: View {
 
 struct PreguntarGerente: View {
     var tema: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var texto = ""
     var body: some View {
@@ -106,7 +106,7 @@ struct PreguntarGerente: View {
 /// vender hoy, esperar o pasarla a una tienda: cuánto queda y cuánto rinde por día de plata puesta
 struct ComparaSalidas: View {
     var p: PlanVenta
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var tienda = 0.0
     @State private var espera = 7.0
     var body: some View {
@@ -114,14 +114,14 @@ struct ComparaSalidas: View {
             let puestos = max(store.datos?.reales.filter { $0.producto == p.producto }.map { G.dias($0.fecha_compra, G.hoy) }.max() ?? p.dia, 1)
             let n = Int(espera)
             Tarjeta(titulo: "¿Qué te conviene?", icono: "arrow.triangle.branch") {
-                opcion("Vender hoy", "al precio del anuncio, \(F.bs(precio))", precio - costo, puestos)
+                opcion("Vender hoy", "al precio del anuncio, \(Tapa.bs(precio))", precio - costo, puestos)
                 Divider().overlay(Tema.linea)
                 opcion("Esperar \(n) días más", "al mismo precio; tu plata ya lleva \(puestos) días", precio - costo, puestos + n)
                 Slider(value: $espera, in: 1...30, step: 1).tint(Tema.bronce)
                 Divider().overlay(Tema.linea)
-                opcion("Pasarla a una tienda", "si te pagan \(F.bs(tienda))", tienda - costo, puestos)
+                opcion("Pasarla a una tienda", "si te pagan \(Tapa.bs(tienda))", tienda - costo, puestos)
                 Slider(value: $tienda, in: (costo - 300)...(precio), step: 10).tint(tienda < (p.piso ?? 0) ? Tema.rojo : Tema.bronce)
-                Text(tienda < (p.piso ?? 0) ? "Está debajo de tu piso (\(F.bs(p.piso))): solo tú lo decides." : "Mueve la barra con lo que te ofrezca la tienda.")
+                Text(tienda < (p.piso ?? 0) ? "Está debajo de tu piso (\(Tapa.bs(p.piso))): solo tú lo decides." : "Mueve la barra con lo que te ofrezca la tienda.")
                     .font(.caption).foregroundStyle(tienda < (p.piso ?? 0) ? Tema.rojo : Tema.gris)
             }
             .onAppear { if tienda == 0 { tienda = p.piso ?? precio } }
@@ -132,8 +132,8 @@ struct ComparaSalidas: View {
             VStack(alignment: .leading, spacing: 2) { Text(t).font(.subheadline.weight(.semibold)); Text(x).font(.caption).foregroundStyle(Tema.gris) }
             Spacer()
             VStack(alignment: .trailing, spacing: 2) {
-                Text("\(g >= 0 ? "+" : "−")\(F.bs(abs(g)))").font(.headline.monospacedDigit()).foregroundStyle(g >= 0 ? Tema.verde : Tema.rojo)
-                Text("\(F.bs(g / Double(max(dias, 1)))) por día").font(.caption.monospacedDigit()).foregroundStyle(Tema.gris)
+                Text("\(g >= 0 ? "+" : "−")\(Tapa.bs(abs(g)))").font(.headline.monospacedDigit()).foregroundStyle(g >= 0 ? Tema.verde : Tema.rojo)
+                Text("\(Tapa.bs(g / Double(max(dias, 1)))) por día").font(.caption.monospacedDigit()).foregroundStyle(Tema.gris)
             }
         }
     }
@@ -167,13 +167,13 @@ struct DiarioPlan: View {
                     Text(F.dia(d.fecha)).foregroundStyle(Tema.gris)
                     if let c = d.clics { Label("\(c)\((d.clics_mas ?? 0) > 0 ? " (+\(d.clics_mas!))" : "")", systemImage: "hand.tap") }
                     if let m = d.mensajes { Label("\(m)", systemImage: "message") }
-                    if let v = d.precio { Text(F.bs(v)).foregroundStyle(Tema.gris) }
+                    if let v = d.precio { Text(Tapa.bs(v)).foregroundStyle(Tema.gris) }
                 }.font(.caption.monospacedDigit()).lineLimit(1)
-                ForEach(d.hechos, id: \.self) { Text($0).font(.footnote.weight(.semibold)).foregroundStyle(Tema.bronce) }
+                ForEach(d.hechos, id: \.self) { Text(Tapa.t($0)).font(.footnote.weight(.semibold)).foregroundStyle(Tema.bronce) }
                 if let r = d.rec {
-                    Text(r.texto).font(.subheadline).lineLimit(on ? nil : 2)
+                    Text(Tapa.t(r.texto)).font(.subheadline).lineLimit(on ? nil : 2)
                     if on {
-                        if !r.por_que.isEmpty { Text("Por qué: \(r.por_que)").font(.footnote).foregroundStyle(Tema.gris) }
+                        if !r.por_que.isEmpty { Text("Por qué: \(Tapa.t(r.por_que))").font(.footnote).foregroundStyle(Tema.gris) }
                         if let (t, c) = RecomendacionPlan.chip(r.estado) { Chip(texto: t, color: c) }
                         if !r.resultado.isEmpty { Label(r.resultado, systemImage: "flag.checkered").font(.footnote).foregroundStyle(Tema.verde) }
                     }
@@ -213,7 +213,7 @@ struct GraficoClics: View {
         }
         .chartYScale(domain: 0...(tope * 1.1))
         .chartXAxis { AxisMarks(values: .automatic(desiredCount: 4)) { v in AxisGridLine(); AxisValueLabel { if let f = v.as(Date.self) { Text(F.dia(G.s(f))) } } } }
-        .tocable(fechas: s.map(\.f)) { f in s.first { $0.f == f }.map { Lectura(F.dia(G.s(f)), [("clics nuevos", "\(Int($0.mas))", Tema.bronce), ("precio", F.bs($0.precio), Tema.gris)]) } }
+        .tocable(fechas: s.map(\.f)) { f in s.first { $0.f == f }.map { Lectura(F.dia(G.s(f)), [("clics nuevos", "\(Int($0.mas))", Tema.bronce), ("precio", Tapa.bs($0.precio), Tema.gris)]) } }
         .padding(.top, 24).frame(height: alto)
     }
 }

@@ -6,7 +6,7 @@ struct BotonCerrar: ToolbarContent {
 }
 
 struct SinClave: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         if !store.hayClave {
             Label("Falta la clave de GitHub: pégala en Ajustes (engranaje de Hoy) para poder guardar.", systemImage: "key")
@@ -23,7 +23,7 @@ func productosConocidos(_ d: Datos?) -> [String] {
 
 // ---------- Registrar compra ----------
 struct CompraForm: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var c: Compra
     init(_ inicial: Compra = Compra()) { _c = State(initialValue: inicial) }
@@ -92,7 +92,7 @@ struct CompraForm: View {
 
 // ---------- Avisar cómo va un pedido ----------
 struct EtapaForm: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     var pedidoInicial: Pedido? = nil
     @State private var pedidoID = ""
@@ -143,7 +143,7 @@ struct EtapaForm: View {
 
 // ---------- Encargar una tarea ----------
 struct TareaForm: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     var agenteInicial = "wa"
     var tareaInicial = ""
@@ -186,7 +186,7 @@ struct TareaForm: View {
 
 // ---------- Ajustes ----------
 struct AjustesView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) private var cerrar
     @State private var clave = ""
     @State private var estado: String?
@@ -201,12 +201,12 @@ struct AjustesView: View {
                 if store.hayClave {
                     Label("Clave guardada en el llavero del iPhone", systemImage: "checkmark.seal.fill").foregroundStyle(Tema.verde)
                     Button("Probar la clave") { Task { probando = true; estado = await store.probarClave(); probando = false } }
-                    Button("Borrar la clave", role: .destructive) { Llavero.borrar(); store.objectWillChange.send(); estado = "Clave borrada." }
+                    Button("Borrar la clave", role: .destructive) { Llavero.borrar(); store.pulso += 1; estado = "Clave borrada." }
                 } else {
                     SecureField("Pega la clave (github_pat_…)", text: $clave).textInputAutocapitalization(.never).autocorrectionDisabled()
                     Button("Guardar la clave") {
                         Llavero.guardar(clave.trimmingCharacters(in: .whitespacesAndNewlines)); clave = ""
-                        store.objectWillChange.send()
+                        store.pulso += 1
                         Task { probando = true; estado = await store.probarClave(); probando = false }
                     }.disabled(clave.count < 20)
                 }
@@ -232,7 +232,7 @@ struct AjustesView: View {
                 NavigationLink { NotificacionesView() } label: { Label("Notificaciones", systemImage: "bell.badge") }
             }
             Section("Datos") {
-                NavigationLink { CopiasView() } label: { Label("Copias y cambios", systemImage: "externaldrive.badge.checkmark") }
+                NavigationLink { CopiasView().pideOjo() } label: { Label("Copias y cambios", systemImage: "externaldrive.badge.checkmark") }
                 NavigationLink { SincView() } label: { Label("Sincronización", systemImage: "arrow.triangle.2.circlepath") }
                 if let d = store.datos { Text("Última actualización: \(F.dia(d.generado)) \(d.generado.suffix(5))") }
                 Text("Se leen de GitHub (app/datos-app.json), que arma cada ronda. Lo que guardas desde la app va directo a los archivos del equipo.")
@@ -246,7 +246,7 @@ struct AjustesView: View {
 
 // ---------- Calculadora ----------
 struct CalculadoraView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var modo = 0
     @State private var producto = ""
     @State private var usd = ""

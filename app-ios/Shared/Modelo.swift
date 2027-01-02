@@ -35,23 +35,27 @@ enum Fuente {
     }
 
     /// Baja los datos (rama app-datos; si todavía no existe, los de la rama del equipo); sin internet, la última copia.
+    /// cambia solo cuando cambian los datos
+    nonisolated(unsafe) static var huella = 0
     static func cargar(token: String? = nil) async -> (Datos?, Bool) {
         #if DEBUG
         // pruebas en el simulador: -datos-archivo /ruta/datos.json
         let a = ProcessInfo.processInfo.arguments
         if let i = a.firstIndex(of: "-datos-archivo"), i + 1 < a.count, let data = FileManager.default.contents(atPath: a[i + 1]) {
-            do { return (try JSONDecoder().decode(Datos.self, from: data), true) } catch { print("datos-archivo:", error) }
+            do { let d = try JSONDecoder().decode(Datos.self, from: data); huella = firma(data); return (d, true) } catch { print("datos-archivo:", error) }
         }
         #endif
         for (ruta, r) in [("datos-app.json", "app-datos"), ("app/datos-app.json", rama)] {
             if let data = await bajar(ruta, rama: r, token: token), let d = try? JSONDecoder().decode(Datos.self, from: data) {
-                try? data.write(to: cache)
+                try? data.write(to: cache); huella = firma(data)
                 return (d, true)
             }
         }
-        if let data = try? Data(contentsOf: cache), let d = try? JSONDecoder().decode(Datos.self, from: data) { return (d, false) }
+        if let data = try? Data(contentsOf: cache), let d = try? JSONDecoder().decode(Datos.self, from: data) { huella = firma(data); return (d, false) }
         return (nil, false)
     }
+
+    private static func firma(_ d: Data) -> Int { d.withUnsafeBytes { b in var h = Hasher(); h.combine(bytes: b); return h.finalize() } }
 
     static func vivo(token: String?) async -> Vivo? {
         guard let d = await bajar("vivo.json", rama: rama, token: token) else { return nil }
@@ -60,8 +64,8 @@ enum Fuente {
 }
 
 /// vivo.json: la ronda en curso y qué hace cada agente (lo escribe vivo.py desde la ronda)
-struct Vivo: Codable {
-    struct Ronda: Codable { var activa: Bool?; var quien: String?; var desde: String?; var hasta: String?; var fecha: String? }
+struct Vivo: Codable, Equatable {
+    struct Ronda: Codable, Equatable { var activa: Bool?; var quien: String?; var desde: String?; var hasta: String?; var fecha: String? }
     struct Ag: Codable, Hashable { var estado: String; var texto: String; var hora: String }
     var ronda: Ronda?
     var agentes: [String: Ag]?
@@ -393,10 +397,12 @@ enum Equipo {
 }
 
 enum F {
+    private static let enteros: NumberFormatter = { let f = NumberFormatter(); f.numberStyle = .decimal; f.locale = Locale(identifier: "es_BO"); f.maximumFractionDigits = 0; return f }()
+    private static let candado = NSLock()
+    nonisolated(unsafe) private static var fechas: [String: DateFormatter] = [:]
     static func bs(_ v: Double?) -> String {
         guard let v else { return "—" }
-        let f = NumberFormatter(); f.numberStyle = .decimal; f.locale = Locale(identifier: "es_BO"); f.maximumFractionDigits = 0
-        return "Bs " + (f.string(from: NSNumber(value: v)) ?? "\(Int(v))")
+        return "Bs " + (enteros.string(from: NSNumber(value: v)) ?? "\(Int(v))")
     }
     static func usd(_ v: Double?) -> String {
         guard let v else { return "—" }
@@ -412,7 +418,8 @@ enum F {
     }
     static var ahoraBO: Date { Date() }
     static func bo(_ formato: String, _ d: Date = Date()) -> String {
-        let f = DateFormatter(); f.locale = Locale(identifier: "es_BO"); f.timeZone = TimeZone(identifier: "America/La_Paz"); f.dateFormat = formato
+        candado.lock(); defer { candado.unlock() }
+        let f = fechas[formato] ?? { let f = DateFormatter(); f.locale = Locale(identifier: "es_BO"); f.timeZone = TimeZone(identifier: "America/La_Paz"); f.dateFormat = formato; fechas[formato] = f; return f }()
         return f.string(from: d)
     }
     /// "2026-11-18" -> "18/11"

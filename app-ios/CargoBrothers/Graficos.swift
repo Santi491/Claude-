@@ -147,15 +147,15 @@ struct GraficoVentas: View {
                     .annotation(position: .top, overflowResolution: .init(x: .fit, y: .disabled)) {
                         VStack(spacing: 1) {
                             Text(F.dia(G.s(e.fecha))).font(.caption2.weight(.semibold))
-                            Text("cobrado \(F.bs(e.cobrado))").font(.caption2)
-                            Text("acumulado \(F.bs(e.acumulado))").font(.caption2).foregroundStyle(e.acumulado >= 0 ? Tema.verde : Tema.rojo)
+                            Text("cobrado \(Tapa.bs(e.cobrado))").font(.caption2)
+                            Text("acumulado \(Tapa.bs(e.acumulado))").font(.caption2).foregroundStyle(e.acumulado >= 0 ? Tema.verde : Tema.rojo)
                         }.padding(6).background(Tema.tarjeta, in: RoundedRectangle(cornerRadius: 8)).overlay(RoundedRectangle(cornerRadius: 8).stroke(Tema.linea))
                     }
             }
         }
         .chartXSelection(value: $sel)
         .chartYScale(domain: (min(s.map(\.acumulado).min() ?? 0, 0) * 1.1)...(max(s.map(\.acumulado).max() ?? 0, s.map(\.cobrado).max() ?? 0, 1000) * 1.2))
-        .chartYAxis { AxisMarks { v in AxisGridLine(); if !sinCifras { AxisValueLabel { if let n = v.as(Double.self) { Text(G.miles(n)) } } } } }
+        .chartYAxis { AxisMarks { v in AxisGridLine(); if !sinCifras, !Tapa.tapado { AxisValueLabel { if let n = v.as(Double.self) { Text(G.miles(n)) } } } } }
         .chartXAxis { AxisMarks(values: .stride(by: .day, count: max(s.count / 4, 1))) { v in AxisGridLine(); AxisValueLabel { if let f = v.as(Date.self) { Text(F.dia(G.s(f))) } } } }
         .frame(height: alto)
     }
@@ -163,7 +163,6 @@ struct GraficoVentas: View {
 
 struct TarjetaVentas: View {
     var d: Datos; var producto: String
-    @AppStorage("ocultar_invertido") private var ocultarInvertido = false
     var body: some View {
         let costo = d.costoUnit(producto)
         let vs = d.ventasDe(producto).filter { $0.estado == "vendida" }
@@ -171,20 +170,20 @@ struct TarjetaVentas: View {
         let vendidas = d.cuantas(producto, "vendida")
         Tarjeta(titulo: "Ventas y ganancia · \(producto)", icono: "chart.bar.xaxis") {
             HStack(alignment: .firstTextBaseline) {
-                Text(vs.isEmpty ? "Bs 0" : (gan >= 0 ? "+" : "") + F.bs(gan)).font(.system(size: 26, weight: .semibold, design: .rounded)).foregroundStyle(gan >= 0 ? Tema.verde : Tema.rojo)
+                Text(vs.isEmpty ? "Bs 0" : (gan >= 0 ? "+" : "") + Tapa.bs(gan)).font(.system(size: 26, weight: .semibold, design: .rounded)).foregroundStyle(gan >= 0 ? Tema.verde : Tema.rojo)
                 Text("ganancia real").font(.caption).foregroundStyle(Tema.gris)
                 Spacer()
                 Text("\(vendidas) de \(d.unidades(producto)) vendidas").font(.caption.weight(.semibold)).foregroundStyle(Tema.bronce)
             }
-            GraficoVentas(d: d, producto: producto, sinCifras: ocultarInvertido).allowsHitTesting(false)   // en la tarjeta el toque abre el detalle
-            PieGrafico(texto: vs.isEmpty ? (ocultarInvertido ? "Todavía sin ventas: la línea arranca en lo invertido y sube con cada venta." : "Todavía sin ventas: la línea arranca en lo invertido (\(F.bs(-d.invertido(producto)))) y sube con cada venta.") : "Barras: lo cobrado por día · línea: ganancia acumulada")
+            GraficoVentas(d: d, producto: producto, sinCifras: Tapa.tapado).allowsHitTesting(false)   // en la tarjeta el toque abre el detalle
+            PieGrafico(texto: vs.isEmpty ? (Tapa.tapado ? "Todavía sin ventas: la línea arranca en lo invertido y sube con cada venta." : "Todavía sin ventas: la línea arranca en lo invertido (\(Tapa.bs(-d.invertido(producto)))) y sube con cada venta.") : "Barras: lo cobrado por día · línea: ganancia acumulada")
         }
     }
 }
 
 struct VentasDetalle: View {
     var producto: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var sel: Date?
     var body: some View {
         ScrollView {
@@ -198,12 +197,12 @@ struct VentasDetalle: View {
                 let u = vendidas.reduce(0.0) { $0 + $1.cantidad }
                 VStack(alignment: .leading, spacing: 14) {
                     Tarjeta(titulo: "Resumen", icono: "banknote") {
-                        HStack { cifra(F.bs(d.invertido(producto)), "invertido"); cifra(F.bs(cobrado), "cobrado"); cifra((gan >= 0 ? "+" : "") + F.bs(gan), "ganancia", gan >= 0 ? Tema.verde : Tema.rojo) }
-                        HStack { cifra("\(Int(u)) / \(d.unidades(producto))", "vendidas"); cifra(F.bs(u > 0 ? cobrado / u : nil), "precio promedio"); cifra(F.bs(comis), "comisiones") }
+                        HStack { cifra(Tapa.bs(d.invertido(producto)), "invertido"); cifra(Tapa.bs(cobrado), "cobrado"); cifra((gan >= 0 ? "+" : "") + Tapa.bs(gan), "ganancia", gan >= 0 ? Tema.verde : Tema.rojo) }
+                        HStack { cifra("\(Int(u)) / \(d.unidades(producto))", "vendidas"); cifra(Tapa.bs(u > 0 ? cobrado / u : nil), "precio promedio"); cifra(Tapa.bs(comis), "comisiones") }
                         let inv = d.invertido(producto)
                         if inv > 0 {
                             ProgressView(value: min(max(cobrado - comis, 0), inv), total: inv).tint(Tema.verde)
-                            Text("Recuperado \(F.pct(min((cobrado - comis) / inv * 100, 999))) de lo invertido").font(.caption).foregroundStyle(Tema.gris)
+                            Text("Recuperado \(Tapa.pct(min((cobrado - comis) / inv * 100, 999))) de lo invertido").font(.caption).foregroundStyle(Tema.gris)
                         }
                     }
                     Tarjeta(titulo: "Día por día", icono: "chart.bar.xaxis") {
@@ -215,13 +214,13 @@ struct VentasDetalle: View {
                         ForEach(vs.reversed()) { v in
                             HStack(alignment: .top) {
                                 VStack(alignment: .leading, spacing: 2) {
-                                    Text("\(Int(v.cantidad)) × \(F.bs(v.precio_bs))").font(.subheadline.weight(.semibold).monospacedDigit())
+                                    Text("\(Int(v.cantidad)) × \(Tapa.bs(v.precio_bs))").font(.subheadline.weight(.semibold).monospacedDigit())
                                     Text("\(F.dia(v.fecha)) · \(v.canal.isEmpty ? "—" : v.canal)").font(.caption).foregroundStyle(Tema.gris)
                                 }
                                 Spacer()
                                 VStack(alignment: .trailing, spacing: 2) {
                                     Chip(texto: v.estado, color: v.estado == "vendida" ? Tema.verde : v.estado == "reservada" ? Tema.ambar : Tema.gris)
-                                    if v.estado == "vendida", let g = d.ganancia(v, costo) { Text((g >= 0 ? "+" : "") + F.bs(g)).font(.caption.monospacedDigit()).foregroundStyle(g >= 0 ? Tema.verde : Tema.rojo) }
+                                    if v.estado == "vendida", let g = d.ganancia(v, costo) { Text((g >= 0 ? "+" : "") + Tapa.bs(g)).font(.caption.monospacedDigit()).foregroundStyle(g >= 0 ? Tema.verde : Tema.rojo) }
                                 }
                             }
                             Divider().overlay(Tema.linea)
@@ -293,7 +292,7 @@ struct MetaSiete: View {
 
 struct StockDetalle: View {
     var producto: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             if let d = store.datos {
@@ -307,7 +306,7 @@ struct StockDetalle: View {
                                     Text("Comprado el \(F.dia(p.fecha_compra)) · \(p.estado)").font(.caption).foregroundStyle(Tema.gris)
                                 }
                                 Spacer()
-                                Text(F.bs(p.costo_unit_bs)).font(.subheadline.monospacedDigit())
+                                Text(Tapa.bs(p.costo_unit_bs)).font(.subheadline.monospacedDigit())
                                 Text("c/u").font(.caption2).foregroundStyle(Tema.gris)
                             }
                         }
@@ -316,7 +315,7 @@ struct StockDetalle: View {
                         let vs = d.ventasDe(producto)
                         if vs.isEmpty { Text("Todavía nadie reservó ni compró.").font(.subheadline).foregroundStyle(Tema.gris) }
                         ForEach(vs.reversed()) { v in
-                            HStack { Text("\(F.dia(v.fecha)) · \(Int(v.cantidad)) × \(F.bs(v.precio_bs))").font(.subheadline.monospacedDigit()); Spacer(); Chip(texto: v.estado, color: v.estado == "vendida" ? Tema.verde : Tema.ambar) }
+                            HStack { Text("\(F.dia(v.fecha)) · \(Int(v.cantidad)) × \(Tapa.bs(v.precio_bs))").font(.subheadline.monospacedDigit()); Spacer(); Chip(texto: v.estado, color: v.estado == "vendida" ? Tema.verde : Tema.ambar) }
                         }
                     }
                 }.padding(16)
@@ -445,7 +444,7 @@ struct ResumenAnuncios: View {
 
 struct AnuncioDetalle: View {
     var a: Anuncio
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
@@ -521,7 +520,7 @@ struct GraficoCompetencia: View {
             ForEach(r) { x in
                 PointMark(x: .value("día", x.fecha, unit: .day), y: .value("Bs", x.bs)).foregroundStyle(by: .value("quién", x.tipo)).symbolSize(55)
             }
-            if let c = costo {
+            if let c = costo, !Tapa.tapado {
                 RuleMark(y: .value("costo", c)).foregroundStyle(Tema.rojo.opacity(0.7)).lineStyle(.init(lineWidth: 1, dash: [3, 3]))
                     .annotation(position: .bottom, alignment: .leading) { Text("nuestro costo \(F.bs(c))").font(.caption2).foregroundStyle(Tema.rojo) }
             }
@@ -568,7 +567,7 @@ struct TarjetaCompetencia: View {
 
 struct CompetenciaDetalle: View {
     var producto: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             if let d = store.datos {
@@ -656,7 +655,7 @@ struct TarjetaOportunidades: View {
 }
 
 struct OportunidadesDetalle: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             if let d = store.datos {
@@ -747,7 +746,7 @@ struct TarjetaAbanico: View {
 }
 
 struct AbanicoDetalle: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var abierto: String?
     var body: some View {
         ScrollView {
@@ -846,7 +845,7 @@ struct TarjetaEmbudo: View {
 
 struct EmbudoDetalle: View {
     @State var paso: Int
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var soloQuedaron = false
     @State private var buscar = ""
     var body: some View {
@@ -985,7 +984,7 @@ struct TarjetaEnvio: View {
 
 struct EnvioDetalle: View {
     var pedido: Pedido
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             if let d = store.datos {
@@ -1048,7 +1047,7 @@ struct TarjetaCosto: View {
     var d: Datos; var producto: String
     var body: some View {
         if let (precio, de, l) = piezas(d, producto) {
-            Tarjeta(titulo: "De \(F.bs(precio)) por unidad · \(producto)", icono: "chart.pie") {
+            Tarjeta(titulo: "De \(Tapa.bs(precio)) por unidad · \(producto)", icono: "chart.pie") {
                 Text("Precio: \(de)").font(.caption).foregroundStyle(Tema.gris)
                 Chart(l) { x in BarMark(x: .value("Bs", x.v), y: .value("u", "una")).foregroundStyle(x.c) }
                     .chartYAxis(.hidden).chartXAxis(.hidden).frame(height: 28).clipShape(RoundedRectangle(cornerRadius: 8))
@@ -1056,8 +1055,8 @@ struct TarjetaCosto: View {
                     HStack {
                         Circle().fill(x.c).frame(width: 9, height: 9); Text(x.n).font(.subheadline).lineLimit(2)
                         Spacer()
-                        Text(F.bs(x.v)).font(.subheadline.weight(.semibold).monospacedDigit())
-                        Text(F.pct(x.v / max(precio, 1) * 100)).font(.caption).foregroundStyle(Tema.gris).frame(width: 46, alignment: .trailing)
+                        Text(Tapa.bs(x.v)).font(.subheadline.weight(.semibold).monospacedDigit())
+                        Text(Tapa.pct(x.v / max(precio, 1) * 100)).font(.caption).foregroundStyle(Tema.gris).frame(width: 46, alignment: .trailing)
                     }
                 }
                 if let a = d.analisisNuevo(producto), let e = a.ebay_usd, let tc = a.tc {
@@ -1067,7 +1066,7 @@ struct TarjetaCosto: View {
                     let hoy = [Pieza(n: "eBay", v: ebay, c: Tema.bronce), Pieza(n: "Courier", v: cour, c: Tema.ambar), Pieza(n: "Tax y otros", v: otros, c: Tema.gris)]
                     Chart(hoy.filter { $0.v > 0 }) { x in BarMark(x: .value("Bs", x.v), y: .value("u", "hoy")).foregroundStyle(x.c) }
                         .chartYAxis(.hidden).chartXAxis(.hidden).frame(height: 18).clipShape(RoundedRectangle(cornerRadius: 6))
-                    Text("eBay \(F.bs(ebay)) · courier \(F.bs(cour))\(otros > 0 ? " · otros \(F.bs(otros))" : "") = \(F.bs(a.costo_bs)) · dólar \(F.num(tc))").font(.caption2).foregroundStyle(Tema.gris)
+                    Text("eBay \(Tapa.bs(ebay)) · courier \(Tapa.bs(cour))\(otros > 0 ? " · otros \(Tapa.bs(otros))" : "") = \(Tapa.bs(a.costo_bs)) · dólar \(F.num(tc))").font(.caption2).foregroundStyle(Tema.gris)
                 }
             }
         }
@@ -1078,7 +1077,7 @@ struct TarjetaCosto: View {
 // La app "Gráficos del negocio" en la computadora del Gerente (Santi, 20/11): las mismas tarjetas, por sección
 // =====================================================================
 struct AppGraficos: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var seccion = "ventas"
     static let secciones: [(String, String)] = [("ventas", "Ventas"), ("anuncios", "Anuncios"), ("envios", "Envíos"), ("oport", "Oportunidades"), ("tiendas", "Tiendas"), ("costo", "Costo")]
     var body: some View {

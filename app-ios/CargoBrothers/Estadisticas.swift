@@ -62,9 +62,9 @@ struct CuentaMes {
 
 extension Store {
     /// la meta del mes: la del teléfono, o la del espacio privado si es otro teléfono
-    var meta: Double? { let l = UserDefaults.standard.double(forKey: "meta_mes"); return l > 0 ? l : privado?.metas?.last.flatMap { Accion.num($0["meta_bs"] ?? "") }.flatMap { $0 > 0 ? $0 : nil } }
+    var meta: Double? { _ = pulso; let l = UserDefaults.standard.double(forKey: "meta_mes"); return l > 0 ? l : privado?.metas?.last.flatMap { Accion.num($0["meta_bs"] ?? "") }.flatMap { $0 > 0 ? $0 : nil } }
     func ponerMeta(_ m: Double) {
-        UserDefaults.standard.set(m, forKey: "meta_mes"); objectWillChange.send()
+        UserDefaults.standard.set(m, forKey: "meta_mes"); pulso += 1
         if privadoListo { _ = guardar(m > 0 ? "meta del mes: \(F.bs(m))" : "sin meta", .meta(m)) }
     }
     /// meses con movimiento, del más nuevo al más viejo
@@ -72,7 +72,7 @@ extension Store {
 }
 
 struct TarjetaMeta: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var editar = false
     @State private var texto = ""
     var body: some View {
@@ -80,8 +80,8 @@ struct TarjetaMeta: View {
         Tarjeta(titulo: "Meta de \(G.mes(mes))", icono: "target") {
             if let m = store.meta {
                 HStack(alignment: .firstTextBaseline) {
-                    Text(F.bs(c.limpia)).font(.system(size: 28, weight: .semibold, design: .rounded).monospacedDigit()).foregroundStyle(c.limpia >= 0 ? Tema.texto : Tema.rojo)
-                    Text("de \(F.bs(m))").foregroundStyle(Tema.gris); Spacer()
+                    Text(Tapa.bs(c.limpia)).font(.system(size: 28, weight: .semibold, design: .rounded).monospacedDigit()).foregroundStyle(c.limpia >= 0 ? Tema.texto : Tema.rojo)
+                    Text("de \(Tapa.bs(m))").foregroundStyle(Tema.gris); Spacer()
                     Button("Cambiar") { abrir(m) }.font(.subheadline)
                 }
                 ProgressView(value: min(max(c.limpia, 0), m), total: m).tint(c.limpia >= m ? Tema.verde : Tema.bronce)
@@ -102,21 +102,21 @@ struct TarjetaMeta: View {
     func abrir(_ m: Double?) { texto = m.map { Accion.n($0) } ?? ""; editar = true }
     func faltan(_ x: Double) -> String {
         let gs = store.unidades.compactMap(\.ganancia)
-        guard gs.count > 0 else { return "Te faltan \(F.bs(x))." }
+        guard gs.count > 0 else { return "Te faltan \(Tapa.bs(x))." }
         let prom = gs.reduce(0, +) / Double(gs.count)
-        return "Te faltan \(F.bs(x))" + (prom > 0 ? ": unas \(Int((x / prom).rounded(.up))) unidades, a lo que dejaron las \(gs.count) vendidas (\(F.bs(prom)) cada una)." : ".")
+        return "Te faltan \(Tapa.bs(x))" + (prom > 0 ? ": unas \(Int((x / prom).rounded(.up))) unidades, a lo que dejaron las \(gs.count) vendidas (\(Tapa.bs(prom)) cada una)." : ".")
     }
 }
 
 /// ganancia acumulada desde la primera venta, con la meta de cada mes
 struct GananciaAcumulada: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     struct P: Identifiable { var f: Date; var bs: Double; var que: String; var id: Date { f } }
     var body: some View {
         let s = puntos
         if s.count > 1 {
             Tarjeta(titulo: "Ganancia acumulada", icono: "chart.line.uptrend.xyaxis") {
-                HStack(alignment: .firstTextBaseline) { Text(F.bs(s.last?.bs)).font(.title2.weight(.semibold).monospacedDigit()).foregroundStyle((s.last?.bs ?? 0) >= 0 ? Tema.verde : Tema.rojo); Text("desde la primera venta").font(.caption).foregroundStyle(Tema.gris) }
+                HStack(alignment: .firstTextBaseline) { Text(Tapa.bs(s.last?.bs)).font(.title2.weight(.semibold).monospacedDigit()).foregroundStyle((s.last?.bs ?? 0) >= 0 ? Tema.verde : Tema.rojo); Text("desde la primera venta").font(.caption).foregroundStyle(Tema.gris) }
                 Chart {
                     ForEach(s) { x in
                         AreaMark(x: .value("día", x.f), y: .value("Bs", x.bs)).interpolationMethod(.stepEnd).foregroundStyle(Tema.verde.opacity(0.18))
@@ -124,8 +124,9 @@ struct GananciaAcumulada: View {
                     }
                     if let m = store.meta { RuleMark(y: .value("meta", m)).foregroundStyle(Tema.bronce).lineStyle(.init(lineWidth: 1, dash: [4, 4])).annotation(position: .top, alignment: .leading) { Text("una meta mensual").font(.caption2).foregroundStyle(Tema.bronce) } }
                 }
+                .ejePlata()
                 .chartXAxis { AxisMarks(values: .automatic(desiredCount: 4)) { v in AxisGridLine(); AxisValueLabel { if let f = v.as(Date.self) { Text(F.dia(G.s(f))) } } } }
-                .tocable(fechas: s.map(\.f)) { f in s.last { $0.f == f }.map { Lectura(F.dia(G.s(f)), [($0.que, F.bs($0.bs), Tema.verde)]) } }
+                .tocable(fechas: s.map(\.f)) { f in s.last { $0.f == f }.map { Lectura(F.dia(G.s(f)), [($0.que, Tapa.bs($0.bs), Tema.verde)]) } }
                 .frame(height: 180)
                 Text("Sube con cada venta y baja con cada gasto. Ya tiene restado el costo y la comisión.").font(.caption).foregroundStyle(Tema.gris)
             }
@@ -155,8 +156,9 @@ struct CapitalEnElTiempo: View {
                     RuleMark(y: .value("base", base)).foregroundStyle(Tema.gris).lineStyle(.init(lineWidth: 1, dash: [4, 4])).annotation(position: .bottom, alignment: .leading) { Text("lo que pusiste").font(.caption2).foregroundStyle(Tema.gris) }
                 }
                 .chartYScale(domain: (lo - m)...(hi + m))
+                .ejePlata()
                 .chartXAxis { AxisMarks(values: .automatic(desiredCount: 4)) { v in AxisGridLine(); AxisValueLabel { if let f = v.as(Date.self) { Text(F.dia(G.s(f))) } } } }
-                .tocable(fechas: s.compactMap { G.d($0.fecha) }) { f in s.first { $0.fecha == G.s(f) }.map { Lectura(F.dia($0.fecha), [($0.evento.isEmpty ? "capital" : $0.evento, F.bs($0.bs), Tema.bronce)]) } }
+                .tocable(fechas: s.compactMap { G.d($0.fecha) }) { f in s.first { $0.fecha == G.s(f) }.map { Lectura(F.dia($0.fecha), [($0.evento.isEmpty ? "capital" : $0.evento, Tapa.bs($0.bs), Tema.bronce)]) } }
                 .frame(height: 170)
                 Text("Cuenta más productos a lo que costaron, desde el saldo que anotaste el \(F.dia(s[0].fecha)). Comprar no lo baja: la plata pasa a ser producto.").font(.caption).foregroundStyle(Tema.gris)
             }
@@ -166,7 +168,7 @@ struct CapitalEnElTiempo: View {
 
 /// cuánta plata va a haber en la cuenta, con los cobros y pagos que tienen fecha
 struct CajaProyectada: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var vender = false
     @State private var dias = 15.0
     struct Mov: Identifiable { var dia: Int; var bs: Double; var que: String; let id = UUID() }
@@ -193,20 +195,21 @@ struct CajaProyectada: View {
             let l = con + (vender && piso > 0 ? [Mov(dia: Int(dias), bs: piso, que: "vender lo que queda")] : [])
             let s = (0...30).map { (d: $0, bs: Self.saldo(cuenta, l, $0)) }
             Tarjeta(titulo: "La caja que viene", icono: "calendar.badge.clock") {
-                HStack { cifra(F.bs(cuenta), "hoy"); ForEach([7, 15, 30], id: \.self) { n in cifra(F.bs(Self.saldo(cuenta, l, n)), "en \(n) días", Self.saldo(cuenta, l, n) < 0 ? Tema.rojo : Tema.texto) } }
+                HStack { cifra(Tapa.bs(cuenta), "hoy"); ForEach([7, 15, 30], id: \.self) { n in cifra(Tapa.bs(Self.saldo(cuenta, l, n)), "en \(n) días", Self.saldo(cuenta, l, n) < 0 ? Tema.rojo : Tema.texto) } }
                 Chart(s, id: \.d) { x in
                     AreaMark(x: .value("día", x.d), y: .value("Bs", x.bs)).interpolationMethod(.stepEnd).foregroundStyle(Tema.bronce.opacity(0.15))
                     LineMark(x: .value("día", x.d), y: .value("Bs", x.bs)).interpolationMethod(.stepEnd).foregroundStyle(Tema.bronce)
                 }
+                .ejePlata()
                 .chartXAxis { AxisMarks(values: [0, 7, 15, 30]) { v in AxisGridLine(); AxisValueLabel { if let n = v.as(Int.self) { Text(n == 0 ? "hoy" : "\(n) d") } } } }
-                .tocable(numeros: s.map { Double($0.d) }) { n in Lectura(Int(n) == 0 ? "Hoy" : F.dia(G.sumar(G.hoy, Int(n))), [("en la cuenta", F.bs(Self.saldo(cuenta, l, Int(n))), Tema.bronce)] + l.filter { $0.dia == Int(n) }.map { ($0.que, G.signo($0.bs), $0.bs >= 0 ? Tema.verde : Tema.rojo) }) }
+                .tocable(numeros: s.map { Double($0.d) }) { n in Lectura(Int(n) == 0 ? "Hoy" : F.dia(G.sumar(G.hoy, Int(n))), [("en la cuenta", Tapa.bs(Self.saldo(cuenta, l, Int(n))), Tema.bronce)] + l.filter { $0.dia == Int(n) }.map { ($0.que, Tapa.signo($0.bs), $0.bs >= 0 ? Tema.verde : Tema.rojo) }) }
                 .frame(height: 150)
                 if piso > 0 {
-                    Toggle("Contar la venta de lo que queda, a tu piso (\(F.bs(piso)))", isOn: $vender.animation()).font(.subheadline).tint(Tema.bronce).objetivo("caja-switch", valor: "\(vender)")
+                    Toggle("Contar la venta de lo que queda, a tu piso (\(Tapa.bs(piso)))", isOn: $vender.animation()).font(.subheadline).tint(Tema.bronce).objetivo("caja-switch", valor: "\(vender)")
                     if vender { HStack { Text("en \(Int(dias)) días").font(.caption.monospacedDigit()).foregroundStyle(Tema.gris); Slider(value: $dias, in: 1...30, step: 1).tint(Tema.bronce) } }
                 }
                 if con.isEmpty { Text("Todavía no hay cobros ni pagos con fecha: la línea se mueve cuando los anotes.").font(.caption).foregroundStyle(Tema.gris) }
-                if sin > 0 { Label("Te deben \(F.bs(sin)) sin fecha: no está contado.", systemImage: "questionmark.circle").font(.caption).foregroundStyle(Tema.ambar) }
+                if sin > 0 { Label("Te deben \(Tapa.bs(sin)) sin fecha: no está contado.", systemImage: "questionmark.circle").font(.caption).foregroundStyle(Tema.ambar) }
                 if !store.privadoListo { Label("Sin el espacio privado no se cuentan los pagos pendientes ni las fechas de cobro.", systemImage: "lock").font(.caption).foregroundStyle(Tema.ambar) }
             }
         }
@@ -214,17 +217,17 @@ struct CajaProyectada: View {
 }
 
 struct PlataParada: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         let us = store.unidades.filter { $0.estado != .vendida && $0.costo != nil }.sorted { G.dias($0.pedido.fecha_compra, G.hoy) > G.dias($1.pedido.fecha_compra, G.hoy) }
         if !us.isEmpty {
             let tope = Double(us.map { G.dias($0.pedido.fecha_compra, G.hoy) }.max() ?? 1)
             Tarjeta(titulo: "Plata parada", icono: "hourglass") {
-                HStack { cifra(F.bs(us.reduce(0) { $0 + ($1.costo ?? 0) }), "sin vender"); cifra("\(Int(us.reduce(0.0) { $0 + Double(G.dias($1.pedido.fecha_compra, G.hoy)) } / Double(us.count))) días", "en promedio") }
+                HStack { cifra(Tapa.bs(us.reduce(0) { $0 + ($1.costo ?? 0) }), "sin vender"); cifra("\(Int(us.reduce(0.0) { $0 + Double(G.dias($1.pedido.fecha_compra, G.hoy)) } / Double(us.count))) días", "en promedio") }
                 ForEach(us) { u in
                     let n = Double(G.dias(u.pedido.fecha_compra, G.hoy))
                     NavigationLink { UnidadFicha(codigo: u.codigo) } label: {
-                        BarraFila(nombre: "\(u.codigo) · \(G.corto(u.producto))", partes: [(n, n >= 45 ? Tema.rojo : n >= 30 ? Tema.ambar : Tema.bronce, "\(Int(n)) días")], tope: tope, nota: F.bs(u.costo))
+                        BarraFila(nombre: "\(u.codigo) · \(G.corto(u.producto))", partes: [(n, n >= 45 ? Tema.rojo : n >= 30 ? Tema.ambar : Tema.bronce, "\(Int(n)) días")], tope: tope, nota: Tapa.bs(u.costo))
                     }.buttonStyle(.plain)
                 }
                 Text("Días desde que la compraste. Ámbar desde 30, rojo desde 45.").font(.caption).foregroundStyle(Tema.gris)
@@ -234,7 +237,7 @@ struct PlataParada: View {
 }
 
 struct GananciaPor: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var por = "producto"
     var body: some View {
         let vs = store.ventas.compactMap { v in store.gananciaDe(v).map { (v, $0) } }
@@ -245,7 +248,7 @@ struct GananciaPor: View {
             Tarjeta(titulo: "De dónde sale la ganancia", icono: "chart.bar.xaxis") {
                 Picker("", selection: $por) { Text("Producto").tag("producto"); Text("Canal").tag("canal"); Text("Ciudad").tag("ciudad") }.pickerStyle(.segmented)
                 ForEach(filas, id: \.0) { f in
-                    BarraFila(nombre: por == "producto" ? G.corto(f.0) : f.0, partes: [(f.1, f.1 >= 0 ? Tema.verde : Tema.rojo, F.bs(f.1))], tope: tope, nota: "\(f.2) u. · \(F.bs(f.1 / Double(max(f.2, 1)))) c/u")
+                    BarraFila(nombre: por == "producto" ? G.corto(f.0) : f.0, partes: [(f.1, f.1 >= 0 ? Tema.verde : Tema.rojo, Tapa.bs(f.1))], tope: tope, nota: "\(f.2) u. · \(Tapa.bs(f.1 / Double(max(f.2, 1)))) c/u")
                 }
                 if n < 20 { PocosDatos(texto: "Pocos datos: \(n) de 20 unidades vendidas. Por ahora dice qué pasó, no qué canal es mejor.") }
             }
@@ -255,7 +258,7 @@ struct GananciaPor: View {
 
 // ---------- Cuadre de caja ----------
 struct CuadreForm: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var real = ""
     @State private var nota = ""
@@ -289,7 +292,7 @@ struct CuadreForm: View {
             if !h.isEmpty { Section("Saldos anotados") { ForEach(Array(h.prefix(8)), id: \.self) { m in HStack { VStack(alignment: .leading) { Text(F.dia(m.fecha)).font(.subheadline); Text(m.nota).font(.caption).foregroundStyle(Tema.gris) }; Spacer(); Text(F.bs(m.bs)).monospacedDigit() } } } }
         }
         .navigationTitle("Cuadrar la caja").navigationBarTitleDisplayMode(.inline).toolbar { BotonCerrar() }
-        .sheet(isPresented: $gasto) { NavigationStack { PagoForm() }.environmentObject(store).tint(Tema.bronce) }
+        .sheet(isPresented: $gasto) { NavigationStack { PagoForm() }.environment(store).tint(Tema.bronce) }
     }
     func pistas(_ dif: Double) -> [String] {
         var l: [String] = []
@@ -307,7 +310,7 @@ struct CuadreForm: View {
 
 // ---------- Cierre del mes ----------
 struct CierreMes: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var elegido = false
     @State private var mes = String(G.hoy.prefix(7))
     var body: some View {
@@ -385,7 +388,7 @@ struct EstimadoReal: View {
             let tope = filas.flatMap { [abs($0.1 ?? 0), abs($0.2)] }.max() ?? 1
             Tarjeta(titulo: "Lo que esperabas y lo que ganaste", icono: "arrow.left.and.right") {
                 ForEach(filas, id: \.0.id) { c, e, r, n in
-                    BarraFila(nombre: G.corto(c.producto), partes: (e.map { [(valor: $0, color: Tema.gris.opacity(0.6), texto: F.bs($0))] } ?? []) + [(valor: r, color: r >= 0 ? Tema.verde : Tema.rojo, texto: F.bs(r))], tope: tope, nota: e == nil ? "sin precios de acá al comprar" : "\(n) precios al comprar")
+                    BarraFila(nombre: G.corto(c.producto), partes: (e.map { [(valor: $0, color: Tema.gris.opacity(0.6), texto: Tapa.bs($0))] } ?? []) + [(valor: r, color: r >= 0 ? Tema.verde : Tema.rojo, texto: Tapa.bs(r))], tope: tope, nota: e == nil ? "sin precios de acá al comprar" : "\(n) precios al comprar")
                 }
                 Leyenda(items: [("esperada por unidad", Tema.gris.opacity(0.6)), ("real por unidad", Tema.verde)])
                 Text("Esperada: 5 % menos que la mediana de Cochabamba de los 30 días antes de comprar, menos lo que costó.").font(.caption).foregroundStyle(Tema.gris)
@@ -471,7 +474,7 @@ struct CostoContraLocal: View {
         let s = Self.puntos(d, producto)
         Tarjeta(titulo: "Traerlo contra el precio de acá", icono: "arrow.up.arrow.down") {
             if let u = s.last(where: { $0.costo != nil && $0.local != nil }), let c = u.costo, let l = u.local {
-                HStack { cifra(F.bs(c), "puesto acá", Tema.bronce); cifra(F.bs(l), "lo más barato acá", Tema.verde); cifra(G.signo(l - c), "diferencia", l >= c ? Tema.verde : Tema.rojo) }
+                HStack { cifra(Tapa.bs(c), "puesto acá", Tema.bronce); cifra(Tapa.bs(l), "lo más barato acá", Tema.verde); cifra(Tapa.signo(l - c), "diferencia", l >= c ? Tema.verde : Tema.rojo) }
             }
             if s.filter({ $0.costo != nil }).count > 1 {
                 Chart(s) { x in
@@ -479,8 +482,9 @@ struct CostoContraLocal: View {
                     if let l = x.local { LineMark(x: .value("día", x.f), y: .value("Bs", l), series: .value("s", "local")).interpolationMethod(.stepEnd).foregroundStyle(Tema.verde) }
                 }
                 .chartYScale(domain: .automatic(includesZero: false))
+                .ejePlata()
                 .chartXAxis { AxisMarks(values: .automatic(desiredCount: 4)) { v in AxisGridLine(); AxisValueLabel { if let f = v.as(Date.self) { Text(F.dia(G.s(f))) } } } }
-                .tocable(fechas: s.map(\.f)) { f in s.first { $0.f == f }.map { Lectura(F.dia(G.s(f)), [("puesto acá", F.bs($0.costo), Tema.bronce), ("lo más barato acá", $0.local == nil ? "—" : F.bs($0.local), Tema.verde), ("visto el", F.dia($0.visto), Tema.gris)]) } }
+                .tocable(fechas: s.map(\.f)) { f in s.first { $0.f == f }.map { Lectura(F.dia(G.s(f)), [("puesto acá", Tapa.bs($0.costo), Tema.bronce), ("lo más barato acá", $0.local == nil ? "—" : Tapa.bs($0.local), Tema.verde), ("visto el", F.dia($0.visto), Tema.gris)]) } }
                 .frame(height: 200)
                 Leyenda(items: [("traerlo (2 unidades, courier y dólar de ese día)", Tema.bronce), ("acá", Tema.verde)])
             } else { Text("Faltan días con precio para este producto.").font(.subheadline).foregroundStyle(Tema.gris) }
@@ -496,7 +500,7 @@ struct SiSubeElDolar: View {
             let usar = tc > 0 ? tc : hoy, c = Calculo.hacer(usd: usd, envio: 0, peso: v.peso_g, cant: 2, tc: usar, mediana: v.mediana_bs, real: v.venta_real_bs, k: k)
             let porBs = c.costoBs / usar
             Tarjeta(titulo: "Si se mueve el dólar", icono: "dollarsign.arrow.trianglehead.counterclockwise.rotate.90") {
-                HStack { cifra(F.num(usar), "dólar USDT"); cifra(F.bs(c.costoBs), "te cuesta", Tema.bronce); cifra(c.gananciaUnidad.map { G.signo($0) } ?? "—", "ganarías", (c.gananciaUnidad ?? 0) >= 0 ? Tema.verde : Tema.rojo) }
+                HStack { cifra(F.num(usar), "dólar USDT"); cifra(F.bs(c.costoBs), "te cuesta", Tema.bronce); cifra(c.gananciaUnidad.map { Tapa.signo($0) } ?? "—", "ganarías", (c.gananciaUnidad ?? 0) >= 0 ? Tema.verde : Tema.rojo) }
                 Slider(value: Binding(get: { usar }, set: { tc = $0 }), in: (hoy * 0.85)...(hoy * 1.3), step: 0.05).tint(Tema.bronce)
                 Text("Cada 10 centavos que sube el dólar, este producto cuesta \(F.bs(porBs * 0.1)) más." + (c.ventaBs.map { " Vendiéndolo a \(F.bs($0)), dejas de ganar si el dólar llega a \(F.num($0 / porBs))." } ?? " Falta el precio de acá para saber cuándo deja de convenir."))
                     .font(.caption).foregroundStyle(Tema.gris).fixedSize(horizontal: false, vertical: true)
@@ -616,7 +620,7 @@ struct RespuestaTiendas: View {
 
 /// qué pasó con lo que el equipo propuso y con las recomendaciones del plan de venta
 struct QuePasoConLoPropuesto: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         if let d = store.datos {
             let l = (d.decididas ?? []).filter { $0.tipo != "necesidad" }
@@ -643,7 +647,7 @@ struct QuePasoConLoPropuesto: View {
 // Garantías y reclamos
 // =====================================================================
 struct GarantiasLista: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     struct Reclamo: Identifiable { var producto: String; var hasta: String; var n: Int; var ps: [Pedido]; var id: String { producto + hasta } }
     var reclamos: [Reclamo] {
         let g = Dictionary(grouping: (store.datos?.reales ?? []).filter { !($0.reclamo_hasta ?? "").isEmpty }) { $0.producto + "|" + $0.reclamo_hasta! }
@@ -690,7 +694,7 @@ struct FilaGarantia: View {
 /// en el detalle de una venta
 struct TarjetaGarantia: View {
     var v: VentaReg
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var poner = false
     var body: some View {
         if v.estado == "vendida" {

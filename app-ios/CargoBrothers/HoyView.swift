@@ -7,11 +7,9 @@ enum Hoja: String, Identifiable {
 }
 
 struct HoyView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var hoja: Hoja?
     @State private var hojaEtapa = false
-    /// Santi 23/11: ocultar el saldo invertido de la pantalla principal (queda guardado en el teléfono)
-    @AppStorage("ocultar_invertido") private var ocultarInvertido = false
 
     var body: some View {
         Pantalla(titulo: "Cargo Brothers") {
@@ -41,15 +39,8 @@ struct HoyView: View {
                     NavigationLink { NegocioView() } label: { tarjetaPlata(d) }.buttonStyle(.plain)
                         .overlay(alignment: .topTrailing) {
                             // fuera del NavigationLink para que el toque no abra Finanzas
-                            Button {
-                                withAnimation(.easeInOut(duration: 0.2)) { ocultarInvertido.toggle() }
-                                UISelectionFeedbackGenerator().selectionChanged()
-                            } label: {
-                                Image(systemName: ocultarInvertido ? "eye.slash" : "eye").font(.subheadline).foregroundStyle(Tema.gris)
-                                    .frame(width: 44, height: 44).contentShape(Rectangle())
-                            }
-                            .buttonStyle(.plain).padding(.top, 2).padding(.trailing, 4)
-                            .accessibilityLabel(ocultarInvertido ? "Mostrar lo invertido" : "Ocultar lo invertido")
+                            BotonOjo().font(.subheadline).foregroundStyle(Tema.gris).buttonStyle(.plain)
+                                .frame(width: 44, height: 44).contentShape(Rectangle()).padding(.top, 2).padding(.trailing, 4)
                         }
                 }
                 tarjetaOfertas(d)
@@ -96,7 +87,7 @@ struct HoyView: View {
                 case .buscar: BuscadorView()
                 }
             }
-            .environmentObject(store)
+            .environment(store)
             .tint(Tema.bronce)
         }
     }
@@ -124,7 +115,7 @@ struct HoyView: View {
             .padding(.top, 4).contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .sheet(isPresented: $hojaEtapa) { ElegirEtapa(datos: d.etapa).environmentObject(store).presentationDetents([.medium, .large]) }
+        .sheet(isPresented: $hojaEtapa) { ElegirEtapa(datos: d.etapa).environment(store).presentationDetents([.medium, .large]) }
     }
 
     func tarjetaGerente(_ r: [Recomendacion], cuando: String) -> some View {
@@ -141,8 +132,8 @@ struct HoyView: View {
                     Text("\(i + 1)").font(.caption.weight(.bold)).frame(width: 22, height: 22)
                         .background(Tema.bronce.opacity(0.2), in: Circle()).foregroundStyle(Tema.bronce)
                     VStack(alignment: .leading, spacing: 2) {
-                        Text(x.texto).font(.subheadline.weight(.semibold))
-                        if !x.por_que.isEmpty { Text(x.por_que).font(.footnote).foregroundStyle(Tema.gris) }
+                        Text(Tapa.t(x.texto)).font(.subheadline.weight(.semibold))
+                        if !x.por_que.isEmpty { Text(Tapa.t(x.por_que)).font(.footnote).foregroundStyle(Tema.gris) }
                     }
                     Spacer(minLength: 0)
                     if let h = hojaPara(x.accion) {
@@ -190,11 +181,11 @@ struct HoyView: View {
 
     func tarjetaPlata(_ d: Datos) -> some View {
         Tarjeta(titulo: "Plata", icono: "banknote") {
-            Text(ocultarInvertido ? "Bs ••••••" : F.bs(d.capital?.base ?? d.finanzas.invertido_bs))
+            Text(Tapa.bs(d.capital?.base ?? d.finanzas.invertido_bs))
                 .font(.system(size: 24, weight: .semibold, design: .rounded)).minimumScaleFactor(0.6).lineLimit(1)
                 .contentTransition(.opacity)
             Text(d.capital == nil ? "invertido" : "capital base").font(.caption).foregroundStyle(Tema.gris)
-            if let c = d.capital, !ocultarInvertido { Text("invertido acumulado \(F.bs(c.invertido_acumulado))").font(.caption2).foregroundStyle(Tema.gris).lineLimit(1).minimumScaleFactor(0.7) }
+            if let c = d.capital { Text("invertido acumulado \(Tapa.bs(c.invertido_acumulado))").font(.caption2).foregroundStyle(Tema.gris).lineLimit(1).minimumScaleFactor(0.7) }
             VStack(alignment: .leading, spacing: 2) {
                 Text("\(d.finanzas.unidades_en_camino ?? 0) en camino · \(d.finanzas.unidades_en_stock ?? 0) en stock")
                 Text("\(d.finanzas.unidades_vendidas ?? 0) vendidas")
@@ -248,7 +239,7 @@ struct HoyView: View {
 
 // ---------- Dólar: hoy y el historial por rangos (1, 7, 15 y 30 días) ----------
 struct DolarView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var dias = 30
     @State private var detalle = false
 
@@ -375,15 +366,15 @@ struct DolarView: View {
 
 // ---------- Finanzas ----------
 struct FinanzasView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             if let d = store.datos {
                 VStack(spacing: 14) {
                     Tarjeta(titulo: "La plata del negocio", icono: "banknote") {
-                        fila("Invertido", F.bs(d.finanzas.invertido_bs))
-                        fila("Vendido", F.bs(d.finanzas.ventas_bs))
-                        fila("Ganancia real", d.finanzas.ganancia_bs.map { F.bs($0) } ?? "sin ventas todavía")
+                        fila("Invertido", Tapa.bs(d.finanzas.invertido_bs))
+                        fila("Vendido", Tapa.bs(d.finanzas.ventas_bs))
+                        fila("Ganancia real", d.finanzas.ganancia_bs.map { Tapa.bs($0) } ?? "sin ventas todavía")
                         Divider().overlay(Tema.linea)
                         fila("Unidades compradas", "\(d.finanzas.unidades_compradas ?? 0)")
                         fila("En camino", "\(d.finanzas.unidades_en_camino ?? 0)")
@@ -392,10 +383,10 @@ struct FinanzasView: View {
                     }
                     ForEach(d.finanzas_productos ?? []) { p in
                         Tarjeta(titulo: p.producto, icono: "cpu") {
-                            fila("Costo por unidad (todo incluido)", F.bs(p.costo_unitario_bs))
+                            fila("Costo por unidad (todo incluido)", Tapa.bs(p.costo_unitario_bs))
                             fila("Comprado / en camino / en stock", "\(Int(p.comprado ?? 0)) / \(Int(p.en_camino ?? 0)) / \(Int(p.en_stock ?? 0))")
                             fila("Vendido", "\(Int(p.vendido ?? 0))")
-                            if let g = p.ganancia_bs { fila("Ganancia", F.bs(g)) }
+                            if let g = p.ganancia_bs { fila("Ganancia", Tapa.bs(g)) }
                         }
                     }
                     Text("Finanzas lo recalcula en cada ronda con pedidos.csv y ventas.csv. Las compras y ventas que registres en la app entran en la próxima ronda.")
@@ -415,7 +406,7 @@ struct FinanzasView: View {
 /// Se confirma con Face ID y le llega al Gerente, que ajusta el foco del equipo.
 struct ElegirEtapa: View {
     let datos: Etapa
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) private var cerrar
     @State private var eleccion = ""
     var actual: String { store.etapaLocal ?? datos.fijada.map(String.init) ?? "auto" }

@@ -5,7 +5,7 @@ import SceneKit
 /// y las etiquetas redondas con foto que se tocan para abrir la ficha de cada agente (parte 3, 19/11).
 /// Lo que viene: en vivo (4), zonas (5), manejar a Santi (6).
 struct OficinaView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var escena: SCNScene?
     @State private var error: String?
@@ -29,7 +29,7 @@ struct OficinaView: View {
             HStack(spacing: 8) {
                 Button { cerrar() } label: { Image(systemName: "xmark").font(.headline).padding(11) }
                     .background(.ultraThinMaterial, in: Circle())
-                LuzVivo(soloPunto: true).environmentObject(store)
+                LuzVivo(soloPunto: true).environment(store)
                 Spacer()
                 if let santi { BotonManejar(manejo: santi) { on in elegido = nil; santi.manejar(on); manejando = on } }
                 if vida != nil {
@@ -53,13 +53,13 @@ struct OficinaView: View {
         .onChange(of: store.vivo?.actualizado) { _, _ in if let escena { Vivo3D.aplicar(escena, store) } }
         .onChange(of: store.datos?.generado) { _, _ in if let escena { Vivo3D.aplicar(escena, store) } }
         .sheet(item: Binding(get: { elegido.map { Elegido(id: $0) } }, set: { elegido = $0?.id })) { e in
-            FichaAgente(agente: e.id, abrirPC: { DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) { escritorioDemo = true } }).environmentObject(store)
+            FichaAgente(agente: e.id, abrirPC: { DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) { escritorioDemo = true } }).environment(store)
                 .presentationDetents([.height(330), .large])
                 .presentationBackgroundInteraction(.enabled(upThrough: .height(330)))
                 .presentationCornerRadius(28)
         }
-        .fullScreenCover(isPresented: $escritorioDemo) { EscritorioGerente().environmentObject(store) }
-        .sheet(item: $lugar) { HojaLugar3D(lugar: $0).environmentObject(store) }
+        .fullScreenCover(isPresented: $escritorioDemo) { EscritorioGerente().environment(store) }
+        .sheet(item: $lugar) { HojaLugar3D(lugar: $0).environment(store) }
         .task {
             guard escena == nil, let u = Bundle.main.url(forResource: "Oficina3D", withExtension: nil) else {
                 if escena == nil { error = "No encontré el modelo de la oficina." }; return
@@ -103,7 +103,7 @@ struct Elegido: Identifiable { let id: String }
 struct EtiquetaVista: View {
     let id: String
     let nivel: Int
-    @ObservedObject var store: Store
+    var store: Store
     var tocar: () -> Void
     var body: some View {
         Button(action: tocar) { etiqueta(id, nivel: nivel).fixedSize().contentShape(Capsule()) }.buttonStyle(.plain)
@@ -171,7 +171,7 @@ struct FichaAgente: View {
     var agente: String
     /// el Gerente: "Su pantalla" abre su computadora completa (Santi, 20/11), también desde lejos
     var abrirPC: (() -> Void)? = nil
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) private var cerrarFicha
     @State private var tarea = false
 
@@ -216,7 +216,7 @@ struct FichaAgente: View {
                 .accessibilityLabel("Cerrar")
             }
         }
-        .sheet(isPresented: $tarea) { NavigationStack { TareaForm(agenteInicial: agente) }.environmentObject(store) }
+        .sheet(isPresented: $tarea) { NavigationStack { TareaForm(agenteInicial: agente) }.environment(store) }
     }
 
     /// tres números de su trabajo (los mismos que la pantalla de Equipo)

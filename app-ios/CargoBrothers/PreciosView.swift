@@ -126,7 +126,7 @@ struct GraficoPrecio: View {
 }
 
 struct PreciosView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var filtro = "traer"
     @State private var tabla = false
     var body: some View {
@@ -137,7 +137,7 @@ struct PreciosView: View {
                 switch store.seccion[3] ?? 0 {
                 case 1: LoCompro(incrustada: true).paseo("locompro")
                 case 2: Vendedores()
-                case 3: SimuladorView(); Reposicion()
+                case 3: SimuladorView().pideOjo(); Reposicion()
                 case 4: PrecioDeAca(d: d); GraficosMercado(d: d); Generaciones(d: d).paseo("generaciones"); Perdidas(l: d.perdidas ?? []); Temporadas(l: d.temporadas ?? []); DemandaPorCiudad(d: d)
                 default: queTraer(d)
                 }
@@ -205,7 +205,7 @@ struct PreciosView: View {
 
 struct ProductoDetalle: View {
     var p: Producto
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             VStack(spacing: 14) {

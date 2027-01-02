@@ -58,7 +58,7 @@ extension Store {
 /// marca una tarjeta para el recorrido: la pantalla baja hasta ella y el borde late mientras se explica
 private struct Foco: ViewModifier {
     let clave: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.accessibilityReduceMotion) private var quieto
     @State private var late = false
     func body(content: Content) -> some View {
@@ -83,7 +83,7 @@ extension View {
 }
 private struct SigueElPaseo: ViewModifier {
     let px: ScrollViewProxy
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     func body(content: Content) -> some View {
         content.task(id: "\(store.paseo ?? -1)") {
             guard let a = store.parada?.ancla else { return }
@@ -99,7 +99,7 @@ private struct SigueElPaseo: ViewModifier {
 
 /// la tarjeta que acompaña el recorrido, encima de la barra de pestañas
 struct GuiaPaseo: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var fiesta = false
     var body: some View {
         if let n = store.paseo {
@@ -161,7 +161,7 @@ struct Camino: View {
 struct Lamina: Identifiable { var id: Int; var titulo: String; var texto: String; var camino: [String]; var ancla: String }
 
 struct GranActualizacionView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.accessibilityReduceMotion) private var quieto
     var cerrar: () -> Void
     @State private var pagina = {
@@ -537,7 +537,7 @@ struct EscenaEntrega: View {
 
 struct EscenaControl: View {
     var activa: Bool
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         let l = Semaforo.senales(store), nota = Semaforo.nota(l)
         Escena(activa: activa, pasos: 7, ritmo: 0.5, pausa: 4, ejemplo: nota == nil) { k in

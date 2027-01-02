@@ -301,7 +301,7 @@ extension Store {
 
 // ---------- cuando la clave todavía no puede entrar al repositorio privado ----------
 struct AvisoPrivado: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         Group {
             switch store.estadoPrivado {

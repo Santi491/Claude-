@@ -46,14 +46,14 @@ struct LogoLugar: View {
 }
 
 struct DondePlata: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var editar = false
     var body: some View {
         if let cuenta = store.datos?.capital?.cuenta {
             let fs = store.priv?.cuentas ?? [], l = LugarPlata.ultimos(fs), falta = cuenta - l.reduce(0) { $0 + $1.bs }
             Tarjeta(titulo: "¿Dónde está tu plata?", icono: "mappin.and.ellipse") {
                 HStack(alignment: .firstTextBaseline) {
-                    Text(F.bs(cuenta)).font(.title2.weight(.semibold).monospacedDigit())
+                    Text(Tapa.bs(cuenta)).font(.title2.weight(.semibold).monospacedDigit())
                     Text("disponibles").font(.caption).foregroundStyle(Tema.gris)
                 }
                 if !store.privadoListo {
@@ -66,16 +66,16 @@ struct DondePlata: View {
                                 Text(x.lugar).font(.subheadline.weight(.semibold))
                                 Spacer()
                                 VStack(alignment: .trailing, spacing: 1) {
-                                    Text(x.moneda == "Bs" ? "Bs \(Self.dos(x.monto))" : "USD \(Self.dos(x.monto))").font(.subheadline.monospacedDigit())
-                                    if x.moneda != "Bs" { Text("≈ \(F.bs(x.bs))").font(.caption.monospacedDigit()).foregroundStyle(Tema.gris) }
+                                    Text(x.moneda + " " + (Tapa.tapado ? "••••" : Self.dos(x.monto))).font(.subheadline.monospacedDigit())
+                                    if x.moneda != "Bs" { Text("≈ \(Tapa.bs(x.bs))").font(.caption.monospacedDigit()).foregroundStyle(Tema.gris) }
                                 }
                             }
-                            GeometryReader { g in ZStack(alignment: .leading) { Capsule().fill(Tema.linea); Capsule().fill(Tema.bronce).frame(width: max(4, g.size.width * min(1, x.bs / max(cuenta, 1)))) } }.frame(height: 5)
+                            GeometryReader { g in ZStack(alignment: .leading) { Capsule().fill(Tema.linea); Capsule().fill(Tema.bronce).frame(width: Tapa.tapado ? 0 : max(4, g.size.width * min(1, x.bs / max(cuenta, 1)))) } }.frame(height: 5)
                         }
                     }
                     if l.isEmpty { Text("Anota en qué banco o billetera la tienes, para que no se te olvide.").font(.footnote).foregroundStyle(Tema.gris) }
                     else if abs(falta) >= 1 {
-                        Label(falta > 0 ? "\(F.bs(falta)) entraron después: ¿dónde están?" : "\(F.bs(-falta)) salieron después: ¿de dónde?", systemImage: "questionmark.circle").font(.footnote).foregroundStyle(Tema.ambar)
+                        Label(falta > 0 ? "\(Tapa.bs(falta)) entraron después: ¿dónde están?" : "\(Tapa.bs(-falta)) salieron después: ¿de dónde?", systemImage: "questionmark.circle").font(.footnote).foregroundStyle(Tema.ambar)
                     }
                     HStack {
                         Button(l.isEmpty ? "Anotar dónde está" : "Actualizar") { editar = true }.font(.subheadline.weight(.semibold))
@@ -84,7 +84,7 @@ struct DondePlata: View {
                     }
                 }
             }
-            .sheet(isPresented: $editar) { NavigationStack { LugaresForm(antes: l) }.environmentObject(store).tint(Tema.bronce) }
+            .sheet(isPresented: $editar) { NavigationStack { LugaresForm(antes: l).pideOjo() }.environment(store).tint(Tema.bronce) }
         }
     }
     static func dos(_ x: Double) -> String { x.formatted(.number.precision(.fractionLength(0...2)).locale(Locale(identifier: "es_BO"))) }
@@ -92,7 +92,7 @@ struct DondePlata: View {
 
 struct LugaresForm: View {
     var antes: [LugarPlata]
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     struct Renglon: Identifiable { var id = UUID(); var lugar = "", moneda = "Bs", monto = "", cambio = "12"; var nuevo = true }
     @State private var rs: [Renglon] = []

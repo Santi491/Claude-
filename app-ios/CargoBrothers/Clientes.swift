@@ -140,7 +140,7 @@ struct ClientesSeccion: View {
 }
 
 struct PersonasView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var nueva = false
     @State private var busca = ""
     var body: some View {
@@ -177,7 +177,7 @@ struct PersonasView: View {
                 } else { Vacio(titulo: "Todavía no hay personas", texto: "Cuando alguien pregunte por un producto, anótalo: te recuerda volver a escribirle y ves cuánto te ofrecen.", icono: "person.2") }
             }
         }
-        .sheet(isPresented: $nueva) { NavigationStack { NegociacionForm() }.environmentObject(store).tint(Tema.bronce) }
+        .sheet(isPresented: $nueva) { NavigationStack { NegociacionForm() }.environment(store).tint(Tema.bronce) }
     }
     func fila(_ n: Nego) -> some View { NavigationLink { NegociacionDetalle(id: n.id) } label: { FilaNego(n: n) }.buttonStyle(.plain) }
 }
@@ -202,8 +202,8 @@ struct FilaNego: View {
             }
             Spacer()
             VStack(alignment: .trailing, spacing: 2) {
-                if let o = n.ultima("cliente") { Text("ofrece \(F.bs(o))").font(.subheadline.monospacedDigit()) }
-                if let m = n.ultima("yo") { Text("tú \(F.bs(m))").font(.caption.monospacedDigit()).foregroundStyle(Tema.gris) }
+                if let o = n.ultima("cliente") { Text("ofrece \(Tapa.bs(o))").font(.subheadline.monospacedDigit()) }
+                if let m = n.ultima("yo") { Text("tú \(Tapa.bs(m))").font(.caption.monospacedDigit()).foregroundStyle(Tema.gris) }
                 if n.ofertas.isEmpty || !conNombre { Chip(texto: n.estado, color: n.color) }
             }
             Image(systemName: "chevron.right").font(.caption).foregroundStyle(Tema.gris)
@@ -214,7 +214,7 @@ struct FilaNego: View {
 /// a cuánto te compran de verdad: lo más que ofreció cada persona que todavía no compró
 struct LoQueOfrecen: View {
     var ns: [Nego]
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         let v = ns.filter { $0.estado != "ganada" && $0.maximo != nil }
         let ps = Array(Set(v.map(\.producto))).sorted()
@@ -223,9 +223,9 @@ struct LoQueOfrecen: View {
                 ForEach(ps, id: \.self) { p in
                     let l = v.filter { $0.producto == p }.sorted { $0.maximo! > $1.maximo! }, piso = store.piso(p), tope = max(l[0].maximo!, piso ?? 0)
                     Text(G.corto(p)).font(.subheadline.weight(.semibold))
-                    ForEach(l.prefix(5)) { n in BarraFila(nombre: n.nombre, partes: [(n.maximo!, piso.map { n.maximo! >= $0 } ?? true ? Tema.verde : Tema.ambar, F.bs(n.maximo))], tope: tope) }
+                    ForEach(l.prefix(5)) { n in BarraFila(nombre: n.nombre, partes: [(n.maximo!, piso.map { n.maximo! >= $0 } ?? true ? Tema.verde : Tema.ambar, Tapa.bs(n.maximo))], tope: tope) }
                     if let c = store.costoActual(p), let mejor = l[0].maximo {
-                        Text("La mejor oferta te deja \(G.signo(mejor - c))\(piso.map { mejor < $0 ? ", \(F.bs($0 - mejor)) bajo tu piso" : "" } ?? "").").font(.caption).foregroundStyle(Tema.gris)
+                        Text("La mejor oferta te deja \(Tapa.signo(mejor - c))\(piso.map { mejor < $0 ? ", \(Tapa.bs($0 - mejor)) bajo tu piso" : "" } ?? "").").font(.caption).foregroundStyle(Tema.gris)
                     }
                 }
             }
@@ -236,7 +236,7 @@ struct LoQueOfrecen: View {
 // ---------- la ficha de una persona ----------
 struct PersonaFicha: View {
     var id: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var editar = false
     @State private var negociar = false
     @State private var quitar = false
@@ -254,7 +254,7 @@ struct PersonaFicha: View {
                         if !(c["contacto"] ?? "").isEmpty { Text(c["contacto"]!).font(.subheadline).textSelection(.enabled) }
                         if !(c["nota"] ?? "").isEmpty { Text(c["nota"]!).font(.subheadline) }
                         let buenas = vs.filter { $0.estado == "vendida" }
-                        if !buenas.isEmpty { HStack { cifra("\(Int(buenas.reduce(0) { $0 + $1.cantidad }))", "compró"); cifra(F.bs(buenas.reduce(0) { $0 + $1.total }), "en total"); cifra(F.bs(buenas.compactMap { store.gananciaDe($0) }.reduce(0, +)), "te dejó", Tema.verde) } }
+                        if !buenas.isEmpty { HStack { cifra("\(Int(buenas.reduce(0) { $0 + $1.cantidad }))", "compró"); cifra(Tapa.bs(buenas.reduce(0) { $0 + $1.total }), "en total"); cifra(Tapa.bs(buenas.compactMap { store.gananciaDe($0) }.reduce(0, +)), "te dejó", Tema.verde) } }
                         if let d = Self.digitos(c["contacto"] ?? "") {
                             HStack {
                                 if let u = URL(string: "https://wa.me/\(d)") { Link(destination: u) { Label("WhatsApp", systemImage: "message").frame(maxWidth: .infinity).padding(.vertical, 4) }.buttonStyle(.bordered) }
@@ -266,8 +266,8 @@ struct PersonaFicha: View {
                     if !ns.isEmpty { Tarjeta(titulo: "Negociaciones", icono: "bubble.left.and.bubble.right") { ForEach(ns) { n in NavigationLink { NegociacionDetalle(id: n.id) } label: { FilaNego(n: n, conNombre: false) }.buttonStyle(.plain) } } }
                     if !vs.isEmpty { Tarjeta(titulo: "Sus compras", icono: "bag") { ForEach(vs) { v in NavigationLink { VentaDetalle(ref: v.id) } label: { FilaVenta(v: v, ganancia: store.gananciaDe(v)) }.buttonStyle(.plain) } } }
                 }.padding(16)
-                .sheet(isPresented: $editar) { NavigationStack { PersonaForm(p: Persona(id: id, nombre: c["nombre"] ?? "", contacto: c["contacto"] ?? "", ciudad: c["ciudad"] ?? "", origen: c["origen"] ?? "", nota: c["nota"] ?? "")) }.environmentObject(store).tint(Tema.bronce) }
-                .sheet(isPresented: $negociar) { NavigationStack { NegociacionForm(persona: id) }.environmentObject(store).tint(Tema.bronce) }
+                .sheet(isPresented: $editar) { NavigationStack { PersonaForm(p: Persona(id: id, nombre: c["nombre"] ?? "", contacto: c["contacto"] ?? "", ciudad: c["ciudad"] ?? "", origen: c["origen"] ?? "", nota: c["nota"] ?? "")) }.environment(store).tint(Tema.bronce) }
+                .sheet(isPresented: $negociar) { NavigationStack { NegociacionForm(persona: id) }.environment(store).tint(Tema.bronce) }
             } else { Vacio(titulo: "No encontré a esta persona", texto: "Puede que los datos todavía no se hayan actualizado.", icono: "person") }
         }
         .background(Tema.fondo).navigationTitle("Persona").navigationBarTitleDisplayMode(.inline)
@@ -292,7 +292,7 @@ struct CamposPersona: View {
 }
 struct PersonaForm: View {
     @State var p: Persona
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     var body: some View {
         Form { Section { CamposPersona(p: $p); TextField("Nota (qué busca, qué prefiere)", text: $p.nota, axis: .vertical) } footer: { Text("Queda solo en tu espacio privado.") } }
@@ -306,7 +306,7 @@ struct ElegirPersona: View {
     @Binding var id: String          // "" = nadie, "nueva" = la de abajo
     @Binding var nueva: Persona
     var vacio: String? = nil
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         let ps = (store.priv?.clientes ?? []).sorted { ($0["nombre"] ?? "") < ($1["nombre"] ?? "") }
         Picker("Persona", selection: $id) {
@@ -326,7 +326,7 @@ struct ElegirPersona: View {
 // ---------- una negociación ----------
 struct NegociacionForm: View {
     var persona = ""
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var id = "nueva"
     @State private var nueva = Persona()
@@ -370,13 +370,13 @@ struct NegociacionForm: View {
 /// qué te queda si aceptas ese precio
 struct CuantoDeja: View {
     var producto: String; var precio: Double?
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         if let p = precio, p > 0, let c = store.costoActual(producto) {
             let piso = store.piso(producto)
             VStack(alignment: .leading, spacing: 3) {
-                Text("A ese precio te deja \(G.signo(p - c))").font(.footnote.weight(.semibold)).foregroundStyle(p >= c ? Tema.verde : Tema.rojo)
-                if let piso, p < piso { Text("Está \(F.bs(piso - p)) por debajo de tu piso (\(F.bs(piso))).").font(.caption).foregroundStyle(Tema.ambar) }
+                Text("A ese precio te deja \(Tapa.signo(p - c))").font(.footnote.weight(.semibold)).foregroundStyle(p >= c ? Tema.verde : Tema.rojo)
+                if let piso, p < piso { Text("Está \(Tapa.bs(piso - p)) por debajo de tu piso (\(Tapa.bs(piso))).").font(.caption).foregroundStyle(Tema.ambar) }
             }
         }
     }
@@ -384,7 +384,7 @@ struct CuantoDeja: View {
 
 struct NegociacionDetalle: View {
     var id: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var oferta = false
     @State private var vender = false
     @State private var perder = false
@@ -398,8 +398,8 @@ struct NegociacionDetalle: View {
                     Tarjeta {
                         HStack { Text(n.nombre).font(.title3.weight(.semibold)); Spacer(); Chip(texto: n.estado, color: n.color) }
                         Text(n.producto).font(.subheadline).foregroundStyle(Tema.gris)
-                        HStack { cifra(F.bs(n.ultima("yo")), "tu precio"); cifra(F.bs(n.ultima("cliente")), "te ofrece", Tema.ambar)
-                            if let a = n.ultima("yo"), let b = n.ultima("cliente") { cifra(F.bs(max(a - b, 0)), "los separa") } }
+                        HStack { cifra(Tapa.bs(n.ultima("yo")), "tu precio"); cifra(Tapa.bs(n.ultima("cliente")), "te ofrece", Tema.ambar)
+                            if let a = n.ultima("yo"), let b = n.ultima("cliente") { cifra(Tapa.bs(max(a - b, 0)), "los separa") } }
                         if n.estado == "abierta" { CuantoDeja(producto: n.producto, precio: n.ultima("cliente")) }
                         if n.estado == "perdida" { Text("No compró: \((n.f["motivo"] ?? "").lowercased())").font(.subheadline) }
                         if !(n.f["nota"] ?? "").isEmpty { Text(n.f["nota"]!).font(.subheadline) }
@@ -423,7 +423,7 @@ struct NegociacionDetalle: View {
                             HStack {
                                 if yo { Spacer(minLength: 50) }
                                 VStack(alignment: yo ? .trailing : .leading, spacing: 2) {
-                                    Text(F.bs(Accion.num(o["monto_bs"] ?? ""))).font(.headline.monospacedDigit())
+                                    Text(Tapa.bs(Accion.num(o["monto_bs"] ?? ""))).font(.headline.monospacedDigit())
                                     if !(o["nota"] ?? "").isEmpty { Text(o["nota"]!).font(.caption) }
                                     Text("\(yo ? "tú" : "ofreció") · \(F.dia(o["fecha"] ?? "")) \(o["hora"] ?? "")").font(.caption2).foregroundStyle(Tema.gris)
                                 }.padding(10).background((yo ? Tema.bronce : Tema.gris).opacity(0.16), in: RoundedRectangle(cornerRadius: 14))
@@ -434,8 +434,8 @@ struct NegociacionDetalle: View {
                     }
                     if let c = n.f["cliente"] { NavigationLink { PersonaFicha(id: c) } label: { Tarjeta { HStack { Label("Ver a \(n.nombre)", systemImage: "person").font(.subheadline.weight(.semibold)); Spacer(); Image(systemName: "chevron.right").foregroundStyle(Tema.gris) } } }.buttonStyle(.plain) }
                 }.padding(16)
-                .sheet(isPresented: $oferta) { NavigationStack { OfertaForm(n: n) }.environmentObject(store).tint(Tema.bronce).presentationDetents([.medium, .large]) }
-                .sheet(isPresented: $vender) { NavigationStack { VentaForm(nego: n) }.environmentObject(store).tint(Tema.bronce) }
+                .sheet(isPresented: $oferta) { NavigationStack { OfertaForm(n: n) }.environment(store).tint(Tema.bronce).presentationDetents([.medium, .large]) }
+                .sheet(isPresented: $vender) { NavigationStack { VentaForm(nego: n) }.environment(store).tint(Tema.bronce) }
                 .sheet(isPresented: $fecha) { NavigationStack { FechaVolver(inicial: n.volver) { estado(n, n.estado, n.f["motivo"] ?? "", $0) } }.tint(Tema.bronce).presentationDetents([.medium, .large]) }
                 .confirmationDialog("¿Por qué no compró?", isPresented: $perder, titleVisibility: .visible) { ForEach(Self.motivos, id: \.self) { m in Button(m) { estado(n, "perdida", m, "") } } }
             } else { Vacio(titulo: "No encontré esta negociación", texto: "Puede que los datos todavía no se hayan actualizado.", icono: "bubble.left") }
@@ -463,7 +463,7 @@ struct FechaVolver: View {
 
 struct OfertaForm: View {
     var n: Nego
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var o = OfertaDicha()
     @State private var monto = ""
@@ -485,7 +485,7 @@ struct OfertaForm: View {
 // =====================================================================
 struct TarjetaCliente: View {
     var v: VentaReg
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var elegir = false
     var body: some View {
         if store.privadoListo {
@@ -493,13 +493,13 @@ struct TarjetaCliente: View {
                 if let c = store.priv?.cliente(de: v.id) { HStack { NavigationLink { PersonaFicha(id: c["id"] ?? "") } label: { FilaPersona(c: c) }.buttonStyle(.plain)
                     MenuFila { Button("Cambiar") { elegir = true }; Button("Quitar de esta venta", role: .destructive) { _ = store.guardar("cliente quitado de la venta", .ventaCliente(venta: v.id, cliente: "")) } } } }
                 else { HStack { Text("Sin anotar").font(.subheadline).foregroundStyle(Tema.gris); Spacer(); Button("Elegir") { elegir = true }.font(.subheadline.weight(.semibold)) } }
-            }.sheet(isPresented: $elegir) { NavigationStack { ClienteDeVenta(v: v) }.environmentObject(store).tint(Tema.bronce) }
+            }.sheet(isPresented: $elegir) { NavigationStack { ClienteDeVenta(v: v) }.environment(store).tint(Tema.bronce) }
         }
     }
 }
 struct ClienteDeVenta: View {
     var v: VentaReg
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var id = "nueva"
     @State private var nueva = Persona()
@@ -515,7 +515,7 @@ struct ClienteDeVenta: View {
 
 struct TarjetaEntrega: View {
     var v: VentaReg
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var detalle = false
     var body: some View {
         if store.privadoListo, v.estado == "vendida" || v.estado == "reservada" {
@@ -542,14 +542,14 @@ struct TarjetaEntrega: View {
                 } else {
                     HStack { Text("Sin seguimiento").font(.subheadline).foregroundStyle(Tema.gris); Spacer(); Button("Falta entregarla") { detalle = true }.font(.subheadline.weight(.semibold)) }
                 }
-            }.sheet(isPresented: $detalle) { NavigationStack { EntregaForm(v: v, antes: u) }.environmentObject(store).tint(Tema.bronce).presentationDetents([.medium, .large]) }
+            }.sheet(isPresented: $detalle) { NavigationStack { EntregaForm(v: v, antes: u) }.environment(store).tint(Tema.bronce).presentationDetents([.medium, .large]) }
         }
     }
     func mover(_ u: Fila, _ e: String) { var x = Entrega(); x.venta = v.id; x.estado = e; x.para = u["para"] ?? ""; x.lugar = u["lugar"] ?? ""; _ = store.guardar("entrega: \((Entrega.nombres[e] ?? e).lowercased())", .entrega(x)) }
 }
 struct EntregaForm: View {
     var v: VentaReg; var antes: Fila?
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var e = Entrega()
     @State private var conFecha = true
@@ -567,7 +567,7 @@ struct EntregaForm: View {
 }
 /// en Negocio → Ventas: lo vendido que todavía no está en manos del cliente
 struct PorEntregar: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         let p = store.priv, l = store.ventas.compactMap { v in p?.entrega(de: v.id).map { (v, $0) } }.filter { $0.1["estado"] != "entregada" && ["vendida", "reservada"].contains($0.0.estado) }.sorted { ($0.1["para"] ?? "").ifVacio("9") < ($1.1["para"] ?? "").ifVacio("9") }
         if !l.isEmpty {
@@ -589,7 +589,7 @@ struct PorEntregar: View {
 // Caja por responsable (idea 28): cuánta plata del negocio tiene cada persona y por qué
 // =====================================================================
 struct CajaResponsables: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var anotar = false
     static func saldos(_ c: [Fila]) -> [(quien: String, saldo: Double, movs: [Fila])] {
         Dictionary(grouping: c) { ($0["quien"] ?? "").trimmingCharacters(in: .whitespaces) }.map { ($0.key, $0.value.reduce(0) { $0 + CajaMov.signo($1["tipo"] ?? "") * (Accion.num($1["monto_bs"] ?? "") ?? 0) }, $0.value) }.sorted { abs($0.saldo) > abs($1.saldo) }
@@ -604,14 +604,14 @@ struct CajaResponsables: View {
                 if !cerradas.isEmpty { DisclosureGroup("Ya cerradas (\(cerradas.count))") { ForEach(cerradas, id: \.quien) { x in FilaManos(quien: x.quien, saldo: x.saldo, movs: x.movs) } }.font(.subheadline).tint(Tema.gris) }
                 Button("Anotar un movimiento") { anotar = true }.font(.subheadline.weight(.semibold))
                 Text("Es un control aparte: no cambia tu cuenta ni la ganancia.").font(.caption).foregroundStyle(Tema.gris)
-            }.sheet(isPresented: $anotar) { NavigationStack { CajaForm(conocidos: l.map(\.quien)) }.environmentObject(store).tint(Tema.bronce) }
+            }.sheet(isPresented: $anotar) { NavigationStack { CajaForm(conocidos: l.map(\.quien)) }.environment(store).tint(Tema.bronce) }
         }
     }
 }
 struct CajaForm: View {
     var conocidos: [String]
     var inicial: CajaMov? = nil
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var c = CajaMov()
     @State private var monto = ""

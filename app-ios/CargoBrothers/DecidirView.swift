@@ -1,7 +1,7 @@
 import SwiftUI
 
 struct DecidirView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var vista = 0
     var body: some View {
         Pantalla(titulo: "Decidir") {
@@ -35,7 +35,7 @@ struct DecidirView: View {
                                 Spacer()
                                 Text(F.dia(x.fecha)).font(.caption).foregroundStyle(Tema.gris)
                             }
-                            Text(x.titulo).font(.subheadline).lineLimit(3)
+                            Text(Tapa.t(x.titulo)).font(.subheadline).lineLimit(3)
                             Text("\(nombre(x.agente))\(x.decision.isEmpty ? "" : " · \(x.decision)")").font(.caption).foregroundStyle(Tema.gris).lineLimit(2)
                             if let m = store.marcas["dec-" + x.id] { Text("Ahora: \(m)").font(.caption.weight(.semibold)).foregroundStyle(Tema.verde) }
                             else { HStack(spacing: 16) { ForEach(opciones(x), id: \.1) { t, e in Button(t) { cambiar(x, e) } } }.font(.caption.weight(.semibold)).buttonStyle(.borderless) }
@@ -73,8 +73,8 @@ struct DecidirView: View {
                 Spacer()
                 Text(F.dia(x.fecha)).font(.caption).foregroundStyle(Tema.gris)
             }
-            Text(x.titulo).font(.subheadline.weight(.semibold))
-            if !x.detalle.isEmpty { Text(x.detalle).font(.footnote).foregroundStyle(Tema.gris).lineLimit(4) }
+            Text(Tapa.t(x.titulo)).font(.subheadline.weight(.semibold))
+            if !x.detalle.isEmpty { Text(Tapa.t(x.detalle)).font(.footnote).foregroundStyle(Tema.gris).lineLimit(4) }
             if let enviada {
                 Label("Mandaste \"\(enviada)\". Esperando que la Raspberry lo anote.", systemImage: "paperplane")
                     .font(.footnote).foregroundStyle(Tema.verde)

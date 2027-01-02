@@ -12,6 +12,8 @@ enum Pruebas {
         func filas(_ f: String, _ r: GitHub.Repo = .publico) async -> [Fila] { ((try? await GitHub.leer(f, en: r).0).flatMap { try? Privado.filas($0) }) ?? [] }
         func hacer(_ op: Op) async -> String? { do { try await s.ejecutar(op, hoy: "2027-01-02", hora: "10:00", sello: "App prueba"); return nil } catch { return error.localizedDescription } }
 
+        // todo se prueba con la plata tapada: el ojito cambia lo que se ve, nunca lo que se guarda
+        let ojoAntes = Ojo.uno.tapado; Ojo.uno.poner(true)
         // reparto por pedido: cada uno con su parte de lo cobrado y de la comisión
         var v = Venta(); v.id = "t1"; v.producto = "Ryzen 7 7700X"; v.precioBs = "1000"; v.unidades = ["R1-1", "R1-2", "R2-1"]; v.cantidad = 3; v.cobrado = false; v.pagado = 2500; v.comision = 50; v.fecha = "2027-01-02"; v.ciudad = "Cochabamba"
         let p = v.partes
@@ -224,6 +226,11 @@ enum Pruebas {
         vale("corrección de una venta al instante", CambioVenta(id: UUID(), ref: "z", editar: ["precio_bs": "900"]).aplicar(loc).cobrado_bs == 900 && CambioVenta(id: UUID(), ref: "z", cobrado: 400, exacto: true).aplicar(loc).falta == 600)
         vale("lo abierto no repite nada", { let l = Abierto.todos(s).map(\.id); return Set(l).count == l.count }())
 
+        vale("ojito: tapa montos, dólares y porcentajes", Tapa.bs(5850) == "Bs ••••" && Tapa.usd(10) == "USD ••••" && Tapa.bs(nil) == "—" && Tapa.t("deja Bs 1.250,50 (19,5 %) y a 4.900 quedan USD 30 el 31/12 por 1 Ryzen 7 7700X") == "deja Bs •••• (•• %) y a •••• quedan USD •••• el 31/12 por 1 Ryzen 7 7700X", Tapa.t("deja Bs 1.250,50 (19,5 %) y a 4.900 quedan USD 30 el 31/12 por 1 Ryzen 7 7700X"))
+        var sucios: [String] = []
+        for c in ["publico", "privado"] { let d = raiz.appendingPathComponent(c); for f in (try? FileManager.default.contentsOfDirectory(atPath: d.path)) ?? [] where f.hasSuffix(".csv") { if (try? String(contentsOf: d.appendingPathComponent(f), encoding: .utf8))?.contains("••") == true { sucios.append(f) } } }
+        vale("ojito: ningún archivo se guarda tapado", sucios.isEmpty, sucios.joined(separator: " "))
+        Ojo.uno.poner(false); vale("ojito: destapado se ve todo", Tapa.bs(5850) == F.bs(5850) && Tapa.t("Bs 10") == "Bs 10"); Ojo.uno.poner(ojoAntes)
         // dónde queda cada unidad
         if let d = s.datos, let ped = d.pedidos.first(where: { $0.id == "real-4" }) {
             func sit(_ f: [Fila]) -> (EstadoUnidad, String) { Unidades.situacion(ped, f) }

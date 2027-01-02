@@ -4,7 +4,7 @@ import UserNotifications
 /// Pantalla de bienvenida (Santi la aprobó el 19/11): sale sola la primera vez que se abre la app. Tres pasos: qué es,
 /// la clave de GitHub y los avisos. Para volver a verla: abrir la app con el argumento -bienvenida.
 struct Bienvenida: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var listo: () -> Void = {}
     @State private var paso = 0
     @State private var clave = ""

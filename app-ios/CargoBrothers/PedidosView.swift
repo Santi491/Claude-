@@ -86,7 +86,7 @@ struct MapaRuta: View {
 
 /// los pedidos con su mapa (sección de la pestaña Inventario)
 struct PedidosLista: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var filtro = ""
     var body: some View {
         if let d = store.datos {
@@ -150,7 +150,7 @@ struct PedidosLista: View {
 
 struct PedidoDetalle: View {
     var pedido: Pedido
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var hoja: Hoja?
     var body: some View {
         ScrollView {
@@ -221,7 +221,7 @@ struct PedidoDetalle: View {
             NavigationStack {
                 if h == .etapa { EtapaForm(pedidoInicial: pedido) } else { PrepararVentaView() }
             }
-            .environmentObject(store).tint(Tema.bronce)
+            .environment(store).tint(Tema.bronce)
         }
     }
 }

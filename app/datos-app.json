@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 21:34",
+ "generado": "2027-01-01 22:17",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -2043,16 +2043,6 @@
  },
  "decidir": [
   {
-   "tipo": "plan",
-   "ref": "2027-01-01-5",
-   "agente": "gerente",
-   "fecha": "2027-01-01",
-   "titulo": "Santi: para los 2 kits que quedan, que quien venda en Santa Cruz respete el piso de Bs 5.890. Aprobar = piso 5.890; rechazar = decir el nuevo mínimo",
-   "detalle": "El primero se vendió el 31/12 a Bs 5.800, Bs 90 bajo el piso (ganancia Bs 818)",
-   "plazo": "2027-01-05",
-   "fecha_para": "2027-01-04"
-  },
-  {
    "tipo": "necesidad",
    "ref": "94",
    "agente": "ebay",
@@ -2441,7 +2431,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 23,
+   "acciones": 24,
    "serie": [
     2,
     1,
@@ -2449,10 +2439,10 @@
     0,
     0,
     3,
-    14
+    15
    ],
-   "ultima": "App de iPhone (Santi): todo lo que se anota se puede cerrar, corregir o anular, y la nueva pantalla Lo que tienes abierto junta lo que falta cobrar, pagar, entregar, devolver o resolver",
-   "cuando": "2027-01-01 21:34"
+   "ultima": "App de iPhone (Santi): más rápida al cambiar de pantalla y el ojito tapa la plata en toda la app; para destaparla pide Face ID",
+   "cuando": "2027-01-01 22:17"
   },
   {
    "agente": "wa",
@@ -10549,6 +10539,15 @@
  "decididas": [
   {
    "tipo": "plan",
+   "ref": "2027-01-01-5",
+   "agente": "gerente",
+   "titulo": "Santi: para los 2 kits que quedan, que quien venda en Santa Cruz respete el piso de Bs 5.890. Aprobar = piso 5.890; rechazar = decir el nuevo mínimo",
+   "estado": "aprobado",
+   "decision": "App 01/01 21:12",
+   "fecha": "2027-01-04"
+  },
+  {
+   "tipo": "plan",
    "ref": "2027-01-01-9",
    "agente": "wa",
    "titulo": "Pedir precio de Ryzen 9 9950X3D y Core Ultra 7 265K nuevos a tiendas con las que ya hay charla, dentro del tope",
@@ -11616,15 +11615,6 @@
    "titulo": "Sábado 12/12 (ronda ligera): solo Messenger. Seguir la RTX 4060 (clics, chats, competencia) y pasar a Santi cada interesado el mismo día; el precio solo cambia con su OK y nunca baja de 4.950",
    "estado": "hecho",
    "decision": "auto (rutina) · Gerente 12/12 17:35: ronda ligera: Messenger revisado, 547 clics, sin interesado nuevo, precio sin tocar en 5.100",
-   "fecha": "2026-12-12"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-11-4",
-   "agente": "wa",
-   "titulo": "Sábado 12/12: revisión del grupo de clientes y chats no leídos; un solo intento de la foto de la RTX (sin rodear el rechazo); si Santi aprobó la 29, publicar la RTX a Bs 4.950 en el grupo",
-   "estado": "hecho",
-   "decision": "auto (rutina) · Gerente 12/12 17:35: ronda ligera: grupo sin consultas, chat de Global PC anotado; la 29 sin OK de Santi, no se publicó a 4.950; foto sin intento (ronda ligera)",
    "fecha": "2026-12-12"
   }
  ],
@@ -13385,6 +13375,16 @@
    "tipo": "dato",
    "fuente": "ronda",
    "resumen": "Desde la app Santi puede cerrar, corregir o anular todo lo que anota: cancelar una compra (estado cancelado), volver una etapa atrás, poner y terminar pausas, marcar que ya probó un pedido, cerrar o cancelar tareas e ideas ya decididas y cerrar notas de tu libreta. Respeta el último estado; no lo reabras.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "176",
+   "fecha": "2027-01-01",
+   "tipo": "preferencia",
+   "fuente": "ronda",
+   "resumen": "Santi quiere la app rápida y que los cambios por dentro no se noten. La app mira si hay ronda cada 2 minutos. El ojito (Hoy y Negocio) tapa su plata en toda la app y se destapa con Face ID: si dice que no ve un monto, primero pregúntale por el ojito.",
    "vence": "",
    "estado": "abierta",
    "cerrado": ""
@@ -17685,7 +17685,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2027-01-01 14:22",
   "armado_por": "una ronda o sesión",
-  "armado": "2027-01-01 21:34"
+  "armado": "2027-01-01 22:17"
  },
  "clientes": [
   {
@@ -43621,6 +43621,13 @@
    "id": "175",
    "tipo": "dato",
    "resumen": "Desde la app Santi puede cerrar, corregir o anular todo lo que anota: cancelar una compra (estado cancelado), volver una etapa atrás, poner y terminar pausas, marcar que ya probó un pedido, cerrar o cancelar tareas e ideas ya decididas y cerrar notas de tu libreta. Respeta el último estado; no lo reabras.",
+   "vence": "",
+   "fecha": "2027-01-01"
+  },
+  {
+   "id": "176",
+   "tipo": "preferencia",
+   "resumen": "Santi quiere la app rápida y que los cambios por dentro no se noten. La app mira si hay ronda cada 2 minutos. El ojito (Hoy y Negocio) tapa su plata en toda la app y se destapa con Face ID: si dice que no ve un monto, primero pregúntale por el ojito.",
    "vence": "",
    "fecha": "2027-01-01"
   }

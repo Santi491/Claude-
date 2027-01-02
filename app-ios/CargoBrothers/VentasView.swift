@@ -3,7 +3,7 @@ import PDFKit
 
 // ---------- Clientes potenciales (clientes-potenciales.csv) ----------
 struct ClientesView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var grupo = "AB"
     static let grupos: [(String, String, Color)] = [
         ("A", "Sin stock", Tema.verde), ("B", "Arman PCs", Tema.verde), ("C", "Revenden", Tema.ambar),
@@ -62,10 +62,10 @@ struct ClientesView: View {
 
 // ---------- Nuestros anuncios en Marketplace (publicaciones.csv) ----------
 struct AnunciosView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var venta = false
     var body: some View {
-        VStack(spacing: 14) {
+        Sueltas {
             let pubs = store.datos?.publicaciones ?? []
             if pubs.isEmpty {
                 Tarjeta(titulo: "Nuestros anuncios", icono: "megaphone") {
@@ -74,6 +74,7 @@ struct AnunciosView: View {
                         .font(.footnote).foregroundStyle(Tema.gris)
                     Button { venta = true } label: { Label("Preparar la venta", systemImage: "tag").frame(maxWidth: .infinity).padding(.vertical, 4) }
                         .buttonStyle(.borderedProminent).tint(Tema.bronce).foregroundStyle(Tema.sobreAcento)
+                        .sheet(isPresented: $venta) { NavigationStack { PrepararVentaView() }.environment(store).tint(Tema.bronce) }
                 }
             } else if let d = store.datos {
                 let ans = anuncios(d)
@@ -88,7 +89,6 @@ struct AnunciosView: View {
             }
             competencia
         }
-        .sheet(isPresented: $venta) { NavigationStack { PrepararVentaView() }.environmentObject(store).tint(Tema.bronce) }
     }
 
     @ViewBuilder var competencia: some View {
@@ -113,7 +113,7 @@ struct AnunciosView: View {
 
 // ---------- Tiendas (tiendas-cochabamba.csv, sin teléfonos ni direcciones) ----------
 struct TiendasView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var buscar = ""
     @State private var filtro = ""
     static let filtros: [(String, String)] = [("", "Todas"), ("respondió", "Respondieron"), ("sin stock", "Sin stock"),
@@ -125,7 +125,7 @@ struct TiendasView: View {
         }.sorted { ($0.con_precio, $0.ultimo_mensaje) > ($1.con_precio, $1.ultimo_mensaje) }
     }
     var body: some View {
-        VStack(spacing: 12) {
+        Sueltas(junto: 12) {
             if let d = store.datos, buscar.isEmpty, filtro.isEmpty { TarjetaEmbudo(d: d) }
             HStack {
                 Image(systemName: "magnifyingglass").foregroundStyle(Tema.gris)
@@ -168,7 +168,7 @@ struct TiendasView: View {
 
 struct TiendaDetalle: View {
     var nombre: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var tarea = false
     var t: TiendaInfo? { store.datos?.tiendas?.first { $0.tienda == nombre } }
     var c: Cliente? { store.datos?.clientes?.first { $0.tienda == nombre } }
@@ -214,7 +214,7 @@ struct TiendaDetalle: View {
             }.padding(16)
         }
         .background(Tema.fondo).navigationBarTitleDisplayMode(.inline)
-        .sheet(isPresented: $tarea) { NavigationStack { TareaForm(agenteInicial: "wa", tareaInicial: "\(nombre): ") }.environmentObject(store).tint(Tema.bronce) }
+        .sheet(isPresented: $tarea) { NavigationStack { TareaForm(agenteInicial: "wa", tareaInicial: "\(nombre): ") }.environment(store).tint(Tema.bronce) }
     }
     func dato(_ v: String, _ t: String) -> some View {
         VStack(alignment: .leading, spacing: 1) { Text(v).font(.headline.monospacedDigit()); Text(t).font(.caption2).foregroundStyle(Tema.gris) }.frame(maxWidth: .infinity, alignment: .leading)
@@ -223,7 +223,7 @@ struct TiendaDetalle: View {
 
 // ---------- Archivo: informes, catálogos y capturas para leer dentro de la app ----------
 struct ArchivoView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var cajon = 0
     var body: some View {
         ScrollView {
@@ -241,7 +241,7 @@ struct ArchivoView: View {
                 switch cajon {
                 case 0:
                     ForEach(store.datos?.informes_nube ?? []) { i in
-                        NavigationLink { LectorMD(titulo: "Informe del \(F.dia(i.fecha))", ruta: i.ruta) } label: { fila("doc.text", "Informe diario del \(F.dia(i.fecha))", "revisión de la nube") }.buttonStyle(.plain)
+                        NavigationLink { LectorMD(titulo: "Informe del \(F.dia(i.fecha))", ruta: i.ruta).pideOjo() } label: { fila("doc.text", "Informe diario del \(F.dia(i.fecha))", "revisión de la nube") }.buttonStyle(.plain)
                     }
                 case 1:
                     ForEach(store.datos?.catalogos ?? []) { c in

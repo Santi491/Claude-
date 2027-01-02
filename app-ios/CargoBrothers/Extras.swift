@@ -2,7 +2,7 @@ import SwiftUI
 
 // ---------- El foquito: ronda en curso (rojo) o sin ronda (gris), como en la oficina ----------
 struct LuzVivo: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     /// en la oficina 3D (Santi, 19/11): solo el puntito; gris sin ronda, rojo latiendo con ronda en curso
     var soloPunto = false
     @State private var latido = false
@@ -41,7 +41,7 @@ struct LuzVivo: View {
 
 /// Qué hace cada agente durante la ronda (vivo.json)
 struct EquipoEnVivo: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         let v = store.vivo
         Tarjeta(titulo: v?.enCurso == true ? "Equipo en vivo" : "Equipo en vivo · sin ronda", icono: "dot.radiowaves.left.and.right") {
@@ -57,7 +57,7 @@ struct EquipoEnVivo: View {
                                 Spacer()
                                 Chip(texto: a.estado, color: a.estado == "trabajando" ? Tema.rojo : a.estado == "esperando" ? Tema.ambar : Tema.verde)
                             }
-                            if !a.texto.isEmpty { Text(a.texto).font(.caption).foregroundStyle(Tema.gris) }
+                            if !a.texto.isEmpty { Text(Tapa.t(a.texto)).font(.caption).foregroundStyle(Tema.gris) }
                             Text(a.hora).font(.caption2).foregroundStyle(Tema.gris.opacity(0.7))
                         }
                     }
@@ -73,7 +73,7 @@ struct EquipoEnVivo: View {
 
 // ---------- La libreta del Gerente (memoria-gerente.csv): todo lo anotado y "Anotar" ----------
 struct LibretaView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var verCerradas = false
     @State private var anotar = false
     var notas: [NotaLibreta] {
@@ -100,7 +100,7 @@ struct LibretaView: View {
                         Spacer()
                         Text("#\(n.id) · \(F.dia(n.fecha))").font(.caption2).foregroundStyle(Tema.gris)
                     }
-                    Text(n.resumen).font(.footnote)
+                    Text(Tapa.t(n.resumen)).font(.footnote)
                     if !n.vence.isEmpty { Text("vence \(F.dia(n.vence))").font(.caption2).foregroundStyle(n.vence < F.bo("yyyy-MM-dd") && n.estado == "abierta" ? Tema.rojo : Tema.gris) }
                     if !n.cerrado.isEmpty { Text("\(n.estado) · \(n.cerrado)").font(.caption2).foregroundStyle(Tema.gris) }
                     if let e = store.marcas["lib-" + n.id] { Text(e == "abierta" ? "abierta de nuevo" : "marcada: \(e)").font(.caption2).foregroundStyle(Tema.verde) }
@@ -112,12 +112,12 @@ struct LibretaView: View {
             }
             if notas.isEmpty { Text(verCerradas ? "Nada cerrado todavía." : "Nada abierto.").font(.footnote).foregroundStyle(Tema.gris) }
         }
-        .sheet(isPresented: $anotar) { NavigationStack { AnotarForm() }.environmentObject(store).tint(Tema.bronce) }
+        .sheet(isPresented: $anotar) { NavigationStack { AnotarForm() }.environment(store).tint(Tema.bronce) }
     }
 }
 
 struct AnotarForm: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) var cerrar
     @State private var texto = ""
     @State private var tipo = "pedido"
@@ -149,7 +149,7 @@ struct AnotarForm: View {
 
 // ---------- Tabla completa de productos (como la de la oficina) ----------
 struct TablaProductos: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var unidades = 2
     @State private var usado = false
     var body: some View {
@@ -198,7 +198,7 @@ struct TablaProductos: View {
 
 // ---------- Estado de cuenta: cada precio que cambió ----------
 struct MovimientosView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var tipo = ""
     @State private var soloCambios = true
     var lista: [Movimiento] {
@@ -216,7 +216,7 @@ struct MovimientosView: View {
                         HStack(alignment: .top) {
                             VStack(alignment: .leading, spacing: 1) {
                                 Text(m.producto.isEmpty ? m.concepto : "\(m.producto) · \(m.concepto)").font(.caption.weight(.semibold)).lineLimit(1)
-                                if !m.detalle.isEmpty { Text(m.detalle).font(.caption2).foregroundStyle(Tema.gris).lineLimit(1) }
+                                if !m.detalle.isEmpty { Text(Tapa.t(m.detalle)).font(.caption2).foregroundStyle(Tema.gris).lineLimit(1) }
                             }
                             Spacer()
                             VStack(alignment: .trailing, spacing: 1) {
@@ -237,7 +237,7 @@ struct MovimientosView: View {
 
 // ---------- Simulador de caja: varios productos, courier A, B o la combinación más barata ----------
 struct CajaView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     struct Linea: Identifiable { var id = UUID(); var producto = ""; var cant = 1; var usd = "" }
     @State private var lineas = [Linea()]
     @State private var tc = ""
@@ -338,7 +338,7 @@ struct CajaView: View {
 
 // ---------- Sincronización: cómo está la app con la oficina y el equipo ----------
 struct SincView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         Form {
             let d = store.datos, s = d?.sincronizacion

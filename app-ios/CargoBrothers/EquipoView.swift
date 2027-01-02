@@ -50,7 +50,7 @@ struct Salud14: View {
 }
 
 struct EquipoView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var oficina = false
     var body: some View {
         Pantalla(titulo: "Equipo") {
@@ -90,7 +90,7 @@ struct EquipoView: View {
                 }
             }
         }
-        .fullScreenCover(isPresented: $oficina) { OficinaView().environmentObject(store) }
+        .fullScreenCover(isPresented: $oficina) { OficinaView().environment(store) }
     }
 
     func orden(_ d: Datos) -> [Agente] {
@@ -110,7 +110,7 @@ struct EquipoView: View {
                 Image(systemName: "chevron.right").foregroundStyle(Tema.gris)
             }
             if !a.ultima.isEmpty {
-                Text(a.ultima).font(.footnote).foregroundStyle(Tema.gris).lineLimit(2)
+                Text(Tapa.t(a.ultima)).font(.footnote).foregroundStyle(Tema.gris).lineLimit(2)
             }
             ForEach(obs) { o in BarraObjetivo(o: o) }
         }
@@ -122,7 +122,7 @@ struct BarraObjetivo: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
             HStack {
-                Text(o.objetivo).font(.caption).lineLimit(2)
+                Text(Tapa.t(o.objetivo)).font(.caption).lineLimit(2)
                 Spacer()
                 Text(o.estado == "hecho" ? "hecho" : (o.avance.map { "\(Int($0))/\(o.meta)" } ?? "pendiente")).font(.caption.monospacedDigit()).foregroundStyle(Tema.gris)
             }
@@ -134,7 +134,7 @@ struct BarraObjetivo: View {
 // ---------- La pantalla de cada agente ----------
 struct AgenteView: View {
     var agente: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var tarea = false
 
     var body: some View {
@@ -158,14 +158,14 @@ struct AgenteView: View {
                     let obs = d.objetivos.filter { $0.agente == agente }
                     if !obs.isEmpty { Tarjeta(titulo: "Sus objetivos", icono: "target") { ForEach(obs) { BarraObjetivo(o: $0) } } }
                     if let a = d.equipo.first(where: { $0.agente == agente }), !a.ultima.isEmpty {
-                        Tarjeta(titulo: "Lo último que hizo", icono: "clock") { Text(a.ultima).font(.subheadline) }
+                        Tarjeta(titulo: "Lo último que hizo", icono: "clock") { Text(Tapa.t(a.ultima)).font(.subheadline) }
                     }
                 }.padding(16)
             }
         }
         .background(Tema.fondo).navigationBarTitleDisplayMode(.inline)
         .sheet(isPresented: $tarea) {
-            NavigationStack { TareaForm(agenteInicial: agente) }.environmentObject(store).tint(Tema.bronce)
+            NavigationStack { TareaForm(agenteInicial: agente) }.environment(store).tint(Tema.bronce)
         }
     }
 
@@ -270,7 +270,7 @@ struct AgenteView: View {
     func gerente(_ d: Datos) -> some View {
         VStack(spacing: 14) {
             if let r = d.recomendaciones, !r.isEmpty {
-                Tarjeta(titulo: "Lo que te recomienda", icono: "lightbulb") { ForEach(r) { Text("• " + $0.texto).font(.subheadline) } }
+                Tarjeta(titulo: "Lo que te recomienda", icono: "lightbulb") { ForEach(r) { Text("• " + Tapa.t($0.texto)).font(.subheadline) } }
             }
             LibretaView()
             Tarjeta(titulo: "Informes diarios", icono: "doc.text") {
@@ -289,7 +289,7 @@ struct AgenteView: View {
                     Link(destination: u) {
                         HStack {
                             Chip(texto: x.tipo, color: Tema.bronce)
-                            Text(x.titulo).font(.subheadline).lineLimit(1)
+                            Text(Tapa.t(x.titulo)).font(.subheadline).lineLimit(1)
                             Spacer()
                             Text(F.dia(x.fecha)).font(.caption).foregroundStyle(Tema.gris)
                         }
@@ -310,7 +310,7 @@ struct AgenteView: View {
 // ---------- Chat con un agente (chat.csv) ----------
 struct ChatView: View {
     var agente: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var texto = ""
     @FocusState private var foco: Bool
 
@@ -355,7 +355,7 @@ struct ChatView: View {
                 if !mio && m.de != agente || (m.para != "santi" && !mio) {
                     Text("\(Equipo.nombre(m.de)) → \(Equipo.nombre(m.para))").font(.caption2.weight(.semibold)).foregroundStyle(Tema.bronce)
                 }
-                Text(m.texto).font(.subheadline)
+                Text(Tapa.t(m.texto)).font(.subheadline)
                 Text("\(F.dia(m.fecha)) \(m.hora)").font(.caption2).foregroundStyle(mio ? Tema.sobreAcento.opacity(0.6) : Tema.gris)
             }
             .padding(10)

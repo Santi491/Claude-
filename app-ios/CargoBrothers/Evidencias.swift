@@ -91,7 +91,7 @@ extension Store {
 struct TarjetaEvidencias: View {
     /// venta:v3 · pedido:real-4 · unidad:R4-1
     var ref: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var fotos: [PhotosPickerItem] = []
     @State private var elegirFoto = false
     @State private var camara = false

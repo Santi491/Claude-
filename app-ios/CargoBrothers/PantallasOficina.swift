@@ -9,7 +9,7 @@ enum Lugar3D: String, Identifiable {
 
 struct HojaLugar3D: View {
     let lugar: Lugar3D
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @Environment(\.dismiss) private var cerrar
     var body: some View {
         NavigationStack {
@@ -35,7 +35,7 @@ struct HojaLugar3D: View {
 
 // ---------- tu escritorio: el resumen del día ----------
 struct ResumenDia: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             VStack(spacing: 14) {
@@ -62,7 +62,7 @@ struct ResumenDia: View {
                             ForEach(Array(r.enumerated()), id: \.offset) { k, x in
                                 HStack(alignment: .top, spacing: 10) {
                                     Text("\(k + 1)").font(.caption.weight(.bold)).frame(width: 22, height: 22).background(Tema.bronce.opacity(0.18), in: Circle()).foregroundStyle(Tema.bronce)
-                                    VStack(alignment: .leading, spacing: 2) { Text(x.texto).font(.subheadline.weight(.semibold)); Text(x.por_que).font(.caption).foregroundStyle(Tema.gris) }
+                                    VStack(alignment: .leading, spacing: 2) { Text(Tapa.t(x.texto)).font(.subheadline.weight(.semibold)); Text(Tapa.t(x.por_que)).font(.caption).foregroundStyle(Tema.gris) }
                                 }
                             }
                         }
@@ -81,7 +81,7 @@ struct ResumenDia: View {
 
 // ---------- el tablero de la entrada: objetivos de la semana y lo que espera decisión ----------
 struct TableroEquipo: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             VStack(spacing: 14) {
@@ -95,7 +95,7 @@ struct TableroEquipo: View {
                         if p.isEmpty { Text("Nada pendiente.").foregroundStyle(Tema.gris) }
                         ForEach(p.prefix(8)) { x in
                             VStack(alignment: .leading, spacing: 2) {
-                                Text(x.titulo).font(.subheadline.weight(.semibold))
+                                Text(Tapa.t(x.titulo)).font(.subheadline.weight(.semibold))
                                 Text("\(Equipo.nombre(x.agente))\(x.plazo.isEmpty ? "" : " · vence \(F.dia(x.plazo))")").font(.caption).foregroundStyle(Tema.gris)
                             }
                         }
@@ -109,7 +109,7 @@ struct TableroEquipo: View {
 
 // ---------- la computadora del Gerente: escritorio con sus ventanas ----------
 struct PCGerente: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @State private var app = "equipo"
     let apps: [(String, String, String)] = [("equipo", "Equipo", "person.3.fill"), ("decidir", "Por decidir", "checkmark.seal.fill"),
                                             ("objetivos", "Objetivos", "target"), ("libreta", "Libreta", "book.closed.fill"), ("chat", "Chat", "bubble.left.and.bubble.right.fill")]
@@ -143,7 +143,7 @@ struct PCGerente: View {
 /// el contenido de cada app del Gerente (lo usan la computadora simple y el escritorio)
 struct AppGerente: View {
     let app: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
                 VStack(spacing: 12) {
@@ -156,7 +156,7 @@ struct AppGerente: View {
                                     Avatar(agente: a.agente, tam: 40)
                                     VStack(alignment: .leading, spacing: 2) {
                                         HStack { Text(a.nombre).font(.subheadline.weight(.semibold)); Circle().fill(e.color).frame(width: 7, height: 7); Text(e.nombreEstado).font(.caption).foregroundStyle(Tema.gris) }
-                                        Text(a.ultima).font(.caption).foregroundStyle(Tema.gris).lineLimit(2)
+                                        Text(Tapa.t(a.ultima)).font(.caption).foregroundStyle(Tema.gris).lineLimit(2)
                                     }
                                     Spacer()
                                     Text("\(a.acciones)").font(.headline.monospacedDigit()).foregroundStyle(Tema.bronce)
@@ -168,8 +168,8 @@ struct AppGerente: View {
                             if p.isEmpty { Vacio(titulo: "Nada pendiente", texto: "El equipo no espera ninguna decisión tuya.", icono: "checkmark.seal") }
                             ForEach(p) { x in
                                 VStack(alignment: .leading, spacing: 4) {
-                                    Text(x.titulo).font(.subheadline.weight(.semibold))
-                                    if !x.detalle.isEmpty { Text(x.detalle).font(.caption).foregroundStyle(Tema.gris).lineLimit(3) }
+                                    Text(Tapa.t(x.titulo)).font(.subheadline.weight(.semibold))
+                                    if !x.detalle.isEmpty { Text(Tapa.t(x.detalle)).font(.caption).foregroundStyle(Tema.gris).lineLimit(3) }
                                     Text("\(Equipo.nombre(x.agente)) · \(x.tipo)\(x.plazo.isEmpty ? "" : " · vence \(F.dia(x.plazo))")").font(.caption2).foregroundStyle(Tema.bronce)
                                 }
                                 .frame(maxWidth: .infinity, alignment: .leading).padding(12).background(Tema.tarjeta, in: RoundedRectangle(cornerRadius: 14))
@@ -181,7 +181,7 @@ struct AppGerente: View {
                             if l.isEmpty { Vacio(titulo: "Libreta al día", texto: "No hay notas abiertas.", icono: "book.closed") }
                             ForEach(l) { n in
                                 VStack(alignment: .leading, spacing: 3) {
-                                    Text(n.resumen).font(.subheadline)
+                                    Text(Tapa.t(n.resumen)).font(.subheadline)
                                     Text("\(n.tipo) · \(F.dia(n.fecha))\(n.vence.isEmpty ? "" : " · vence \(F.dia(n.vence))")").font(.caption).foregroundStyle(Tema.gris)
                                 }
                                 .frame(maxWidth: .infinity, alignment: .leading).padding(12).background(Tema.tarjeta, in: RoundedRectangle(cornerRadius: 14))
@@ -192,7 +192,7 @@ struct AppGerente: View {
                             ForEach(Array(c.reversed())) { m in
                                 VStack(alignment: .leading, spacing: 3) {
                                     Text("\(Equipo.nombre(m.de)) → \(Equipo.nombre(m.para)) · \(F.dia(m.fecha)) \(m.hora)").font(.caption2.weight(.semibold)).foregroundStyle(Tema.bronce)
-                                    Text(m.texto).font(.subheadline)
+                                    Text(Tapa.t(m.texto)).font(.subheadline)
                                 }
                                 .frame(maxWidth: .infinity, alignment: .leading).padding(12).background(Tema.tarjeta, in: RoundedRectangle(cornerRadius: 14))
                             }
@@ -212,7 +212,7 @@ import Charts
 struct AppDecisiones: View {
     let tipos: Set<String>
     let vacioTitulo: String
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             VStack(spacing: 10) {
@@ -223,8 +223,8 @@ struct AppDecisiones: View {
                         HStack(alignment: .top) {
                             Avatar(agente: x.agente, tam: 30)
                             VStack(alignment: .leading, spacing: 3) {
-                                Text(x.titulo).font(.subheadline.weight(.semibold))
-                                if !x.detalle.isEmpty { Text(x.detalle).font(.caption).foregroundStyle(Tema.gris).lineLimit(4) }
+                                Text(Tapa.t(x.titulo)).font(.subheadline.weight(.semibold))
+                                if !x.detalle.isEmpty { Text(Tapa.t(x.detalle)).font(.caption).foregroundStyle(Tema.gris).lineLimit(4) }
                                 Text("\(Equipo.nombre(x.agente))\(x.plazo.isEmpty ? "" : " · vence \(F.dia(x.plazo))")").font(.caption2.weight(.semibold))
                                     .foregroundStyle(x.vencida ? Tema.rojo : Tema.bronce)
                             }
@@ -255,7 +255,7 @@ struct AppDecisiones: View {
 
 /// Panel de datos: dólar USDT (gráfico), la plata, los pedidos y cuántos productos seguimos
 struct AppPanel: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             VStack(spacing: 12) {
@@ -296,7 +296,7 @@ struct AppPanel: View {
 
 /// Oportunidades: los productos por margen, con eBay, costo puesto, precio en Cochabamba y la recomendación
 struct AppOportunidades: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             VStack(spacing: 10) {
@@ -306,7 +306,7 @@ struct AppOportunidades: View {
                     HStack(spacing: 12) {
                         VStack(alignment: .leading, spacing: 3) {
                             Text(p.producto).font(.subheadline.weight(.semibold))
-                            Text("eBay \(p.ebay_usd.map { String(format: "USD %.0f", $0) } ?? "–") · puesto \(F.bs(p.costo_bs)) · local \(F.bs(p.local_bs))")
+                            Text("eBay \(p.ebay_usd.map { String(format: "USD %.0f", $0) } ?? "–") · puesto \(Tapa.bs(p.costo_bs)) · local \(Tapa.bs(p.local_bs))")
                                 .font(.caption.monospacedDigit()).foregroundStyle(Tema.gris)
                             Text(p.recomendacion.uppercased()).font(.caption2.weight(.bold)).foregroundStyle(Tema.color(recomendacion: p.recomendacion))
                         }
@@ -326,7 +326,7 @@ struct AppOportunidades: View {
 
 /// Salud del equipo: qué corrió hoy y los últimos 14 días
 struct AppSalud: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     var body: some View {
         ScrollView {
             VStack(spacing: 12) {

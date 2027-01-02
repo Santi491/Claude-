@@ -353,7 +353,7 @@ final class DelegadoAvisos: NSObject, UNUserNotificationCenterDelegate {
 
 // ---------- Ajustes → Notificaciones ----------
 struct NotificacionesView: View {
-    @EnvironmentObject var store: Store
+    @Environment(Store.self) var store
     @StateObject private var aj = AjustesAvisos.compartido
     @State private var permiso = "…"
     @State private var importarPara: TipoAviso?
