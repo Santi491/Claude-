@@ -483,3 +483,4 @@ fecha,quien,tipo,inicio,fin,estado,nota
 2027-01-01,pc,ronda,16:18,16:18,en curso,empezó
 2027-01-01,gerente,informe,20:05,20:06,ok,"Informe diario 01/01: Doc, plan y aviso a Santi; ronda de la tarde sin cerrar"
 2027-01-01,pc,ronda,16:18,22:24,alerta,"No hecha: la ronda de la tarde se trabó a las 16:18 (última señal: WhatsApp empezando) y no entregó nada; la cerró Claude desde la Mac por pedido de Santi"
+2027-01-01,raspberry,vigilante,22:30,22:30,arreglado,la PC no hizo la ronda de las 16:00: relanzada
