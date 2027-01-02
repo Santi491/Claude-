@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 15:28",
+ "generado": "2027-01-01 20:06",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -2393,7 +2393,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 16,
+   "acciones": 17,
    "serie": [
     2,
     1,
@@ -2401,10 +2401,10 @@
     0,
     0,
     3,
-    7
+    8
    ],
-   "ultima": "App completa, entrega 1 lista en código y probada en el simulador (28 comprobaciones): venta completa, unidades con código, cobros, pagos y gastos, aviso de duplicados, copias y espacio privado. Falta que Santi la instal",
-   "cuando": "2027-01-01 15:28"
+   "ultima": "Informe diario 01/01: ronda de la tarde (16:18) seguía abierta sin datos; kits con reclamo hasta el 09/01 y RTX con 1 mensaje sin contestar. 0 propuestas nuevas para Santi, 3 tareas auto (rutina), 0 mensajes del chat por",
+   "cuando": "2027-01-01 20:06"
   },
   {
    "agente": "wa",
@@ -2769,7 +2769,7 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "pendiente",
+   "estado": "en curso",
    "hora": "16:00"
   },
   {
@@ -10501,6 +10501,15 @@
  "decididas": [
   {
    "tipo": "plan",
+   "ref": "2027-01-01-9",
+   "agente": "wa",
+   "titulo": "Pedir precio de Ryzen 9 9950X3D y Core Ultra 7 265K nuevos a tiendas con las que ya hay charla, dentro del tope",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2027-01-04"
+  },
+  {
+   "tipo": "plan",
    "ref": "2026-12-27-3",
    "agente": "wa",
    "titulo": "Contestarle en el grupo al que pide una RX 6800 XT, tal cual: con Bs 6.000 no sale; por pedido sale desde unos Bs 9.660 (antes revalidar en eBay y el precio con el Analista), 4 a 5 semanas y pago por adelantado; si le interesa, avisar a Santi",
@@ -10558,6 +10567,24 @@
    "ref": "2027-01-01-6",
    "agente": "wa",
    "titulo": "Leer y contestar a ADN (respondió sobre DDR5) y a i-Trendy; anotar los precios o datos de RAM que den",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2027-01-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2027-01-01-7",
+   "agente": "local",
+   "titulo": "Antes de empezar la ronda: cerrar la del 01/01 16:18 (sesiones.csv en alerta y vivo sin ronda), ver por qué quedó abierta y anotar qué no se hizo",
+   "estado": "aprobado",
+   "decision": "auto (rutina)",
+   "fecha": "2027-01-02"
+  },
+  {
+   "tipo": "plan",
+   "ref": "2027-01-01-8",
+   "agente": "mkt",
+   "titulo": "RTX 4060: abrir el mensaje del 01/01 10:40 que no cargó y pasarle a Santi qué pide (sin contestar por él)",
    "estado": "aprobado",
    "decision": "auto (rutina)",
    "fecha": "2027-01-02"
@@ -11550,33 +11577,6 @@
    "titulo": "Sábado 12/12: revisión del grupo de clientes y chats no leídos; un solo intento de la foto de la RTX (sin rodear el rechazo); si Santi aprobó la 29, publicar la RTX a Bs 4.950 en el grupo",
    "estado": "hecho",
    "decision": "auto (rutina) · Gerente 12/12 17:35: ronda ligera: grupo sin consultas, chat de Global PC anotado; la 29 sin OK de Santi, no se publicó a 4.950; foto sin intento (ronda ligera)",
-   "fecha": "2026-12-12"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-11-5",
-   "agente": "fin",
-   "titulo": "Sábado 12/12: recalcular caja y stock si Santi avisa la venta de la RTX 4060 y dejar dicho cuánto alcanza para el segundo pedido",
-   "estado": "hecho",
-   "decision": "auto (rutina) · Gerente 12/12 17:35: sin venta de la RTX 4060; caja y stock sin cambio (1 en stock, ganancia real Bs 1.380)",
-   "fecha": "2026-12-12"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-11-6",
-   "agente": "ana",
-   "titulo": "Sábado 12/12: decir si el precio de la RTX 4060 (Bs 5.100; propuesta 5.000) sigue bien frente a la competencia y ver si algún 'traer' (9950X3D, 7800X3D) cambia con el dólar USDT de hoy",
-   "estado": "hecho",
-   "decision": "auto (rutina) · ana 12/12 17:05: RTX 4060 sin competencia en Cochabamba (0 tiendas), 547 clics sin venta; 5.000 deja 9,0 %, piso 4.950; 7800X3D se mantiene en traer (24,8 %, peor 12,9 %); 9950X3D baja a 19,1 % (peor 6,8 %); SSD 2TB sigue en esperar",
-   "fecha": "2026-12-12"
-  },
-  {
-   "tipo": "plan",
-   "ref": "2026-12-11-7",
-   "agente": "wa",
-   "titulo": "Reprogramada: verificar si Next Gen Technology, Rodser Tecnologic y la tercera tienda nueva (T120 a T122) tienen WhatsApp válido y venden componentes; si sí, escribirles dentro del tope",
-   "estado": "hecho",
-   "decision": "auto (rutina); 14/12 12:30 las 3 con WhatsApp; chats nuevos enviados",
    "fecha": "2026-12-12"
   }
  ],
@@ -13278,6 +13278,16 @@
    "fuente": "ronda",
    "resumen": "App completa: entrega 1 lista; Santi tiene que instalarla y agregar el repositorio privado a su clave de GitHub. Después sigue la entrega 2 (plata e inventario).",
    "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "170",
+   "fecha": "2027-01-01",
+   "tipo": "compromiso",
+   "fuente": "2000",
+   "resumen": "Si la ronda del 02/01 no deja el texto de la oferta de los kits, prepararle a Santi un borrador para aprobar antes del 04/01",
+   "vence": "2027-01-03",
    "estado": "abierta",
    "cerrado": ""
   }
@@ -17573,11 +17583,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2027-01-01 14:23",
+  "ultima_ronda": "2027-01-01 16:18",
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2027-01-01 14:22",
   "armado_por": "una ronda o sesión",
-  "armado": "2027-01-01 15:28"
+  "armado": "2027-01-01 20:06"
  },
  "clientes": [
   {
@@ -38852,16 +38862,23 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2027-01-01",
+   "fecha": "2027-01-02",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2027-01-02",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2027-01-01",
@@ -38876,13 +38893,6 @@
    "fecha": "2027-01-01",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2027-01-01.pdf",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
-   "fecha": "2027-01-01",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
-   "carpeta": "Informes"
   },
   {
    "titulo": "Informe diario 2027-01-01",
@@ -39132,6 +39142,11 @@
  ],
  "informes": [
   {
+   "fecha": "2027-01-01",
+   "tipo": "diario",
+   "url": "https://docs.google.com/document/d/1cxTktY6LJH5J_SJzCzei5OBjkGKzslgvZKf6GC4OY58/edit"
+  },
+  {
    "fecha": "2026-12-31",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/19Qc8QYyqLNHVPH-5QQS3XQ1jhT8jTklDkKoNWmTzUwI/edit"
@@ -39275,11 +39290,6 @@
    "fecha": "2026-12-01",
    "tipo": "diario",
    "url": "https://docs.google.com/document/d/1ppfBiCjHRBwDbWTQ2QGi-dx9ATBUsVV4f9n2mKaD5Ik/edit"
-  },
-  {
-   "fecha": "2026-11-30",
-   "tipo": "diario",
-   "url": "https://docs.google.com/document/d/1RHjh1NuAnJlU4Z1rr7JOi1j5Ef5reeAvwV1T6CqZC-M/edit"
   }
  ],
  "memoria": [
@@ -39884,17 +39894,16 @@
    "resumen": "App completa: entrega 1 lista; Santi tiene que instalarla y agregar el repositorio privado a su clave de GitHub. Después sigue la entrega 2 (plata e inventario).",
    "vence": "",
    "fecha": "2027-01-01"
+  },
+  {
+   "id": "170",
+   "tipo": "compromiso",
+   "resumen": "Si la ronda del 02/01 no deja el texto de la oferta de los kits, prepararle a Santi un borrador para aprobar antes del 04/01",
+   "vence": "2027-01-03",
+   "fecha": "2027-01-01"
   }
  ],
  "chat": [
-  {
-   "id": "20261207-3",
-   "fecha": "2026-12-07",
-   "hora": "10:58",
-   "de": "ana",
-   "para": "santi",
-   "texto": "La alerta de hoy 'conviene 5600X usado +23%' compara contra precios de nuevos (no hay usados en Cochabamba): no comprar por ella."
-  },
   {
    "id": "20261208-1",
    "fecha": "2026-12-08",
@@ -41086,6 +41095,14 @@
    "de": "wa",
    "para": "gerente",
    "texto": "Reintento hecho: salió el seguimiento a NPC y el resumen del grupo. Queda sin leer ADN (contestó sobre DDR5)."
+  },
+  {
+   "id": "20270101-7",
+   "fecha": "2027-01-01",
+   "hora": "20:06",
+   "de": "gerente",
+   "para": "wa",
+   "texto": "Ronda del 02/01: además de contestar a i-Trendy y ADN, deja en el chat el texto de la oferta de los 3 kits DDR5 para que Santi lo apruebe (tarea 28-2, vence el 03/01 y todavía no está)."
   }
  ],
  "salud14": [
@@ -41184,7 +41201,7 @@
    "fecha": "2027-01-01",
    "nube": "ok",
    "manana": "ok",
-   "pc": "pendiente",
+   "pc": "en curso",
    "gerente": "ok"
   }
  ],
@@ -41219,22 +41236,22 @@
  ],
  "recomendaciones": [
   {
-   "texto": "Contesta al interesado nuevo de la RTX 4060",
-   "por_que": "Escribió hoy a las 10:40 y sigue sin respuesta",
-   "accion": "venta"
-  },
-  {
-   "texto": "Confirma si fuiste tú quien ofreció anoche la 4060 por privado a un miembro del grupo",
-   "por_que": "Salió desde el número de André a 4.900/4.850, bajo el piso de 4.950",
+   "texto": "Haz que miren la PC antes del sábado a las 16:00",
+   "por_que": "La ronda de las 16:18 seguía abierta a las 20:00 y la Raspberry no ve la PC en la red",
    "accion": ""
   },
   {
    "texto": "El 04/01 haz traer y probar los 2 kits DDR5",
    "por_que": "El reclamo a eBay vence el 09/01",
    "accion": "pedido"
+  },
+  {
+   "texto": "Confirma que en Santa Cruz respeten el piso de Bs 5.890 por kit",
+   "por_que": "El primero salió a Bs 5.800",
+   "accion": "venta"
   }
  ],
- "recomendaciones_cuando": "2027-01-01 14:22",
+ "recomendaciones_cuando": "2027-01-01 20:06",
  "constantes": {
   "b_usd_kg": 32,
   "b_min_kg": 1.0,
