@@ -485,3 +485,4 @@ fecha,quien,tipo,inicio,fin,estado,nota
 2027-01-01,pc,ronda,16:18,22:24,alerta,"No hecha: la ronda de la tarde se trabó a las 16:18 (última señal: WhatsApp empezando) y no entregó nada; la cerró Claude desde la Mac por pedido de Santi"
 2027-01-01,raspberry,vigilante,22:30,22:30,arreglado,la PC no hizo la ronda de las 16:00: relanzada
 2027-01-02,raspberry,vigilante,07:00,07:00,arreglado,pedido a la PC sin hacer hace 510 min: dado por perdido y borrado
+2027-01-02,nube,revision,07:53,07:56,ok,"revisión diaria: USDT 12,03; eBay 48 precios; reclamo de los kits a 7 días"
