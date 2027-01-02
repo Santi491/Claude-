@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 22:17",
+ "generado": "2027-01-01 22:24",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -2431,7 +2431,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 24,
+   "acciones": 25,
    "serie": [
     2,
     1,
@@ -2439,10 +2439,10 @@
     0,
     0,
     3,
-    15
+    16
    ],
-   "ultima": "App de iPhone (Santi): más rápida al cambiar de pantalla y el ojito tapa la plata en toda la app; para destaparla pide Face ID",
-   "cuando": "2027-01-01 22:17"
+   "ultima": "Cerrada la ronda de la tarde de la PC: se trabó a las 16:18 sin entregar nada; quedan pendientes los chats de WhatsApp y el grupo para la próxima ronda",
+   "cuando": "2027-01-01 22:24"
   },
   {
    "agente": "wa",
@@ -2807,7 +2807,7 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "en curso",
+   "estado": "ok",
    "hora": "16:00"
   },
   {
@@ -13388,6 +13388,16 @@
    "vence": "",
    "estado": "abierta",
    "cerrado": ""
+  },
+  {
+   "id": "177",
+   "fecha": "2027-01-01",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "01/01: la ronda de la PC de las 16:18 se trabó sin entregar nada y se cerró a las 22:24 por pedido de Santi. Falta confirmar que la PC responde antes de la ronda del sábado 02/01 a las 16:00; quedaron chats de WhatsApp sin contestar.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
@@ -17681,11 +17691,11 @@
   }
  ],
  "sincronizacion": {
-  "ultima_ronda": "2027-01-01 16:18",
+  "ultima_ronda": "2027-01-01 22:24",
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2027-01-01 14:22",
   "armado_por": "una ronda o sesión",
-  "armado": "2027-01-01 22:17"
+  "armado": "2027-01-01 22:24"
  },
  "clientes": [
   {
@@ -43630,6 +43640,13 @@
    "resumen": "Santi quiere la app rápida y que los cambios por dentro no se noten. La app mira si hay ronda cada 2 minutos. El ojito (Hoy y Negocio) tapa su plata en toda la app y se destapa con Face ID: si dice que no ve un monto, primero pregúntale por el ojito.",
    "vence": "",
    "fecha": "2027-01-01"
+  },
+  {
+   "id": "177",
+   "tipo": "dato",
+   "resumen": "01/01: la ronda de la PC de las 16:18 se trabó sin entregar nada y se cerró a las 22:24 por pedido de Santi. Falta confirmar que la PC responde antes de la ronda del sábado 02/01 a las 16:00; quedaron chats de WhatsApp sin contestar.",
+   "vence": "",
+   "fecha": "2027-01-01"
   }
  ],
  "chat": [
@@ -44930,7 +44947,7 @@
    "fecha": "2027-01-01",
    "nube": "ok",
    "manana": "ok",
-   "pc": "en curso",
+   "pc": "ok",
    "gerente": "ok"
   }
  ],
