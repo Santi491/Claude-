@@ -2807,7 +2807,7 @@
   {
    "parte": "pc",
    "nombre": "PC · ronda 16:00",
-   "estado": "ok",
+   "estado": "no corrió",
    "hora": "16:00"
   },
   {
@@ -44947,7 +44947,7 @@
    "fecha": "2027-01-01",
    "nube": "ok",
    "manana": "ok",
-   "pc": "ok",
+   "pc": "no corrió",
    "gerente": "ok"
   }
  ],
