@@ -28,6 +28,23 @@ struct LugarPlata: Codable, Hashable, Identifiable {
     static func actualizado(_ fs: [Fila]) -> String { fs.last.map { "\(F.dia($0["fecha"] ?? "")) \($0["hora"] ?? "")" } ?? "" }
 }
 
+/// el logo del banco o billetera con el color de la app. Los dibujos viven en Fotos.xcassets (solo en la Mac, no va al repo) como
+/// "lugar-<nombre>" en vector de un solo color; sin dibujo, un ícono común.
+struct LogoLugar: View {
+    var l: LugarPlata
+    @ScaledMetric(relativeTo: .subheadline) private var lado = 34.0
+    var body: some View {
+        let n = "lugar-" + l.lugar.trimmingCharacters(in: .whitespaces).lowercased().folding(options: .diacriticInsensitive, locale: nil).replacingOccurrences(of: " ", with: "-")
+        Group {
+            if UIImage(named: n) != nil { Image(n).renderingMode(.template).resizable().scaledToFit().padding(lado * 0.1) }
+            else { Image(systemName: l.icono).font(.system(size: lado * 0.45)) }
+        }
+        .foregroundStyle(Tema.bronce).frame(width: lado, height: lado)
+        .background(Tema.bronce.opacity(0.14), in: RoundedRectangle(cornerRadius: lado * 0.27, style: .continuous))
+        .accessibilityHidden(true)
+    }
+}
+
 struct DondePlata: View {
     @EnvironmentObject var store: Store
     @State private var editar = false
@@ -45,7 +62,7 @@ struct DondePlata: View {
                     ForEach(l) { x in
                         VStack(spacing: 5) {
                             HStack {
-                                Image(systemName: x.icono).foregroundStyle(x.moneda == "Bs" ? Tema.verde : Tema.bronce).frame(width: 24)
+                                LogoLugar(l: x)
                                 Text(x.lugar).font(.subheadline.weight(.semibold))
                                 Spacer()
                                 VStack(alignment: .trailing, spacing: 1) {
@@ -53,7 +70,7 @@ struct DondePlata: View {
                                     if x.moneda != "Bs" { Text("≈ \(F.bs(x.bs))").font(.caption.monospacedDigit()).foregroundStyle(Tema.gris) }
                                 }
                             }
-                            GeometryReader { g in ZStack(alignment: .leading) { Capsule().fill(Tema.linea); Capsule().fill(x.moneda == "Bs" ? Tema.verde : Tema.bronce).frame(width: max(4, g.size.width * min(1, x.bs / max(cuenta, 1)))) } }.frame(height: 5)
+                            GeometryReader { g in ZStack(alignment: .leading) { Capsule().fill(Tema.linea); Capsule().fill(Tema.bronce).frame(width: max(4, g.size.width * min(1, x.bs / max(cuenta, 1)))) } }.frame(height: 5)
                         }
                     }
                     if l.isEmpty { Text("Anota en qué banco o billetera la tienes, para que no se te olvide.").font(.footnote).foregroundStyle(Tema.gris) }
@@ -93,7 +110,7 @@ struct LugaresForm: View {
         Form {
             ForEach($rs) { $r in
                 Section {
-                    if r.nuevo { TextField("Banco o billetera", text: $r.lugar) } else { Text(r.lugar).font(.headline) }
+                    if r.nuevo { TextField("Banco o billetera", text: $r.lugar) } else { HStack { LogoLugar(l: LugarPlata(lugar: r.lugar, moneda: r.moneda)); Text(r.lugar).font(.headline) } }
                     Picker("Moneda", selection: $r.moneda) { Text("Bs").tag("Bs"); Text("USD").tag("USD") }.pickerStyle(.segmented)
                     LabeledContent("Cuánto hay (\(r.moneda))") { TextField("0", text: $r.monto).keyboardType(.decimalPad).multilineTextAlignment(.trailing) }
                     if r.moneda != "Bs" { LabeledContent("1 USD = Bs") { TextField("12", text: $r.cambio).keyboardType(.decimalPad).multilineTextAlignment(.trailing) } }
