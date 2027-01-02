@@ -1,14 +1,15 @@
 {
  "ronda": {
-  "activa": true,
+  "activa": false,
   "quien": "PC de la casa",
   "desde": "16:18",
-  "fecha": "2027-01-01"
+  "fecha": "2027-01-01",
+  "hasta": "22:24"
  },
- "actualizado": "2027-01-01 16:18",
+ "actualizado": "2027-01-01 22:24",
  "agentes": {
   "wa": {
-   "estado": "trabajando",
+   "estado": "terminó",
    "texto": "Responder chats pendientes y el grupo (feriado, sin chats nuevos)",
    "hora": "16:18"
   }
