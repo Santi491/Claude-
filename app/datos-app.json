@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 21:06",
+ "generado": "2027-01-01 21:12",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -487,7 +487,7 @@
    "actualizado": "2026-12-28 17:00",
    "tienda": "eBay",
    "courier": "A",
-   "costo_unit_bs": 4937.9,
+   "costo_unit_bs": 4981.9,
    "pausa": {
     "desde": "2026-12-23",
     "motivo": "Santi de viaje: el paquete espera en Santa Cruz; estos días no cuentan como demora hasta que Santi avise"
@@ -842,13 +842,13 @@
   }
  ],
  "finanzas": {
-  "invertido_bs": 29983.7,
+  "invertido_bs": 30115.7,
   "unidades_compradas": 8,
   "unidades_en_camino": 2,
   "unidades_en_stock": 1,
   "unidades_vendidas": 5,
   "ventas_bs": 17850.0,
-  "ganancia_bs": 2242.1
+  "ganancia_bs": 2198.1
  },
  "productos": [
   {
@@ -2401,7 +2401,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 20,
+   "acciones": 21,
    "serie": [
     2,
     1,
@@ -2409,10 +2409,10 @@
     0,
     0,
     3,
-    11
+    12
    ],
-   "ultima": "App de iPhone (Santi): plata cuadrada con sus números reales (base Bs 19.956, disponible Bs 6.397), nueva tarjeta ¿Dónde está tu plata? en Negocio y mejor/peor caso de los kits con su arranque y su piso",
-   "cuando": "2027-01-01 21:06"
+   "ultima": "Plata corregida (Santi): las RAM quedan al dólar 12,11 como estaba; capital base Bs 20.088, disponible Bs 6.397",
+   "cuando": "2027-01-01 21:12"
   },
   {
    "agente": "wa",
@@ -13328,6 +13328,16 @@
    "vence": "",
    "estado": "abierta",
    "cerrado": ""
+  },
+  {
+   "id": "174",
+   "fecha": "2027-01-01",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "Corrige la nota 173 (Santi 01/01): las RAM van al dólar 12,11 (Bs 14.532), capital base Bs 20.088, disponible Bs 6.397; kit a costo Bs 4.982 c/u.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
@@ -17625,7 +17635,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2027-01-01 14:22",
   "armado_por": "una ronda o sesión",
-  "armado": "2027-01-01 21:06"
+  "armado": "2027-01-01 21:12"
  },
  "clientes": [
   {
@@ -43549,6 +43559,13 @@
    "resumen": "Santi cuadró la plata el 01/01: capital base Bs 19.956, disponible Bs 6.397, RAM a costo Bs 14.400 + envío Bs 413,70 (kit: Bs 4.938 c/u). La app muestra en qué banco está (privado: no se pregunta ni se escribe en lo público).",
    "vence": "",
    "fecha": "2027-01-01"
+  },
+  {
+   "id": "174",
+   "tipo": "dato",
+   "resumen": "Corrige la nota 173 (Santi 01/01): las RAM van al dólar 12,11 (Bs 14.532), capital base Bs 20.088, disponible Bs 6.397; kit a costo Bs 4.982 c/u.",
+   "vence": "",
+   "fecha": "2027-01-01"
   }
  ],
  "chat": [
@@ -44860,8 +44877,8 @@
    "en_camino": 2,
    "en_stock": 0,
    "vendido": 1,
-   "costo_unitario_bs": 4937.9,
-   "ganancia_bs": 862.1
+   "costo_unitario_bs": 4981.9,
+   "ganancia_bs": 818.1
   },
   {
    "producto": "RTX 4060 8GB",
@@ -45607,15 +45624,15 @@
   }
  ],
  "capital": {
-  "base": 19956,
+  "base": 20088,
   "cuenta": 6397,
-  "cuenta_desde": "2027-01-01 21:02",
+  "cuenta_desde": "2027-01-01 21:12",
   "en_camino": [
    {
     "pedido": "real-4",
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
     "unidades": 2,
-    "bs": 9876
+    "bs": 9964
    }
   ],
   "en_stock": [
@@ -45626,14 +45643,14 @@
     "bs": 4550
    }
   ],
-  "hoy": 20823,
-  "invertido_acumulado": 29984,
+  "hoy": 20911,
+  "invertido_acumulado": 30116,
   "proyeccion": [
    {
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
     "pedido": "real-4",
     "unidades": 2,
-    "costo": 9876,
+    "costo": 9964,
     "courier_est": 0,
     "mejor": 6400,
     "peor": 5890,
@@ -45683,6 +45700,20 @@
     "tipo": "saldo_cuenta",
     "bs": 6396.8,
     "nota": "Saldo real (Santi 01/01): Bs 6.276,80 + USD 10 (Bs 120). Sale de 886,12 - 413,70 de envío + 5.800 del kit vendido - 0,65 de impuesto + 5,03 de interés"
+   },
+   {
+    "fecha": "2027-01-01",
+    "hora": "21:12",
+    "tipo": "ajuste",
+    "bs": 132.0,
+    "nota": "Santi confirmó que las RAM van al dólar 12,11, como estaba: Bs 14.532 y no 14.400. Capital base Bs 20.088,12"
+   },
+   {
+    "fecha": "2027-01-01",
+    "hora": "21:12",
+    "tipo": "saldo_cuenta",
+    "bs": 6396.8,
+    "nota": "Mismo saldo: Bs 6.276,80 + USD 10 (Bs 120); se vuelve a anotar por el cambio en el costo de las RAM"
    }
   ]
  },
@@ -45775,13 +45806,13 @@
    },
    {
     "fecha": "2026-12-31",
-    "bs": 20830,
+    "bs": 20786,
     "evento": "venta Corsair Vengeance RGB DDR5 32GB (2x16) 6000"
    },
    {
     "fecha": "2027-01-01",
-    "bs": 20823,
-    "evento": "cuadre de caja"
+    "bs": 20911,
+    "evento": "cuadre de caja, cuadre de caja"
    }
   ],
   "estimado": [

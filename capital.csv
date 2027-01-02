@@ -3,3 +3,5 @@ fecha,hora,tipo,monto_bs,costo_pedidos_bs,cobrado_bs,nota
 2026-12-14,11:30,saldo_cuenta,886,29702,12000,"Saldo de la cuenta boliviana (Santi 14/12)"
 2027-01-01,21:02,ajuste,-11.88,,,"Capital base corregido con los números de Santi 01/01: RAM Bs 14.400 (USD 1.200 a 12) + RTX 4060 Bs 4.550 + Bs 886,12 que había en la cuenta + USD 10 que no estaban anotados (Bs 120) = Bs 19.956,12"
 2027-01-01,21:02,saldo_cuenta,6396.80,29983.70,17800,"Saldo real (Santi 01/01): Bs 6.276,80 + USD 10 (Bs 120). Sale de 886,12 - 413,70 de envío + 5.800 del kit vendido - 0,65 de impuesto + 5,03 de interés"
+2027-01-01,21:12,ajuste,132,,,"Santi confirmó que las RAM van al dólar 12,11, como estaba: Bs 14.532 y no 14.400. Capital base Bs 20.088,12"
+2027-01-01,21:12,saldo_cuenta,6396.80,30115.70,17800,"Mismo saldo: Bs 6.276,80 + USD 10 (Bs 120); se vuelve a anotar por el cambio en el costo de las RAM"
