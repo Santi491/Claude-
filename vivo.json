@@ -1,47 +1,16 @@
 {
  "ronda": {
-  "activa": false,
+  "activa": true,
   "quien": "PC de la casa",
-  "desde": "13:49",
-  "fecha": "2027-01-01",
-  "hasta": "14:24"
+  "desde": "16:18",
+  "fecha": "2027-01-01"
  },
- "actualizado": "2027-01-01 14:24",
+ "actualizado": "2027-01-01 16:18",
  "agentes": {
   "wa": {
-   "estado": "terminó",
-   "texto": "Seguimiento enviado y resumen del grupo publicado",
-   "hora": "14:20"
-  },
-  "mkt": {
-   "estado": "terminó",
-   "texto": "RTX revisada; la competencia usada ya no está",
-   "hora": "14:15"
-  },
-  "pedidos": {
-   "estado": "terminó",
-   "texto": "Sin guías por rastrear; kits: reclamo vence el 09/01",
-   "hora": "14:16"
-  },
-  "ana": {
-   "estado": "terminó",
-   "texto": "RTX 4060 se mantiene en Bs 4.950",
-   "hora": "14:17"
-  },
-  "fin": {
-   "estado": "terminó",
-   "texto": "Cobro del kit corregido; utilidad real Bs 2.198",
-   "hora": "14:18"
-  },
-  "oficina": {
-   "estado": "terminó",
-   "texto": "Oficina publicada con datos de las 14:20",
-   "hora": "14:21"
-  },
-  "gerente": {
-   "estado": "terminó",
-   "texto": "Aviso de fin de ronda enviado",
-   "hora": "14:23"
+   "estado": "trabajando",
+   "texto": "Responder chats pendientes y el grupo (feriado, sin chats nuevos)",
+   "hora": "16:18"
   }
  }
 }
