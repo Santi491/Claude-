@@ -16,7 +16,7 @@ struct Privado: Codable {
     var garantias: [Fila]?
     var metas: [Fila]?
     var proveedores: [Fila]?
-    var clientes: [Fila]?, clientesVentas: [Fila]?, negociaciones: [Fila]?, ofertas: [Fila]?, entregas: [Fila]?, evidencias: [Fila]?, caja: [Fila]?
+    var clientes: [Fila]?, clientesVentas: [Fila]?, negociaciones: [Fila]?, ofertas: [Fila]?, entregas: [Fila]?, evidencias: [Fila]?, caja: [Fila]?, cuentas: [Fila]?
 
     static let archivos = ["movimientos.csv", "cobros.csv", "por-cobrar.csv", "pagos.csv", "garantias.csv", "metas.csv", "proveedores.csv",
                            "clientes.csv", "clientes-ventas.csv", "negociaciones.csv", "ofertas.csv", "entregas.csv", "evidencias.csv", "caja.csv"]
@@ -30,6 +30,7 @@ struct Privado: Codable {
     static func filas(_ texto: String) throws -> [Fila] { let c = try CSV(texto); return c.registros.map { c.dic($0) } }
 
     static func bajar() async throws -> Privado {
+        async let cu = try? GitHub.leer("cuentas.csv", en: .privado)   // si falta, lo demás se lee igual
         async let u = try? GitHub.leer("copia-publica/ultima.txt", en: .privado)
         let t = try await withThrowingTaskGroup(of: (String, [Fila]).self) { g in
             for a in archivos { g.addTask { (a, try filas(try await GitHub.leer(a, en: .privado).0)) } }
@@ -39,7 +40,7 @@ struct Privado: Codable {
         x.movimientos = t["movimientos.csv"] ?? []; x.cobros = t["cobros.csv"] ?? []; x.porCobrar = t["por-cobrar.csv"] ?? []; x.pagos = t["pagos.csv"] ?? []
         x.garantias = t["garantias.csv"]; x.metas = t["metas.csv"]; x.proveedores = t["proveedores.csv"]
         x.clientes = t["clientes.csv"]; x.clientesVentas = t["clientes-ventas.csv"]; x.negociaciones = t["negociaciones.csv"]; x.ofertas = t["ofertas.csv"]
-        x.entregas = t["entregas.csv"]; x.evidencias = t["evidencias.csv"]; x.caja = t["caja.csv"]
+        x.entregas = t["entregas.csv"]; x.evidencias = t["evidencias.csv"]; x.caja = t["caja.csv"]; x.cuentas = (await cu).flatMap { try? filas($0.0) }
         x.ultimaCopia = (await u)?.0.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
         return x
     }

@@ -55,6 +55,7 @@ extension Privado {
         case .evidencia(let e): poner(&evidencias, e.fila(p.hoy, p.hora))
         case .evidenciaQuitar(let id): poner(&evidencias, ["id": id, "estado": "quitada"])
         case .caja(let c): poner(&caja, c.fila(p.hoy, p.hora))
+        case .cuentas(let l): for x in l { poner(&cuentas, x.fila(p.hoy, p.hora)) }
         case .ventaCliente(let v, let c): clientesVentas = (clientesVentas ?? []) + [["fecha": p.hoy, "hora": p.hora, "venta": v, "cliente": c]]
         case .venta(let v):
             if let x = v.personaNueva { poner(&clientes, x.fila(p.hoy, p.hora)) }

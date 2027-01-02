@@ -69,6 +69,7 @@
 		E313BFAFC4093C679D95F4C5 /* EquipoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB7C5D96174AE07BC40B1701 /* EquipoView.swift */; };
 		E378004B54AFE601200B489B /* Oficina3D.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9236FFED311223CA063EA75F /* Oficina3D.swift */; };
 		E43B83A5093DFB7F370DBC57 /* Bienvenida.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6AEA9DBDF1CBE0B8A546027 /* Bienvenida.swift */; };
+		EB06A48824AA56F2EC848580 /* Lugares.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FE5C8F2A02C8BDB1B5F94F9 /* Lugares.swift */; };
 		EB0B203E00434695642F5CFF /* VentasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C2A15194E2CC3B99416EB40 /* VentasView.swift */; };
 		F2E60A2A462845F9915F6282 /* Inventario.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4DAA0EED9D6D58B30A82C36 /* Inventario.swift */; };
 		F5DACBDB7BFDA38034F338AE /* cb-venta.caf in Resources */ = {isa = PBXBuildFile; fileRef = B1C6ECB443A010EBF412B184 /* cb-venta.caf */; };
@@ -123,6 +124,7 @@
 		5323D1B098D1BCB461A1CA55 /* MasWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MasWidgets.swift; sourceTree = "<group>"; };
 		59127BEB2EE9C2570661CC34 /* HoyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoyView.swift; sourceTree = "<group>"; };
 		5EF26C57A71DC714024821A7 /* Privado.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Privado.swift; sourceTree = "<group>"; };
+		5FE5C8F2A02C8BDB1B5F94F9 /* Lugares.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lugares.swift; sourceTree = "<group>"; };
 		638EF099DB456882B60C2333 /* Oficina3D */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Oficina3D; path = CargoBrothers/Oficina3D; sourceTree = SOURCE_ROOT; };
 		65F39FB96107FCF3826B7353 /* Guia.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Guia.swift; sourceTree = "<group>"; };
 		6B85EC49E114571E35BAB5B5 /* PedidosView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PedidosView.swift; sourceTree = "<group>"; };
@@ -248,6 +250,7 @@
 				A959C99911657117CA0FBF04 /* Info.plist */,
 				B4949C0D747098979CC2FB7F /* Inteligencia.swift */,
 				C4DAA0EED9D6D58B30A82C36 /* Inventario.swift */,
+				5FE5C8F2A02C8BDB1B5F94F9 /* Lugares.swift */,
 				A94B2953F13E92D943008DFC /* Manejo.swift */,
 				48B7B393C9731DA7722949D9 /* Negocio.swift */,
 				7D03DF6ACA1FC4F697264724 /* Notificaciones.swift */,
@@ -448,6 +451,7 @@
 				3D93E0F03A86622F2B3DF443 /* HoyView.swift in Sources */,
 				063539164107CEE0E890F528 /* Inteligencia.swift in Sources */,
 				F2E60A2A462845F9915F6282 /* Inventario.swift in Sources */,
+				EB06A48824AA56F2EC848580 /* Lugares.swift in Sources */,
 				459BA0C202AE10892C268E02 /* Manejo.swift in Sources */,
 				77DAC811BF99D96E1EBBC59A /* Modelo.swift in Sources */,
 				1DA2560759C7EE7BD8F49817 /* Muebles3D.swift in Sources */,

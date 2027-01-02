@@ -38,6 +38,8 @@ enum Op: Codable, Hashable {
     case ventaCliente(venta: String, cliente: String)
     case entrega(Entrega)
     case caja(CajaMov)
+    /// dónde está la plata: una fila por banco o billetera (privado)
+    case cuentas([LugarPlata])
     case evidencia(Evidencia)
     case evidenciaQuitar(id: String)
 }

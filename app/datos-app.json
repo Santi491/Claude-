@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01 20:06",
+ "generado": "2027-01-01 21:06",
  "etapa": {
   "numero": 3,
   "nombre": "vendiendo",
@@ -307,6 +307,7 @@
    "courier": "Courier B",
    "costo_unit_bs": 2700.0,
    "pausa": null,
+   "reclamo_hasta": "2026-11-26",
    "eventos": [
     {
      "fecha": "2026-10-25",
@@ -380,6 +381,7 @@
    "courier": "Courier B",
    "costo_unit_bs": 2520.0,
    "pausa": null,
+   "reclamo_hasta": "2026-11-26",
    "eventos": [
     {
      "fecha": "2026-10-25",
@@ -453,6 +455,7 @@
    "courier": "",
    "costo_unit_bs": 4550.0,
    "pausa": null,
+   "reclamo_hasta": "",
    "eventos": [
     {
      "fecha": "2026-11-29",
@@ -484,11 +487,12 @@
    "actualizado": "2026-12-28 17:00",
    "tienda": "eBay",
    "courier": "A",
-   "costo_unit_bs": 4981.67,
+   "costo_unit_bs": 4937.9,
    "pausa": {
     "desde": "2026-12-23",
     "motivo": "Santi de viaje: el paquete espera en Santa Cruz; estos días no cuentan como demora hasta que Santi avise"
    },
+   "reclamo_hasta": "2027-01-09",
    "eventos": [
     {
      "fecha": "2026-12-10",
@@ -546,6 +550,7 @@
    "courier": "USPS",
    "costo_unit_bs": null,
    "pausa": null,
+   "reclamo_hasta": "",
    "eventos": [
     {
      "fecha": "2026-10-11",
@@ -667,6 +672,7 @@
    "courier": "GOFO Express",
    "costo_unit_bs": null,
    "pausa": null,
+   "reclamo_hasta": "",
    "eventos": [
     {
      "fecha": "2026-10-10",
@@ -748,6 +754,7 @@
    "courier": "SpeedX",
    "costo_unit_bs": null,
    "pausa": null,
+   "reclamo_hasta": "",
    "eventos": [
     {
      "fecha": "2026-10-09",
@@ -821,6 +828,7 @@
    "courier": "Courier A (la señora)",
    "costo_unit_bs": null,
    "pausa": null,
+   "reclamo_hasta": "",
    "eventos": [
     {
      "fecha": "2026-10-19",
@@ -834,13 +842,13 @@
   }
  ],
  "finanzas": {
-  "invertido_bs": 30115.0,
+  "invertido_bs": 29983.7,
   "unidades_compradas": 8,
   "unidades_en_camino": 2,
   "unidades_en_stock": 1,
   "unidades_vendidas": 5,
   "ventas_bs": 17850.0,
-  "ganancia_bs": 2198.33
+  "ganancia_bs": 2242.1
  },
  "productos": [
   {
@@ -2393,7 +2401,7 @@
   {
    "agente": "gerente",
    "nombre": "Gerente",
-   "acciones": 17,
+   "acciones": 20,
    "serie": [
     2,
     1,
@@ -2401,10 +2409,10 @@
     0,
     0,
     3,
-    8
+    11
    ],
-   "ultima": "Informe diario 01/01: ronda de la tarde (16:18) seguía abierta sin datos; kits con reclamo hasta el 09/01 y RTX con 1 mensaje sin contestar. 0 propuestas nuevas para Santi, 3 tareas auto (rutina), 0 mensajes del chat por",
-   "cuando": "2027-01-01 20:06"
+   "ultima": "App de iPhone (Santi): plata cuadrada con sus números reales (base Bs 19.956, disponible Bs 6.397), nueva tarjeta ¿Dónde está tu plata? en Negocio y mejor/peor caso de los kits con su arranque y su piso",
+   "cuando": "2027-01-01 21:06"
   },
   {
    "agente": "wa",
@@ -13290,6 +13298,36 @@
    "vence": "2027-01-03",
    "estado": "abierta",
    "cerrado": ""
+  },
+  {
+   "id": "171",
+   "fecha": "2027-01-01",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "App completa (01/01): entregas 1 a 5 listas. Nuevo auditor.py: córrelo a las 20:00 y avisa a Santi solo los ALTA que le tocan. Clientes, negociaciones, entregas y caja son privados de Santi: no se ven ni se piden",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "172",
+   "fecha": "2027-01-01",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "La app de Santi tiene una guía para aprender a usarla (Ajustes → Aprende a usarla), en modo práctica: lo que hace ahí no se guarda ni cuenta como venta o cliente real.",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
+  },
+  {
+   "id": "173",
+   "fecha": "2027-01-01",
+   "tipo": "dato",
+   "fuente": "ronda",
+   "resumen": "Santi cuadró la plata el 01/01: capital base Bs 19.956, disponible Bs 6.397, RAM a costo Bs 14.400 + envío Bs 413,70 (kit: Bs 4.938 c/u). La app muestra en qué banco está (privado: no se pregunta ni se escribe en lo público).",
+   "vence": "",
+   "estado": "abierta",
+   "cerrado": ""
   }
  ],
  "movimientos": [
@@ -17587,7 +17625,7 @@
   "ultima_ronda_quien": "pc",
   "oficina_publicada": "2027-01-01 14:22",
   "armado_por": "una ronda o sesión",
-  "armado": "2027-01-01 20:06"
+  "armado": "2027-01-01 21:06"
  },
  "clientes": [
   {
@@ -24132,6 +24170,3595 @@
    "agente": "mkt",
    "descripcion": "Google Maps: mapa de la búsqueda hardware pc gamer ensamblaje cochabamba (solo mapa, sin teléfonos ni datos de personas); ronda tarde PC 30/10",
    "ruta": "oficina/capturas/2026-10-30-1640-mkt.png"
+  }
+ ],
+ "vendedores": [
+  {
+   "producto": "Ryzen 5 5600",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 125.0,
+     "envio": 8.5,
+     "vendedor": "deals-on-72",
+     "pct": 99.6,
+     "votos": 13575,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 5 5600 6-Core Socket AM4 3.5GHz 32MB L3 CPU 100-100000927BOX",
+     "link": "https://www.ebay.com/itm/336973088460",
+     "veces": 1
+    },
+    {
+     "precio": 135.56,
+     "envio": 0.0,
+     "vendedor": "memoryc_deals",
+     "pct": 99.2,
+     "votos": 27432,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-21",
+     "titulo": "AMD Ryzen 5 5600 3.5GHz 6 Core L3 Desktop Processor OEM/Tray",
+     "link": "https://www.ebay.com/itm/336524545921",
+     "veces": 7
+    },
+    {
+     "precio": 139.8,
+     "envio": 0.0,
+     "vendedor": "technological-trend",
+     "pct": 99.3,
+     "votos": 1170,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "(New) AMD Ryzen 5 5600 Vermeer Zen3 6-Core 12-Thread AM4 CPU Processor OEM Tray",
+     "link": "https://www.ebay.com/itm/178171159145",
+     "veces": 13
+    },
+    {
+     "precio": 154.99,
+     "envio": 0.0,
+     "vendedor": "bindeals_2021",
+     "pct": 99.6,
+     "votos": 10645,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 5 5600 Processor (Zen 3) Socket AM4",
+     "link": "https://www.ebay.com/itm/287803704497",
+     "veces": 0
+    },
+    {
+     "precio": 165.8,
+     "envio": 0.0,
+     "vendedor": "kivva_us",
+     "pct": 99.0,
+     "votos": 193,
+     "devolucion": 30,
+     "stock": 4,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 5 5600 6-Core 3.5GHz AM4 Desktop CPU Processor 100-100000927BOX",
+     "link": "https://www.ebay.com/itm/406595374798",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 5600",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 134.99,
+     "envio": 0.0,
+     "vendedor": "paymore_castleton",
+     "pct": 99.7,
+     "votos": 5203,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 5 5600 3.50GHz 6 Core 100-000000927 12 Thread AM4",
+     "link": "https://www.ebay.com/itm/960257312736",
+     "veces": 17
+    },
+    {
+     "precio": 148.79,
+     "envio": 0.0,
+     "vendedor": "ecollad-0",
+     "pct": 100.0,
+     "votos": 1319,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-20",
+     "titulo": "Used AMD Ryzen 5 5600 6C 12T 3.5GHz 32MB 65W Socket AM4 CPU 100‑000000927",
+     "link": "https://www.ebay.com/itm/801069837007",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 5700X3D",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 300.0,
+     "envio": 6.35,
+     "vendedor": "fourpoint_trading",
+     "pct": 100.0,
+     "votos": 98,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 7 5700X3D 8-Core 3.4GHz AM4 CPU Processor MPN 5700X3D",
+     "link": "https://www.ebay.com/itm/820545426565",
+     "veces": 1
+    },
+    {
+     "precio": 320.0,
+     "envio": 9.92,
+     "vendedor": "jiyuu_4",
+     "pct": 100.0,
+     "votos": 123,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 7 5700X3D Cpu",
+     "link": "https://www.ebay.com/itm/168898964788",
+     "veces": 17
+    },
+    {
+     "precio": 349.99,
+     "envio": 0.0,
+     "vendedor": "paymore_clinton",
+     "pct": 99.2,
+     "votos": 6685,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 7 5700X3D 3.00GHz 8 Core 100-000001503 16 Thread AM4",
+     "link": "https://www.ebay.com/itm/307360566771",
+     "veces": 0
+    },
+    {
+     "precio": 396.0,
+     "envio": 0.0,
+     "vendedor": "savaydeals",
+     "pct": 99.9,
+     "votos": 26039,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 7 5700X3D CPU 3.0GHz 8 Core 16 Thread AM4 96MB 3D V-Cache Gaming",
+     "link": "https://www.ebay.com/itm/168855362966",
+     "veces": 0
+    },
+    {
+     "precio": 409.99,
+     "envio": 10.09,
+     "vendedor": "zinniasun",
+     "pct": 100.0,
+     "votos": 585,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 7 5700X3D 8-Core 16-Thread AM4 96MB 3D V-Cache CPU Tested",
+     "link": "https://www.ebay.com/itm/198857554523",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 7600",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 181.84,
+     "envio": 0.0,
+     "vendedor": "bra_dewaa",
+     "pct": 99.8,
+     "votos": 7143,
+     "devolucion": 30,
+     "stock": 2,
+     "llega": "2027-01-12",
+     "titulo": "AMD Ryzen 5 7600 6-Core 12-Thread Unlocked Desktop Processor w/Radeon GFX - NEW",
+     "link": "https://www.ebay.com/itm/327326823612",
+     "veces": 11
+    },
+    {
+     "precio": 242.49,
+     "envio": 0.0,
+     "vendedor": "memoryc_deals",
+     "pct": 99.2,
+     "votos": 27432,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-21",
+     "titulo": "AMD Ryzen 5 7600 3.8GHz (5.1GHz Turbo) 6C/12T AM5 32MB 100-100001015BOX",
+     "link": "https://www.ebay.com/itm/336479862752",
+     "veces": 2
+    },
+    {
+     "precio": 261.69,
+     "envio": 0.0,
+     "vendedor": "nothingbutsavings",
+     "pct": 99.6,
+     "votos": 137135,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 5 7600 6 Core 3.80GHz Socket AM5 OEM/Tray Processor 100000001015",
+     "link": "https://www.ebay.com/itm/801099481914",
+     "veces": 38
+    },
+    {
+     "precio": 353.61,
+     "envio": 0.0,
+     "vendedor": "bookmarkdeals",
+     "pct": 99.8,
+     "votos": 12805,
+     "devolucion": 0,
+     "stock": 3,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 5 7600 6Core, 12Thread Unlocked Desktop Processor",
+     "link": "https://www.ebay.com/itm/336495275364",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 7600",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 109.0,
+     "envio": 10.0,
+     "vendedor": "piedmontreeltimemovies",
+     "pct": 99.7,
+     "votos": 8959,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 5 7600 6-Core 3.8GHz Desktop CPU Processor Socket AM5",
+     "link": "https://www.ebay.com/itm/257911911183",
+     "veces": 23
+    },
+    {
+     "precio": 119.99,
+     "envio": 0.0,
+     "vendedor": "paymore_derita",
+     "pct": 99.7,
+     "votos": 4261,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 5 7600 3.80GHz 6 Core 100-000001015 12 Thread AM5",
+     "link": "https://www.ebay.com/itm/960341112144",
+     "veces": 0
+    },
+    {
+     "precio": 119.99,
+     "envio": 0.0,
+     "vendedor": "paymore_west_omaha",
+     "pct": 99.6,
+     "votos": 2292,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 5 7600 3.80GHz 6 Core 100-000001015 12 Thread AM5",
+     "link": "https://www.ebay.com/itm/920267028161",
+     "veces": 2
+    },
+    {
+     "precio": 119.99,
+     "envio": 0.0,
+     "vendedor": "paymore_hendersonville",
+     "pct": 99.0,
+     "votos": 2043,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 5 7600 3.80GHz 6 Core 100-000001015 12 Thread AM5",
+     "link": "https://www.ebay.com/itm/237268252436",
+     "veces": 0
+    },
+    {
+     "precio": 124.99,
+     "envio": 0.0,
+     "vendedor": "allstargadgets",
+     "pct": 99.7,
+     "votos": 6949,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 5 7600 Desktop Processor Socket AM5 6-Core 3.8GHz - Used",
+     "link": "https://www.ebay.com/itm/820418547653",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 7800X3D",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 299.99,
+     "envio": 8.86,
+     "vendedor": "alucardx",
+     "pct": 99.0,
+     "votos": 2615,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 7 7800X3D 8-Core, 16-Thread Desktop Processor",
+     "link": "https://www.ebay.com/itm/307323721824",
+     "veces": 3
+    },
+    {
+     "precio": 309.99,
+     "envio": 0.0,
+     "vendedor": "superdealer5",
+     "pct": 99.8,
+     "votos": 23290,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 7 (7800X3D) Processor (5 GHz, 8 Cores, Socket AM5) - 100-100000910WOF",
+     "link": "https://www.ebay.com/itm/920284688195",
+     "veces": 0
+    },
+    {
+     "precio": 304.95,
+     "envio": 8.52,
+     "vendedor": "wallerha",
+     "pct": 100.0,
+     "votos": 163,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 7 7800X3D 8-Core 16-Thread Desktop Processor",
+     "link": "https://www.ebay.com/itm/327504026796",
+     "veces": 0
+    },
+    {
+     "precio": 319.0,
+     "envio": 0.0,
+     "vendedor": "aaawavecom",
+     "pct": 99.8,
+     "votos": 34683,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 7 7800X3D Processor Zen 4 8-Core 4.2GHz AM5 CPU (NO RETAIL BOX)",
+     "link": "https://www.ebay.com/itm/187668752673",
+     "veces": 20
+    },
+    {
+     "precio": 299.99,
+     "envio": 19.99,
+     "vendedor": "plugbe.shop",
+     "pct": 99.7,
+     "votos": 735,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 7 7800X3D 8-Core 16-Thread AM5 104MB Cache 100-100000910WOF - New!",
+     "link": "https://www.ebay.com/itm/801054541461",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 7800X3D",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 255.0,
+     "envio": 6.13,
+     "vendedor": "clac_97",
+     "pct": 100.0,
+     "votos": 56,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 7 7800X3D 8-Core 4.2GHz CPU Processor Socket AM5 96MB L3",
+     "link": "https://www.ebay.com/itm/801106776581",
+     "veces": 0
+    },
+    {
+     "precio": 274.99,
+     "envio": 0.0,
+     "vendedor": "wojiapanpan_4",
+     "pct": 100.0,
+     "votos": 1877,
+     "devolucion": 30,
+     "stock": 2,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 7 7800X3D 4.20GHz 8 Core 100-000000910 16 Thread AM5",
+     "link": "https://www.ebay.com/itm/960365563605",
+     "veces": 0
+    },
+    {
+     "precio": 267.0,
+     "envio": 8.8,
+     "vendedor": "smartlionauctions",
+     "pct": 99.1,
+     "votos": 5686,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 7 7800X3D CPU 4.2GHz 8Core 16Thread AM5 GAMING PROCESSOR 100-000000910",
+     "link": "https://www.ebay.com/itm/820545311581",
+     "veces": 0
+    },
+    {
+     "precio": 269.99,
+     "envio": 8.16,
+     "vendedor": "authentic_gear",
+     "pct": 100.0,
+     "votos": 442,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "AMD Ryzen 7 7800X3D 4.20GHz 8 Core 100-000000910 16 Thread AM5 CPU",
+     "link": "https://www.ebay.com/itm/307359928631",
+     "veces": 0
+    },
+    {
+     "precio": 279.99,
+     "envio": 0.0,
+     "vendedor": "bstco",
+     "pct": 99.7,
+     "votos": 60581,
+     "devolucion": 30,
+     "stock": 3,
+     "llega": "2027-01-12",
+     "titulo": "AMD Ryzen 7 7800X3D  8 Core 16 Thread 5 GHz Processor",
+     "link": "https://www.ebay.com/itm/147751366109",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 9 9950X",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 489.99,
+     "envio": 0.0,
+     "vendedor": "nycbst",
+     "pct": 99.5,
+     "votos": 2418,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 9 9950X (16-Core, 32-Thread, 4.3 GHz, 5.7 GHz Max) Socket AM5 unlocked",
+     "link": "https://www.ebay.com/itm/800893981003",
+     "veces": 26
+    },
+    {
+     "precio": 508.99,
+     "envio": 0.0,
+     "vendedor": "newegg",
+     "pct": 99.6,
+     "votos": 1092963,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 9 9950X - Ryzen 9 9000 Series Granite Ridge (Zen 5) 16-Core 4.3 GHz -",
+     "link": "https://www.ebay.com/itm/305729926018",
+     "veces": 20
+    },
+    {
+     "precio": 848.43,
+     "envio": 0.0,
+     "vendedor": "retail_king",
+     "pct": 98.9,
+     "votos": 87311,
+     "devolucion": 30,
+     "stock": 52,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 9 9950X - Ryzen 9 9000 Series Granite Ridge (Zen 5) 16-Core 4.3 GHz -",
+     "link": "https://www.ebay.com/itm/168929482949",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 9 9950X",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 462.0,
+     "envio": 6.35,
+     "vendedor": "madhock122",
+     "pct": 100.0,
+     "votos": 123,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "AMD Ryzen 9 9950X (16-Core, 32-Thread, 4.3 GHz, 5.7 GHz Max) Socket AM5 unlocked",
+     "link": "https://www.ebay.com/itm/198782691027",
+     "veces": 8
+    },
+    {
+     "precio": 550.0,
+     "envio": 12.35,
+     "vendedor": "aerophage_the_new",
+     "pct": 100.0,
+     "votos": 177,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 9 9950X (16-Core, 32-Thread, 4.3 GHz, 5.7 GHz Max) Socket AM5 Box",
+     "link": "https://www.ebay.com/itm/327492763189",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Intel Core i5-12400F",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 124.0,
+     "envio": 0.0,
+     "vendedor": "alexthephoneguy",
+     "pct": 99.4,
+     "votos": 673,
+     "devolucion": 30,
+     "stock": 5,
+     "llega": "2027-01-08",
+     "titulo": "**NEW** Intel Core i5-12400F 3.70GHz 6 Core SRL4W 12 Thread LGA 1700",
+     "link": "https://www.ebay.com/itm/188895031520",
+     "veces": 18
+    },
+    {
+     "precio": 124.99,
+     "envio": 0.0,
+     "vendedor": "dailydealden",
+     "pct": 99.2,
+     "votos": 2907,
+     "devolucion": 0,
+     "stock": 2,
+     "llega": "2027-01-11",
+     "titulo": "BRAND NEW Intel Core i5-12400F 3.70GHz 6 Core SRL4W 12 Thread LGA 1700",
+     "link": "https://www.ebay.com/itm/880193339816",
+     "veces": 12
+    },
+    {
+     "precio": 119.99,
+     "envio": 7.81,
+     "vendedor": "atx_storellc",
+     "pct": 100.0,
+     "votos": 542,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Intel Core i5 12400F 2.5 GHz 6-core 12 Gen 18 MB cache",
+     "link": "https://www.ebay.com/itm/920150064587",
+     "veces": 16
+    },
+    {
+     "precio": 139.38,
+     "envio": 0.0,
+     "vendedor": "memoryc_deals",
+     "pct": 99.2,
+     "votos": 27432,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-21",
+     "titulo": "Intel Core i5-12400F CM8071504555318 2.5GHz LGA1700 6 cores 12 threads",
+     "link": "https://www.ebay.com/itm/336957653009",
+     "veces": 0
+    },
+    {
+     "precio": 143.99,
+     "envio": 6.35,
+     "vendedor": "bigguyshop168",
+     "pct": 100.0,
+     "votos": 343,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "Intel Core i5-12400F Processor (4.4 GHz, 6 Cores, LGA 1700) Box - BX8071512400F",
+     "link": "https://www.ebay.com/itm/128237025363",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Intel Core i5-12400F",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 109.95,
+     "envio": 0.0,
+     "vendedor": "onedealaday",
+     "pct": 98.9,
+     "votos": 1025,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Intel Core i5-12400F 2.50GHz 6 Core SRL5Z 12 Thread LGA 1700",
+     "link": "https://www.ebay.com/itm/880212226894",
+     "veces": 4
+    },
+    {
+     "precio": 109.99,
+     "envio": 0.0,
+     "vendedor": "paymore_lees_summit",
+     "pct": 99.5,
+     "votos": 5677,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Intel Core i5-12400F 2.50GHz 6 Core SRL5Z 12 Thread LGA 1700",
+     "link": "https://www.ebay.com/itm/198904093799",
+     "veces": 0
+    },
+    {
+     "precio": 109.99,
+     "envio": 0.0,
+     "vendedor": "paymore_dublin_ca",
+     "pct": 99.8,
+     "votos": 3423,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-14",
+     "titulo": "Intel Core i5-12400F 2.50GHz 6 Core SRL4W 12 Thread LGA 1700",
+     "link": "https://www.ebay.com/itm/820486206226",
+     "veces": 0
+    },
+    {
+     "precio": 109.99,
+     "envio": 0.0,
+     "vendedor": "paymore-york",
+     "pct": 99.6,
+     "votos": 2709,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "Intel Core i5-12400F 2.50GHz 6 Core SRL4W 12 Thread LGA 1700",
+     "link": "https://www.ebay.com/itm/407393913568",
+     "veces": 2
+    },
+    {
+     "precio": 109.99,
+     "envio": 0.0,
+     "vendedor": "urt-resale-shop",
+     "pct": 99.8,
+     "votos": 12804,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "INTEL CORE i5-12400F SRL5Z 2.50GHz (4.40GHz W/ TURBO) LGA1700 PROCESSOR #167150#",
+     "link": "https://www.ebay.com/itm/267869272547",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Intel Core i5-13400",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 124.99,
+     "envio": 0.0,
+     "vendedor": "svdp_electronicsandmore",
+     "pct": 99.8,
+     "votos": 1676,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Intel Core i5-13400 Processor 2.5GHz 10-Cores LGA 1700",
+     "link": "https://www.ebay.com/itm/128242665479",
+     "veces": 1
+    },
+    {
+     "precio": 124.99,
+     "envio": 0.0,
+     "vendedor": "chapman.inc",
+     "pct": 99.5,
+     "votos": 6647,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "Intel Core i5-13400 SRMBP 10-Core (6P+4E) LGA 1700 13th Gen Desktop CPU",
+     "link": "https://www.ebay.com/itm/128276964542",
+     "veces": 0
+    },
+    {
+     "precio": 129.99,
+     "envio": 0.0,
+     "vendedor": "secondcyclecomponents",
+     "pct": 100.0,
+     "votos": 84,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "Intel Core i5-13400 SRMBP 10-Core 16-Thread 13th Gen LGA1700 Desktop CPU",
+     "link": "https://www.ebay.com/itm/147749771478",
+     "veces": 0
+    },
+    {
+     "precio": 129.99,
+     "envio": 0.0,
+     "vendedor": "recycletek",
+     "pct": 100.0,
+     "votos": 6742,
+     "devolucion": 30,
+     "stock": 2,
+     "llega": "2027-01-09",
+     "titulo": "Intel Core i5-13400 (SRMBP) @ 2.5GHz / 20MB /Socket 1700",
+     "link": "https://www.ebay.com/itm/820422332067",
+     "veces": 1
+    },
+    {
+     "precio": 124.99,
+     "envio": 6.13,
+     "vendedor": "bargdeals65",
+     "pct": 99.9,
+     "votos": 1269,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "Intel Core i5-13400 SRMBP 2.5GHz 10-Cores 16 Threads 20MB Cache LGA 1700 65W CPU",
+     "link": "https://www.ebay.com/itm/318668183718",
+     "veces": 4
+    }
+   ]
+  },
+  {
+   "producto": "Intel Core i5-14400F",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 152.99,
+     "envio": 0.0,
+     "vendedor": "newegg",
+     "pct": 99.6,
+     "votos": 1092963,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-09",
+     "titulo": "Intel Core i5-14400F - Core i5 14th Gen Raptor Lake 10-Core (6P+4E) LGA 1700 65W",
+     "link": "https://www.ebay.com/itm/389945918228",
+     "veces": 26
+    },
+    {
+     "precio": 156.1,
+     "envio": 0.0,
+     "vendedor": "nothingbutsavings",
+     "pct": 99.6,
+     "votos": 137135,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-07",
+     "titulo": "Intel Core i5-14400F 10 Core 2.5GHz OCLGA-1700 Tray Processor CM8071504821113",
+     "link": "https://www.ebay.com/itm/206800379361",
+     "veces": 11
+    },
+    {
+     "precio": 169.99,
+     "envio": 0.0,
+     "vendedor": "paymore_frederick",
+     "pct": 99.8,
+     "votos": 3669,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "New Intel Core i5-14400F 2.50GHz 10 Core SRN47 16 Thread LGA 1700",
+     "link": "https://www.ebay.com/itm/860149346769",
+     "veces": 0
+    },
+    {
+     "precio": 182.65,
+     "envio": 0.0,
+     "vendedor": "3c_expert",
+     "pct": 99.8,
+     "votos": 143912,
+     "devolucion": 14,
+     "stock": 4,
+     "llega": "2027-01-12",
+     "titulo": "Intel Core i5-14400F Core i5 14th Gen Raptor Lake 10-Core LGA 1700 BX8071514400F",
+     "link": "https://www.ebay.com/itm/336584236370",
+     "veces": 0
+    },
+    {
+     "precio": 182.95,
+     "envio": 0.0,
+     "vendedor": "g_*4*_l",
+     "pct": 98.3,
+     "votos": 9272,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-12",
+     "titulo": "Intel 65W Core i5-14400F Core i5 14th Gen LGA 1700 Model BX8071514400F",
+     "link": "https://www.ebay.com/itm/397831675080",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Intel Core i5-14400F",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 119.99,
+     "envio": 0.0,
+     "vendedor": "paymore_hermitage",
+     "pct": 99.1,
+     "votos": 6141,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "Intel Core i5-14400F 2.50GHz 10 Core BX8071514400F 16 Thread LGA 1700",
+     "link": "https://www.ebay.com/itm/237267213586",
+     "veces": 1
+    },
+    {
+     "precio": 115.0,
+     "envio": 10.0,
+     "vendedor": "19jdmcrx91",
+     "pct": 100.0,
+     "votos": 478,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "Intel Core I5-14400F",
+     "link": "https://www.ebay.com/itm/960308234821",
+     "veces": 6
+    },
+    {
+     "precio": 129.99,
+     "envio": 0.0,
+     "vendedor": "paymore_avon",
+     "pct": 99.5,
+     "votos": 1866,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "Intel Core i5-14400F 2.50GHz 10 Core SRN3R 16 Thread LGA 1700",
+     "link": "https://www.ebay.com/itm/860274948803",
+     "veces": 0
+    },
+    {
+     "precio": 129.99,
+     "envio": 0.0,
+     "vendedor": "paymore_bustleton",
+     "pct": 99.3,
+     "votos": 6581,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Intel Core i5-14400F 2.50GHz 10 Core SRN3R 16 Thread LGA 1700",
+     "link": "https://www.ebay.com/itm/128247768063",
+     "veces": 2
+    },
+    {
+     "precio": 129.99,
+     "envio": 0.0,
+     "vendedor": "paymore_spring_valley",
+     "pct": 98.5,
+     "votos": 1581,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "Intel Core i5-14400F 2.50GHz 10 Core SRN47 16 Thread LGA 1700",
+     "link": "https://www.ebay.com/itm/880210285475",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Intel Core Ultra 7 265K",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 249.89,
+     "envio": 0.0,
+     "vendedor": "tdogrunner-5",
+     "pct": 100.0,
+     "votos": 80,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "Intel Core Ultra 7 265K Processor CPU LGA 1851",
+     "link": "https://www.ebay.com/itm/267884005650",
+     "veces": 3
+    },
+    {
+     "precio": 262.0,
+     "envio": 0.0,
+     "vendedor": "jroseysells",
+     "pct": 99.8,
+     "votos": 947,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "Intel Core Ultra 7 Processor 265K 20-Core 5.5GHz - Sealed",
+     "link": "https://www.ebay.com/itm/366768298066",
+     "veces": 3
+    },
+    {
+     "precio": 269.95,
+     "envio": 0.0,
+     "vendedor": "heartlandcomputers",
+     "pct": 99.7,
+     "votos": 10410,
+     "devolucion": 30,
+     "stock": 2,
+     "llega": "2027-01-11",
+     "titulo": "NEW Intel Core Ultra 7 Processor 265K - 20 Cores and Up to 5.5 GHz Turbo BOXED!",
+     "link": "https://www.ebay.com/itm/267883208483",
+     "veces": 0
+    },
+    {
+     "precio": 269.99,
+     "envio": 0.0,
+     "vendedor": "cttradingco1",
+     "pct": 98.6,
+     "votos": 139,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Intel Core Ultra 7 265K 20-Core 5.5GHz LGA1851 CPU New Sealed Free Fast Ship",
+     "link": "https://www.ebay.com/itm/860056581610",
+     "veces": 2
+    },
+    {
+     "precio": 278.79,
+     "envio": 0.0,
+     "vendedor": "hard_tu_fynd_treasures",
+     "pct": 100.0,
+     "votos": 18136,
+     "devolucion": 30,
+     "stock": 3,
+     "llega": "2027-01-11",
+     "titulo": "Intel Core Ultra 7 265K CPU Desktop Processor LGA 1851 20-Core - New",
+     "link": "https://www.ebay.com/itm/287619084929",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Intel Core Ultra 7 265K",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 209.99,
+     "envio": 0.0,
+     "vendedor": "techdeals-sa",
+     "pct": 100.0,
+     "votos": 1614,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "Intel Core Ultra 7 265K 20-Core LGA1851 Desktop Processor SRQCW",
+     "link": "https://www.ebay.com/itm/168959069198",
+     "veces": 1
+    },
+    {
+     "precio": 229.99,
+     "envio": 0.0,
+     "vendedor": "paymore_pooler",
+     "pct": 99.7,
+     "votos": 4659,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Intel Core Ultra 7 265K 3.90GHz 20 Core SRQCW 20 Thread LGA 1851",
+     "link": "https://www.ebay.com/itm/366906403201",
+     "veces": 0
+    },
+    {
+     "precio": 229.99,
+     "envio": 0.0,
+     "vendedor": "wazno",
+     "pct": 99.7,
+     "votos": 50349,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Intel Core Ultra 7 Desktop Processor 265K - 20 cores 8 P-cores + 12 E-cores",
+     "link": "https://www.ebay.com/itm/116462308934",
+     "veces": 6
+    },
+    {
+     "precio": 220.0,
+     "envio": 10.67,
+     "vendedor": "bilbo7t",
+     "pct": 100.0,
+     "votos": 972,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "Intel Core Ultra 7 265K 3.90GHz 20 Core BX80768265K 20 Thread LGA 1851",
+     "link": "https://www.ebay.com/itm/198900278778",
+     "veces": 0
+    },
+    {
+     "precio": 234.0,
+     "envio": 0.0,
+     "vendedor": "clemsondmb",
+     "pct": 100.0,
+     "votos": 260,
+     "devolucion": 14,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "Intel Core Ultra 7 265K 20-Core 3.9GHz LGA1851 Processor - Complete in Box",
+     "link": "https://www.ebay.com/itm/227685311002",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 5600",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 599.99,
+     "envio": 0.0,
+     "vendedor": "colorpopshop",
+     "pct": 98.0,
+     "votos": 320,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Corsair DOMINATOR PLATINUM RGB 5600MHz 32GB (2x16GB) DDR5 DRAM Memory",
+     "link": "https://www.ebay.com/itm/168782697563",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 5600",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 399.99,
+     "envio": 0.0,
+     "vendedor": "auctionlover!",
+     "pct": 99.2,
+     "votos": 16879,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "Corsair Vengeance RGB 32GB 2x16GB DDR5 5600MHz CL36 CMH32GX5M2B5600Z36K",
+     "link": "https://www.ebay.com/itm/377716263647",
+     "veces": 1
+    },
+    {
+     "precio": 399.99,
+     "envio": 0.0,
+     "vendedor": "wazno",
+     "pct": 99.7,
+     "votos": 50349,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Corsair Vengeance RGB 32GB 2x16GB DDR5 5600MHz RAM CMH32GX5M2B5600C40K",
+     "link": "https://www.ebay.com/itm/117106556589",
+     "veces": 8
+    },
+    {
+     "precio": 482.11,
+     "envio": 0.0,
+     "vendedor": "summer238",
+     "pct": 98.1,
+     "votos": 2190,
+     "devolucion": 0,
+     "stock": 2,
+     "llega": "2027-01-11",
+     "titulo": "Corsair Vengeance RGB 32GB(2 x 16GB) RAM DDR5 5600MHz (CL40), ICUE, Intel XMP",
+     "link": "https://www.ebay.com/itm/205905029902",
+     "veces": 0
+    },
+    {
+     "precio": 499.99,
+     "envio": 17.08,
+     "vendedor": "vonnerath",
+     "pct": 100.0,
+     "votos": 51,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "Corsair DOMINATOR PLATINUM RGB 32GB (2 x 16GB) 5600MHz White CL36 DIMM DDR5 RAM",
+     "link": "https://www.ebay.com/itm/920259807887",
+     "veces": 0
+    },
+    {
+     "precio": 580.0,
+     "envio": 0.0,
+     "vendedor": "supereng143",
+     "pct": 100.0,
+     "votos": 102,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "Corsair Vengeance RGB 32GB 2x16GB DDR5 5600MHz RAM CMH32GX5M2B5600Z36",
+     "link": "https://www.ebay.com/itm/900205907321",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 475.0,
+     "envio": 10.69,
+     "vendedor": "gandjprints",
+     "pct": 99.7,
+     "votos": 1573,
+     "devolucion": 0,
+     "stock": 2,
+     "llega": "2027-01-12",
+     "titulo": "Corsair Vengeance RGB DDR5 32GB 2x16GB 6000 CL36 White CMH32GX5M2E6000C36W New",
+     "link": "https://www.ebay.com/itm/227659515232",
+     "veces": 2
+    },
+    {
+     "precio": 480.0,
+     "envio": 6.44,
+     "vendedor": "mrjjusttech",
+     "pct": 100.0,
+     "votos": 155,
+     "devolucion": 0,
+     "stock": 2,
+     "llega": "2027-01-12",
+     "titulo": "Corsair Vengeance RGB RS 32GB 2x16GB DDR5 6000 CL36 EXPO XMP (Sealed)",
+     "link": "https://www.ebay.com/itm/237266899553",
+     "veces": 0
+    },
+    {
+     "precio": 475.0,
+     "envio": 16.39,
+     "vendedor": "reneeyaws",
+     "pct": 100.0,
+     "votos": 150,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "Corsair Vengeance RGB DDR5 32GB (2x16GB) DDR5-6000 DIMM Intel XMP Factory Sealed",
+     "link": "https://www.ebay.com/itm/960296482909",
+     "veces": 0
+    },
+    {
+     "precio": 489.0,
+     "envio": 13.67,
+     "vendedor": "wowcrazydude",
+     "pct": 100.0,
+     "votos": 181,
+     "devolucion": 0,
+     "stock": 2,
+     "llega": "2027-01-09",
+     "titulo": "CORSAIR Vengeance RGB RS DDR5 32GB (2 x 16GB) Up to 6000MHz AMD Intel RAM",
+     "link": "https://www.ebay.com/itm/307360871609",
+     "veces": 0
+    },
+    {
+     "precio": 499.0,
+     "envio": 6.35,
+     "vendedor": "softlocations",
+     "pct": 100.0,
+     "votos": 174,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "CORSAIR Vengeance RGB RS DDR5 32GB (2 x 16GB) Up to 6000MHz AMD Intel RAM",
+     "link": "https://www.ebay.com/itm/860239673954",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 419.0,
+     "envio": 6.35,
+     "vendedor": "w-wright",
+     "pct": 100.0,
+     "votos": 597,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "Corsair Vengeance RGB 32GB (2x16GB) DDR5-6000 CL36 Desktop RAM - MemTest86 Pass",
+     "link": "https://www.ebay.com/itm/880252077329",
+     "veces": 0
+    },
+    {
+     "precio": 429.99,
+     "envio": 0.0,
+     "vendedor": "tftsz-81",
+     "pct": 100.0,
+     "votos": 66,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "TEAMGROUP T-Force Delta RGB 32GB (2x16GB) DDR5 6000MHz WHITE. READ",
+     "link": "https://www.ebay.com/itm/880246181232",
+     "veces": 0
+    },
+    {
+     "precio": 429.99,
+     "envio": 0.0,
+     "vendedor": "computer-hq",
+     "pct": 99.6,
+     "votos": 16384,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Corsair Vengeance RGB 32GB (2x16GB) DDR5 6000MHz (CMH5X16G1B60Z40A2)",
+     "link": "https://www.ebay.com/itm/128131780144",
+     "veces": 2
+    },
+    {
+     "precio": 449.99,
+     "envio": 0.0,
+     "vendedor": "paymore_malvern",
+     "pct": 99.4,
+     "votos": 8373,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "Corsair Vengeance RGB 32GB (2x16GB) RAM DDR5 6000MHz CMH32GX5E6000C36W",
+     "link": "https://www.ebay.com/itm/147740105125",
+     "veces": 0
+    },
+    {
+     "precio": 474.99,
+     "envio": 0.0,
+     "vendedor": "the_shoeportal",
+     "pct": 99.8,
+     "votos": 3975,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Corsair Vengeance RGB 32GB 2x16GB DDR5 6400 6000 CL32 Intel XMP 3.0",
+     "link": "https://www.ebay.com/itm/206681698017",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "RAM DDR4 16GB (2x8) 3200",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 94.95,
+     "envio": 9.95,
+     "vendedor": "26green",
+     "pct": 100.0,
+     "votos": 1436,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "G.SKILL Ripjaws V 16GB (2x8GB) DDR4-3200 PC4-25600 DIMM F4-3200C16D",
+     "link": "https://www.ebay.com/itm/128255308281",
+     "veces": 1
+    },
+    {
+     "precio": 104.99,
+     "envio": 0.0,
+     "vendedor": "deal_ez",
+     "pct": 99.4,
+     "votos": 152,
+     "devolucion": 0,
+     "stock": 5,
+     "llega": "2027-01-12",
+     "titulo": "G.SKILL Ripjaws V 16GB (2x8GB) DDR4 3200MHz CL16 Desktop RAM F4-3200C16D-16GVKB",
+     "link": "https://www.ebay.com/itm/168841913584",
+     "veces": 5
+    },
+    {
+     "precio": 104.99,
+     "envio": 0.0,
+     "vendedor": "patriotmemory",
+     "pct": 99.8,
+     "votos": 8750,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-20",
+     "titulo": "Patriot Viper Steel 16GB (2x8GB) DDR4-3200 PC4-25600 C16 UDIMM XMP 2.0 PC Memory",
+     "link": "https://www.ebay.com/itm/176689907836",
+     "veces": 0
+    },
+    {
+     "precio": 100.0,
+     "envio": 9.92,
+     "vendedor": "jiyuu_4",
+     "pct": 100.0,
+     "votos": 123,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Gloway 16GB (2x8GB) DDR4 3200MHz Desktop RAM CL18 Gaming Memory",
+     "link": "https://www.ebay.com/itm/168233637342",
+     "veces": 1
+    },
+    {
+     "precio": 110.0,
+     "envio": 6.12,
+     "vendedor": "drozycki3072",
+     "pct": 100.0,
+     "votos": 61,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "G.SKILL Ripjaws V DDR4 3200MHz 16GB (2x8GB) CL16 RAM Kit F4-3200C16D-16GVKB XMP",
+     "link": "https://www.ebay.com/itm/840265421066",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "RAM DDR4 16GB (2x8) 3200",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 77.85,
+     "envio": 7.21,
+     "vendedor": "jhqtech",
+     "pct": 100.0,
+     "votos": 52,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-20",
+     "titulo": "XPG GAMMIX D10 16GB (2x8GB) DDR4 3200MHz Desktop RAM AX4U320038G16A-BB10",
+     "link": "https://www.ebay.com/itm/860279421852",
+     "veces": 1
+    },
+    {
+     "precio": 85.49,
+     "envio": 0.0,
+     "vendedor": "azing_electronics",
+     "pct": 99.7,
+     "votos": 154695,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "XPG DDR4-3200 16GB (2x8GB) 288-Pin DIMM RAM Kit AX4U32008G16A-DT50",
+     "link": "https://www.ebay.com/itm/336968807099",
+     "veces": 0
+    },
+    {
+     "precio": 78.99,
+     "envio": 6.89,
+     "vendedor": "bestempiresales",
+     "pct": 100.0,
+     "votos": 750,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "Neo Forza FAYE 16GB (2x8GB) DDR4 3200MHz CL16 Desktop RAM NMUD480E81-3200DG00",
+     "link": "https://www.ebay.com/itm/880201942268",
+     "veces": 2
+    },
+    {
+     "precio": 79.99,
+     "envio": 7.08,
+     "vendedor": "techsupplyandmore",
+     "pct": 100.0,
+     "votos": 161,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "Crucial Ballistix 16GB (2x8GB) DDR4-3200 Desktop RAM DIMM BL8G32C16U4R.M8FE1",
+     "link": "https://www.ebay.com/itm/147732939634",
+     "veces": 0
+    },
+    {
+     "precio": 74.95,
+     "envio": 14.5,
+     "vendedor": "bestmidwestdealz",
+     "pct": 100.0,
+     "votos": 4239,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "ADATA XPG Z1 16GB 2x8GB DDR4 3200MHz Desktop RAM AX4U320038G16A-BWZ Tested",
+     "link": "https://www.ebay.com/itm/840262741100",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "SSD NVMe 1TB",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 110.0,
+     "envio": 0.0,
+     "vendedor": "sale4save",
+     "pct": 100.0,
+     "votos": 401,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "KingSpec 1TB M.2 NVMe 2280 NEW Internal Solid State Drive SSD NX-1TB 2280",
+     "link": "https://www.ebay.com/itm/227687878763",
+     "veces": 0
+    },
+    {
+     "precio": 115.0,
+     "envio": 0.0,
+     "vendedor": "christopherlancaster2012",
+     "pct": 100.0,
+     "votos": 692,
+     "devolucion": 0,
+     "stock": 2,
+     "llega": "2027-01-13",
+     "titulo": "Kingston NV3 1TB PCI Express 4.0 NVMe M.2 Solid State Drive NEW & SEALED",
+     "link": "https://www.ebay.com/itm/227688322611",
+     "veces": 0
+    },
+    {
+     "precio": 105.0,
+     "envio": 12.0,
+     "vendedor": "moiace_29",
+     "pct": 100.0,
+     "votos": 83,
+     "devolucion": 0,
+     "stock": 10,
+     "llega": "2027-01-14",
+     "titulo": "Patriot P320 1TB M.2 NVMe PCIe Gen3 x4 Internal SSD 3000MB/s",
+     "link": "https://www.ebay.com/itm/287787947056",
+     "veces": 8
+    },
+    {
+     "precio": 119.99,
+     "envio": 0.0,
+     "vendedor": "netac-official-store",
+     "pct": 100.0,
+     "votos": 21262,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-09",
+     "titulo": "Netac 1TB Internal SSD Solid State Drive M.2 2280 PCIe Gen 3 x4 NVMe 2500MB/s",
+     "link": "https://www.ebay.com/itm/314506784446",
+     "veces": 20
+    },
+    {
+     "precio": 135.0,
+     "envio": 0.0,
+     "vendedor": "konronus",
+     "pct": 99.7,
+     "votos": 2072,
+     "devolucion": 14,
+     "stock": 3,
+     "llega": "2027-01-09",
+     "titulo": "Kingston 1TB NVMe M.2 2280 SSD PCIe Gen4 x4 OM8PGP41024Q-AA OEM 5000MB/s",
+     "link": "https://www.ebay.com/itm/117348328956",
+     "veces": 3
+    }
+   ]
+  },
+  {
+   "producto": "SSD NVMe 1TB",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 90.0,
+     "envio": 5.77,
+     "vendedor": "crazy4tech3",
+     "pct": 100.0,
+     "votos": 175,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "Samsung 1TB NVMe M.2 Internal SSD MZ-VL21T00 Opal 2.0 Gen4x4",
+     "link": "https://www.ebay.com/itm/206805139549",
+     "veces": 0
+    },
+    {
+     "precio": 89.0,
+     "envio": 8.0,
+     "vendedor": "escaliradanny1",
+     "pct": 99.6,
+     "votos": 2491,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "KINGSTON NV1 1TB 2280 NVME INTERNAL SSD | SNVS/1000G",
+     "link": "https://www.ebay.com/itm/168962914362",
+     "veces": 0
+    },
+    {
+     "precio": 97.99,
+     "envio": 0.0,
+     "vendedor": "mil_243",
+     "pct": 99.9,
+     "votos": 59930,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-14",
+     "titulo": "Mushkin Helix-L 1TB PCIe 3x4 NVMe M.2 2280 Solid State Drive SSD MKNSSDHL1TB-D8",
+     "link": "https://www.ebay.com/itm/397554599239",
+     "veces": 1
+    },
+    {
+     "precio": 98.96,
+     "envio": 0.0,
+     "vendedor": "e-waste_phx",
+     "pct": 99.7,
+     "votos": 10112,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "SK Hynix BC901 1TB NVMe PCIe 4.0 x4 M.2 2280 SSD HFS001TEJ9X108N BA",
+     "link": "https://www.ebay.com/itm/840265775503",
+     "veces": 0
+    },
+    {
+     "precio": 99.99,
+     "envio": 0.0,
+     "vendedor": "servercloset",
+     "pct": 100.0,
+     "votos": 681,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "INLAND 2280mm TN320 1TB M.2 NVMe Gen 3.0 x 4 SSD Low Usage 99% Health",
+     "link": "https://www.ebay.com/itm/840261049960",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "SSD NVMe 2TB",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 224.0,
+     "envio": 6.03,
+     "vendedor": "primesim",
+     "pct": 99.9,
+     "votos": 1026,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "SanDisk Optimus 5100 2TB M.2 2280 NVMe PCIe 4.0 x4 SSD (NEW)",
+     "link": "https://www.ebay.com/itm/237283277225",
+     "veces": 0
+    },
+    {
+     "precio": 235.99,
+     "envio": 0.0,
+     "vendedor": "fanxiang-online-store",
+     "pct": 100.0,
+     "votos": 10277,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-13",
+     "titulo": "Fanxiang 2TB SSD M.2 2280 NVMe PCIe Gen 3 x4 Internal Solid State Drive 3200MB/s",
+     "link": "https://www.ebay.com/itm/315023248926",
+     "veces": 0
+    },
+    {
+     "precio": 239.0,
+     "envio": 0.0,
+     "vendedor": "serverpartdeals",
+     "pct": 99.9,
+     "votos": 18600,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-07",
+     "titulo": "Western Digital CL SN720 2TB SDAQNTX-2T00-2000 PCIe Gen3 x4 NVMe M.2 2280 SSD",
+     "link": "https://www.ebay.com/itm/128274708993",
+     "veces": 0
+    },
+    {
+     "precio": 239.0,
+     "envio": 0.0,
+     "vendedor": "netac-official-store",
+     "pct": 100.0,
+     "votos": 21262,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-09",
+     "titulo": "Netac Internal SSD 2TB Solid State Drive M.2 2280 PCIe Gen3.0 NVMe 3100MB/s",
+     "link": "https://www.ebay.com/itm/314891212200",
+     "veces": 9
+    },
+    {
+     "precio": 239.99,
+     "envio": 0.0,
+     "vendedor": "fanxiang-official-store",
+     "pct": 99.9,
+     "votos": 29771,
+     "devolucion": 30,
+     "stock": 172,
+     "llega": "2027-01-13",
+     "titulo": "Fanxiang M.2 SSD 2TB NVMe Gen3 SSD Internal Solid State Hard Drive TLC 3500MB/S",
+     "link": "https://www.ebay.com/itm/365395928660",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "SSD NVMe 2TB",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 174.99,
+     "envio": 0.0,
+     "vendedor": "chuckraynorris",
+     "pct": 98.6,
+     "votos": 410,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "SABRENT Rocket 2TB NVMe PCIe M.2 2280 Internal SSD SB-ROCKET-2TB 43% Health",
+     "link": "https://www.ebay.com/itm/198792569724",
+     "veces": 1
+    },
+    {
+     "precio": 180.0,
+     "envio": 0.0,
+     "vendedor": "rawko",
+     "pct": 99.6,
+     "votos": 62067,
+     "devolucion": 30,
+     "stock": 485,
+     "llega": "2027-01-07",
+     "titulo": "TOSHIBA KXG50PNV2T04 Solid State Drive 2TB m.2/NVMe 2280 65%+",
+     "link": "https://www.ebay.com/itm/327500090155",
+     "veces": 15
+    },
+    {
+     "precio": 184.99,
+     "envio": 0.0,
+     "vendedor": "tarbis09",
+     "pct": 100.0,
+     "votos": 393,
+     "devolucion": 30,
+     "stock": 10,
+     "llega": "2027-01-12",
+     "titulo": "KIOXIA XG6-P 2TB M.2 NVMe Internal SSD KXG60PNV2T04 L62189-001 FREE SHIPPING",
+     "link": "https://www.ebay.com/itm/257926639706",
+     "veces": 0
+    },
+    {
+     "precio": 195.0,
+     "envio": 0.0,
+     "vendedor": "1stoppurchase2013",
+     "pct": 99.7,
+     "votos": 3079,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-09",
+     "titulo": "SAMSUNG PM981A 2TB NVME M.2 SSD MZ-VLB2T0B MZVLB2T0HALB-000L7 96% Health",
+     "link": "https://www.ebay.com/itm/168874698045",
+     "veces": 0
+    },
+    {
+     "precio": 199.0,
+     "envio": 0.0,
+     "vendedor": "egoods.supply",
+     "pct": 99.9,
+     "votos": 27935,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-09",
+     "titulo": "SDAQNTX-2T00 WD CL SN720 2TB SED PCIE 3.0 NVMe M.2 2280 Internal SSD",
+     "link": "https://www.ebay.com/itm/287633757022",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 7700X",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 209.99,
+     "envio": 13.99,
+     "vendedor": "asusparts2022",
+     "pct": 99.9,
+     "votos": 6541,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 7 7700X - Zen 4 8-Core 4.5 GHz - Socket AM5 - 105W Desktop Processor",
+     "link": "https://www.ebay.com/itm/267042355650",
+     "veces": 32
+    },
+    {
+     "precio": 224.99,
+     "envio": 0.0,
+     "vendedor": "shiloh1nj",
+     "pct": 99.0,
+     "votos": 110,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "AMD Ryzen 7 7700x Processor (5.4 GHz, 8 Cores, LGA 1718/Socket AM5) Tray -...",
+     "link": "https://www.ebay.com/itm/137977463347",
+     "veces": 0
+    },
+    {
+     "precio": 239.95,
+     "envio": 0.0,
+     "vendedor": "nexusgear",
+     "pct": 99.8,
+     "votos": 825,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "AMD Ryzen 7 7700X - Zen 4 8-Core 4.5 GHz - Socket AM5 - 105W Desktop Processor",
+     "link": "https://www.ebay.com/itm/357708156027",
+     "veces": 0
+    },
+    {
+     "precio": 240.0,
+     "envio": 12.91,
+     "vendedor": "kerriskloset",
+     "pct": 100.0,
+     "votos": 301,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 7 7700x Processor (4.5GHz, 8 Cores, LGA 1718/Socket AM5) NEW",
+     "link": "https://www.ebay.com/itm/900212739063",
+     "veces": 18
+    },
+    {
+     "precio": 286.11,
+     "envio": 0.0,
+     "vendedor": "beachaudio",
+     "pct": 99.7,
+     "votos": 350833,
+     "devolucion": 30,
+     "stock": 3,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 7 7000 7700X Octa-core [8 Core] 4.50 GHz Processor (100-100000591wof)",
+     "link": "https://www.ebay.com/itm/920284660246",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 7700X",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 159.99,
+     "envio": 0.0,
+     "vendedor": "remnantcomputers",
+     "pct": 99.1,
+     "votos": 1433,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 7 7700x Processor (5.4 GHz, 8 Cores, LGA 1718/Socket AM5) TESTED!",
+     "link": "https://www.ebay.com/itm/336952396757",
+     "veces": 6
+    },
+    {
+     "precio": 179.99,
+     "envio": 0.0,
+     "vendedor": "kingofalldeals",
+     "pct": 99.9,
+     "votos": 20173,
+     "devolucion": 30,
+     "stock": 3,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 7 7700X CPU Processor AM5 100-000000591 In Box",
+     "link": "https://www.ebay.com/itm/117564657738",
+     "veces": 6
+    },
+    {
+     "precio": 180.0,
+     "envio": 7.09,
+     "vendedor": "omeli_gaming",
+     "pct": 100.0,
+     "votos": 240,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-02-01",
+     "titulo": "AMD Ryzen 7 7700x Processor (5.4 GHz, 8 Cores, LGA 1718/Socket AM5)",
+     "link": "https://www.ebay.com/itm/267874079783",
+     "veces": 0
+    },
+    {
+     "precio": 189.99,
+     "envio": 0.0,
+     "vendedor": "g-electronic",
+     "pct": 99.7,
+     "votos": 157739,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-14",
+     "titulo": "AMD Ryzen 7 7700X Desktop Processor 8-Core, 16-Thread 4.5GHz AM5",
+     "link": "https://www.ebay.com/itm/327275170355",
+     "veces": 12
+    },
+    {
+     "precio": 185.0,
+     "envio": 6.01,
+     "vendedor": "ricar2_rag",
+     "pct": 100.0,
+     "votos": 107,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 7 7700X Processor, 5.4 GHz, 8-Core, Socket AM5 Original",
+     "link": "https://www.ebay.com/itm/278360946672",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 7500F",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 135.6,
+     "envio": 0.0,
+     "vendedor": "technological-trend",
+     "pct": 99.3,
+     "votos": 1170,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 5 7500F - Ryzen 5 7000 Series Zen 4 6-Core 3.7 GHz AMD - OEM Processor",
+     "link": "https://www.ebay.com/itm/178171158022",
+     "veces": 32
+    },
+    {
+     "precio": 136.0,
+     "envio": 0.0,
+     "vendedor": "topmemory",
+     "pct": 98.6,
+     "votos": 593,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 5 7500F 3.7GHz 6 Cores 12 Threads 32MB Cache Memory  Socket AM5 - OEM",
+     "link": "https://www.ebay.com/itm/137227321139",
+     "veces": 0
+    },
+    {
+     "precio": 139.0,
+     "envio": 0.0,
+     "vendedor": "ram-bank",
+     "pct": 100.0,
+     "votos": 532,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 5 7500F - Ryzen 5 7000 Series Zen 4 6-Core 3.7 GHz AMD - OEM Processor",
+     "link": "https://www.ebay.com/itm/366473784164",
+     "veces": 0
+    },
+    {
+     "precio": 140.0,
+     "envio": 0.0,
+     "vendedor": "3c-component-store",
+     "pct": 100.0,
+     "votos": 182,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 5 7500F R5 7500F 3.7GHz 6-Core 12-Thread CPU 100-000000597 Socket AM5",
+     "link": "https://www.ebay.com/itm/397151301062",
+     "veces": 0
+    },
+    {
+     "precio": 301.91,
+     "envio": 0.0,
+     "vendedor": "genius-ecommerce",
+     "pct": 98.4,
+     "votos": 1096,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-14",
+     "titulo": "Ryzen 5 7500F Used R5 7500F 3.7Ghz CPU Processor 6-Core 12-Thread 5NM L3=32M 100",
+     "link": "https://www.ebay.com/itm/327459911342",
+     "veces": 1
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 7500F",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 108.12,
+     "envio": 0.0,
+     "vendedor": "ecollad-0",
+     "pct": 100.0,
+     "votos": 1319,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-20",
+     "titulo": "Used AMD Ryzen 5 7500F 6C 12T 3.7GHz 32MB 65W Socket AM5 CPU 100‑000000597",
+     "link": "https://www.ebay.com/itm/801069858220",
+     "veces": 9
+    },
+    {
+     "precio": 144.86,
+     "envio": 0.0,
+     "vendedor": "alkaids",
+     "pct": 99.6,
+     "votos": 936,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 5 7500F AM5 3.7 GHz 6-Core 12-Thread 32MB 65W R5 7500F CPU Processor",
+     "link": "https://www.ebay.com/itm/336355569071",
+     "veces": 0
+    },
+    {
+     "precio": 145.58,
+     "envio": 0.0,
+     "vendedor": "tranquilityy",
+     "pct": 99.8,
+     "votos": 1336,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-15",
+     "titulo": "AMD Ryzen 5 7500F AM5 3.7 GHz 6-Core 12-Thread 32MB 65W R5 7500F CPU Processor",
+     "link": "https://www.ebay.com/itm/318502533566",
+     "veces": 0
+    },
+    {
+     "precio": 152.1,
+     "envio": 0.0,
+     "vendedor": "refines",
+     "pct": 100.0,
+     "votos": 964,
+     "devolucion": 30,
+     "stock": 10,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 5 7500F AM5 3.7 GHz 6-Core 12-Thread 32MB 65W R5 7500F CPU Processor",
+     "link": "https://www.ebay.com/itm/205607957904",
+     "veces": 0
+    },
+    {
+     "precio": 150.0,
+     "envio": 8.99,
+     "vendedor": "lvrgcs",
+     "pct": 100.0,
+     "votos": 9168,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 5 7500F 3.7GHz 6-Core 12-Thread CPU Socket AM5",
+     "link": "https://www.ebay.com/itm/206049830271",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 9600X",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 149.99,
+     "envio": 0.0,
+     "vendedor": "blackbea7427",
+     "pct": 100.0,
+     "votos": 350,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "AMD Ryzen 5 9600X AM5 3.9GHz 6-Core Desktop Processor CPU New Sealed Box",
+     "link": "https://www.ebay.com/itm/389582252410",
+     "veces": 1
+    },
+    {
+     "precio": 160.0,
+     "envio": 6.35,
+     "vendedor": "conanfan19",
+     "pct": 100.0,
+     "votos": 168,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 5 9600X Processor (Zen 5) 6-Core 3.9GHz AM5 65W Desktop CPU",
+     "link": "https://www.ebay.com/itm/940007130464",
+     "veces": 5
+    },
+    {
+     "precio": 158.0,
+     "envio": 9.8,
+     "vendedor": "m.allen1972",
+     "pct": 100.0,
+     "votos": 1778,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "NEW AMD Ryzen 5 9600X - Granite Ridge (Zen 5) 6-Core 3.9 GHz - AM5 CPU Processor",
+     "link": "https://www.ebay.com/itm/168947440246",
+     "veces": 0
+    },
+    {
+     "precio": 174.76,
+     "envio": 0.0,
+     "vendedor": "tech*knowledge",
+     "pct": 100.0,
+     "votos": 7139,
+     "devolucion": 30,
+     "stock": 4,
+     "llega": "2027-01-13",
+     "titulo": "AMD RYZEN 5 9600X CPU 6-Core 3.9 GHz Socket AM5 65W 100-100001405WOF NEW SEALED",
+     "link": "https://www.ebay.com/itm/237233975417",
+     "veces": 0
+    },
+    {
+     "precio": 179.99,
+     "envio": 9.92,
+     "vendedor": "byshop33",
+     "pct": 100.0,
+     "votos": 506,
+     "devolucion": 0,
+     "stock": 3,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 5 9600X Granite Ridge Zen5 AM5 65W 3.9GHz 6-Core Processor *Seald Box*",
+     "link": "https://www.ebay.com/itm/287128426831",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 9600X",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 149.99,
+     "envio": 19.99,
+     "vendedor": "diaz7788",
+     "pct": 100.0,
+     "votos": 470,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen  5 9600X",
+     "link": "https://www.ebay.com/itm/127803717729",
+     "veces": 34
+    },
+    {
+     "precio": 225.0,
+     "envio": 8.01,
+     "vendedor": "abbysproductsforyou",
+     "pct": 100.0,
+     "votos": 604,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 5 9600X Processor (Zen 5) 6-Core 12-Thread 3.9GHz AM5 65W Desktop CPU",
+     "link": "https://www.ebay.com/itm/168133010680",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 7600X",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 139.95,
+     "envio": 0.0,
+     "vendedor": "heartlandcomputers",
+     "pct": 99.7,
+     "votos": 10410,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 5 7600X Processor (5.3 GHz, 6 Cores, LGA 1718/Socket AM5) Desktop CPU",
+     "link": "https://www.ebay.com/itm/840252104776",
+     "veces": 3
+    },
+    {
+     "precio": 169.99,
+     "envio": 11.15,
+     "vendedor": "byshop33",
+     "pct": 100.0,
+     "votos": 506,
+     "devolucion": 0,
+     "stock": 2,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 5 7600X Raphael AM5 4.7GHz 6-Core Processor - *Sealed Box*",
+     "link": "https://www.ebay.com/itm/287124046285",
+     "veces": 4
+    },
+    {
+     "precio": 183.99,
+     "envio": 0.0,
+     "vendedor": "aaawavecom",
+     "pct": 99.8,
+     "votos": 34683,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 5 7600X Processor (Zen 4) 6-Core 4.7GHz AM5 105W Desktop CPU",
+     "link": "https://www.ebay.com/itm/186196264910",
+     "veces": 0
+    },
+    {
+     "precio": 198.99,
+     "envio": 0.0,
+     "vendedor": "nexusgear",
+     "pct": 99.8,
+     "votos": 825,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "🔥 AMD Ryzen 5 7600X Raphael AM5 4.7GHz 6-Core Processor CPU 🔥",
+     "link": "https://www.ebay.com/itm/357907433181",
+     "veces": 0
+    },
+    {
+     "precio": 219.99,
+     "envio": 0.0,
+     "vendedor": "t-traderz",
+     "pct": 99.9,
+     "votos": 20844,
+     "devolucion": 30,
+     "stock": 2,
+     "llega": "2027-01-08",
+     "titulo": "** AMD Ryzen 5 7600X AM5 6-Core 4.7GHz Zen 4 105W Desktop CPU 100-100000593WOF",
+     "link": "https://www.ebay.com/itm/227580607029",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 7600X",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 114.0,
+     "envio": 10.69,
+     "vendedor": "mardenic-0",
+     "pct": 100.0,
+     "votos": 131,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 5 7600x Processor (5.3 GHz, 6 Cores, LGA 1718/Socket AM5)",
+     "link": "https://www.ebay.com/itm/227647146332",
+     "veces": 1
+    },
+    {
+     "precio": 126.09,
+     "envio": 0.0,
+     "vendedor": "gadgetpickup",
+     "pct": 99.9,
+     "votos": 22904,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 5 7600X Desktop Processor (3.9 GHz, 6 Cores, 12 Threads, AM5) Raphael",
+     "link": "https://www.ebay.com/itm/307350080087",
+     "veces": 0
+    },
+    {
+     "precio": 119.98,
+     "envio": 9.35,
+     "vendedor": "hjpsales",
+     "pct": 99.7,
+     "votos": 10148,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 5 7600X Desktop Processor 4.7GHz,6-Core Socket AM5",
+     "link": "https://www.ebay.com/itm/137981622369",
+     "veces": 0
+    },
+    {
+     "precio": 139.99,
+     "envio": 0.0,
+     "vendedor": "g-electronic",
+     "pct": 99.7,
+     "votos": 159203,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-14",
+     "titulo": "AMD Ryzen 5 7600X Desktop Processor 4.7GHz,6-Core Socket AM5",
+     "link": "https://www.ebay.com/itm/327094285155",
+     "veces": 10
+    },
+    {
+     "precio": 132.99,
+     "envio": 19.99,
+     "vendedor": "diaz7788",
+     "pct": 100.0,
+     "votos": 470,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 5 7600X",
+     "link": "https://www.ebay.com/itm/127803723103",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 9 9950X3D",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 559.99,
+     "envio": 18.99,
+     "vendedor": "rightnowcommerce",
+     "pct": 99.7,
+     "votos": 2949,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "NEW Sealed Box AMD Ryzen 9 9950X3D 16-Core Socket AM5 CPU 100-100000719WOF",
+     "link": "https://www.ebay.com/itm/168947001573",
+     "veces": 4
+    },
+    {
+     "precio": 579.0,
+     "envio": 0.0,
+     "vendedor": "completecomputersolutionsofma",
+     "pct": 100.0,
+     "votos": 11439,
+     "devolucion": 0,
+     "stock": 2,
+     "llega": "2027-01-13",
+     "titulo": "NEW Sealed Box AMD Ryzen 9 9950X3D 16-Core Socket AM5 CPU 100-100000719WOF",
+     "link": "https://www.ebay.com/itm/307282888401",
+     "veces": 9
+    },
+    {
+     "precio": 579.0,
+     "envio": 0.0,
+     "vendedor": "irepaircellphone",
+     "pct": 99.8,
+     "votos": 651,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "AMD Ryzen 9 9950X3D 4.30GHz 16 Core 100-000000719 32 Thread AM5 - New Sealed",
+     "link": "https://www.ebay.com/itm/147685956755",
+     "veces": 0
+    },
+    {
+     "precio": 599.99,
+     "envio": 0.0,
+     "vendedor": "paymore_lincoln",
+     "pct": 99.9,
+     "votos": 2755,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "New AMD Ryzen 9 9950X3D 4.30GHz 16 Core 100-000000719 32 Thread AM5 CPU",
+     "link": "https://www.ebay.com/itm/920115950908",
+     "veces": 0
+    },
+    {
+     "precio": 600.0,
+     "envio": 6.64,
+     "vendedor": "techguru27",
+     "pct": 100.0,
+     "votos": 87,
+     "devolucion": 0,
+     "stock": 3,
+     "llega": "2027-01-07",
+     "titulo": "AMD - Ryzen 9 9950X3D 16-Core - 32-Thread 4.3 GHz (5.7 GHz Max Boost) Socket ...",
+     "link": "https://www.ebay.com/itm/336867071375",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 9 9950X3D",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 499.99,
+     "envio": 0.0,
+     "vendedor": "displaymybricksco",
+     "pct": 100.0,
+     "votos": 88,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 9 9950X3D 16-Core AM5 Desktop Processor CPU",
+     "link": "https://www.ebay.com/itm/198891446150",
+     "veces": 1
+    },
+    {
+     "precio": 499.99,
+     "envio": 0.0,
+     "vendedor": "bstco",
+     "pct": 99.7,
+     "votos": 60581,
+     "devolucion": 30,
+     "stock": 2,
+     "llega": "2027-01-12",
+     "titulo": "AMD Ryzen 9 9950X3D 4.30GHz 16 Core 100-000000719 32 Thread",
+     "link": "https://www.ebay.com/itm/960368833568",
+     "veces": 0
+    },
+    {
+     "precio": 500.0,
+     "envio": 0.0,
+     "vendedor": "clays-gadgets",
+     "pct": 98.6,
+     "votos": 144,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-14",
+     "titulo": "AMD Ryzen 9 9950X3D 16-Core 32-Thread AM5 Desktop Processor",
+     "link": "https://www.ebay.com/itm/168958775937",
+     "veces": 0
+    },
+    {
+     "precio": 504.99,
+     "envio": 0.0,
+     "vendedor": "paymore_miami_lakes",
+     "pct": 99.2,
+     "votos": 1928,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 9 9950X3D 4.30GHz 16 Core 100-000000719 32 Thread AM5",
+     "link": "https://www.ebay.com/itm/366827956918",
+     "veces": 1
+    },
+    {
+     "precio": 509.99,
+     "envio": 0.0,
+     "vendedor": "paymore_temecula",
+     "pct": 99.8,
+     "votos": 6076,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 9 9950X3D 4.30GHz 16 Core 100-000000719 32 Thread AM5",
+     "link": "https://www.ebay.com/itm/147748899626",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 5800X3D",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 310.0,
+     "envio": 6.35,
+     "vendedor": "dalhub-26",
+     "pct": 99.4,
+     "votos": 202,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "AMD Ryzen 7 5800X3D Processor AM4 8-Core 16-Thread 3.4 GHz 100 MB Cache",
+     "link": "https://www.ebay.com/itm/147753063341",
+     "veces": 0
+    },
+    {
+     "precio": 325.0,
+     "envio": 5.0,
+     "vendedor": "blackrob008",
+     "pct": 100.0,
+     "votos": 541,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 7 5800X3D 10th Anniversary Edition AM4 8-Core UP to 4.5GHz CPU - New",
+     "link": "https://www.ebay.com/itm/227683649127",
+     "veces": 0
+    },
+    {
+     "precio": 344.99,
+     "envio": 0.0,
+     "vendedor": "geoelectronics7",
+     "pct": 99.4,
+     "votos": 1400,
+     "devolucion": 0,
+     "stock": null,
+     "llega": "2027-01-12",
+     "titulo": "AMD - Ryzen 7 5800X3D 8-Core - 16-Thread 3.4 GHz (4.5 GHz Max Boost) New.",
+     "link": "https://www.ebay.com/itm/168958222623",
+     "veces": 5
+    },
+    {
+     "precio": 339.99,
+     "envio": 7.21,
+     "vendedor": "astralimaging",
+     "pct": 100.0,
+     "votos": 364,
+     "devolucion": 0,
+     "stock": 4,
+     "llega": "2027-01-11",
+     "titulo": "NEW sealed AMD - Ryzen 7 5800X3D 3.4 GHz Eight-Core AM4 Processor",
+     "link": "https://www.ebay.com/itm/407455000882",
+     "veces": 0
+    },
+    {
+     "precio": 349.99,
+     "envio": 0.0,
+     "vendedor": "best_buy",
+     "pct": 99.3,
+     "votos": 1045359,
+     "devolucion": 14,
+     "stock": null,
+     "llega": "2027-01-11",
+     "titulo": "AMD - Ryzen 7 5800X3D 8-Core - 16-Thread 3.4 GHz (4.5 GHz Max Boost) Socket A...",
+     "link": "https://www.ebay.com/itm/206386603485",
+     "veces": 9
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 5800X3D",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 314.99,
+     "envio": 0.0,
+     "vendedor": "geoelectronics7",
+     "pct": 99.4,
+     "votos": 1371,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "AMD Ryzen 7 5800X3D 8-core, 16-Thread Desktop Processor",
+     "link": "https://www.ebay.com/itm/168941191046",
+     "veces": 5
+    },
+    {
+     "precio": 319.99,
+     "envio": 0.0,
+     "vendedor": "crewdawg16",
+     "pct": 100.0,
+     "votos": 81,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 7 5800X3D Processor (3.4GHz, 8 Cores, AM4) - 100-100000651WOF",
+     "link": "https://www.ebay.com/itm/206679913287",
+     "veces": 4
+    },
+    {
+     "precio": 320.0,
+     "envio": 6.13,
+     "vendedor": "techvaultparts",
+     "pct": 100.0,
+     "votos": 137,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 7 5800X3D CPU AM4",
+     "link": "https://www.ebay.com/itm/920302016717",
+     "veces": 0
+    },
+    {
+     "precio": 329.99,
+     "envio": 0.0,
+     "vendedor": "pc4save",
+     "pct": 99.9,
+     "votos": 18273,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 7 5800X3D CPU 8-Core 16-Thread Max 4.5GHz AM4 Desktop Gaming Processor",
+     "link": "https://www.ebay.com/itm/358715369724",
+     "veces": 0
+    },
+    {
+     "precio": 329.99,
+     "envio": 0.0,
+     "vendedor": "paymore_dublin_ca",
+     "pct": 99.8,
+     "votos": 3368,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-14",
+     "titulo": "AMD Ryzen 7 5800X3D 3.40GHz 8 Core 100-000000651 16 Thread AM4",
+     "link": "https://www.ebay.com/itm/820545093720",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 5800XT",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 213.5,
+     "envio": 0.0,
+     "vendedor": "boxcatsells",
+     "pct": 100.0,
+     "votos": 281,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-16",
+     "titulo": "AMD Ryzen 7 5800XT 8-Core 16-Thread 3.8 GHz (4.8 GHz Boost) Socket AM4 Zen 3 CPU",
+     "link": "https://www.ebay.com/itm/920282001004",
+     "veces": 9
+    },
+    {
+     "precio": 209.99,
+     "envio": 13.99,
+     "vendedor": "asusparts2022",
+     "pct": 99.9,
+     "votos": 6541,
+     "devolucion": 30,
+     "stock": 2,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 7 5800XT Vermeer AM4 3.80GHz 8-Core Boxed Processor",
+     "link": "https://www.ebay.com/itm/267433961193",
+     "veces": 0
+    },
+    {
+     "precio": 230.49,
+     "envio": 6.81,
+     "vendedor": "newegg",
+     "pct": 99.6,
+     "votos": 1092963,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 7 5800XT 8-Core Processor - 32 MB L3 Cache - 4 MB L2 Cache - 512 KB L1",
+     "link": "https://www.ebay.com/itm/800459376744",
+     "veces": 0
+    },
+    {
+     "precio": 249.0,
+     "envio": 0.0,
+     "vendedor": "best_buy",
+     "pct": 99.3,
+     "votos": 1039128,
+     "devolucion": 14,
+     "stock": null,
+     "llega": "2027-01-11",
+     "titulo": "AMD - Ryzen 7 5800XT 8-Core - 16-Thread 3.8 GHz (4.8 GHz Max Boost) Socket AM...",
+     "link": "https://www.ebay.com/itm/205115899627",
+     "veces": 19
+    },
+    {
+     "precio": 249.99,
+     "envio": 15.5,
+     "vendedor": "bicyclists_retreat",
+     "pct": 100.0,
+     "votos": 24937,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "New AMD Ryzen 7 Model 5800XT w/Zen 3 (7nm) Architecture and 8 cores / 16 threads",
+     "link": "https://www.ebay.com/itm/275823052858",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 5800XT",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 180.0,
+     "envio": 6.13,
+     "vendedor": "techvaultparts",
+     "pct": 100.0,
+     "votos": 155,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 7 5800XT 8-Core 16-Thread AM4 4.8GHz Unlocked Desktop Processor (CPU)",
+     "link": "https://www.ebay.com/itm/920313933241",
+     "veces": 0
+    },
+    {
+     "precio": 180.0,
+     "envio": 13.99,
+     "vendedor": "lvrgcs",
+     "pct": 100.0,
+     "votos": 9168,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 7 5800XT 8-Core 16-Thread AM4 4.8GHz Unlocked Desktop Processor (CPU)",
+     "link": "https://www.ebay.com/itm/206787826617",
+     "veces": 1
+    },
+    {
+     "precio": 249.95,
+     "envio": 0.0,
+     "vendedor": "hitexstore",
+     "pct": 99.6,
+     "votos": 188090,
+     "devolucion": 30,
+     "stock": 2,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 7 5800XT 8-Core, 16-Thread Unlocked Desktop Processor",
+     "link": "https://www.ebay.com/itm/147734562940",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 5700X",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 171.56,
+     "envio": 0.0,
+     "vendedor": "memoryc_deals",
+     "pct": 99.2,
+     "votos": 27432,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-21",
+     "titulo": "AMD Ryzen 7 5700X processor 3.4 GHz 32 MB L3",
+     "link": "https://www.ebay.com/itm/336482000381",
+     "veces": 24
+    },
+    {
+     "precio": 189.99,
+     "envio": 0.0,
+     "vendedor": "ymishtal",
+     "pct": 99.9,
+     "votos": 6182,
+     "devolucion": 30,
+     "stock": 7,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 7 5700X - Ryzen 7 5000 8-Core AM4 Desktop Processor 100-100000926WOF",
+     "link": "https://www.ebay.com/itm/227656427109",
+     "veces": 0
+    },
+    {
+     "precio": 199.99,
+     "envio": 0.0,
+     "vendedor": "business-supplies-2009",
+     "pct": 99.8,
+     "votos": 9824,
+     "devolucion": 14,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 7 5700X Processor (3.4GHz, 8 Cores, Socket AM4) Boxed (27D)",
+     "link": "https://www.ebay.com/itm/267831310091",
+     "veces": 0
+    },
+    {
+     "precio": 223.3,
+     "envio": 0.0,
+     "vendedor": "got_your_gadgets",
+     "pct": 100.0,
+     "votos": 2982,
+     "devolucion": 30,
+     "stock": 2,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 7 5700X - Ryzen 7 5000 Series Vermeer (Zen 3) 8-Core 3.4 GHz Socket",
+     "link": "https://www.ebay.com/itm/336719931487",
+     "veces": 0
+    },
+    {
+     "precio": 229.99,
+     "envio": 15.5,
+     "vendedor": "bicyclists_retreat",
+     "pct": 100.0,
+     "votos": 24960,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "New AMD Ryzen 7 Model 5700X w/Zen 3 (7 nm) Architecture and 8 cores / 16 threads",
+     "link": "https://www.ebay.com/itm/395829703544",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 5700X",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 180.0,
+     "envio": 0.0,
+     "vendedor": "savaydeals",
+     "pct": 99.9,
+     "votos": 25200,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 7 5700X CPU Processor 3.4GHz 8 Core 16 Thread AM4 32MB L3 Cache",
+     "link": "https://www.ebay.com/itm/168855362351",
+     "veces": 3
+    },
+    {
+     "precio": 179.99,
+     "envio": 6.95,
+     "vendedor": "sellyourgadgetssodo",
+     "pct": 99.2,
+     "votos": 1032,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 7 5700X Processor",
+     "link": "https://www.ebay.com/itm/137725395437",
+     "veces": 10
+    },
+    {
+     "precio": 227.99,
+     "envio": 0.0,
+     "vendedor": "alkaids",
+     "pct": 99.5,
+     "votos": 898,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 7 5700X R7-5700X 8-Core 16Thr 3.4GHz 65W Socket AM4 Support B450 A320",
+     "link": "https://www.ebay.com/itm/336355568921",
+     "veces": 0
+    },
+    {
+     "precio": 229.47,
+     "envio": 0.0,
+     "vendedor": "tranquilityy",
+     "pct": 99.8,
+     "votos": 1336,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-15",
+     "titulo": "AMD Ryzen 7 5700X R7-5700X 8-Core 16Thr 3.4GHz 65W Socket AM4 Support B450 A320",
+     "link": "https://www.ebay.com/itm/318502545606",
+     "veces": 0
+    },
+    {
+     "precio": 239.75,
+     "envio": 0.0,
+     "vendedor": "refines",
+     "pct": 100.0,
+     "votos": 959,
+     "devolucion": 30,
+     "stock": 10,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 7 5700X R7-5700X 8-Core 16Thr 3.4GHz 65W Socket AM4 Support B450 A320",
+     "link": "https://www.ebay.com/itm/206100517860",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 5600X",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 182.99,
+     "envio": 0.0,
+     "vendedor": "newegg",
+     "pct": 99.6,
+     "votos": 1092963,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 5 5600X (Zen 3) - 6-Core 3.7GHz AM4 Desktop Processor CPU Vermeer",
+     "link": "https://www.ebay.com/itm/298557022128",
+     "veces": 12
+    },
+    {
+     "precio": 349.98,
+     "envio": 8.0,
+     "vendedor": "electronics-store",
+     "pct": 99.7,
+     "votos": 22445,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-14",
+     "titulo": "AMD Ryzen 5 5600X (6-Core 12-Thread) Unlocked with Cooler - SEALED NEW",
+     "link": "https://www.ebay.com/itm/143828053877",
+     "veces": 4
+    },
+    {
+     "precio": 499.0,
+     "envio": 0.0,
+     "vendedor": "surplusstock321",
+     "pct": 99.5,
+     "votos": 1419,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 5 5600X Desktop Processor Unlocked (4.6GHz, 6 Cores, Socket AM4) Box",
+     "link": "https://www.ebay.com/itm/284126313693",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 5600X",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 139.99,
+     "envio": 7.95,
+     "vendedor": "sellyourgadgetssodo",
+     "pct": 99.2,
+     "votos": 1032,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-07",
+     "titulo": "AMD Ryzen 5 5600X Processor",
+     "link": "https://www.ebay.com/itm/137888163641",
+     "veces": 1
+    },
+    {
+     "precio": 148.5,
+     "envio": 0.0,
+     "vendedor": "savaydeals",
+     "pct": 99.9,
+     "votos": 25200,
+     "devolucion": 30,
+     "stock": 3,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 5 5600X CPU Processor 3.7GHz 6 Core 12 Thread AM4 32MB L3 Cache",
+     "link": "https://www.ebay.com/itm/168855361454",
+     "veces": 0
+    },
+    {
+     "precio": 148.51,
+     "envio": 0.0,
+     "vendedor": "partschase",
+     "pct": 99.6,
+     "votos": 8291,
+     "devolucion": 30,
+     "stock": 300,
+     "llega": "2027-01-16",
+     "titulo": "Used AMD Ryzen 5 5600X R5-5600X 3.7-4.6GHz 6C12T AM4 65W 100-000000065 CPU",
+     "link": "https://www.ebay.com/itm/158294326060",
+     "veces": 0
+    },
+    {
+     "precio": 149.99,
+     "envio": 0.0,
+     "vendedor": "krmelectronics",
+     "pct": 99.6,
+     "votos": 2211,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "AMD Ryzen 5 5600X Processor Used",
+     "link": "https://www.ebay.com/itm/820450089652",
+     "veces": 0
+    },
+    {
+     "precio": 170.0,
+     "envio": 8.01,
+     "vendedor": "stingray_season",
+     "pct": 100.0,
+     "votos": 449,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 5 5600X Desktop Processor (4.6GHz) with unused stock cooler and box",
+     "link": "https://www.ebay.com/itm/128032320056",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 5600G",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 149.99,
+     "envio": 0.0,
+     "vendedor": "paymore_coralville",
+     "pct": 99.2,
+     "votos": 1141,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 5 5600G 3.90GHz 6 Core 100-000000252EF 12 Thread AM4",
+     "link": "https://www.ebay.com/itm/377772300463",
+     "veces": 1
+    },
+    {
+     "precio": 149.99,
+     "envio": 0.0,
+     "vendedor": "paymore_malvern",
+     "pct": 99.4,
+     "votos": 8373,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "AMD Ryzen 5 5600G 3.90GHz 6 Core 100-000000252 12 Thread AM4",
+     "link": "https://www.ebay.com/itm/147747575087",
+     "veces": 0
+    },
+    {
+     "precio": 140.0,
+     "envio": 12.1,
+     "vendedor": "mycoolstuff",
+     "pct": 99.5,
+     "votos": 2514,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 5 5600G 6-Core 12-Thread AM4 CPU Radeon Graphics",
+     "link": "https://www.ebay.com/itm/227688088109",
+     "veces": 0
+    },
+    {
+     "precio": 170.0,
+     "envio": 18.94,
+     "vendedor": "irefurbish-cincinnati",
+     "pct": 100.0,
+     "votos": 922,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Amd Ryzen 5 Am4 5600g Cpu",
+     "link": "https://www.ebay.com/itm/168711293466",
+     "veces": 0
+    },
+    {
+     "precio": 189.76,
+     "envio": 0.0,
+     "vendedor": "ecollad-0",
+     "pct": 100.0,
+     "votos": 1319,
+     "devolucion": 30,
+     "stock": 10,
+     "llega": "2027-01-20",
+     "titulo": "Used AMD Ryzen 5 5600G 6C 12T 3.9-4.4GHz 16MB 65W Socket AM4 CPU 100‑000000252",
+     "link": "https://www.ebay.com/itm/801069846239",
+     "veces": 1
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 5700G",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 283.32,
+     "envio": 0.0,
+     "vendedor": "memoryc_deals",
+     "pct": 99.2,
+     "votos": 27387,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-21",
+     "titulo": "AMD Ryzen 7 5700G processor 3.8 GHz 16 MB L3 Tray",
+     "link": "https://www.ebay.com/itm/336521333336",
+     "veces": 3
+    },
+    {
+     "precio": 305.99,
+     "envio": 0.0,
+     "vendedor": "henri.great",
+     "pct": 99.2,
+     "votos": 2845,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "Processor Ryzen 7 5700G 8-Core 16-Thread 4.6 GHz Socket Am4 Cooler Included",
+     "link": "https://www.ebay.com/itm/840007959127",
+     "veces": 1
+    },
+    {
+     "precio": 316.57,
+     "envio": 0.0,
+     "vendedor": "naftalysigal",
+     "pct": 100.0,
+     "votos": 2869,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "Ryzen™ 7 5700G 8-Core, 16-Thread Desktop Processor with Radeon™ Graphics",
+     "link": "https://www.ebay.com/itm/257834128762",
+     "veces": 1
+    },
+    {
+     "precio": 399.96,
+     "envio": 9.99,
+     "vendedor": "hirezaudio",
+     "pct": 99.8,
+     "votos": 58859,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "AMD Ryzen 7 5700G Desktop Processor 8-Core 16-Thread with Radeon Graphics",
+     "link": "https://www.ebay.com/itm/125485528123",
+     "veces": 0
+    },
+    {
+     "precio": 400.0,
+     "envio": 14.44,
+     "vendedor": "isus",
+     "pct": 100.0,
+     "votos": 3299,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "AMD Ryzen 7 5700G 8 core 16 thread  Processor w  Radeon Graphics  + X570SI AORUS",
+     "link": "https://www.ebay.com/itm/127599686697",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 5700G",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 189.99,
+     "envio": 4.99,
+     "vendedor": "motrades",
+     "pct": 100.0,
+     "votos": 155,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "AMD Ryzen 7 5700G 8-Core 16-Thread AM4 CPU 4.6GHz Radeon Graphics Tested",
+     "link": "https://www.ebay.com/itm/336714767887",
+     "veces": 6
+    },
+    {
+     "precio": 267.62,
+     "envio": 0.0,
+     "vendedor": "partschase",
+     "pct": 99.6,
+     "votos": 8291,
+     "devolucion": 30,
+     "stock": 99,
+     "llega": "2027-01-16",
+     "titulo": "Used AMD Ryzen 7 5700G 8C 16T 3.8GHz 16MB 65W Socket AM4 CPU 100‑000000263",
+     "link": "https://www.ebay.com/itm/168905933271",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "RAM DDR4 32GB (2x16) 3200",
+   "condicion": "nuevo",
+   "cuando": "2027-01-01 16:54",
+   "ofertas": [
+    {
+     "precio": 174.0,
+     "envio": 0.0,
+     "vendedor": "mem-store",
+     "pct": 100.0,
+     "votos": 30147,
+     "devolucion": 14,
+     "stock": 24,
+     "llega": "2027-01-13",
+     "titulo": "32GB 2x16GB DDR4-3200 UDIMM RAM Victus 15L Gaming Desktop TG02-1003na Compatible",
+     "link": "https://www.ebay.com/itm/204739630854",
+     "veces": 16
+    },
+    {
+     "precio": 199.58,
+     "envio": 0.0,
+     "vendedor": "other-world",
+     "pct": 99.7,
+     "votos": 7535,
+     "devolucion": 30,
+     "stock": null,
+     "llega": "2027-01-08",
+     "titulo": "OWC 32GB (2x16GB) DDR4 3200MHz 1Rx8 Non-ECC UDIMM 288pin Memory RAM",
+     "link": "https://www.ebay.com/itm/277064707170",
+     "veces": 0
+    },
+    {
+     "precio": 199.99,
+     "envio": 0.0,
+     "vendedor": "mosales07",
+     "pct": 100.0,
+     "votos": 1564,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "PUSKILL DDR4 3200Mhz CL16 Desktop RAM Kit, 32GB (2X16Gb)",
+     "link": "https://www.ebay.com/itm/138033097006",
+     "veces": 0
+    },
+    {
+     "precio": 190.0,
+     "envio": 12.33,
+     "vendedor": "berryl4",
+     "pct": 100.0,
+     "votos": 268,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-12",
+     "titulo": "Gigastone GST Game Turbo RGB 2x16GB, 32GB total, 3200 MTs MHz CL16 DDR4 UDimm",
+     "link": "https://www.ebay.com/itm/327503730056",
+     "veces": 0
+    },
+    {
+     "precio": 209.99,
+     "envio": 0.0,
+     "vendedor": "chouz_ecomm",
+     "pct": 99.5,
+     "votos": 8438,
+     "devolucion": 30,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "GeIL ORION 32GB (2 x 16GB) DDR4 3200 (PC4 25600) Desktop Memory Model",
+     "link": "https://www.ebay.com/itm/188788317549",
+     "veces": 0
+    }
+   ]
+  },
+  {
+   "producto": "RAM DDR4 32GB (2x16) 3200",
+   "condicion": "usado",
+   "cuando": "2027-01-01 16:55",
+   "ofertas": [
+    {
+     "precio": 175.0,
+     "envio": 8.55,
+     "vendedor": "madsport21",
+     "pct": 100.0,
+     "votos": 397,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Wooposit 32GB (2x16GB) DDR4-3200 DIMM 288-Pin Desktop RAM WPBH32D408SWM-16G",
+     "link": "https://www.ebay.com/itm/188441762233",
+     "veces": 0
+    },
+    {
+     "precio": 179.0,
+     "envio": 6.35,
+     "vendedor": "simplyrey7",
+     "pct": 98.9,
+     "votos": 93,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-11",
+     "titulo": "G.SKILL Ripjaws V 32GB (2x16GB) DDR4-3200 CL16 Desktop Memory F4-3200C16Q-64GVK",
+     "link": "https://www.ebay.com/itm/407471111488",
+     "veces": 0
+    },
+    {
+     "precio": 180.0,
+     "envio": 6.85,
+     "vendedor": "locogringo_jc",
+     "pct": 100.0,
+     "votos": 259,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-13",
+     "titulo": "Neo Forza 32GB (2x16GB) DDR4-3200 UDIMM Desktop RAM",
+     "link": "https://www.ebay.com/itm/128263443296",
+     "veces": 1
+    },
+    {
+     "precio": 189.95,
+     "envio": 6.95,
+     "vendedor": "good_value_collectibles",
+     "pct": 100.0,
+     "votos": 19077,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-08",
+     "titulo": "Corsair Vengeance RGB PRO 32GB (2x16GB) DDR4 3200MHz C16 RAM CMW32GX4M2E3200C16",
+     "link": "https://www.ebay.com/itm/366915412690",
+     "veces": 0
+    },
+    {
+     "precio": 194.99,
+     "envio": 6.76,
+     "vendedor": "calebtechwv",
+     "pct": 100.0,
+     "votos": 288,
+     "devolucion": 0,
+     "stock": 1,
+     "llega": "2027-01-09",
+     "titulo": "Corsair Vengeance RGB PRO 32GB (2x16GB) DDR4 3200MHz UDIMM Desktop RAM Memory",
+     "link": "https://www.ebay.com/itm/820499022814",
+     "veces": 0
+    }
+   ]
+  }
+ ],
+ "cambio_local": [
+  {
+   "producto": "Ryzen 5 9600X",
+   "pct": -0.2,
+   "tiendas": 2,
+   "antes": 2778,
+   "ahora": 2772,
+   "detalle": [
+    {
+     "tienda": "Cyrex Store",
+     "antes": 2796.5,
+     "ahora": 2783.6
+    },
+    {
+     "tienda": "Punto Tecnológico / Supermall",
+     "antes": 2760.0,
+     "ahora": 2760.0
+    }
+   ]
+  },
+  {
+   "producto": "Intel Core i5-12400F",
+   "pct": 0.0,
+   "tiendas": 2,
+   "antes": 2201,
+   "ahora": 2201,
+   "detalle": [
+    {
+     "tienda": "Cyrex Store",
+     "antes": 2142.0,
+     "ahora": 2141.1
+    },
+    {
+     "tienda": "Punto Tecnológico / Supermall",
+     "antes": 2260.0,
+     "ahora": 2260.0
+    }
+   ]
+  },
+  {
+   "producto": "Intel Core i5-14400F",
+   "pct": 0.0,
+   "tiendas": 2,
+   "antes": 2299,
+   "ahora": 2298,
+   "detalle": [
+    {
+     "tienda": "Cyrex Store",
+     "antes": 2237.2,
+     "ahora": 2236.3
+    },
+    {
+     "tienda": "Punto Tecnológico / Supermall",
+     "antes": 2360.0,
+     "ahora": 2360.0
+    }
+   ]
+  },
+  {
+   "producto": "SSD NVMe 1TB",
+   "pct": 0.0,
+   "tiendas": 3,
+   "antes": 1860,
+   "ahora": 1860,
+   "detalle": [
+    {
+     "tienda": "Cyrex Store",
+     "antes": 1844.5,
+     "ahora": 1843.7
+    },
+    {
+     "tienda": "Punto Tecnológico / Supermall",
+     "antes": 1860.0,
+     "ahora": 1860.0
+    },
+    {
+     "tienda": "TecnoGamer Bolivia",
+     "antes": 2225.0,
+     "ahora": 2225.0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 7600X",
+   "pct": 0.0,
+   "tiendas": 2,
+   "antes": 2619,
+   "ahora": 2618,
+   "detalle": [
+    {
+     "tienda": "Cyrex Store",
+     "antes": 2677.5,
+     "ahora": 2676.4
+    },
+    {
+     "tienda": "Punto Tecnológico / Supermall",
+     "antes": 2560.0,
+     "ahora": 2560.0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 7 5700G",
+   "pct": 0.0,
+   "tiendas": 2,
+   "antes": 2719,
+   "ahora": 2718,
+   "detalle": [
+    {
+     "tienda": "Cyrex Store",
+     "antes": 2677.5,
+     "ahora": 2676.4
+    },
+    {
+     "tienda": "Punto Tecnológico / Supermall",
+     "antes": 2760.0,
+     "ahora": 2760.0
+    }
+   ]
+  },
+  {
+   "producto": "Ryzen 5 5600G",
+   "pct": 4.3,
+   "tiendas": 2,
+   "antes": 2184,
+   "ahora": 2277,
+   "detalle": [
+    {
+     "tienda": "Cyrex Store",
+     "antes": 2165.8,
+     "ahora": 2164.9
+    },
+    {
+     "tienda": "Geek Store Bolivia",
+     "antes": 2201.5,
+     "ahora": 2389.99
+    }
+   ]
+  },
+  {
+   "producto": "SSD NVMe 2TB",
+   "pct": 5.2,
+   "tiendas": 2,
+   "antes": 3983,
+   "ahora": 4182,
+   "detalle": [
+    {
+     "tienda": "Cyrex Store",
+     "antes": 4105.5,
+     "ahora": 4103.8
+    },
+    {
+     "tienda": "Punto Tecnológico / Supermall",
+     "antes": 3860.0,
+     "ahora": 4260.0
+    }
+   ]
+  }
+ ],
+ "auditor": [
+  {
+   "gravedad": "alta",
+   "area": "Pedidos",
+   "titulo": "El plazo para reclamarle a eBay se acaba",
+   "detalle": "3 × Corsair Vengeance RGB DDR5 32GB (2x16) 6000 (real-4): quedan 8 días (hasta el 09/01) y todavía no lo probaste",
+   "quien": "santi"
+  },
+  {
+   "gravedad": "media",
+   "area": "Contradicciones",
+   "titulo": "El precio de eBay cambió demasiado",
+   "detalle": "Ryzen 5 5600X: USD 183 contra USD 138 de la semana (+32%). Puede ser otra variante",
+   "quien": "ebay"
+  },
+  {
+   "gravedad": "baja",
+   "area": "Equipo",
+   "titulo": "7 pedidos del equipo llevan más de 2 semanas abiertos",
+   "detalle": "Están en Equipo → Decidir",
+   "quien": "santi"
+  },
+  {
+   "gravedad": "baja",
+   "area": "Ventas",
+   "titulo": "Se vendió por debajo del piso",
+   "detalle": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000, 31/12: Bs 5.850, piso Bs 5.890",
+   "quien": "gerente"
+  }
+ ],
+ "perdidas": [
+  {
+   "producto": "Ryzen 9 9950X3D",
+   "costo": 6612,
+   "venta": 9080,
+   "ganancia": 2468,
+   "dias": 16,
+   "desde": "2026-11-12",
+   "hasta": "2026-11-27"
+  },
+  {
+   "producto": "SSD NVMe 2TB",
+   "costo": 2422,
+   "venta": 3890,
+   "ganancia": 1468,
+   "dias": 39,
+   "desde": "2026-10-18",
+   "hasta": "2026-11-27"
+  },
+  {
+   "producto": "Ryzen 7 7800X3D",
+   "costo": 4109,
+   "venta": 5520,
+   "ganancia": 1411,
+   "dias": 41,
+   "desde": "2026-10-18",
+   "hasta": "2026-11-27"
+  },
+  {
+   "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 5600",
+   "costo": 5726,
+   "venta": 7120,
+   "ganancia": 1394,
+   "dias": 36,
+   "desde": "2026-10-18",
+   "hasta": "2026-11-22"
+  },
+  {
+   "producto": "Intel Core Ultra 7 265K",
+   "costo": 3161,
+   "venta": 4160,
+   "ganancia": 999,
+   "dias": 41,
+   "desde": "2026-10-18",
+   "hasta": "2026-11-27"
+  },
+  {
+   "producto": "Ryzen 5 7600X",
+   "costo": 1932,
+   "venta": 2530,
+   "ganancia": 598,
+   "dias": 16,
+   "desde": "2026-11-12",
+   "hasta": "2026-11-27"
+  },
+  {
+   "producto": "Ryzen 5 9600X",
+   "costo": 2161,
+   "venta": 2700,
+   "ganancia": 539,
+   "dias": 16,
+   "desde": "2026-11-12",
+   "hasta": "2026-11-27"
+  },
+  {
+   "producto": "Intel Core i5-12400F",
+   "costo": 1900,
+   "venta": 2020,
+   "ganancia": 120,
+   "dias": 41,
+   "desde": "2026-10-18",
+   "hasta": "2026-11-27"
+  },
+  {
+   "producto": "SSD NVMe 1TB",
+   "costo": 1713,
+   "venta": 1810,
+   "ganancia": 97,
+   "dias": 41,
+   "desde": "2026-10-18",
+   "hasta": "2026-11-27"
+  },
+  {
+   "producto": "RAM DDR4 16GB (2x8) 3200",
+   "costo": 1342,
+   "venta": 1420,
+   "ganancia": 78,
+   "dias": 41,
+   "desde": "2026-10-18",
+   "hasta": "2026-11-27"
+  },
+  {
+   "producto": "Intel Core i5-14400F",
+   "costo": 2069,
+   "venta": 2140,
+   "ganancia": 71,
+   "dias": 41,
+   "desde": "2026-10-18",
+   "hasta": "2026-11-27"
+  },
+  {
+   "producto": "Ryzen 5 7600",
+   "costo": 2729,
+   "venta": 2710,
+   "ganancia": -19,
+   "dias": 40,
+   "desde": "2026-10-18",
+   "hasta": "2026-11-27"
+  },
+  {
+   "producto": "Ryzen 5 7500F",
+   "costo": 1822,
+   "venta": 1670,
+   "ganancia": -152,
+   "dias": 38,
+   "desde": "2026-10-21",
+   "hasta": "2026-11-27"
+  },
+  {
+   "producto": "Ryzen 9 9950X",
+   "costo": 6690,
+   "venta": 5840,
+   "ganancia": -850,
+   "dias": 41,
+   "desde": "2026-10-18",
+   "hasta": "2026-11-27"
+  }
+ ],
+ "temporadas": [
+  {
+   "mes": "2026-10",
+   "dias": 12,
+   "salieron": {
+    "CPU": 13.0,
+    "RAM": 6.0,
+    "SSD": 10.0
+   },
+   "vendidas": 0
+  },
+  {
+   "mes": "2026-11",
+   "dias": 20,
+   "salieron": {
+    "CPU": 10.0,
+    "RAM": 3.0,
+    "SSD": 12.0
+   },
+   "vendidas": 4.0
+  },
+  {
+   "mes": "2026-12",
+   "dias": 19,
+   "salieron": {
+    "CPU": 6.0,
+    "RAM": 3.0,
+    "SSD": 0
+   },
+   "vendidas": 1.0
+  },
+  {
+   "mes": "2027-01",
+   "dias": 1,
+   "salieron": {
+    "RAM": 0,
+    "SSD": 0
+   },
+   "vendidas": 0
   }
  ],
  "vigilar": [
@@ -38862,23 +42489,16 @@
   {
    "titulo": "Importación Cochabamba (Excel)",
    "tipo": "Excel",
-   "fecha": "2027-01-02",
+   "fecha": "2027-01-01",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/importacion-cochabamba.xlsx",
    "carpeta": "Excel"
   },
   {
    "titulo": "Historial completo",
    "tipo": "CSV",
-   "fecha": "2027-01-02",
+   "fecha": "2027-01-01",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/historial.csv",
    "carpeta": "Tabla diaria"
-  },
-  {
-   "titulo": "Comparación EE.UU. → Cochabamba",
-   "tipo": "Tabla de comparación",
-   "fecha": "2027-01-02",
-   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
-   "carpeta": "Informes"
   },
   {
    "titulo": "Tabla del 2027-01-01",
@@ -38893,6 +42513,13 @@
    "fecha": "2027-01-01",
    "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/historial/2027-01-01.pdf",
    "carpeta": "Tabla diaria"
+  },
+  {
+   "titulo": "Comparación EE.UU. → Cochabamba",
+   "tipo": "Tabla de comparación",
+   "fecha": "2027-01-01",
+   "url": "https://github.com/Santi491/Claude-/blob/claude/agente-independiente-s3uc8z/comparacion.md",
+   "carpeta": "Informes"
   },
   {
    "titulo": "Informe diario 2027-01-01",
@@ -39900,6 +43527,27 @@
    "tipo": "compromiso",
    "resumen": "Si la ronda del 02/01 no deja el texto de la oferta de los kits, prepararle a Santi un borrador para aprobar antes del 04/01",
    "vence": "2027-01-03",
+   "fecha": "2027-01-01"
+  },
+  {
+   "id": "171",
+   "tipo": "dato",
+   "resumen": "App completa (01/01): entregas 1 a 5 listas. Nuevo auditor.py: córrelo a las 20:00 y avisa a Santi solo los ALTA que le tocan. Clientes, negociaciones, entregas y caja son privados de Santi: no se ven ni se piden",
+   "vence": "",
+   "fecha": "2027-01-01"
+  },
+  {
+   "id": "172",
+   "tipo": "dato",
+   "resumen": "La app de Santi tiene una guía para aprender a usarla (Ajustes → Aprende a usarla), en modo práctica: lo que hace ahí no se guarda ni cuenta como venta o cliente real.",
+   "vence": "",
+   "fecha": "2027-01-01"
+  },
+  {
+   "id": "173",
+   "tipo": "dato",
+   "resumen": "Santi cuadró la plata el 01/01: capital base Bs 19.956, disponible Bs 6.397, RAM a costo Bs 14.400 + envío Bs 413,70 (kit: Bs 4.938 c/u). La app muestra en qué banco está (privado: no se pregunta ni se escribe en lo público).",
+   "vence": "",
    "fecha": "2027-01-01"
   }
  ],
@@ -41212,8 +44860,8 @@
    "en_camino": 2,
    "en_stock": 0,
    "vendido": 1,
-   "costo_unitario_bs": 4981.67,
-   "ganancia_bs": 818.33
+   "costo_unitario_bs": 4937.9,
+   "ganancia_bs": 862.1
   },
   {
    "producto": "RTX 4060 8GB",
@@ -41263,6 +44911,628 @@
  "plan_venta": [
   {
    "producto": "RTX 4060 8GB",
+   "diario": [
+    {
+     "fecha": "2027-01-01",
+     "dia": 34,
+     "precio": 4950.0,
+     "clics": 535,
+     "clics_mas": -50,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Contesta al interesado nuevo de la RTX 4060",
+      "por_que": "Escribió hoy a las 10:40 y sigue sin respuesta",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-31",
+     "dia": 33,
+     "precio": 4950.0,
+     "clics": null,
+     "clics_mas": null,
+     "mensajes": null,
+     "hechos": [],
+     "rec": null
+    },
+    {
+     "fecha": "2026-12-30",
+     "dia": 32,
+     "precio": 4950.0,
+     "clics": null,
+     "clics_mas": null,
+     "mensajes": null,
+     "hechos": [],
+     "rec": null
+    },
+    {
+     "fecha": "2026-12-29",
+     "dia": 31,
+     "precio": 4950.0,
+     "clics": null,
+     "clics_mas": null,
+     "mensajes": null,
+     "hechos": [],
+     "rec": null
+    },
+    {
+     "fecha": "2026-12-28",
+     "dia": 30,
+     "precio": 4950.0,
+     "clics": 585,
+     "clics_mas": -3,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Contesta al interesado de la RTX 4060 y dale Renovar al anuncio",
+      "por_que": "Preguntó hoy si sigue disponible y Facebook ya te deja renovar",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-27",
+     "dia": 29,
+     "precio": 4950.0,
+     "clics": null,
+     "clics_mas": null,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Contesta hoy a los 2 que esperan por la RTX 4060 y decide si la cerramos a Bs 4.900",
+      "por_que": "Esperan desde el 21/12 y el lunes cumple 30 días en stock; a 4.900 quedan Bs 350",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-26",
+     "dia": 28,
+     "precio": 4950.0,
+     "clics": 588,
+     "clics_mas": 21,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Contesta a los 2 que esperan por la RTX 4060; si piden rebaja, Bs 4.900 es decisión tuya",
+      "por_que": "Esperan desde el lunes 21, lleva 28 días del plan y hay una usada a Bs 4.700; a 4.900 ganamos Bs 350 (bajo el piso)",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-25",
+     "dia": 27,
+     "precio": 4950.0,
+     "clics": 567,
+     "clics_mas": -5,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Contesta a los 2 que esperan por la RTX 4060; si piden rebaja, Bs 4.900 es decisión tuya",
+      "por_que": "Esperan desde el lunes 21 y hay una usada a Bs 4.700; a 4.900 ganamos Bs 350 (bajo el piso)",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-24",
+     "dia": 26,
+     "precio": 4950.0,
+     "clics": 572,
+     "clics_mas": -9,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Si puedes hoy, contesta a los 2 que preguntaron por la RTX 4060; para cerrarla, ofréceles Bs 4.900",
+      "por_que": "Esperan desde el lunes y hay una usada a Bs 4.700; a 4.900 ganamos Bs 350 (bajo el piso, decides tú)",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-23",
+     "dia": 25,
+     "precio": 4950.0,
+     "clics": 581,
+     "clics_mas": 11,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Contesta hoy a los 2 que preguntaron por la RTX 4060 y ofrécela a Bs 4.900 si quieres cerrarla",
+      "por_que": "Esperan desde el lunes; hay una usada a Bs 4.700 y a 4.900 ganamos Bs 350",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-22",
+     "dia": 24,
+     "precio": 4950.0,
+     "clics": 570,
+     "clics_mas": 31,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Decide hoy 23/12 la RTX 4060: yo la ofrecería a Bs 4.900 a los 2 interesados del lunes",
+      "por_que": "Vence la decisión; hay una MSI usada a Bs 4.700, 570 clics y ninguna venta; a 4.900 ganamos Bs 350",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-21",
+     "dia": 23,
+     "precio": 4950.0,
+     "clics": 539,
+     "clics_mas": 15,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Cierra la RTX 4060: te recomiendo bajar a Bs 4.900 en anuncio y grupo, y contestar hoy a los interesados",
+      "por_que": "539 clics, 22 días en stock y sin cierre; a Bs 4.900 aún ganas Bs 350",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-20",
+     "dia": 22,
+     "precio": 4950.0,
+     "clics": null,
+     "clics_mas": null,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Decide cómo cerramos la RTX 4060: renovar a 4.950, bajar a 4.900 o pasarla a una tienda",
+      "por_que": "Lleva 22 días en stock, 538 clics y 0 compras; el plazo v-9 venció hoy",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-19",
+     "dia": 21,
+     "precio": 4950.0,
+     "clics": 524,
+     "clics_mas": -14,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Contesta hoy al interesado de la RTX 4060 y sostén Bs 4.950",
+      "por_que": "Escribió hoy temprano preguntando si sigue disponible y el plazo de venta vence mañana 20/12",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-18",
+     "dia": 20,
+     "precio": 4950.0,
+     "clics": 538,
+     "clics_mas": 12,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Decide cómo cerramos la RTX 4060 antes del domingo: seguir en Bs 4.950 es mi recomendación",
+      "por_que": "538 clics, sin interesados nuevos y el plazo v-9 vence el 20/12",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-17",
+     "dia": 19,
+     "precio": 4950.0,
+     "clics": 526,
+     "clics_mas": 17,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Decide cómo cerramos la RTX 4060: seguir en 4.950, bajar a 4.900 en el anuncio o ofrecerla a una tienda",
+      "por_que": "Vence el domingo 20/12: 526 clics y 0 compras; a 4.900 la ganancia sería Bs 350",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-16",
+     "dia": 18,
+     "precio": 4950.0,
+     "clics": 509,
+     "clics_mas": 13,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Decide si la RTX 4060 baja a Bs 4.900 en el anuncio o se queda en 4.950 hasta el sábado",
+      "por_que": "509 clics, ninguna compra y el objetivo vence el domingo 20/12",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-15",
+     "dia": 17,
+     "precio": 4950.0,
+     "clics": 496,
+     "clics_mas": 6,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Decide la RTX 4060: Bs 4.900 público o anuncio pagado",
+      "por_que": "496 clics sin compra; el objetivo vence el 20/12 y el Analista sugiere bajar antes de pagar",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-14",
+     "dia": 16,
+     "precio": 4950.0,
+     "clics": 490,
+     "clics_mas": -57,
+     "mensajes": null,
+     "hechos": [
+      "El precio pasó de Bs 5100 a Bs 4950"
+     ],
+     "rec": {
+      "id": "",
+      "texto": "Decide si hacemos el anuncio pagado de la RTX 4060 (USD 2 por día × 3 días)",
+      "por_que": "490 clics a Bs 4.950 y ninguna compra; el Analista lo evalúa mañana (tarea 14-4)",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-13",
+     "dia": 15,
+     "precio": 5100.0,
+     "clics": null,
+     "clics_mas": null,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Decide el precio de la RTX 4060: 5.000, 4.950 o seguir en 5.100",
+      "por_que": "547 clics y 12 chats sin venta desde hace más de una semana; 5.000 deja 9 % y el piso 4.950 deja 8,1 %",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-12",
+     "dia": 14,
+     "precio": 5100.0,
+     "clics": 547,
+     "clics_mas": 30,
+     "mensajes": 12,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Decide hoy si bajamos la RTX 4060 a Bs 5.000 (grupo 4.950)",
+      "por_que": "547 clics y 12 chats sin venta; a 5.000 el margen es 9 %, el piso 4.950 es 8,1 %",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-11",
+     "dia": 13,
+     "precio": 5100.0,
+     "clics": 517,
+     "clics_mas": 28,
+     "mensajes": 12,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Decide si cerramos la RTX 4060 a Bs 5.000 (grupo 4.950) antes del sábado",
+      "por_que": "517 clics y 12 chats sin venta; costo 4.550, piso 4.950; la caja sigue en Bs -3.170",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-10",
+     "dia": 12,
+     "precio": 5100.0,
+     "clics": 489,
+     "clics_mas": 34,
+     "mensajes": 11,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Dame el OK para cerrar la RTX 4060 a Bs 5.000 (grupo 4.950) hasta el sábado",
+      "por_que": "489 clics y 11 chats sin venta; el piso es 4.950",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-09",
+     "dia": 11,
+     "precio": 5100.0,
+     "clics": 455,
+     "clics_mas": 31,
+     "mensajes": 11,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Contesta al interesado de la RTX 4060 que pregunta si sigue disponible",
+      "por_que": "Lleva esperándote desde la mañana del 09/12; 455 clics y 12 días sin venta",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-08",
+     "dia": 10,
+     "precio": 5100.0,
+     "clics": 424,
+     "clics_mas": 27,
+     "mensajes": 10,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Decide el precio de la RTX 4060: mantener 5.100 y bajar a 5.000 el jueves 10",
+      "por_que": "Día 11 sin venta con 424 clics; el piso es 4.950",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-07",
+     "dia": 9,
+     "precio": 5100.0,
+     "clics": 397,
+     "clics_mas": 80,
+     "mensajes": 10,
+     "hechos": [
+      "Se renovó el anuncio"
+     ],
+     "rec": {
+      "id": "",
+      "texto": "Mañana en la ronda: sigue a los dos interesados de la RTX y dime si apruebas bajarla a 5.000 el jueves",
+      "por_que": "397 clics y 10 chats sin venta; costo 4.550, piso 4.950",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-06",
+     "dia": 8,
+     "precio": 5100.0,
+     "clics": null,
+     "clics_mas": null,
+     "mensajes": null,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Da el OK al precio de la RTX 4060: Bs 5.000 (grupo 4.950) con apruebo 28 29 35",
+      "por_que": "Día 8 sin venta, 317 clics y 9 chats; el piso es Bs 4.950",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-05",
+     "dia": 7,
+     "precio": 5100.0,
+     "clics": 317,
+     "clics_mas": 27,
+     "mensajes": 9,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Si la RTX no se cierra, decide antes del lunes si baja a Bs 5.000 (grupo 4.950): apruebo 28 29 35",
+      "por_que": "317 clics y 9 chats sin venta; el piso es Bs 4.950",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-04",
+     "dia": 6,
+     "precio": 5100.0,
+     "clics": 290,
+     "clics_mas": 31,
+     "mensajes": 8,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Decide el precio de la RTX antes de que cierre el sábado (apruebo 28 29 35)",
+      "por_que": "Día 7 del plan: 290 clics y 8 chats sin venta; el piso es Bs 4.950",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-03",
+     "dia": 5,
+     "precio": 5100.0,
+     "clics": 259,
+     "clics_mas": 27,
+     "mensajes": 6,
+     "hechos": [
+      "El precio pasó de Bs 5150 a Bs 5100"
+     ],
+     "rec": {
+      "id": "",
+      "texto": "Contesta hoy los 2 chats sin leer de la RTX 4060 en Messenger",
+      "por_que": "Llevan horas sin respuesta y la meta es venderla antes del sábado 05/12",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-02",
+     "dia": 4,
+     "precio": 5150.0,
+     "clics": 232,
+     "clics_mas": 39,
+     "mensajes": 5,
+     "hechos": [
+      "El precio pasó de Bs 5190 a Bs 5150"
+     ],
+     "rec": {
+      "id": "",
+      "texto": "Aprueba o rechaza el anuncio pagado de la RTX y el escalón a 4.990 del 04/12",
+      "por_que": "232 clics y 5 chats sin cierre; la meta es venderla antes del 05/12",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-12-01",
+     "dia": 3,
+     "precio": 5190.0,
+     "clics": 193,
+     "clics_mas": 44,
+     "mensajes": 5,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Cambia a Bs 5.150 el precio de la RTX en Marketplace o dale el permiso a la PC",
+      "por_que": "Sigue en 5.190 con 193 clics y 5 chats",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-11-30",
+     "dia": 2,
+     "precio": 5190.0,
+     "clics": 149,
+     "clics_mas": 149,
+     "mensajes": 5,
+     "hechos": [],
+     "rec": {
+      "id": "",
+      "texto": "Decide mañana el escalón de la RTX 4060: yo bajaría a Bs 4.990",
+      "por_que": "El Analista calcula margen 8,8 % y el piso 4.950 queda para el cierre; hay una MSI usada a 4.800",
+      "accion": "",
+      "precio": null,
+      "estado": "",
+      "decision": "",
+      "resultado": ""
+     }
+    },
+    {
+     "fecha": "2026-11-29",
+     "dia": 1,
+     "precio": 5190.0,
+     "clics": 0,
+     "clics_mas": null,
+     "mensajes": 0,
+     "hechos": [
+      "Publicada a Bs 5190"
+     ],
+     "rec": null
+    }
+   ],
    "dia1": "2026-11-29",
    "dia": 34,
    "stock": 1,
@@ -41306,17 +45576,17 @@
     {
      "dia": 3,
      "titulo": "Primer escalón",
-     "texto": "Bajar el primer escalón de precio (lo aprobás vos) y proponer el anuncio pagado de USD 2 por día durante 3 días."
+     "texto": "Bajar el primer escalón de precio (lo apruebas tú) y proponer el anuncio pagado de USD 2 por día durante 3 días."
     },
     {
      "dia": 4,
      "titulo": "Anuncio pagado",
-     "texto": "Sigue el anuncio pagado (lo pagás vos; los agentes lo dejan listo)."
+     "texto": "Sigue el anuncio pagado (lo pagas tú; los agentes lo dejan listo)."
     },
     {
      "dia": 5,
      "titulo": "Segundo escalón",
-     "texto": "Segundo escalón de precio y oferta al por mayor a las tiendas que ya hablaron con vos."
+     "texto": "Segundo escalón de precio y oferta al por mayor a las tiendas que ya hablaron contigo."
     },
     {
      "dia": 6,
@@ -41337,15 +45607,15 @@
   }
  ],
  "capital": {
-  "base": 19968,
-  "cuenta": 6273,
-  "cuenta_desde": "2026-12-14 11:30",
+  "base": 19956,
+  "cuenta": 6397,
+  "cuenta_desde": "2027-01-01 21:02",
   "en_camino": [
    {
     "pedido": "real-4",
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
     "unidades": 2,
-    "bs": 9963
+    "bs": 9876
    }
   ],
   "en_stock": [
@@ -41356,19 +45626,19 @@
     "bs": 4550
    }
   ],
-  "hoy": 20786,
-  "invertido_acumulado": 30115,
+  "hoy": 20823,
+  "invertido_acumulado": 29984,
   "proyeccion": [
    {
     "producto": "Corsair Vengeance RGB DDR5 32GB (2x16) 6000",
     "pedido": "real-4",
     "unidades": 2,
-    "costo": 9963,
+    "costo": 9876,
     "courier_est": 0,
-    "mejor": 6680,
-    "peor": 5265,
-    "fuente_mejor": "la mediana de Cochabamba",
-    "fuente_peor": "10 % menos que el precio sugerido (venta lenta o a una tienda)",
+    "mejor": 6400,
+    "peor": 5890,
+    "fuente_mejor": "tu precio de arranque",
+    "fuente_peor": "tu piso",
     "estado": "en camino"
    },
    {
@@ -41399,6 +45669,203 @@
     "tipo": "saldo_cuenta",
     "bs": 886.0,
     "nota": "Saldo de la cuenta boliviana (Santi 14/12)"
+   },
+   {
+    "fecha": "2027-01-01",
+    "hora": "21:02",
+    "tipo": "ajuste",
+    "bs": -11.88,
+    "nota": "Capital base corregido con los números de Santi 01/01: RAM Bs 14.400 (USD 1.200 a 12) + RTX 4060 Bs 4.550 + Bs 886,12 que había en la cuenta + USD 10 que no estaban anotados (Bs 120) = Bs 19.956,12"
+   },
+   {
+    "fecha": "2027-01-01",
+    "hora": "21:02",
+    "tipo": "saldo_cuenta",
+    "bs": 6396.8,
+    "nota": "Saldo real (Santi 01/01): Bs 6.276,80 + USD 10 (Bs 120). Sale de 886,12 - 413,70 de envío + 5.800 del kit vendido - 0,65 de impuesto + 5,03 de interés"
+   }
+  ]
+ },
+ "estadisticas": {
+  "capital": [
+   {
+    "fecha": "2026-12-14",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-15",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-16",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-17",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-18",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-19",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-20",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-21",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-22",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-23",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-24",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-25",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-26",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-27",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-28",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-29",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-30",
+    "bs": 19968,
+    "evento": ""
+   },
+   {
+    "fecha": "2026-12-31",
+    "bs": 20830,
+    "evento": "venta Corsair Vengeance RGB DDR5 32GB (2x16) 6000"
+   },
+   {
+    "fecha": "2027-01-01",
+    "bs": 20823,
+    "evento": "cuadre de caja"
+   }
+  ],
+  "estimado": [
+   {
+    "pedido": "real-1",
+    "precios": 3,
+    "venta": 3484
+   },
+   {
+    "pedido": "real-2",
+    "precios": 3,
+    "venta": 3484
+   },
+   {
+    "pedido": "real-3",
+    "precios": 0,
+    "venta": null
+   },
+   {
+    "pedido": "real-4",
+    "precios": 2,
+    "venta": 6298
+   }
+  ],
+  "respuestas": [
+   {
+    "semana": "2026-10-12",
+    "escritas": 29,
+    "contestaron": 20
+   },
+   {
+    "semana": "2026-10-19",
+    "escritas": 25,
+    "contestaron": 19
+   },
+   {
+    "semana": "2026-10-26",
+    "escritas": 18,
+    "contestaron": 9
+   },
+   {
+    "semana": "2026-11-02",
+    "escritas": 38,
+    "contestaron": 21
+   },
+   {
+    "semana": "2026-11-09",
+    "escritas": 42,
+    "contestaron": 23
+   },
+   {
+    "semana": "2026-11-16",
+    "escritas": 42,
+    "contestaron": 19
+   },
+   {
+    "semana": "2026-11-23",
+    "escritas": 21,
+    "contestaron": 14
+   },
+   {
+    "semana": "2026-11-30",
+    "escritas": 32,
+    "contestaron": 22
+   },
+   {
+    "semana": "2026-12-07",
+    "escritas": 6,
+    "contestaron": 4
+   },
+   {
+    "semana": "2026-12-14",
+    "escritas": 8,
+    "contestaron": 5
+   },
+   {
+    "semana": "2026-12-21",
+    "escritas": 5,
+    "contestaron": 4
+   },
+   {
+    "semana": "2026-12-28",
+    "escritas": 6,
+    "contestaron": 5
    }
   ]
  }

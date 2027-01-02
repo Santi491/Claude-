@@ -154,6 +154,10 @@ enum Pruebas {
         var cj = CajaMov(); cj.id = "xt1"; cj.quien = "Familiar"; cj.tipo = "recibio"; cj.monto = 500; _ = await hacer(.caja(cj)); _ = await hacer(.caja(cj))
         cj.id = "xt2"; cj.tipo = "gasto"; cj.monto = 120; _ = await hacer(.caja(cj)); cj.id = "xt3"; cj.tipo = "devolvio"; cj.monto = 300; _ = await hacer(.caja(cj))
         vale("caja por responsable", CajaResponsables.saldos(await filas("caja.csv", .privado)).first?.saldo == 80)
+        let lp = [LugarPlata(id: "l1", lugar: "Banco A", moneda: "Bs", monto: 6276.8, cambio: 1), LugarPlata(id: "l2", lugar: "Billetera", moneda: "USD", monto: 10, cambio: 12)]
+        _ = await hacer(.cuentas(lp)); _ = await hacer(.cuentas(lp)); _ = await hacer(.cuentas([LugarPlata(id: "l3", lugar: "Banco A", moneda: "Bs", monto: 6000, cambio: 1)]))
+        let dl = LugarPlata.ultimos(await filas("cuentas.csv", .privado))
+        vale("dónde está la plata: vale lo último de cada lugar", dl.map(\.bs) == [6000, 120])
         // nada de lo privado aparece en ningún archivo público
         var filtrado: [String] = []
         for a in (try? FileManager.default.contentsOfDirectory(atPath: raiz.appendingPathComponent("publico").path)) ?? [] where a.hasSuffix(".csv") {

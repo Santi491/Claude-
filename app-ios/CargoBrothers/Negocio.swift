@@ -308,7 +308,7 @@ struct Porcion: Identifiable { var n: String; var bs: Double; var c: Color; var 
 func porciones(_ d: Datos) -> [Porcion] {
     guard let c = d.capital else { return [] }
     func t(_ l: [CapitalItem]) -> Double { l.reduce(0) { $0 + $1.bs } }
-    let cuenta = [CapitalItem(pedido: "", producto: "Cuenta boliviana", unidades: 0, bs: max(c.cuenta ?? 0, 0))]
+    let cuenta = [CapitalItem(pedido: "", producto: "Plata disponible", unidades: 0, bs: max(c.cuenta ?? 0, 0))]
     return [Porcion(n: "En camino", bs: t(c.en_camino), c: Tema.ambar, items: c.en_camino),
             Porcion(n: "En stock", bs: t(c.en_stock), c: Tema.bronce, items: c.en_stock),
             Porcion(n: "En la cuenta", bs: t(cuenta), c: Tema.verde, items: cuenta)].filter { $0.bs > 0 }
@@ -338,6 +338,7 @@ struct NegocioView: View {
             if let d = store.datos {
                 VStack(alignment: .leading, spacing: 14) {
                     resumen(d)
+                    DondePlata().paseo("lugares")
                     TarjetaMeta().paseo("meta")
                     HStack(spacing: 10) {
                         Button { cuadrar = true } label: { Label("Cuadrar la caja", systemImage: "checkmark.rectangle.stack").frame(maxWidth: .infinity).padding(.vertical, 5) }.buttonStyle(.bordered).tint(Tema.bronce)
@@ -447,7 +448,7 @@ struct NegocioView: View {
         HStack {
             VStack(alignment: .leading, spacing: 1) {
                 Text(x.producto).font(.subheadline.weight(.semibold)).lineLimit(1)
-                Text(x.pedido.isEmpty ? "plata disponible" : "\(Int(x.unidades)) \(x.unidades == 1 ? "unidad" : "unidades") · \(x.pedido)").font(.caption).foregroundStyle(Tema.gris)
+                Text(x.pedido.isEmpty ? "en tus bancos y billeteras" : "\(Int(x.unidades)) \(x.unidades == 1 ? "unidad" : "unidades") · \(x.pedido)").font(.caption).foregroundStyle(Tema.gris)
             }
             Spacer()
             Text(F.bs(x.bs)).font(.subheadline.monospacedDigit())
@@ -818,7 +819,7 @@ struct InvertidoDetalle: View {
                             ForEach(c.movimientos.reversed(), id: \.self) { m in
                                 HStack(alignment: .top) {
                                     VStack(alignment: .leading, spacing: 1) {
-                                        Text(m.nota.hasPrefix("Capital base") ? "Capital base" : m.tipo == "aporte" ? "Puse plata" : m.tipo == "retiro" ? "Saqué plata" : m.tipo == "gasto" ? ((m.bs ?? 0) < 0 ? "Gasto anulado" : "Gasto") : "Saldo de la cuenta").font(.subheadline.weight(.semibold))
+                                        Text(m.nota.hasPrefix("Capital base") ? "Capital base" : m.tipo == "ajuste" ? "Corrección de la base" : m.tipo == "aporte" ? "Puse plata" : m.tipo == "retiro" ? "Saqué plata" : m.tipo == "gasto" ? ((m.bs ?? 0) < 0 ? "Gasto anulado" : "Gasto") : "Saldo de la cuenta").font(.subheadline.weight(.semibold))
                                         Text("\(F.dia(m.fecha)) \(m.hora)\(m.nota.isEmpty ? "" : " · " + (m.nota.components(separatedBy: " #").first ?? m.nota))").font(.caption).foregroundStyle(Tema.gris)
                                     }
                                     Spacer(); Text(F.bs(m.bs)).font(.subheadline.monospacedDigit()).foregroundStyle(m.tipo == "retiro" || (m.tipo == "gasto" && (m.bs ?? 0) > 0) ? Tema.rojo : Tema.texto)

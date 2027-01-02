@@ -515,7 +515,7 @@ def capital(pedidos, ventas, productos=None, planes=None):
     filas = leer_csv("capital.csv")
     if not filas:
         return None
-    base = sum((num(f.get("monto_bs")) or 0) * (1 if f["tipo"] == "aporte" else -1) for f in filas if f.get("tipo") in ("aporte", "retiro"))
+    base = sum((num(f.get("monto_bs")) or 0) * (-1 if f["tipo"] == "retiro" else 1) for f in filas if f.get("tipo") in ("aporte", "retiro", "ajuste"))   # ajuste (01/01/2027): corrige la base, con signo; no mueve la cuenta
     idx = max([i for i, f in enumerate(filas) if f.get("tipo") == "saldo_cuenta"], default=None)
     cuenta = None
     if idx is not None:
@@ -543,6 +543,9 @@ def capital(pedidos, ventas, productos=None, planes=None):
         if pv and pv.get("piso"):
             mejor, peor = pv.get("precio") or pv.get("arranque"), pv["piso"]
             fm, fp = "el precio del anuncio hoy", "tu piso"
+        elif PISOS.get(x["producto"], {}).get("piso") and PISOS[x["producto"]].get("arranque"):   # todavía no se publica, pero Santi ya fijó los precios
+            mejor, peor = PISOS[x["producto"]]["arranque"], PISOS[x["producto"]]["piso"]
+            fm, fp = "tu precio de arranque", "tu piso"
         elif an and an.get("local_bs"):
             mejor, peor = an["local_bs"], round((an.get("sugerido_bs") or an["local_bs"]) * 0.9)
             fm, fp = "la mediana de Cochabamba", "10 % menos que el precio sugerido (venta lenta o a una tienda)"

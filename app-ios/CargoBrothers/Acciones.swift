@@ -486,6 +486,7 @@ extension Store {
         case .ventaCliente(let v, let c): try await anotarVentaCliente(v, c, hoy, hora)
         case .entrega(let e): try await anotarPrivado("entregas.csv", "entrega", [e.fila(hoy, hora)])
         case .caja(let c): try await anotarPrivado("caja.csv", "caja", [c.fila(hoy, hora)])
+        case .cuentas(let l): try await anotarPrivado("cuentas.csv", "dónde está la plata", l.map { $0.fila(hoy, hora) })
         case .evidencia(let e):
             guard let d = try? Data(contentsOf: Evidencias.local(e.archivo)) else { throw GitHubError.datos("el archivo ya no está en el teléfono") }
             try await GitHub.subirArchivo(e.archivo, d, mensaje: "App: evidencia")
